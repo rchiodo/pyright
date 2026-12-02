@@ -1,0 +1,54 @@
+{
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\test_udf_in_higher_order_function.py",
+  "source_sha256": "8a6de12edc393198961f5930dc7192aa56be5c4b7eafa8be1cc19e9297e3e180",
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\rchiodo\\AppData\\Roaming\\uv\\python\\cpython-3.12.13-windows-x86_64-none\\python.exe",
+  "pyspark": "5.0.0.dev0",
+  "pandas": "2.3.3",
+  "numpy": "2.5.5",
+  "pyarrow": "18.1.0",
+  "expression_result": "Column",
+  "transform_result": "Column",
+  "plain_column_callback": "Column",
+  "invalid_series_callback": "HIGHER_ORDER_FUNCTION_SHOULD_RETURN_COLUMN",
+  "fake_java_udf_calls": 2,
+  "batches": [
+    {
+      "input": [
+        1,
+        2,
+        3
+      ],
+      "output": [
+        2,
+        3,
+        4
+      ],
+      "multiplied": [
+        4,
+        6,
+        8
+      ]
+    },
+    {
+      "input": [],
+      "output": [],
+      "multiplied": []
+    },
+    {
+      "input": [
+        10,
+        null
+      ],
+      "output": [
+        11,
+        null
+      ],
+      "multiplied": [
+        22,
+        null
+      ]
+    }
+  ],
+  "scope": "Compiled the original fixture's decorated UDF and affected lambda, exercising PySpark's real Python wrapper, transform, lambda validation and arithmetic with a fake SparkContext/JVM expression boundary. The original Spark optimizer, JVM execution, distributed execution and DataFrame test were not run. The runtime Python and library versions are recorded above; the primer's static target was Python 3.11."
+}

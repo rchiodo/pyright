@@ -1,0 +1,192 @@
+{
+  "scope": "Four mypy asyncio/charmap missing-import diagnostic records, not all socket/codec semantics",
+  "records": [
+    "65",
+    "66",
+    "67",
+    "68"
+  ],
+  "verdict": "expected removals within shipped typing contracts",
+  "baseline": "a28cce4077d87b80bead12de809f79845e39c8ba",
+  "parent": "361c8ffc3",
+  "candidate_commit": "81d8253e1",
+  "main": "2981f9f1ce41be5c15667da1f7a3cfda4f245089",
+  "fixture_revision": "dd565a8767b1fac1476a8d79c074216bc347bfb6",
+  "selected_file_swap_variants": {
+    "original-361c8ffc3": {
+      "exact_old_record_ids": [
+        "65",
+        "66",
+        "67",
+        "68"
+      ],
+      "actual_reads": [
+        {
+          "name": "socket",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed\\stdlib\\socket.pyi",
+          "target": true,
+          "replaced": false
+        },
+        {
+          "name": "codecs",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed\\stdlib\\_codecs.pyi",
+          "target": true,
+          "replaced": false
+        }
+      ]
+    },
+    "new-socket-361c8ffc3": {
+      "exact_old_record_ids": [
+        "67",
+        "68"
+      ],
+      "actual_reads": [
+        {
+          "name": "socket",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed\\stdlib\\socket.pyi",
+          "target": true,
+          "replaced": true
+        },
+        {
+          "name": "codecs",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed\\stdlib\\_codecs.pyi",
+          "target": true,
+          "replaced": false
+        }
+      ]
+    },
+    "new-codecs-361c8ffc3": {
+      "exact_old_record_ids": [
+        "65",
+        "66"
+      ],
+      "actual_reads": [
+        {
+          "name": "socket",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed\\stdlib\\socket.pyi",
+          "target": true,
+          "replaced": false
+        },
+        {
+          "name": "codecs",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed\\stdlib\\_codecs.pyi",
+          "target": true,
+          "replaced": true
+        }
+      ]
+    },
+    "new-both-361c8ffc3": {
+      "exact_old_record_ids": [],
+      "actual_reads": [
+        {
+          "name": "socket",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed\\stdlib\\socket.pyi",
+          "target": true,
+          "replaced": true
+        },
+        {
+          "name": "codecs",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed\\stdlib\\_codecs.pyi",
+          "target": true,
+          "replaced": true
+        }
+      ]
+    },
+    "original-81d8253e1": {
+      "exact_old_record_ids": [],
+      "actual_reads": [
+        {
+          "name": "socket",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed\\stdlib\\socket.pyi",
+          "target": true,
+          "replaced": false
+        },
+        {
+          "name": "codecs",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed\\stdlib\\_codecs.pyi",
+          "target": true,
+          "replaced": false
+        }
+      ]
+    },
+    "old-socket-81d8253e1": {
+      "exact_old_record_ids": [
+        "65",
+        "66"
+      ],
+      "actual_reads": [
+        {
+          "name": "socket",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed\\stdlib\\socket.pyi",
+          "target": true,
+          "replaced": true
+        },
+        {
+          "name": "codecs",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed\\stdlib\\_codecs.pyi",
+          "target": true,
+          "replaced": false
+        }
+      ]
+    },
+    "old-codecs-81d8253e1": {
+      "exact_old_record_ids": [
+        "67",
+        "68"
+      ],
+      "actual_reads": [
+        {
+          "name": "socket",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed\\stdlib\\socket.pyi",
+          "target": true,
+          "replaced": false
+        },
+        {
+          "name": "codecs",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed\\stdlib\\_codecs.pyi",
+          "target": true,
+          "replaced": true
+        }
+      ]
+    },
+    "old-both-81d8253e1": {
+      "exact_old_record_ids": [
+        "65",
+        "66",
+        "67",
+        "68"
+      ],
+      "actual_reads": [
+        {
+          "name": "socket",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed\\stdlib\\socket.pyi",
+          "target": true,
+          "replaced": true
+        },
+        {
+          "name": "codecs",
+          "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed\\stdlib\\_codecs.pyi",
+          "target": true,
+          "replaced": true
+        }
+      ]
+    }
+  },
+  "full_replay": "Separate coordinator cached sweeps cover eight changed fixture files, not a full project.",
+  "consumer": "Release/parent report three missing aliases; commit/main reject all three invalid assignments with reportAssignmentType.",
+  "mixed_snapshot_limit": "Parent plus new socket also adds a getaddrinfo override diagnostic not present on either coherent parent or commit in the selected replay; mixed snapshots are causal controls, not release behavior.",
+  "runtime": {
+    "command": [
+      "Q:\\src\\primer-cmp\\base\\projects\\_mypy_venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\mypy_stdlib_runtime.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\mypy",
+    "output": "mypy-stdlib-independent-runtime.json"
+  },
+  "limits": [
+    "Numeric loopback tests establish neither every platform/address family nor actual socket connections.",
+    "Charmap checks exercise representative input values, not every custom mapping or codec implementation.",
+    "Typing-only aliases need not be runtime attributes."
+  ]
+}

@@ -1,0 +1,1160 @@
+{
+  "sympy-sort-key-sweep-543798c27.json": {
+    "files_analyzed": 187,
+    "diagnostics_match_coordinator": true,
+    "record_diagnostics": {
+      "1560": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\combinatorics\\partitions.py",
+          "severity": "error",
+          "message": "Method \"sort_key\" overrides class \"Basic\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]\"\n    \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple size mismatch; expected 4 but received indeterminate",
+          "range": {
+            "start": {
+              "line": 93,
+              "character": 8
+            },
+            "end": {
+              "line": 93,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1584": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\add.py",
+          "severity": "error",
+          "message": "Base classes for class \"Add\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 116,
+              "character": 6
+            },
+            "end": {
+              "line": 116,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\add.py",
+          "severity": "error",
+          "message": "Base classes for class \"Add\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 116,
+              "character": 6
+            },
+            "end": {
+              "line": 116,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\add.py",
+          "severity": "error",
+          "message": "Base classes for class \"Add\" define method \"doit\" in incompatible way\n  Return type mismatch: base method returns type \"Self@AssocOp\", override returns type \"Expr\"\n    \"Expr\" is not assignable to \"AssocOp\"",
+          "range": {
+            "start": {
+              "line": 116,
+              "character": 6
+            },
+            "end": {
+              "line": 116,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1592": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\expr.py",
+          "severity": "error",
+          "message": "Method \"sort_key\" overrides class \"Basic\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 184,
+              "character": 8
+            },
+            "end": {
+              "line": 184,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1622": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\mul.py",
+          "severity": "error",
+          "message": "Base classes for class \"Mul\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 6
+            },
+            "end": {
+              "line": 96,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\mul.py",
+          "severity": "error",
+          "message": "Base classes for class \"Mul\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 6
+            },
+            "end": {
+              "line": 96,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\mul.py",
+          "severity": "error",
+          "message": "Base classes for class \"Mul\" define method \"doit\" in incompatible way\n  Return type mismatch: base method returns type \"Self@AssocOp\", override returns type \"Expr\"\n    \"Expr\" is not assignable to \"AssocOp\"",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 6
+            },
+            "end": {
+              "line": 96,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1672": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"MinMaxBase\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 383,
+              "character": 6
+            },
+            "end": {
+              "line": 383,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"MinMaxBase\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 383,
+              "character": 6
+            },
+            "end": {
+              "line": 383,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"MinMaxBase\" define method \"doit\" in incompatible way\n  Return type mismatch: base method returns type \"Self@AssocOp\", override returns type \"Expr\"\n    \"Expr\" is not assignable to \"AssocOp\"",
+          "range": {
+            "start": {
+              "line": 383,
+              "character": 6
+            },
+            "end": {
+              "line": 383,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1673": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Max\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 728,
+              "character": 6
+            },
+            "end": {
+              "line": 728,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Max\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 728,
+              "character": 6
+            },
+            "end": {
+              "line": 728,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1674": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Min\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 846,
+              "character": 6
+            },
+            "end": {
+              "line": 846,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Min\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 846,
+              "character": 6
+            },
+            "end": {
+              "line": 846,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "2873": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensAdd\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 2440,
+              "character": 6
+            },
+            "end": {
+              "line": 2440,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensAdd\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 2440,
+              "character": 6
+            },
+            "end": {
+              "line": 2440,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "2875": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensMul\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 3426,
+              "character": 6
+            },
+            "end": {
+              "line": 3426,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensMul\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 3426,
+              "character": 6
+            },
+            "end": {
+              "line": 3426,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ]
+    },
+    "probe_diagnostics": []
+  },
+  "sympy-sort-key-context-543798c27.json": {
+    "files_analyzed": 188,
+    "diagnostics_match_coordinator": true,
+    "record_diagnostics": {
+      "1560": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\combinatorics\\partitions.py",
+          "severity": "error",
+          "message": "Method \"sort_key\" overrides class \"Basic\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]\"\n    \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple size mismatch; expected 4 but received indeterminate",
+          "range": {
+            "start": {
+              "line": 93,
+              "character": 8
+            },
+            "end": {
+              "line": 93,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1584": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\add.py",
+          "severity": "error",
+          "message": "Base classes for class \"Add\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 116,
+              "character": 6
+            },
+            "end": {
+              "line": 116,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\add.py",
+          "severity": "error",
+          "message": "Base classes for class \"Add\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 116,
+              "character": 6
+            },
+            "end": {
+              "line": 116,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\add.py",
+          "severity": "error",
+          "message": "Base classes for class \"Add\" define method \"doit\" in incompatible way\n  Return type mismatch: base method returns type \"Self@AssocOp\", override returns type \"Expr\"\n    \"Expr\" is not assignable to \"AssocOp\"",
+          "range": {
+            "start": {
+              "line": 116,
+              "character": 6
+            },
+            "end": {
+              "line": 116,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1592": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\expr.py",
+          "severity": "error",
+          "message": "Method \"sort_key\" overrides class \"Basic\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 184,
+              "character": 8
+            },
+            "end": {
+              "line": 184,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1622": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\mul.py",
+          "severity": "error",
+          "message": "Base classes for class \"Mul\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 6
+            },
+            "end": {
+              "line": 96,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\mul.py",
+          "severity": "error",
+          "message": "Base classes for class \"Mul\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 6
+            },
+            "end": {
+              "line": 96,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\mul.py",
+          "severity": "error",
+          "message": "Base classes for class \"Mul\" define method \"doit\" in incompatible way\n  Return type mismatch: base method returns type \"Self@AssocOp\", override returns type \"Expr\"\n    \"Expr\" is not assignable to \"AssocOp\"",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 6
+            },
+            "end": {
+              "line": 96,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1672": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"MinMaxBase\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 383,
+              "character": 6
+            },
+            "end": {
+              "line": 383,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"MinMaxBase\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 383,
+              "character": 6
+            },
+            "end": {
+              "line": 383,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"MinMaxBase\" define method \"doit\" in incompatible way\n  Return type mismatch: base method returns type \"Self@AssocOp\", override returns type \"Expr\"\n    \"Expr\" is not assignable to \"AssocOp\"",
+          "range": {
+            "start": {
+              "line": 383,
+              "character": 6
+            },
+            "end": {
+              "line": 383,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1673": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Max\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 728,
+              "character": 6
+            },
+            "end": {
+              "line": 728,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Max\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 728,
+              "character": 6
+            },
+            "end": {
+              "line": 728,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1674": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Min\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 846,
+              "character": 6
+            },
+            "end": {
+              "line": 846,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Min\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 846,
+              "character": 6
+            },
+            "end": {
+              "line": 846,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "2873": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensAdd\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 2440,
+              "character": 6
+            },
+            "end": {
+              "line": 2440,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensAdd\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 2440,
+              "character": 6
+            },
+            "end": {
+              "line": 2440,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "2875": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensMul\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 3426,
+              "character": 6
+            },
+            "end": {
+              "line": 3426,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensMul\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 3426,
+              "character": 6
+            },
+            "end": {
+              "line": 3426,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ]
+    },
+    "probe_diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key\" is \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"",
+        "range": {
+          "start": {
+            "line": 8,
+            "character": 16
+          },
+          "end": {
+            "line": 8,
+            "character": 19
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key[1][1]\" is \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]\"",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 16
+          },
+          "end": {
+            "line": 9,
+            "character": 25
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"upper\" for class \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n  Attribute \"upper\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 17
+          },
+          "end": {
+            "line": 10,
+            "character": 22
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"upper\" for class \"tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n  Attribute \"upper\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 17
+          },
+          "end": {
+            "line": 10,
+            "character": 22
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"Partition([1, 2]).sort_key()\" is \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...] | Unknown\"",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 12
+          },
+          "end": {
+            "line": 20,
+            "character": 40
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportUnusedExpression"
+      }
+    ]
+  },
+  "sympy-sort-key-context-cd578624f.json": {
+    "files_analyzed": 188,
+    "diagnostics_match_coordinator": true,
+    "record_diagnostics": {
+      "1560": [],
+      "1584": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\add.py",
+          "severity": "error",
+          "message": "Base classes for class \"Add\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 116,
+              "character": 6
+            },
+            "end": {
+              "line": 116,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\add.py",
+          "severity": "error",
+          "message": "Base classes for class \"Add\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 116,
+              "character": 6
+            },
+            "end": {
+              "line": 116,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\add.py",
+          "severity": "error",
+          "message": "Base classes for class \"Add\" define method \"doit\" in incompatible way\n  Return type mismatch: base method returns type \"Self@AssocOp\", override returns type \"Expr\"\n    \"Expr\" is not assignable to \"AssocOp\"",
+          "range": {
+            "start": {
+              "line": 116,
+              "character": 6
+            },
+            "end": {
+              "line": 116,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1592": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\expr.py",
+          "severity": "error",
+          "message": "Method \"sort_key\" overrides class \"Basic\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 184,
+              "character": 8
+            },
+            "end": {
+              "line": 184,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1622": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\mul.py",
+          "severity": "error",
+          "message": "Base classes for class \"Mul\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 6
+            },
+            "end": {
+              "line": 96,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\mul.py",
+          "severity": "error",
+          "message": "Base classes for class \"Mul\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 6
+            },
+            "end": {
+              "line": 96,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\mul.py",
+          "severity": "error",
+          "message": "Base classes for class \"Mul\" define method \"doit\" in incompatible way\n  Return type mismatch: base method returns type \"Self@AssocOp\", override returns type \"Expr\"\n    \"Expr\" is not assignable to \"AssocOp\"",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 6
+            },
+            "end": {
+              "line": 96,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1672": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"MinMaxBase\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 383,
+              "character": 6
+            },
+            "end": {
+              "line": 383,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"MinMaxBase\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 383,
+              "character": 6
+            },
+            "end": {
+              "line": 383,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"MinMaxBase\" define method \"doit\" in incompatible way\n  Return type mismatch: base method returns type \"Self@AssocOp\", override returns type \"Expr\"\n    \"Expr\" is not assignable to \"AssocOp\"",
+          "range": {
+            "start": {
+              "line": 383,
+              "character": 6
+            },
+            "end": {
+              "line": 383,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1673": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Max\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 728,
+              "character": 6
+            },
+            "end": {
+              "line": 728,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Max\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 728,
+              "character": 6
+            },
+            "end": {
+              "line": 728,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "1674": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Min\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 846,
+              "character": 6
+            },
+            "end": {
+              "line": 846,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\miscellaneous.py",
+          "severity": "error",
+          "message": "Base classes for class \"Min\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 846,
+              "character": 6
+            },
+            "end": {
+              "line": 846,
+              "character": 9
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "2873": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensAdd\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 2440,
+              "character": 6
+            },
+            "end": {
+              "line": 2440,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensAdd\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 2440,
+              "character": 6
+            },
+            "end": {
+              "line": 2440,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "2875": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensMul\" define method \"sort_key\" in incompatible way\n  Return type mismatch: base method returns type \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\" is not assignable to \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 4 is incorrect type\n        \"Number\" is not assignable to \"One\"",
+          "range": {
+            "start": {
+              "line": 3426,
+              "character": 6
+            },
+            "end": {
+              "line": 3426,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\tensor.py",
+          "severity": "error",
+          "message": "Base classes for class \"TensMul\" define method \"subs\" in incompatible way\n  Override does not handle all overloads of base method",
+          "range": {
+            "start": {
+              "line": 3426,
+              "character": 6
+            },
+            "end": {
+              "line": 3426,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ]
+    },
+    "probe_diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key\" is \"tuple[tuple[int, int, str], tuple[int, tuple[str, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"",
+        "range": {
+          "start": {
+            "line": 8,
+            "character": 16
+          },
+          "end": {
+            "line": 8,
+            "character": 19
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key[1][1]\" is \"tuple[str, ...]\"",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 16
+          },
+          "end": {
+            "line": 9,
+            "character": 25
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"Partition([1, 2]).sort_key()\" is \"tuple[Unknown, ...] | Unknown\"",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 12
+          },
+          "end": {
+            "line": 20,
+            "character": 40
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportUnusedExpression"
+      }
+    ]
+  }
+}

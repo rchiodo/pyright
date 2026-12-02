@@ -1,0 +1,469 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\series\\formal.py": "949b11717a78266d01ac2274b038e9c434d082011c9c15c658981a1a2241c9f5",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\series\\tests\\test_formal.py": "27fefbede83e0b8a4aa2651557a392b9af8f949d112fb7318d75fc3ec1da8c3d",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\series\\sequences.py": "a751d2cc73a59f7e00224cc3417bbae2409c667a5e37ef552b0177e3eed88266"
+  },
+  "original_tests": [
+    "test_fps",
+    "test_fps__operations"
+  ],
+  "line_observations": {
+    "1164": {
+      "count": 5,
+      "sample": [
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "ak": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula((_k + 1)*Piecewise(((-1/4)**(_k/2)/(RisingFactorial(3/2, _k/2)*factorial(_k/2)), Eq(Mod(_k + 1, 2), 1)), (0, True)), (_k, 1, oo))",
+              "is_none": false
+            },
+            "ind": {
+              "type": "sympy.core.numbers.One",
+              "value": "1",
+              "is_none": false
+            },
+            "xk": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula(x**_k, (_k, 0, oo))",
+              "is_none": false
+            },
+            "target": {
+              "type": "builtins.type",
+              "value": "<class 'sympy.series.formal.FormalPowerSeries'>",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "ak": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula((_k + 1)*Piecewise(((-1/4)**(_k/2 + 1/2)/(RisingFactorial(1/2, _k/2 + 1/2)*factorial(_k/2 + 1/2)), Eq(Mod(_k + 1, 2), 0)), (0, True)), (_k, 0, oo))",
+              "is_none": false
+            },
+            "ind": {
+              "type": "sympy.core.numbers.Zero",
+              "value": "0",
+              "is_none": false
+            },
+            "xk": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula(x**_k, (_k, 0, oo))",
+              "is_none": false
+            },
+            "target": {
+              "type": "builtins.type",
+              "value": "<class 'sympy.series.formal.FormalPowerSeries'>",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "ak": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula((_k + 1)*Piecewise(((-1/4)**(_k/2 + 1/2)/(RisingFactorial(1/2, _k/2 + 1/2)*factorial(_k/2 + 1/2)), Eq(Mod(_k + 1, 2), 0)), (0, True)), (_k, 0, oo))",
+              "is_none": false
+            },
+            "ind": {
+              "type": "sympy.core.numbers.Zero",
+              "value": "0",
+              "is_none": false
+            },
+            "xk": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula(x**_k, (_k, 0, oo))",
+              "is_none": false
+            },
+            "target": {
+              "type": "builtins.type",
+              "value": "<class 'sympy.series.formal.FormalPowerSeries'>",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "ak": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula((_k + 1)*(_k + 2)*Piecewise(((-1/4)**(_k/2 + 1)/(RisingFactorial(1/2, _k/2 + 1)*factorial(_k/2 + 1)), Eq(Mod(_k, 2), 0)), (0, True)), (_k, -1, oo))",
+              "is_none": false
+            },
+            "ind": {
+              "type": "sympy.core.numbers.Zero",
+              "value": "0",
+              "is_none": false
+            },
+            "xk": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula(x**_k, (_k, 0, oo))",
+              "is_none": false
+            },
+            "target": {
+              "type": "builtins.type",
+              "value": "<class 'sympy.series.formal.FormalPowerSeries'>",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "ak": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula(Piecewise(((1/4)**(_k + 1)*sqrt(x)*(_k + 3/2)/(RisingFactorial(3/2, _k + 1)*factorial(_k + 1)) + (1/4)**(_k + 1)*(_k + 1)/(RisingFactorial(1/2, _k + 1)*factorial(_k + 1)), Eq(Mod(_k, 1), 0)), (0, True)), (_k, 0, oo))",
+              "is_none": false
+            },
+            "ind": {
+              "type": "sympy.core.mul.Mul",
+              "value": "1/(2*sqrt(x))",
+              "is_none": false
+            },
+            "xk": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula(x**_k, (_k, 0, oo))",
+              "is_none": false
+            },
+            "target": {
+              "type": "builtins.type",
+              "value": "<class 'sympy.series.formal.FormalPowerSeries'>",
+              "is_none": false
+            }
+          }
+        }
+      ]
+    },
+    "1209": {
+      "count": 3,
+      "sample": [
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "ak": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula(Piecewise(((-1/4)**(_k/2 - 1)/(RisingFactorial(3/2, _k/2 - 1)*factorial(_k/2 - 1)), Eq(Mod(_k + 1, 2), 1)), (0, True))/_k, (_k, 3, oo))",
+              "is_none": false
+            },
+            "ind": {
+              "type": "sympy.core.add.Add",
+              "value": "x**2/2 - 1",
+              "is_none": false
+            },
+            "xk": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula(x**_k, (_k, 0, oo))",
+              "is_none": false
+            },
+            "target": {
+              "type": "builtins.type",
+              "value": "<class 'sympy.series.formal.FormalPowerSeries'>",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "ak": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula(Piecewise(((-1/4)**(_k/2 - 1/2)/(RisingFactorial(1/2, _k/2 - 1/2)*factorial(_k/2 - 1/2)), Eq(Mod(_k + 1, 2), 0)), (0, True))/_k, (_k, 2, oo))",
+              "is_none": false
+            },
+            "ind": {
+              "type": "sympy.core.symbol.Symbol",
+              "value": "x",
+              "is_none": false
+            },
+            "xk": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula(x**_k, (_k, 0, oo))",
+              "is_none": false
+            },
+            "target": {
+              "type": "builtins.type",
+              "value": "<class 'sympy.series.formal.FormalPowerSeries'>",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "scenario": "constructed-finite-integration",
+          "locals": {
+            "ak": {
+              "type": "sympy.series.sequences.EmptySequence",
+              "value": "EmptySequence",
+              "is_none": false
+            },
+            "ind": {
+              "type": "sympy.core.numbers.Zero",
+              "value": "0",
+              "is_none": false
+            },
+            "xk": {
+              "type": "sympy.series.sequences.SeqFormula",
+              "value": "SeqFormula(x**k, (k, 0, 0))",
+              "is_none": false
+            },
+            "target": {
+              "type": "builtins.type",
+              "value": "<class 'sympy.series.formal.FormalPowerSeries'>",
+              "is_none": false
+            }
+          }
+        }
+      ]
+    },
+    "1864": {
+      "count": 8,
+      "sample": [
+        {
+          "scenario": "test_fps",
+          "locals": {
+            "result": {
+              "type": "builtins.tuple",
+              "value": "(SeqFormula(Coeff(x**2 + x + 1, x, _k), (_k, 1, oo)), SeqFormula(x**_k, (_k, 0, oo)), 1)",
+              "is_none": false,
+              "items": [
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(Coeff(x**2 + x + 1, x, _k), (_k, 1, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(x**_k, (_k, 0, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.core.numbers.One",
+                  "value": "1",
+                  "is_none": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "scenario": "test_fps",
+          "locals": {
+            "result": {
+              "type": "builtins.tuple",
+              "value": "(SeqFormula(-1/((-1)**_k*_k), (_k, 1, oo)), SeqFormula(x**_k, (_k, 0, oo)), 0)",
+              "is_none": false,
+              "items": [
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(-1/((-1)**_k*_k), (_k, 1, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(x**_k, (_k, 0, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.core.numbers.Zero",
+                  "value": "0",
+                  "is_none": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "scenario": "test_fps",
+          "locals": {
+            "result": {
+              "type": "builtins.tuple",
+              "value": "(SeqFormula(Piecewise(((-1/4)**(_k/2 - 1/2)/(RisingFactorial(3/2, _k/2 - 1/2)*factorial(_k/2 - 1/2)), Eq(Mod(_k, 2), 1)), (0, True)), (_k, 2, oo)), SeqFormula(x**_k, (_k, 0, oo)), x)",
+              "is_none": false,
+              "items": [
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(Piecewise(((-1/4)**(_k/2 - 1/2)/(RisingFactorial(3/2, _k/2 - 1/2)*factorial(_k/2 - 1/2)), Eq(Mod(_k, 2), 1)), (0, True)), (_k, 2, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(x**_k, (_k, 0, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.core.symbol.Symbol",
+                  "value": "x",
+                  "is_none": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "result": {
+              "type": "builtins.tuple",
+              "value": "(SeqFormula(Piecewise(((-1/4)**(_k/2 - 1/2)/(RisingFactorial(3/2, _k/2 - 1/2)*factorial(_k/2 - 1/2)), Eq(Mod(_k, 2), 1)), (0, True)), (_k, 2, oo)), SeqFormula(x**_k, (_k, 0, oo)), x)",
+              "is_none": false,
+              "items": [
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(Piecewise(((-1/4)**(_k/2 - 1/2)/(RisingFactorial(3/2, _k/2 - 1/2)*factorial(_k/2 - 1/2)), Eq(Mod(_k, 2), 1)), (0, True)), (_k, 2, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(x**_k, (_k, 0, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.core.symbol.Symbol",
+                  "value": "x",
+                  "is_none": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "result": {
+              "type": "builtins.tuple",
+              "value": "(SeqFormula(Piecewise(((-1/4)**(_k/2)/(RisingFactorial(1/2, _k/2)*factorial(_k/2)), Eq(Mod(_k, 2), 0)), (0, True)), (_k, 1, oo)), SeqFormula(x**_k, (_k, 0, oo)), 1)",
+              "is_none": false,
+              "items": [
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(Piecewise(((-1/4)**(_k/2)/(RisingFactorial(1/2, _k/2)*factorial(_k/2)), Eq(Mod(_k, 2), 0)), (0, True)), (_k, 1, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(x**_k, (_k, 0, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.core.numbers.One",
+                  "value": "1",
+                  "is_none": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "result": {
+              "type": "builtins.tuple",
+              "value": "(SeqFormula(Piecewise(((-1)**_k/factorial(_k), Eq(Mod(_k, 1), 0)), (0, True)), (_k, 1, oo)), SeqFormula((-x)**_k, (_k, 0, oo)), 1)",
+              "is_none": false,
+              "items": [
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(Piecewise(((-1)**_k/factorial(_k), Eq(Mod(_k, 1), 0)), (0, True)), (_k, 1, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula((-x)**_k, (_k, 0, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.core.numbers.One",
+                  "value": "1",
+                  "is_none": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "result": {
+              "type": "builtins.tuple",
+              "value": "(SeqFormula(Piecewise((E/factorial(_k), Eq(Mod(_k, 1), 0)), (0, True)), (_k, 1, oo)), SeqFormula((x - 1)**_k, (_k, 0, oo)), E)",
+              "is_none": false,
+              "items": [
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(Piecewise((E/factorial(_k), Eq(Mod(_k, 1), 0)), (0, True)), (_k, 1, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula((x - 1)**_k, (_k, 0, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.core.numbers.Exp1",
+                  "value": "E",
+                  "is_none": false
+                }
+              ]
+            }
+          }
+        },
+        {
+          "scenario": "test_fps__operations",
+          "locals": {
+            "result": {
+              "type": "builtins.tuple",
+              "value": "(SeqFormula(Piecewise(((1/4)**_k*sqrt(x)/(RisingFactorial(3/2, _k)*factorial(_k)) + (1/4)**_k/(RisingFactorial(1/2, _k)*factorial(_k)), Eq(Mod(_k, 1), 0)), (0, True)), (_k, 1, oo)), SeqFormula(x**_k, (_k, 0, oo)), sqrt(x) + 1)",
+              "is_none": false,
+              "items": [
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(Piecewise(((1/4)**_k*sqrt(x)/(RisingFactorial(3/2, _k)*factorial(_k)) + (1/4)**_k/(RisingFactorial(1/2, _k)*factorial(_k)), Eq(Mod(_k, 1), 0)), (0, True)), (_k, 1, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.series.sequences.SeqFormula",
+                  "value": "SeqFormula(x**_k, (_k, 0, oo))",
+                  "is_none": false
+                },
+                {
+                  "type": "sympy.core.add.Add",
+                  "value": "sqrt(x) + 1",
+                  "is_none": false
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  },
+  "constructed_finite_control": {
+    "initial_coefficient_sequence": {
+      "type": "sympy.series.sequences.SeqFormula",
+      "value": "SeqFormula(1, (k, 0, 0))",
+      "is_none": false
+    },
+    "function": {
+      "type": "sympy.core.numbers.One",
+      "value": "1",
+      "is_none": false
+    },
+    "term_zero": {
+      "type": "sympy.core.numbers.One",
+      "value": "1",
+      "is_none": false
+    },
+    "integration_exception": "IndexError: tuple index out of range"
+  },
+  "limitations": [
+    "The pinned checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "Original tests are called directly, not through the whole pytest suite.",
+    "The finite-sequence FormalPowerSeries is a constructed control, not a result of fps.",
+    "Samples are capped; counts cover every observed line event."
+  ]
+}

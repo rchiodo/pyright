@@ -1,0 +1,46 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": "dfc6f2052bda3d10b7e7f6857d316ff1a4889fb7ec7cedc4889fa867ac77a090",
+  "probe_sha256": "d0619cbbfc7b350f06c39634366cab800d14ca8e59f9d5b5d441b7415cf8afe6",
+  "returned_original_after_zextend_and_uint": true,
+  "events": [
+    {
+      "line": 600,
+      "usum_is_none": true,
+      "y_is_int": true,
+      "y_is_bitvec": true,
+      "y_is_original": true
+    }
+  ],
+  "error": {
+    "type": "TypeError",
+    "message": "int() argument must be a string, a bytes-like object or a real number, not 'NoneType'",
+    "traceback": [
+      {
+        "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\manticore_spoof_bitvec_runtime.py",
+        "line": 71,
+        "function": "<module>"
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\native\\cpu\\aarch64.py",
+        "line": 600,
+        "function": "_add_with_carry"
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\core\\smtlib\\expression.py",
+        "line": 397,
+        "function": "__radd__"
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\core\\smtlib\\expression.py",
+        "line": 339,
+        "function": "cast"
+      }
+    ]
+  },
+  "limitations": [
+    "This uses a constructed BitVec subclass spoofing __class__ as int and overriding bitwise-and.",
+    "The first operand is object(), outside the helper's documented int-or-BitVec operand contract.",
+    "The original method was source-extracted and executed with synthetic package parents, not a full emulator."
+  ]
+}

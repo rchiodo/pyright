@@ -1,0 +1,26 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "source_sha256": {
+    "sklearn\\metrics\\_ranking.py": "429b02c56965baa557ce14692df3e01cfa74aa5f726f6a58b90595577e2a4c7f",
+    "sklearn\\utils\\_param_validation.py": "c7750d4f33b2536c10aa5280c006173822b48b4bd6dd2c3065f06a16bd53bbb4"
+  },
+  "guard": {
+    "input": "EqualsMacro",
+    "ovo_sink_observed": [
+      {
+        "type": "EqualsMacro",
+        "is_str": false
+      }
+    ]
+  },
+  "public_parameter_constraint": {
+    "unusual_object_accepted": false,
+    "macro_accepted": true
+  },
+  "limitations": [
+    "The original private multiclass function and public parameter constraint were source-extracted.",
+    "The namespace, label encoder and ovo sink were substituted; no full sklearn import, public function call or pytest ran.",
+    "The non-string equality object is rejected by the public parameter constraint when validation runs."
+  ]
+}

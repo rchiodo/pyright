@@ -1,0 +1,131 @@
+{
+  "equation": "Eq(Derivative(f(x), x), sin(x)**2 + cos(x)**2)",
+  "direct_helper_solution": "[Eq(f(x), x - C1)]",
+  "direct_helper_checkodesol": "(True, 0)",
+  "public_dsolve": "NotImplementedError: The given ODE -sin(x)**2 - cos(x)**2 + Derivative(f(x), x) cannot be solved by the lie group method",
+  "events": {
+    "direct_helper": [
+      {
+        "line": 69,
+        "h": "sin(x)**2 + cos(x)**2"
+      },
+      {
+        "line": 88,
+        "h": "sin(x)**2 + cos(x)**2",
+        "rcoord": {
+          "type": "sympy.core.add.Add",
+          "repr": "x - y",
+          "is_expr": true
+        },
+        "scoord": {
+          "type": "sympy.core.add.Add",
+          "repr": "x/2 + y/2",
+          "is_expr": true
+        }
+      },
+      {
+        "line": 119,
+        "h": "sin(x)**2 + cos(x)**2",
+        "rcoord": {
+          "type": "sympy.core.add.Add",
+          "repr": "x - y",
+          "is_expr": true
+        },
+        "scoord": {
+          "type": "sympy.core.add.Add",
+          "repr": "x/2 + y/2",
+          "is_expr": true
+        },
+        "num": "1",
+        "denom": "0"
+      }
+    ],
+    "public_dsolve": [
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      },
+      {
+        "line": 69,
+        "h": "1"
+      }
+    ]
+  },
+  "limitations": [
+    "The direct private-helper call deliberately supplies an unsimplified h, bypassing normal dsolve preprocessing; it does not establish that public dsolve reaches line 119.",
+    "The selected public dsolve call simplifies h to 1, never reaches line 119, and ends in NotImplementedError.",
+    "The fixture lacks sympy._version; it is injected in memory."
+  ]
+}

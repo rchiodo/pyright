@@ -1,0 +1,648 @@
+{
+ "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_unit_name_concat_type_probe.py",
+ "config": {
+  "extraPaths": [
+   "Q:\\src\\primer-cmp\\base\\projects\\xarray"
+  ],
+  "typeCheckingMode": "standard"
+ },
+ "venv": "Q:\\src\\primer-cmp\\base\\projects\\_xarray_venv",
+ "builds": {
+  "a28cce407": {
+   "command": [
+    "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+    "-e",
+    "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+    "--",
+    "--outputjson",
+    "--typeshedpath",
+    "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+    "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\xarray_probe_c0l22w_9\\xarray_unit_name_concat_type_probe.py"
+   ],
+   "exit": 1,
+   "diagnostics": [
+    [
+     6,
+     17,
+     6,
+     27,
+     "information",
+     null,
+     "Type of \"array.name\" is \"Hashable | None\""
+    ],
+    [
+     11,
+     17,
+     11,
+     21,
+     "information",
+     null,
+     "Type of \"name\" is \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\""
+    ],
+    [
+     12,
+     17,
+     12,
+     28,
+     "information",
+     null,
+     "Type of \"string_name\" is \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\""
+    ],
+    [
+     13,
+     17,
+     13,
+     27,
+     "information",
+     null,
+     "Type of \"tuple_name\" is \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\""
+    ],
+    [
+     14,
+     17,
+     14,
+     29,
+     "information",
+     null,
+     "Type of \"invalid_name\" is \"list[int] | Dataset | DataArray | Unknown\""
+    ],
+    [
+     15,
+     23,
+     15,
+     27,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     16,
+     23,
+     16,
+     34,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     17,
+     23,
+     17,
+     33,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     18,
+     23,
+     18,
+     35,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[int] | Dataset | DataArray | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[int] | Dataset | DataArray | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     26,
+     17,
+     26,
+     21,
+     "information",
+     null,
+     "Type of \"left\" is \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\""
+    ],
+    [
+     29,
+     5,
+     29,
+     38,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     29,
+     15,
+     29,
+     28,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+    ],
+    [
+     30,
+     5,
+     30,
+     38,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     30,
+     16,
+     30,
+     20,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+    ],
+    [
+     31,
+     5,
+     31,
+     36,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     31,
+     15,
+     31,
+     26,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown | list[int]]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[int]\" is not assignable to type \"DataArray\"\n    \"list[int]\" is not assignable to \"DataArray\""
+    ]
+   ]
+  },
+  "bd343ad2a": {
+   "command": [
+    "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+    "-e",
+    "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+    "--",
+    "--outputjson",
+    "--typeshedpath",
+    "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+    "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\xarray_probe_c0l22w_9\\xarray_unit_name_concat_type_probe.py"
+   ],
+   "exit": 1,
+   "diagnostics": [
+    [
+     6,
+     17,
+     6,
+     27,
+     "information",
+     null,
+     "Type of \"array.name\" is \"Hashable | None\""
+    ],
+    [
+     11,
+     17,
+     11,
+     21,
+     "information",
+     null,
+     "Type of \"name\" is \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\""
+    ],
+    [
+     12,
+     17,
+     12,
+     28,
+     "information",
+     null,
+     "Type of \"string_name\" is \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\""
+    ],
+    [
+     13,
+     17,
+     13,
+     27,
+     "information",
+     null,
+     "Type of \"tuple_name\" is \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\""
+    ],
+    [
+     14,
+     17,
+     14,
+     29,
+     "information",
+     null,
+     "Type of \"invalid_name\" is \"list[int] | Dataset | DataArray | Unknown\""
+    ],
+    [
+     15,
+     23,
+     15,
+     27,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     16,
+     23,
+     16,
+     34,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     17,
+     23,
+     17,
+     33,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     18,
+     23,
+     18,
+     35,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[int] | Dataset | DataArray | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[int] | Dataset | DataArray | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     26,
+     17,
+     26,
+     21,
+     "information",
+     null,
+     "Type of \"left\" is \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\""
+    ],
+    [
+     29,
+     5,
+     29,
+     38,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     29,
+     15,
+     29,
+     28,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+    ],
+    [
+     30,
+     5,
+     30,
+     38,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     30,
+     16,
+     30,
+     20,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+    ],
+    [
+     31,
+     5,
+     31,
+     36,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     31,
+     15,
+     31,
+     26,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown | list[int]]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[int]\" is not assignable to type \"DataArray\"\n    \"list[int]\" is not assignable to \"DataArray\""
+    ]
+   ]
+  },
+  "b57fefae2": {
+   "command": [
+    "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+    "-e",
+    "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+    "--",
+    "--outputjson",
+    "--typeshedpath",
+    "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+    "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\xarray_probe_c0l22w_9\\xarray_unit_name_concat_type_probe.py"
+   ],
+   "exit": 1,
+   "diagnostics": [
+    [
+     6,
+     17,
+     6,
+     27,
+     "information",
+     null,
+     "Type of \"array.name\" is \"Hashable | None\""
+    ],
+    [
+     11,
+     17,
+     11,
+     21,
+     "information",
+     null,
+     "Type of \"name\" is \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\""
+    ],
+    [
+     12,
+     17,
+     12,
+     28,
+     "information",
+     null,
+     "Type of \"string_name\" is \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\""
+    ],
+    [
+     13,
+     17,
+     13,
+     27,
+     "information",
+     null,
+     "Type of \"tuple_name\" is \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\""
+    ],
+    [
+     14,
+     17,
+     14,
+     29,
+     "information",
+     null,
+     "Type of \"invalid_name\" is \"list[int] | Dataset | DataArray | Unknown\""
+    ],
+    [
+     15,
+     23,
+     15,
+     27,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     16,
+     23,
+     16,
+     34,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     17,
+     23,
+     17,
+     33,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     18,
+     23,
+     18,
+     35,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[int] | Dataset | DataArray | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[int] | Dataset | DataArray | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     26,
+     17,
+     26,
+     21,
+     "information",
+     null,
+     "Type of \"left\" is \"Dataset | DataArray\""
+    ],
+    [
+     29,
+     5,
+     29,
+     38,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     29,
+     15,
+     29,
+     28,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+    ],
+    [
+     30,
+     5,
+     30,
+     38,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     30,
+     16,
+     30,
+     20,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[Dataset | DataArray]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+    ],
+    [
+     31,
+     5,
+     31,
+     36,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     31,
+     15,
+     31,
+     26,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[Dataset | DataArray | list[int]]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[int]\" is not assignable to type \"DataArray\"\n    \"list[int]\" is not assignable to \"DataArray\""
+    ]
+   ]
+  },
+  "2981f9f1c": {
+   "command": [
+    "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+    "-e",
+    "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+    "--",
+    "--outputjson",
+    "--typeshedpath",
+    "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+    "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\xarray_probe_c0l22w_9\\xarray_unit_name_concat_type_probe.py"
+   ],
+   "exit": 1,
+   "diagnostics": [
+    [
+     6,
+     17,
+     6,
+     27,
+     "information",
+     null,
+     "Type of \"array.name\" is \"Hashable | None\""
+    ],
+    [
+     11,
+     17,
+     11,
+     21,
+     "information",
+     null,
+     "Type of \"name\" is \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\""
+    ],
+    [
+     12,
+     17,
+     12,
+     28,
+     "information",
+     null,
+     "Type of \"string_name\" is \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\""
+    ],
+    [
+     13,
+     17,
+     13,
+     27,
+     "information",
+     null,
+     "Type of \"tuple_name\" is \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\""
+    ],
+    [
+     14,
+     17,
+     14,
+     29,
+     "information",
+     null,
+     "Type of \"invalid_name\" is \"list[int] | Dataset | DataArray | Unknown\""
+    ],
+    [
+     15,
+     23,
+     15,
+     27,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     16,
+     23,
+     16,
+     34,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"<subclass of Literal['measurement'] and list> | <subclass of Literal['measurement'] and tuple> | Dataset | DataArray | <subclass of Literal['measurement'] and Variable> | Unknown | Literal['measurement']\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     17,
+     23,
+     17,
+     33,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Literal['measurement'], Literal[1]] | Dataset | DataArray | <subclass of tuple[Literal['measurement'], Literal[1]] and Variable> | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     18,
+     23,
+     18,
+     35,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[int] | Dataset | DataArray | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[int] | Dataset | DataArray | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+    ],
+    [
+     26,
+     17,
+     26,
+     21,
+     "information",
+     null,
+     "Type of \"left\" is \"Dataset | DataArray\""
+    ],
+    [
+     29,
+     5,
+     29,
+     38,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     29,
+     15,
+     29,
+     28,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+    ],
+    [
+     30,
+     5,
+     30,
+     38,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     30,
+     16,
+     30,
+     20,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[Dataset | DataArray]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+    ],
+    [
+     31,
+     5,
+     31,
+     36,
+     "error",
+     "reportCallIssue",
+     "No overloads for \"concat\" match the provided arguments"
+    ],
+    [
+     31,
+     15,
+     31,
+     26,
+     "error",
+     "reportArgumentType",
+     "Argument of type \"list[Dataset | DataArray | list[int]]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[int]\" is not assignable to type \"DataArray\"\n    \"list[int]\" is not assignable to \"DataArray\""
+    ]
+   ]
+  }
+ }
+}

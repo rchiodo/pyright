@@ -1,0 +1,177 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "cachetools_version": "8.0.0",
+  "cachetools_file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect-cachetools-runtime\\cachetools\\__init__.py",
+  "records": {
+    "860": {
+      "file": "src/integrations/prefect-kubernetes/prefect_kubernetes/observer.py",
+      "line": 54,
+      "extracted_expression": "TTLCache(maxsize=1000, ttl=60 * 5)",
+      "key_type": "str",
+      "value_type": "Event",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 1000,
+      "ttl": 300
+    },
+    "869": {
+      "file": "src/prefect/_internal/waiters.py",
+      "line": 83,
+      "extracted_expression": "TTLCache(maxsize=10000, ttl=600)",
+      "key_type": "UUID",
+      "value_type": "bool",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 10000,
+      "ttl": 600
+    },
+    "873": {
+      "file": "src/prefect/concurrency/services.py",
+      "line": 27,
+      "extracted_expression": "cachetools.TTLCache(maxsize=1000, ttl=5.0)",
+      "key_type": "frozenset",
+      "value_type": "bool",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 1000,
+      "ttl": 5.0
+    },
+    "875": {
+      "file": "src/prefect/events/clients.py",
+      "line": 751,
+      "extracted_expression": "TTLCache(maxsize=SEEN_EVENTS_SIZE, ttl=SEEN_EVENTS_TTL)",
+      "key_type": "UUID",
+      "value_type": "bool",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 100,
+      "ttl": 60
+    },
+    "881": {
+      "file": "src/prefect/logging/clients.py",
+      "line": 197,
+      "extracted_expression": "TTLCache(maxsize=SEEN_LOGS_SIZE, ttl=SEEN_LOGS_TTL)",
+      "key_type": "UUID",
+      "value_type": "bool",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 100,
+      "ttl": 60
+    },
+    "885": {
+      "file": "src/prefect/runner/_event_emitter.py",
+      "line": 62,
+      "extracted_expression": "TTLCache(maxsize=200, ttl=cache_ttl)",
+      "key_type": "str",
+      "value_type": "object",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 200,
+      "ttl": 60
+    },
+    "887": {
+      "file": "src/prefect/server/api/collections.py",
+      "line": 13,
+      "extracted_expression": "TTLCache(maxsize=200, ttl=60 * 10)",
+      "key_type": "str",
+      "value_type": "dict",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 200,
+      "ttl": 600
+    },
+    "889": {
+      "file": "src/prefect/server/database/query_components.py",
+      "line": 72,
+      "extracted_expression": "TTLCache(maxsize=100, ttl=ONE_HOUR)",
+      "key_type": "str",
+      "value_type": "dict",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 100,
+      "ttl": 3600
+    },
+    "891": {
+      "file": "src/prefect/server/events/actions.py",
+      "line": 1884,
+      "extracted_expression": "TTLCache(maxsize=10000, ttl=3600)",
+      "key_type": "UUID",
+      "value_type": "bool",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 10000,
+      "ttl": 3600
+    },
+    "893": {
+      "file": "src/prefect/server/events/ordering/db.py",
+      "line": 36,
+      "extracted_expression": "defaultdict(lambda: TTLCache(maxsize=10000, ttl=SEEN_EXPIRATION.total_seconds()))",
+      "key_type": "UUID",
+      "value_type": "bool",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 10000,
+      "ttl": 60.0
+    },
+    "895": {
+      "file": "src/prefect/server/events/ordering/memory.py",
+      "line": 57,
+      "extracted_expression": "TTLCache(maxsize=10000, ttl=SEEN_EXPIRATION.total_seconds())",
+      "key_type": "UUID",
+      "value_type": "bool",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 10000,
+      "ttl": 60.0
+    },
+    "897": {
+      "file": "src/prefect/server/models/events.py",
+      "line": 43,
+      "extracted_expression": "TTLCache(maxsize=1000, ttl=PREFECT_API_EVENTS_RELATED_RESOURCE_CACHE_TTL.value().total_seconds())",
+      "key_type": "UUID",
+      "value_type": "ResourceData",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 1000,
+      "ttl": 60.0
+    },
+    "899": {
+      "file": "src/prefect/server/utilities/messaging/memory.py",
+      "line": 257,
+      "extracted_expression": "TTLCache(maxsize=1000, ttl=timedelta(minutes=5).total_seconds())",
+      "key_type": "str",
+      "value_type": "bool",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 1000,
+      "ttl": 300.0
+    },
+    "902": {
+      "file": "src/prefect/settings/sources.py",
+      "line": 32,
+      "extracted_expression": "TTLCache(maxsize=100, ttl=60)",
+      "key_type": "str",
+      "value_type": "object",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 100,
+      "ttl": 60
+    },
+    "907": {
+      "file": "src/prefect/task_runs.py",
+      "line": 99,
+      "extracted_expression": "TTLCache(maxsize=10000, ttl=600)",
+      "key_type": "UUID",
+      "value_type": "NoneType",
+      "initial_size": 0,
+      "final_size": 1,
+      "maxsize": 10000,
+      "ttl": 600
+    }
+  },
+  "limitations": [
+    "The original expression was extracted and executed with stand-in constants, setting and data classes.",
+    "No full Prefect import, original test, async service, or integration was run.",
+    "The primer environment remains unchanged and lacks cachetools."
+  ]
+}

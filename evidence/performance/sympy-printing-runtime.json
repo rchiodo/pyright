@@ -1,0 +1,377 @@
+{
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+  "tests": {
+    "test_Add": {
+      "untraced": "passed",
+      "traced": "passed"
+    },
+    "test_Mul": {
+      "untraced": "passed",
+      "traced": "passed"
+    },
+    "test_Pow": {
+      "untraced": "passed",
+      "traced": "passed"
+    },
+    "test_sqrt": {
+      "untraced": "passed",
+      "traced": "passed"
+    },
+    "test_issue_18788": {
+      "untraced": "passed",
+      "traced": "passed"
+    },
+    "test_unevaluated_reciprocal_denominator": {
+      "untraced": "passed",
+      "traced": "passed"
+    }
+  },
+  "constructed_expressions": {
+    "normal_single_symbol": {
+      "rendered": "audit_y/audit_x**audit_y",
+      "round_trip": "passed"
+    },
+    "normal_multiple_factors": {
+      "rendered": "audit_y/audit_x**(2*audit_y)",
+      "round_trip": "passed"
+    },
+    "normal_rational": {
+      "rendered": "audit_y/sqrt(audit_x)",
+      "round_trip": "passed"
+    },
+    "unevaluated_symbol": {
+      "rendered": "1/audit_x**(1*audit_y)",
+      "round_trip": "passed"
+    },
+    "unevaluated_integer": {
+      "rendered": "1/audit_x**2",
+      "round_trip": "passed"
+    }
+  },
+  "code_printers": {
+    "ccode": "audit_y/sqrt(audit_x)",
+    "julia_code": "audit_y ./ sqrt(audit_x)",
+    "octave_code": "audit_y./sqrt(audit_x)"
+  },
+  "events": [
+    {
+      "case": "test_sqrt",
+      "line": 81,
+      "base": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.Rational",
+        "repr": "-1/2",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.Half",
+        "repr": "1/2",
+        "is_expr": true
+      },
+      "symbolic": true
+    },
+    {
+      "case": "test_unevaluated_reciprocal_denominator",
+      "line": 352,
+      "base": {
+        "type": "sympy.core.power.Pow",
+        "repr": "1/y",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.NegativeOne",
+        "repr": "-1",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.One",
+        "repr": "1",
+        "is_expr": true
+      },
+      "symbolic": null
+    },
+    {
+      "case": "test_unevaluated_reciprocal_denominator",
+      "line": 352,
+      "base": {
+        "type": "sympy.core.power.Pow",
+        "repr": "1/y",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.NegativeOne",
+        "repr": "-1",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.One",
+        "repr": "1",
+        "is_expr": true
+      },
+      "symbolic": null
+    },
+    {
+      "case": "test_unevaluated_reciprocal_denominator",
+      "line": 352,
+      "base": {
+        "type": "sympy.core.power.Pow",
+        "repr": "1/sqrt(y)",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.NegativeOne",
+        "repr": "-1",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.One",
+        "repr": "1",
+        "is_expr": true
+      },
+      "symbolic": null
+    },
+    {
+      "case": "test_unevaluated_reciprocal_denominator",
+      "line": 352,
+      "base": {
+        "type": "sympy.core.power.Pow",
+        "repr": "1/sqrt(y)",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.NegativeOne",
+        "repr": "-1",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.One",
+        "repr": "1",
+        "is_expr": true
+      },
+      "symbolic": null
+    },
+    {
+      "case": "test_unevaluated_reciprocal_denominator",
+      "line": 352,
+      "base": {
+        "type": "sympy.core.numbers.Rational",
+        "repr": "2/3",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.NegativeOne",
+        "repr": "-1",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.One",
+        "repr": "1",
+        "is_expr": true
+      },
+      "symbolic": null
+    },
+    {
+      "case": "test_unevaluated_reciprocal_denominator",
+      "line": 352,
+      "base": {
+        "type": "sympy.core.numbers.Rational",
+        "repr": "2/3",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.NegativeOne",
+        "repr": "-1",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.One",
+        "repr": "1",
+        "is_expr": true
+      },
+      "symbolic": null
+    },
+    {
+      "case": "normal_single_symbol",
+      "line": 81,
+      "base": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "audit_x",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "-audit_y",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "audit_y",
+        "is_expr": true
+      },
+      "symbolic": true
+    },
+    {
+      "case": "normal_multiple_factors",
+      "line": 81,
+      "base": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "audit_x",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "-2*audit_y",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "2*audit_y",
+        "is_expr": true
+      },
+      "symbolic": true
+    },
+    {
+      "case": "normal_rational",
+      "line": 81,
+      "base": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "audit_x",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.Rational",
+        "repr": "-1/2",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.Half",
+        "repr": "1/2",
+        "is_expr": true
+      },
+      "symbolic": true
+    },
+    {
+      "case": "unevaluated_symbol",
+      "line": 352,
+      "base": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "audit_x",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "-audit_y",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "1*audit_y",
+        "is_expr": true
+      },
+      "symbolic": null
+    },
+    {
+      "case": "unevaluated_integer",
+      "line": 352,
+      "base": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "audit_x",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.Integer",
+        "repr": "-2",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.Integer",
+        "repr": "2",
+        "is_expr": true
+      },
+      "symbolic": null
+    },
+    {
+      "case": "ccode",
+      "line": 81,
+      "base": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "audit_x",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.Rational",
+        "repr": "-1/2",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.Half",
+        "repr": "1/2",
+        "is_expr": true
+      },
+      "symbolic": false
+    },
+    {
+      "case": "julia_code",
+      "line": 81,
+      "base": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "audit_x",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.Rational",
+        "repr": "-1/2",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.Half",
+        "repr": "1/2",
+        "is_expr": true
+      },
+      "symbolic": false
+    },
+    {
+      "case": "octave_code",
+      "line": 81,
+      "base": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "audit_x",
+        "is_expr": true
+      },
+      "original_exponent": {
+        "type": "sympy.core.numbers.Rational",
+        "repr": "-1/2",
+        "is_expr": true
+      },
+      "new_exponent": {
+        "type": "sympy.core.numbers.Half",
+        "repr": "1/2",
+        "is_expr": true
+      },
+      "symbolic": false
+    }
+  ],
+  "generic_non_expr_control": {
+    "singleton": {
+      "type": "sympy.core.basic.Basic",
+      "repr": "Basic()",
+      "is_expr": false
+    },
+    "failures": {
+      "basic_minus_one": "TypeError: unsupported operand type(s) for -: 'Basic' and 'int'"
+    },
+    "power_constructed": true,
+    "warnings": [
+      "\n\nUsing non-Expr arguments in Pow is deprecated (in this case, one of the\narguments is of type 'Basic').\n\nIf you really did intend to construct a power with this base, use the **\noperator instead.\n\nSee https://docs.sympy.org/latest/explanation/active-deprecations.html#non-expr-args-deprecated\nfor details.\n\nThis has been deprecated since SymPy version 1.7. It\nwill be removed in a future version of SymPy.\n"
+    ]
+  },
+  "limitations": [
+    "The tests and constructed expressions do not establish every value that custom Expr subclasses or callers can provide to the printer.",
+    "Mul._from_args returns a non-Expr Basic unchanged for a singleton. Pow accepts that deprecated, out-of-contract exponent with a warning; the control has not shown it reaching either reported subtraction or Pow call in the printer.",
+    "The fixture lacks sympy._version; it is injected in memory."
+  ]
+}

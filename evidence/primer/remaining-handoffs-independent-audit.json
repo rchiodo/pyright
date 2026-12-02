@@ -1,0 +1,77 @@
+{
+  "expected_ids": [
+    105,
+    106,
+    235,
+    236,
+    237,
+    238,
+    239,
+    330,
+    331,
+    339
+  ],
+  "bounded_compatibility_regression_ids": [
+    240
+  ],
+  "independent_static_multisets": {
+    "cki": 22,
+    "manticore": 4,
+    "jax": 4
+  },
+  "exact_parent_to_change_deltas": true,
+  "cki_reciprocal_typeshed_swap": true,
+  "cki_original_tests": [
+    "/mnt/q/src/primer-cmp/base/projects/cki-lib/tests/test_messagequeue.py::TestMessageQueue::test_get_routing_key",
+    "/mnt/q/src/primer-cmp/base/projects/cki-lib/tests/test_messagequeue.py::TestMessageQueue::test_consume_one_error_on_timeout_callback_manual_ack",
+    "/mnt/q/src/primer-cmp/base/projects/cki-lib/tests/test_messagequeue.py::TestMessageQueue::test_consume_one_error_on_timeout_callback",
+    "/mnt/q/src/primer-cmp/base/projects/cki-lib/tests/test_misc.py::TestMisc::test_read_stream"
+  ],
+  "cki_route_cases": {
+    "normal": {
+      "type": "str",
+      "value": "test.route"
+    },
+    "empty": {
+      "type": "str",
+      "value": ""
+    },
+    "invalid_utf8": {
+      "type": "bytes",
+      "value": "ff"
+    },
+    "dead_letter": {
+      "type": "str",
+      "value": "original"
+    }
+  },
+  "manticore_original_profiler_calls": [
+    [
+      327,
+      "Profiler.get_profiling_data.<locals>.PstatsFormatted"
+    ],
+    [
+      329,
+      "Profiler.get_profiling_data.<locals>.PstatsFormatted"
+    ]
+  ],
+  "jax_cases": [
+    "dot-0-int32",
+    "dot-0-float32",
+    "dot-1-int32",
+    "dot-1-float32",
+    "dot-2-int32",
+    "dot-2-float32",
+    "test_mpmd_map_with_memory_space_and_captured_ref",
+    "test_mpmd_map_with_memory_space_and_input_output_aliases"
+  ],
+  "limitations": [
+    "cki ordinary-delivery classification does not establish a broker guarantee for arbitrary invalid bytes.",
+    "cki route stubs may correctly permit None on a newly constructed Deliver before valid wire decoding.",
+    "The cki invalid-UTF-8 consumer is a constructed encoded frame; the old Any also accepted the bad consumer.",
+    "Original cki runtime tests ran on Linux Python 3.14 rather than the static Python 3.11 target.",
+    "Manticore plugin ran with unrelated smtlib and package initialization stubbed and an in-memory context.",
+    "JAX MPMD method bodies ran on CPU with assertion shims, not TPU class setup or kernel execution.",
+    "Existing message warnings are not necessarily valid on the witnessed runtime inputs."
+  ]
+}

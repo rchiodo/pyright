@@ -1,0 +1,522 @@
+{
+  "a28cce407": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "diagnostics_match_coordinator": true,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key\" is \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"",
+        "range": {
+          "start": {
+            "line": 8,
+            "character": 16
+          },
+          "end": {
+            "line": 8,
+            "character": 19
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key[1][1]\" is \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]\"",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 16
+          },
+          "end": {
+            "line": 9,
+            "character": 25
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"upper\" for class \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n  Attribute \"upper\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 17
+          },
+          "end": {
+            "line": 10,
+            "character": 22
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"upper\" for class \"tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n  Attribute \"upper\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 17
+          },
+          "end": {
+            "line": 10,
+            "character": 22
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"Partition([1, 2]).sort_key()\" is \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...] | Unknown\"",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 12
+          },
+          "end": {
+            "line": 20,
+            "character": 40
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportUnusedExpression"
+      }
+    ]
+  },
+  "543798c27": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\543798c27\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\543798c27\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "diagnostics_match_coordinator": true,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key\" is \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"",
+        "range": {
+          "start": {
+            "line": 8,
+            "character": 16
+          },
+          "end": {
+            "line": 8,
+            "character": 19
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key[1][1]\" is \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]\"",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 16
+          },
+          "end": {
+            "line": 9,
+            "character": 25
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"upper\" for class \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n  Attribute \"upper\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 17
+          },
+          "end": {
+            "line": 10,
+            "character": 22
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"upper\" for class \"tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n  Attribute \"upper\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 17
+          },
+          "end": {
+            "line": 10,
+            "character": 22
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"Partition([1, 2]).sort_key()\" is \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...] | Unknown\"",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 12
+          },
+          "end": {
+            "line": 20,
+            "character": 40
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportUnusedExpression"
+      }
+    ]
+  },
+  "cd578624f": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\cd578624f\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\cd578624f\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "diagnostics_match_coordinator": true,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key\" is \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"",
+        "range": {
+          "start": {
+            "line": 8,
+            "character": 16
+          },
+          "end": {
+            "line": 8,
+            "character": 19
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key[1][1]\" is \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]\"",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 16
+          },
+          "end": {
+            "line": 9,
+            "character": 25
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"upper\" for class \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n  Attribute \"upper\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 17
+          },
+          "end": {
+            "line": 10,
+            "character": 22
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"upper\" for class \"tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n  Attribute \"upper\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 17
+          },
+          "end": {
+            "line": 10,
+            "character": 22
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"Partition([1, 2]).sort_key()\" is \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...] | Unknown\"",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 12
+          },
+          "end": {
+            "line": 20,
+            "character": 40
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportUnusedExpression"
+      }
+    ]
+  },
+  "2981f9f1c": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "diagnostics_match_coordinator": true,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key\" is \"tuple[tuple[int, int, str], tuple[int, tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One] | Unknown, Number]\"",
+        "range": {
+          "start": {
+            "line": 8,
+            "character": 16
+          },
+          "end": {
+            "line": 8,
+            "character": 19
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"key[1][1]\" is \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...]\"",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 16
+          },
+          "end": {
+            "line": 9,
+            "character": 25
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"upper\" for class \"tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n  Attribute \"upper\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 17
+          },
+          "end": {
+            "line": 10,
+            "character": 22
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"upper\" for class \"tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n  Attribute \"upper\" is unknown",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 17
+          },
+          "end": {
+            "line": 10,
+            "character": 22
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "information",
+        "message": "Type of \"Partition([1, 2]).sort_key()\" is \"tuple[tuple[tuple[int, int, str], tuple[int, tuple[Unknown, ...]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One] | Unknown | tuple[tuple[int, int, str | Unknown], tuple[int, tuple[Unknown, ...]] | tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One], ...] | Unknown\"",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 12
+          },
+          "end": {
+            "line": 20,
+            "character": 40
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sort_key_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 0
+          },
+          "end": {
+            "line": 21,
+            "character": 13
+          }
+        },
+        "rule": "reportUnusedExpression"
+      }
+    ]
+  }
+}

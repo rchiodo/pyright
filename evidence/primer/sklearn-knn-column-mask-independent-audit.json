@@ -1,0 +1,533 @@
+{
+  "ids": [
+    527,
+    528
+  ],
+  "source_sha256": "105e8c004813ab1355a1ee43677e86b3d82bda259583d23e0a76f07a9da136bb",
+  "positional_primer_scope": 675,
+  "release_and_main_bundle_messages_match": true,
+  "unbundled_release_primer_matches": true,
+  "cached_68_file_sweeps": {
+    "a28cce407": {
+      "expected": "old",
+      "sha256": "6f4719319a0bdcad494d5c49ca7fef0fe67830a9949ba6124481000ed87f1a93"
+    },
+    "bd343ad2a": {
+      "expected": "old",
+      "sha256": "2069d3366eb7e9f92342562f3417c77949cda6cc34de1c4d5bb6e6a062bcbe59"
+    },
+    "b57fefae2": {
+      "expected": "old-reordered",
+      "sha256": "3b5fb4e0e3ad60ee19e50d068bb6d112260f40cb486a17c6c19352dd537ae004"
+    },
+    "ad7828412": {
+      "expected": "old-reordered",
+      "sha256": "54fa13f4276ec041b0cc435c04b59da0009764a0006aef6b2ca65734f9c44ae1",
+      "fresh_sweep_multiset_matches": true
+    },
+    "ef7d1bf0f": {
+      "expected": "new",
+      "sha256": "29f5f7da68813646a0fb496dba34a8886c3d26c9c47ef26ac1e8e7458fb8a384",
+      "fresh_sweep_multiset_matches": true
+    },
+    "2981f9f1c": {
+      "expected": "new",
+      "sha256": "96287bb001536e1b7487d4672547e0c094d4b6e2a3ef084d0b05db652d167bc8"
+    }
+  },
+  "independent_original_test_bodies": 16,
+  "runtime_visits": {
+    "320": 66,
+    "327": 40
+  },
+  "static_controls": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py"
+      ],
+      "result": {
+        "version": "1.1.414",
+        "time": "1796221091250",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "warning",
+            "message": "Import \"scipy.sparse\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 4,
+                "character": 5
+              },
+              "end": {
+                "line": 4,
+                "character": 17
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "information",
+            "message": "Type of \"np.any(mask)\" is \"numpy.bool[builtins.bool]\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 28
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "information",
+            "message": "Type of \"np.flatnonzero(mask)\" is \"ndarray[tuple[int], dtype[signedinteger[_32Bit | _64Bit]]]\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 36
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "No overloads for \"any\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 4
+              },
+              "end": {
+                "line": 13,
+                "character": 16
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n\u00a0\u00a0Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__contains__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__reversed__\" is not present\n  ...",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 11
+              },
+              "end": {
+                "line": 13,
+                "character": 15
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n\u00a0\u00a0Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__contains__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__reversed__\" is not present\n  ...",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 19
+              },
+              "end": {
+                "line": 14,
+                "character": 23
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 1,
+          "informationCount": 2,
+          "timeInSec": 0.977
+        }
+      }
+    },
+    "ad7828412": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\ad7828412\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\ad7828412\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py"
+      ],
+      "result": {
+        "version": "1.1.414",
+        "time": "1796221093340",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "warning",
+            "message": "Import \"scipy.sparse\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 4,
+                "character": 5
+              },
+              "end": {
+                "line": 4,
+                "character": 17
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "information",
+            "message": "Type of \"np.any(mask)\" is \"numpy.bool[builtins.bool]\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 28
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "information",
+            "message": "Type of \"np.flatnonzero(mask)\" is \"ndarray[tuple[int], dtype[signedinteger[_32Bit | _64Bit]]]\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 36
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "No overloads for \"any\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 4
+              },
+              "end": {
+                "line": 13,
+                "character": 16
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n\u00a0\u00a0Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__contains__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__reversed__\" is not present\n  ...",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 11
+              },
+              "end": {
+                "line": 13,
+                "character": 15
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n\u00a0\u00a0Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__contains__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__reversed__\" is not present\n  ...",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 19
+              },
+              "end": {
+                "line": 14,
+                "character": 23
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 1,
+          "informationCount": 2,
+          "timeInSec": 0.872
+        }
+      }
+    },
+    "ef7d1bf0f": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\ef7d1bf0f\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\ef7d1bf0f\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py"
+      ],
+      "result": {
+        "version": "1.1.414",
+        "time": "1796221095517",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "warning",
+            "message": "Import \"scipy.sparse\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 4,
+                "character": 5
+              },
+              "end": {
+                "line": 4,
+                "character": 17
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "information",
+            "message": "Type of \"np.any(mask)\" is \"numpy.bool[builtins.bool]\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 28
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "information",
+            "message": "Type of \"np.flatnonzero(mask)\" is \"ndarray[tuple[int], dtype[signedinteger[_32Bit | _64Bit]]]\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 36
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "No overloads for \"any\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 4
+              },
+              "end": {
+                "line": 13,
+                "character": 16
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n\u00a0\u00a0Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__contains__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__reversed__\" is not present\n  ...",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 11
+              },
+              "end": {
+                "line": 13,
+                "character": 15
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n\u00a0\u00a0Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__contains__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__reversed__\" is not present\n  ...",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 19
+              },
+              "end": {
+                "line": 14,
+                "character": 23
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 1,
+          "informationCount": 2,
+          "timeInSec": 0.929
+        }
+      }
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py"
+      ],
+      "result": {
+        "version": "1.1.415",
+        "time": "1796221097845",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "warning",
+            "message": "Import \"scipy.sparse\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 4,
+                "character": 5
+              },
+              "end": {
+                "line": 4,
+                "character": 17
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "information",
+            "message": "Type of \"np.any(mask)\" is \"numpy.bool[builtins.bool]\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 28
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "information",
+            "message": "Type of \"np.flatnonzero(mask)\" is \"ndarray[tuple[int], dtype[signedinteger[_32Bit | _64Bit]]]\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 36
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "No overloads for \"any\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 4
+              },
+              "end": {
+                "line": 13,
+                "character": 16
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n\u00a0\u00a0Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__contains__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__reversed__\" is not present\n  ...",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 11
+              },
+              "end": {
+                "line": 13,
+                "character": 15
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_column_mask_types_independent.py",
+            "severity": "error",
+            "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n\u00a0\u00a0Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__contains__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__reversed__\" is not present\n  ...",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 19
+              },
+              "end": {
+                "line": 14,
+                "character": 23
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 1,
+          "informationCount": 2,
+          "timeInSec": 0.901
+        }
+      }
+    }
+  },
+  "predecessor_package_tree": "41a5ba681a82232974871438d1fa5ba007de37ce",
+  "protocol_cache_commit_changed_files": [
+    "packages/pyright-internal/src/analyzer/protocols.ts",
+    "packages/pyright-internal/src/tests/samples/protocol56.py",
+    "packages/pyright-internal/src/tests/typeEvaluator7.test.ts"
+  ],
+  "limitations": [
+    "Dense operands are accepted and sparse controls rejected in isolation, not a proof of every union consumer.",
+    "The original error is retained and Unknown and Any still allow dense arrays.",
+    "No causal protocol-cache entry or required interaction with an earlier commit was isolated.",
+    "Runtime tests used source-extracted bodies with substituted helpers, not full scikit-learn."
+  ]
+}

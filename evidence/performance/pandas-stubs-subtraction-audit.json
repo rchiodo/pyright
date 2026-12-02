@@ -1,0 +1,27 @@
+{
+  "ids": [
+    1490
+  ],
+  "recommendations": {
+    "1490": "expected; bounded to the actual timestamp-Series subtraction assertion"
+  },
+  "parent": "e4967c79c",
+  "commit": "a07bbdeae",
+  "checks": {
+    "target_full_message_range_rule_and_severity_match": true,
+    "three_cached_sweeps_match_complete_selected_file_multisets": true,
+    "exact_parent_has_no_cached_sweep": true,
+    "all_four_source_overlays_preserve_ordinary_diagnostics": true,
+    "exact_parent_commit_delta_contains_only_target_removal": true,
+    "original_test_passes_twice_with_actual_check_helper": true,
+    "original_expression_produces_timedelta_series": true,
+    "all_four_builds_infer_timedelta_for_separate_reveal": true,
+    "typed_integer_and_timedelta_controls_remain_rejected": true,
+    "invalid_runtime_controls_raise_typeerror": true,
+    "constructed_incompatible_subclasses_are_flagged_on_all_four_builds": true
+  },
+  "analysis": "The original assertion operates on the timestamp-valued left_ts fixture and a numpy datetime scalar. Its actual result is a Timedelta Series, so the exact parent's received-Any assert_type warning at this line is a false mismatch for that test. The candidate removes that warning. A separate reveal_type of the same expression infers Series[Timedelta] on all four builds, and isolated assert_type/check variants also pass on all four; the cause of the original file-specific discrepancy was not established. Typed integer and timedelta Series inputs are rejected by all four builds; the gradual Series[Any] annotation cannot prevent runtime failures for incompatible inputs.",
+  "limitations": "The conclusion is about this original fixture, not every possible Series[Any]. Integer, timedelta, timezone-aware, and object-dtype inputs raise TypeError in the exercised runtime. Two constructed subclasses return integer Series instead, but both overrides are flagged as incompatible with the Series stub on every build; these subclasses do not establish a newly introduced regression. The runtime uses pandas 3.1.1 although pyproject pins 3.1.0.",
+  "static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-subtraction-static.json",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-subtraction-runtime.json"
+}

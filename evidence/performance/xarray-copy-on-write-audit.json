@@ -1,0 +1,270 @@
+{
+  "record": {
+    "id": 166,
+    "proj": "xarray",
+    "file": "xarray/core/indexing.py",
+    "line": 970,
+    "col": 27,
+    "attr": "b57fefae2",
+    "kind": "changed",
+    "old": "Argument of type \"duckarray[Any, Any] | NDArray[generic[Unknown]] | Unknown | ndarray[_AnyShape, Unknown] | PandasIndexingAdapter | ndarray[_AnyShape, dtype[Any]] | NDArrayMixin\" cannot be assigned to parameter \"array\" of type \"duckarray[Any, Any]\" in function \"__init__\"\n  Type \"duckarray[Any, Any] | NDArray[generic[Unknown]] | Unknown | ndarray[_AnyShape, Unknown] | PandasIndexingAdapter | ndarray[_AnyShape, dtype[Any]] | NDArrayMixin\" is not assignable to type \"duckarray[Any, Any]\"\n    Type \"NDArrayMixin\" is not assignable to type \"duckarray[Any, Any]\"\n      \"NDArrayMixin\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n        \"__array__\" is not present\n        \"__array_ufunc__\" is not present\n        \"__array_function__\" is not present\n        \"imag\" is not present\n        \"real\" is not present\n  ...",
+    "new": "Argument of type \"duckarray[Any, Any] | NDArray[Any] | Unknown | ndarray[_AnyShape, Unknown] | PandasIndexingAdapter | NDArrayMixin\" cannot be assigned to parameter \"array\" of type \"duckarray[Any, Any]\" in function \"__init__\"\n  Type \"duckarray[Any, Any] | NDArray[Any] | Unknown | ndarray[_AnyShape, Unknown] | PandasIndexingAdapter | NDArrayMixin\" is not assignable to type \"duckarray[Any, Any]\"\n    Type \"NDArrayMixin\" is not assignable to type \"duckarray[Any, Any]\"\n      \"NDArrayMixin\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n        \"__array__\" is not present\n        \"__array_ufunc__\" is not present\n        \"__array_function__\" is not present\n        \"imag\" is not present\n        \"real\" is not present\n  ...",
+    "category": "unverified",
+    "reason": "group sampled only",
+    "attribution": "exact"
+  },
+  "source_files": [
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\indexing.py",
+      "sha256": "86ef2a582c008cc56ec63e3b5d2540b7c8ab68fb46d91786e08cc39f024d46a7"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\utils.py",
+      "sha256": "a1702c669106f8064358bd0775669c2cd05fcbc32f6fb1d2e1d1071e4c34fd08"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_indexing.py",
+      "sha256": "c8f53286a3ea06d05b20d8a0ac9e320447e4cc14f0279d296e4c96ca01ba561b"
+    }
+  ],
+  "cached_sweeps": {
+    "a28cce407": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\xarray.json",
+    "bd343ad2a": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\xarray.json",
+    "b57fefae2": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\xarray.json",
+    "2981f9f1c": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\xarray.json"
+  },
+  "diagnostics": [
+    [
+      2,
+      8,
+      2,
+      14,
+      "warning",
+      "reportMissingModuleSource",
+      "Import \"pandas\" could not be resolved from source"
+    ],
+    [
+      14,
+      17,
+      14,
+      24,
+      "information",
+      null,
+      "Type of \"wrapped\" is \"ndarray[tuple[Any, ...], dtype[signedinteger[_64Bit]]] | ndarray[tuple[int, ...], dtype[signedinteger[_64Bit]]] | arrayfunction[Any, Any] | arrayapi[Any, Any] | <subclass of ndarray[tuple[int, ...], dtype[int64]] and NDArrayMixin> | ndarray[tuple[Any, ...], dtype[Any]]\""
+    ],
+    [
+      16,
+      17,
+      16,
+      22,
+      "information",
+      null,
+      "Type of \"child\" is \"CopyOnWriteArray\""
+    ],
+    [
+      21,
+      30,
+      21,
+      34,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Index[Any]\" cannot be assigned to parameter \"array\" of type \"duckarray[Any, Any]\" in function \"__init__\"\n  Type \"Index[Any]\" is not assignable to type \"duckarray[Any, Any]\"\n    \"Index[Any]\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n      \"__array_ufunc__\" is not present\n      \"__array_function__\" is not present\n      \"imag\" is not present\n      \"real\" is not present\n        \"__getitem__\" is an incompatible type\n          One or more overloads of \"__getitem__\" is not assignable\n  ..."
+    ],
+    [
+      22,
+      17,
+      22,
+      22,
+      "information",
+      null,
+      "Type of \"child\" is \"CopyOnWriteArray\""
+    ],
+    [
+      28,
+      17,
+      28,
+      24,
+      "information",
+      null,
+      "Type of \"wrapped\" is \"ndarray[tuple[Any, ...], dtype[<subclass of BareArray and generic>]] | BareArray | arrayfunction[Any, Any] | arrayapi[Any, Any] | ndarray[tuple[Any, ...], dtype[Any]]\""
+    ],
+    [
+      29,
+      22,
+      29,
+      29,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"duckarray[Any, Any] | NDArray[<subclass of BareArray and generic>] | BareArray | NDArray[Any]\" cannot be assigned to parameter \"array\" of type \"duckarray[Any, Any]\" in function \"__init__\"\n  Type \"duckarray[Any, Any] | NDArray[<subclass of BareArray and generic>] | BareArray | NDArray[Any]\" is not assignable to type \"duckarray[Any, Any]\"\n    Type \"BareArray\" is not assignable to type \"duckarray[Any, Any]\"\n      \"BareArray\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n        \"__array__\" is not present\n        \"__array_ufunc__\" is not present\n        \"__array_function__\" is not present\n        \"imag\" is not present\n        \"real\" is not present\n  ..."
+    ],
+    [
+      30,
+      22,
+      30,
+      26,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"BareArray\" cannot be assigned to parameter \"array\" of type \"duckarray[Any, Any]\" in function \"__init__\"\n  Type \"BareArray\" is not assignable to type \"duckarray[Any, Any]\"\n    \"BareArray\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n      \"__array__\" is not present\n      \"__array_ufunc__\" is not present\n      \"__array_function__\" is not present\n      \"imag\" is not present\n      \"real\" is not present\n        \"array[ShapeType@arrayfunction, DType@arrayfunction]\" is not assignable to \"BareArray\"\n  ..."
+    ]
+  ],
+  "same_position_siblings": {
+    "a28cce407": [],
+    "bd343ad2a": [],
+    "b57fefae2": [],
+    "2981f9f1c": []
+  },
+  "runtime": {
+    "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\rchiodo\\AppData\\Roaming\\uv\\python\\cpython-3.12.13-windows-x86_64-none\\python.exe",
+    "xarray_source": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\__init__.py",
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "dask": "2026.11.0"
+    },
+    "original_tests": {
+      "test_sub_array": "passed",
+      "test_index_scalar": "passed"
+    },
+    "calls_at_diagnostic_location": [
+      {
+        "scenario": "original_sub_array",
+        "line": 970,
+        "input_type": "numpy.ndarray",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "int64",
+        "explicitly_indexed": false
+      },
+      {
+        "scenario": "original_index_scalar",
+        "line": 970,
+        "input_type": "numpy.ndarray",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "<U3",
+        "explicitly_indexed": false
+      },
+      {
+        "scenario": "original_index_scalar",
+        "line": 970,
+        "input_type": "numpy.ndarray",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "<U3",
+        "explicitly_indexed": false
+      },
+      {
+        "scenario": "numpy",
+        "line": 970,
+        "input_type": "numpy.ndarray",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "int64",
+        "explicitly_indexed": false
+      },
+      {
+        "scenario": "pandas_index",
+        "line": 970,
+        "input_type": "xarray.core.indexing.PandasIndexingAdapter",
+        "output_type": "xarray.core.indexing.PandasIndexingAdapter",
+        "output_dtype": "int64",
+        "explicitly_indexed": true
+      },
+      {
+        "scenario": "dask",
+        "line": 970,
+        "input_type": "dask.array.core.Array",
+        "output_type": "dask.array.core.Array",
+        "output_dtype": "int64",
+        "explicitly_indexed": false
+      },
+      {
+        "scenario": "unsupported_bare_mixin",
+        "line": 970,
+        "input_type": "__main__.BareArray",
+        "output_type": "__main__.BareArray",
+        "output_dtype": "int64",
+        "explicitly_indexed": false
+      }
+    ],
+    "supported_adapter_controls": {
+      "numpy": {
+        "wrapper_type": "xarray.core.indexing.CopyOnWriteArray",
+        "values": [
+          0,
+          1
+        ]
+      },
+      "pandas_index": {
+        "wrapper_type": "xarray.core.indexing.CopyOnWriteArray",
+        "values": [
+          1,
+          2
+        ]
+      },
+      "dask": {
+        "wrapper_type": "xarray.core.indexing.CopyOnWriteArray",
+        "values": [
+          0,
+          1
+        ]
+      }
+    },
+    "unsupported_bare_mixin": {
+      "exception": "TypeError",
+      "message": "Invalid array type: <class '__main__.BareArray'>"
+    },
+    "scope": "Runs original test methods directly in an isolated Python 3.12 process, not pytest. The actual DaskManager is registered in memory because the source checkout lacks installed xarray entry-point metadata. Runtime dependencies differ from the primer's Python 3.11 and pandas-stubs-only environment. The bare NDArrayMixin returned by ExplicitSource is a constructed, unsupported control; a pandas adapter is a distinct, explicitly indexed subclass."
+  },
+  "runtime_path": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray-copy-on-write-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_copy_on_write_runtime.py",
+  "static_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_copy_on_write_type_probe.py",
+  "independent_static_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-copy-on-write-probe-independent.json",
+  "independent_original_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-remaining-original-replay.json",
+  "independent_original_replay_summary": {
+    "a28cce407": {
+      "diagnostic_count": 81,
+      "cached_equal_file": true,
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "INPUT": "Type of \"self.array\" is \"ExplicitlyIndexed | NumpyIndexingAdapter | PandasIndexingAdapter | DaskIndexingAdapter | ArrayApiIndexingAdapter | NdArrayLikeIndexingAdapter\"",
+        "INDEXED": "Type of \"self.array[indexer]\" is \"Unknown | ndarray[tuple[Any, ...], Unknown] | PandasIndexingAdapter | ndarray[tuple[Any, ...], dtype[Any]]\"",
+        "WRAPPED": "Type of \"_wrap_numpy_scalars(self.array[indexer])\" is \"ndarray[tuple[Any, ...], dtype[generic[Unknown]]] | Unknown | ndarray[tuple[Any, ...], Unknown] | PandasIndexingAdapter | ndarray[tuple[Any, ...], dtype[Any]] | arrayfunction[Any, Any] | arrayapi[Any, Any] | NDArrayMixin\""
+      }
+    },
+    "bd343ad2a": {
+      "diagnostic_count": 81,
+      "cached_equal_file": true,
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "INPUT": "Type of \"self.array\" is \"ExplicitlyIndexed | NumpyIndexingAdapter | PandasIndexingAdapter | DaskIndexingAdapter | ArrayApiIndexingAdapter | NdArrayLikeIndexingAdapter\"",
+        "INDEXED": "Type of \"self.array[indexer]\" is \"Unknown | ndarray[tuple[Any, ...], Unknown] | PandasIndexingAdapter | ndarray[tuple[Any, ...], dtype[Any]]\"",
+        "WRAPPED": "Type of \"_wrap_numpy_scalars(self.array[indexer])\" is \"ndarray[tuple[Any, ...], dtype[generic[Unknown]]] | Unknown | ndarray[tuple[Any, ...], Unknown] | PandasIndexingAdapter | ndarray[tuple[Any, ...], dtype[Any]] | arrayfunction[Any, Any] | arrayapi[Any, Any] | NDArrayMixin\""
+      }
+    },
+    "b57fefae2": {
+      "diagnostic_count": 74,
+      "cached_equal_file": true,
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "INPUT": "Type of \"self.array\" is \"ExplicitlyIndexed | NumpyIndexingAdapter | PandasIndexingAdapter | DaskIndexingAdapter | ArrayApiIndexingAdapter | NdArrayLikeIndexingAdapter\"",
+        "INDEXED": "Type of \"self.array[indexer]\" is \"Unknown | ndarray[tuple[Any, ...], Unknown] | PandasIndexingAdapter | ndarray[tuple[Any, ...], dtype[Any]]\"",
+        "WRAPPED": "Type of \"_wrap_numpy_scalars(self.array[indexer])\" is \"ndarray[tuple[Any, ...], dtype[Any]] | Unknown | ndarray[tuple[Any, ...], Unknown] | PandasIndexingAdapter | arrayfunction[Any, Any] | arrayapi[Any, Any] | NDArrayMixin\""
+      }
+    },
+    "2981f9f1c": {
+      "diagnostic_count": 74,
+      "cached_equal_file": true,
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "INPUT": "Type of \"self.array\" is \"ExplicitlyIndexed | NumpyIndexingAdapter | PandasIndexingAdapter | DaskIndexingAdapter | ArrayApiIndexingAdapter | NdArrayLikeIndexingAdapter\"",
+        "INDEXED": "Type of \"self.array[indexer]\" is \"Unknown | ndarray[tuple[Any, ...], Unknown] | PandasIndexingAdapter | ndarray[tuple[Any, ...], dtype[Any]]\"",
+        "WRAPPED": "Type of \"_wrap_numpy_scalars(self.array[indexer])\" is \"ndarray[tuple[Any, ...], dtype[Any]] | Unknown | ndarray[tuple[Any, ...], Unknown] | PandasIndexingAdapter | arrayfunction[Any, Any] | arrayapi[Any, Any] | NDArrayMixin\""
+      }
+    }
+  },
+  "observations": [
+    "Each complete release message and full range matches parent, and each complete candidate message matches the commit; severity and rule remain unchanged. NDArray[generic[Unknown]] becomes NDArray[Any] and the separate ndarray dtype[Any] member disappears; the NDArrayMixin incompatibility and its continuation remain.",
+    "Original copy-on-write subarray and scalar indexing tests pass. NumPy and Dask arrays and a pandas adapter reach the call and are accepted. The pandas adapter is ExplicitlyIndexed, despite also being an NDArrayMixin.",
+    "A constructed ExplicitlyIndexed source returning a bare, unsupported NDArrayMixin reaches the same call and raises Invalid array type. This control does not claim that all NDArrayMixin instances are invalid.",
+    "All four selected-file replays exactly match their cached full-file diagnostic multisets, and every overlay preserves ordinary diagnostics. INPUT and INDEXED retain their types; the changed WRAPPED union retains the NDArrayMixin that drives the diagnostic.",
+    "The typed-ndarray probe retains its concrete int64 dtype, while the bare unsupported object and its wrapped form remain rejected on all builds. Pandas source is missing in that static environment, and runtime libraries differ from the primer environment."
+  ]
+}

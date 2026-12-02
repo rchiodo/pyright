@@ -1,0 +1,65 @@
+{
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\tests\\series\\test_datetime.py",
+  "source_sha256": "f71a96159d3e1c32db4d8c63cc2fba5f51f7d25b38b23d6c6b4073a583dc85f3",
+  "python": "3.10.20 (main, Mar  3 2026, 14:57:27) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-arrow11-venv\\Scripts\\python.exe",
+  "pandas": "2.2.3",
+  "numpy": "1.26.4",
+  "observations": [
+    {
+      "line": 66,
+      "expression": "(pd.Timestamp('2013-3-11 21:45:00') - pdf['start_date']) // np.timedelta64(1, 's') - 1",
+      "type": "Series",
+      "dtype": "int64",
+      "values": [
+        35024368,
+        32518768,
+        29840368
+      ]
+    },
+    {
+      "line": 133,
+      "expression": "(pdf['end_date'].dt.date - pdf['start_date'].dt.date).apply(lambda x: x.days)",
+      "type": "Series",
+      "dtype": "int64",
+      "values": [
+        411,
+        389,
+        365
+      ]
+    },
+    {
+      "line": 138,
+      "expression": "(pdf['end_date'].dt.date - datetime.date(2012, 1, 1)).apply(lambda x: x.days)",
+      "type": "Series",
+      "dtype": "int64",
+      "values": [
+        441,
+        448,
+        455
+      ]
+    },
+    {
+      "line": 143,
+      "expression": "(datetime.date(2013, 3, 11) - pdf['start_date'].dt.date).apply(lambda x: x.days)",
+      "type": "Series",
+      "dtype": "int64",
+      "values": [
+        405,
+        376,
+        345
+      ]
+    },
+    {
+      "control": "integer_floor_divide_timedelta",
+      "exception": "TypeError",
+      "message": "Invalid dtype int64 for __floordiv__"
+    },
+    {
+      "control": "date_series_minus_integer",
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for -: 'datetime.date' and 'int'"
+    }
+  ],
+  "scope": "Original pdf1 property and four original pandas-only expressions compiled from source AST. The timestamp test is skipped by unittest. No PySpark/JVM execution or original full tests ran. Runtime pandas 2.2.3/NumPy 1.26.4 differs from the primer venv, which lacks pandas."
+}

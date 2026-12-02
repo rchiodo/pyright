@@ -1,0 +1,1531 @@
+{
+  "record_ids": [
+    524,
+    526,
+    527,
+    528
+  ],
+  "source_sha256": "105e8c004813ab1355a1ee43677e86b3d82bda259583d23e0a76f07a9da136bb",
+  "fixture_sha256": "bcd1c877937ab4ab4da9d76dc236882bf30bcbaf358d1f334f66cd667ceed1ce",
+  "config_sha256": "18142c6ff93f79be39d1236c9cf2a76da10c6ab5366eda1bd43c610cc2d0ccb6",
+  "full_project": {
+    "a28cce407": {
+      "sha256": "c9ecd3aad01b2f920df4c9597ed8286e8fb00241cc0db90d276bc6ca4c8d184e",
+      "matches": {
+        "524": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"all\"\n  Type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n      \"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 243,
+              "character": 35
+            },
+            "end": {
+              "line": 243,
+              "character": 51
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "526": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 303,
+              "character": 43
+            },
+            "end": {
+              "line": 303,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "527": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 319,
+              "character": 30
+            },
+            "end": {
+              "line": 319,
+              "character": 38
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "528": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 326,
+              "character": 65
+            },
+            "end": {
+              "line": 326,
+              "character": 73
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      }
+    },
+    "bd343ad2a": {
+      "sha256": "8085528b7da7dc0c971f9cae6e35c6d111e4a4ad930668c0ae4cfb47ebe2f0be",
+      "matches": {
+        "524": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"all\"\n  Type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n      \"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 243,
+              "character": 35
+            },
+            "end": {
+              "line": 243,
+              "character": 51
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "526": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 303,
+              "character": 43
+            },
+            "end": {
+              "line": 303,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "527": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 319,
+              "character": 30
+            },
+            "end": {
+              "line": 319,
+              "character": 38
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "528": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 326,
+              "character": 65
+            },
+            "end": {
+              "line": 326,
+              "character": 73
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      }
+    },
+    "b57fefae2": {
+      "sha256": "04cd8e22b00167663db6e9c6547ce4e6e4000c0a3461cbf7a8fc8fa8e4eaa480",
+      "matches": {
+        "524": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"all\"\n  Type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n      \"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 243,
+              "character": 35
+            },
+            "end": {
+              "line": 243,
+              "character": 51
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "526": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"bool\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 303,
+              "character": 43
+            },
+            "end": {
+              "line": 303,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "527": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 319,
+              "character": 30
+            },
+            "end": {
+              "line": 319,
+              "character": 38
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "528": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 326,
+              "character": 65
+            },
+            "end": {
+              "line": 326,
+              "character": 73
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      }
+    },
+    "2981f9f1c": {
+      "sha256": "fe8cd38e5256a86cd9fa9d422b34a50ac03c04e5adecb9e8bb143df958ba92fb",
+      "matches": {
+        "524": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"all\"\n  Type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n      \"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 243,
+              "character": 35
+            },
+            "end": {
+              "line": 243,
+              "character": 51
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "526": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"bool\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 303,
+              "character": 43
+            },
+            "end": {
+              "line": 303,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "527": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 319,
+              "character": 30
+            },
+            "end": {
+              "line": 319,
+              "character": 38
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "528": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "start": {
+              "line": 326,
+              "character": 65
+            },
+            "end": {
+              "line": 326,
+              "character": 73
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      }
+    }
+  },
+  "selected_file": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 49,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.22
+      },
+      "matches": {
+        "524": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "old_headline": 1,
+          "new_headline": 0,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"all\"\n  Type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n      \"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 243,
+                  "character": 35
+                },
+                "end": {
+                  "line": 243,
+                  "character": 51
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "526": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "old_headline": 1,
+          "new_headline": 0,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+              "range": {
+                "start": {
+                  "line": 303,
+                  "character": 43
+                },
+                "end": {
+                  "line": 303,
+                  "character": 53
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "527": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 319,
+                  "character": 30
+                },
+                "end": {
+                  "line": 319,
+                  "character": 38
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "528": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 326,
+                  "character": 65
+                },
+                "end": {
+                  "line": 326,
+                  "character": 73
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 49,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.363
+      },
+      "matches": {
+        "524": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "old_headline": 1,
+          "new_headline": 0,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"all\"\n  Type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n      \"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 243,
+                  "character": 35
+                },
+                "end": {
+                  "line": 243,
+                  "character": 51
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "526": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "old_headline": 1,
+          "new_headline": 0,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"Unknown | Any | _Array1D[Incomplete] | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+              "range": {
+                "start": {
+                  "line": 303,
+                  "character": 43
+                },
+                "end": {
+                  "line": 303,
+                  "character": 53
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "527": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 319,
+                  "character": 30
+                },
+                "end": {
+                  "line": 319,
+                  "character": 38
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "528": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 326,
+                  "character": 65
+                },
+                "end": {
+                  "line": 326,
+                  "character": 73
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 54,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.34
+      },
+      "matches": {
+        "524": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"all\"\n  Type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n      \"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 243,
+                  "character": 35
+                },
+                "end": {
+                  "line": 243,
+                  "character": 51
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "526": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"bool\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+              "range": {
+                "start": {
+                  "line": 303,
+                  "character": 43
+                },
+                "end": {
+                  "line": 303,
+                  "character": 53
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "527": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 319,
+                  "character": 30
+                },
+                "end": {
+                  "line": 319,
+                  "character": 38
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "528": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 326,
+                  "character": 65
+                },
+                "end": {
+                  "line": 326,
+                  "character": 73
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 54,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.219
+      },
+      "matches": {
+        "524": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"all\"\n  Type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"csc_array[bool_]\" is not assignable to type \"ArrayLike | None\"\n      \"csc_array[bool_]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"csc_array[bool_]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 243,
+                  "character": 35
+                },
+                "end": {
+                  "line": 243,
+                  "character": 51
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "526": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"Unknown | NDArray[Incomplete] | _Array1D[Incomplete] | bool | Any | csc_array[bool_] | csr_array[bool_, tuple[int, int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"bool\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+              "range": {
+                "start": {
+                  "line": 303,
+                  "character": 43
+                },
+                "end": {
+                  "line": 303,
+                  "character": 53
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "527": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike | None\" in function \"any\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike | None\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 319,
+                  "character": 30
+                },
+                "end": {
+                  "line": 319,
+                  "character": 38
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "528": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "old_headline": 0,
+          "new_headline": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" cannot be assigned to parameter \"a\" of type \"ArrayLike\" in function \"flatnonzero\"\n  Type \"Unknown | Any | coo_array[bool_, tuple[int]] | <subclass of csc_array[bool_] and spmatrix[Any]> | <subclass of csr_array[bool_, tuple[int, int]] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n    Type \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is not assignable to type \"ArrayLike\"\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"<subclass of csc_array[bool_] and spmatrix[Any]>\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+              "range": {
+                "start": {
+                  "line": 326,
+                  "character": 65
+                },
+                "end": {
+                  "line": 326,
+                  "character": 73
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "probe_replays": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn-knn-union-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 2,
+        "informationCount": 0,
+        "timeInSec": 1.03
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 1,
+              "character": 5
+            },
+            "end": {
+              "line": 1,
+              "character": 10
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 1,
+              "character": 18
+            },
+            "end": {
+              "line": 1,
+              "character": 24
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__call__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 4
+            },
+            "end": {
+              "line": 9,
+              "character": 25
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n    \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 19
+            },
+            "end": {
+              "line": 9,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__call__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 4
+            },
+            "end": {
+              "line": 13,
+              "character": 25
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"bool | csc_array[bool_]\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"bool | csc_array[bool_]\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"bool\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 19
+            },
+            "end": {
+              "line": 13,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn-knn-union-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 2,
+        "informationCount": 0,
+        "timeInSec": 0.922
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 1,
+              "character": 5
+            },
+            "end": {
+              "line": 1,
+              "character": 10
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 1,
+              "character": 18
+            },
+            "end": {
+              "line": 1,
+              "character": 24
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__call__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 4
+            },
+            "end": {
+              "line": 9,
+              "character": 25
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n    \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 19
+            },
+            "end": {
+              "line": 9,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__call__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 4
+            },
+            "end": {
+              "line": 13,
+              "character": 25
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"bool | csc_array[bool_]\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"bool | csc_array[bool_]\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"bool\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 19
+            },
+            "end": {
+              "line": 13,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn-knn-union-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 2,
+        "informationCount": 0,
+        "timeInSec": 0.791
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 1,
+              "character": 5
+            },
+            "end": {
+              "line": 1,
+              "character": 10
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 1,
+              "character": 18
+            },
+            "end": {
+              "line": 1,
+              "character": 24
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__call__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 4
+            },
+            "end": {
+              "line": 9,
+              "character": 25
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n    \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 19
+            },
+            "end": {
+              "line": 9,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__call__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 4
+            },
+            "end": {
+              "line": 13,
+              "character": 25
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"bool | csc_array[bool_]\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"bool | csc_array[bool_]\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"bool\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 19
+            },
+            "end": {
+              "line": 13,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn-knn-union-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 2,
+        "informationCount": 0,
+        "timeInSec": 0.949
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 1,
+              "character": 5
+            },
+            "end": {
+              "line": 1,
+              "character": 10
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 1,
+              "character": 18
+            },
+            "end": {
+              "line": 1,
+              "character": 24
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__call__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 4
+            },
+            "end": {
+              "line": 9,
+              "character": 25
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"csc_array[bool_]\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  \"csc_array[bool_]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n    \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 19
+            },
+            "end": {
+              "line": 9,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__call__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 4
+            },
+            "end": {
+              "line": 13,
+              "character": 25
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"bool | csc_array[bool_]\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"bool | csc_array[bool_]\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"bool\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 19
+            },
+            "end": {
+              "line": 13,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    }
+  },
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "cases": {
+    "normal": {
+      "fit_mask_type": "ndarray",
+      "result": [
+        [
+          3.0,
+          2.0
+        ],
+        [
+          3.0,
+          4.0
+        ]
+      ]
+    },
+    "sparse_fit": {
+      "exception": "ValueError",
+      "message": "setting an array element with a sequence.",
+      "traceback": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_context_independent.py",
+          "line": 168,
+          "function": "<module>"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\base.py",
+          "line": 1403,
+          "function": "wrapper"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "line": 244,
+          "function": "fit"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\_scipy-stubs_venv\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+          "line": 2634,
+          "function": "all"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\_scipy-stubs_venv\\Lib\\site-packages\\numpy\\_core\\fromnumeric.py",
+          "line": 99,
+          "function": "_wrapreduction_any_all"
+        }
+      ],
+      "fit_mask_type": "csc_array"
+    },
+    "scalar_fit": {
+      "exception": "IndexError",
+      "message": "invalid index to scalar variable.",
+      "traceback": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_context_independent.py",
+          "line": 170,
+          "function": "<module>"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "line": 372,
+          "function": "transform"
+        },
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_context_independent.py",
+          "line": 126,
+          "function": "distances"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "line": 315,
+          "function": "process_chunk"
+        }
+      ],
+      "fit_mask_type": "bool"
+    },
+    "sparse_all_override": {
+      "exception": "ValueError",
+      "message": "The truth value of an array with more than one element is ambiguous. Use a.any() or a.all().",
+      "traceback": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_knn_union_context_independent.py",
+          "line": 170,
+          "function": "<module>"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\impute\\_knn.py",
+          "line": 304,
+          "function": "transform"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\_scipy-stubs_venv\\Lib\\site-packages\\scipy\\sparse\\_base.py",
+          "line": 441,
+          "function": "__bool__"
+        }
+      ],
+      "fit_mask_type": "CSCWithAll"
+    }
+  },
+  "events": [
+    {
+      "case": "normal",
+      "event": "validate_parameters",
+      "marker": "float",
+      "skipped": false
+    },
+    {
+      "case": "normal",
+      "event": "validated_data",
+      "shape": [
+        3,
+        2
+      ]
+    },
+    {
+      "case": "normal",
+      "event": "mask",
+      "line": 244,
+      "type": "ndarray",
+      "shape": [
+        3,
+        2
+      ]
+    },
+    {
+      "case": "normal",
+      "event": "validated_data",
+      "shape": [
+        2,
+        2
+      ]
+    },
+    {
+      "case": "normal",
+      "event": "mask",
+      "line": 304,
+      "type": "ndarray",
+      "shape": [
+        3,
+        2
+      ]
+    },
+    {
+      "case": "normal",
+      "event": "mask",
+      "line": 307,
+      "type": "ndarray",
+      "shape": [
+        3,
+        2
+      ]
+    },
+    {
+      "case": "sparse_fit",
+      "event": "validate_parameters",
+      "marker": "SparseMarker",
+      "skipped": false
+    },
+    {
+      "case": "sparse_fit",
+      "event": "validated_data",
+      "shape": [
+        3,
+        2
+      ]
+    },
+    {
+      "case": "sparse_fit",
+      "event": "mask",
+      "line": 244,
+      "type": "csc_array",
+      "shape": [
+        3,
+        2
+      ]
+    },
+    {
+      "case": "scalar_fit",
+      "event": "validate_parameters",
+      "marker": "ScalarFitMarker",
+      "skipped": false
+    },
+    {
+      "case": "scalar_fit",
+      "event": "validated_data",
+      "shape": [
+        3,
+        2
+      ]
+    },
+    {
+      "case": "scalar_fit",
+      "event": "mask",
+      "line": 244,
+      "type": "bool",
+      "shape": null
+    },
+    {
+      "case": "scalar_fit",
+      "event": "validated_data",
+      "shape": [
+        2,
+        2
+      ]
+    },
+    {
+      "case": "scalar_fit",
+      "event": "mask",
+      "line": 304,
+      "type": "bool",
+      "shape": null
+    },
+    {
+      "case": "scalar_fit",
+      "event": "mask",
+      "line": 307,
+      "type": "bool",
+      "shape": null
+    },
+    {
+      "case": "sparse_all_override",
+      "event": "validate_parameters",
+      "marker": "SparseFitMarker",
+      "skipped": false
+    },
+    {
+      "case": "sparse_all_override",
+      "event": "validated_data",
+      "shape": [
+        3,
+        2
+      ]
+    },
+    {
+      "case": "sparse_all_override",
+      "event": "mask",
+      "line": 244,
+      "type": "CSCWithAll",
+      "shape": [
+        3,
+        2
+      ]
+    },
+    {
+      "case": "sparse_all_override",
+      "event": "validated_data",
+      "shape": [
+        2,
+        2
+      ]
+    },
+    {
+      "case": "sparse_all_override",
+      "event": "mask",
+      "line": 304,
+      "type": "CSCWithAll",
+      "shape": [
+        3,
+        2
+      ]
+    }
+  ],
+  "bool_protocol": {
+    "has_array_ufunc": false,
+    "logical_not_result": true
+  },
+  "limitations": [
+    "Original KNN methods, fit decorator, parameter constraints and ndarray validation are source-extracted; namespace, tags, fitted-state checking, class plumbing and pairwise distances are synthetic.",
+    "Float subclasses intentionally override NumPy equality and are accepted by the selected original parameter validator; they are unusual.",
+    "The sparse subclass additionally overrides np.all so its mask survives fit before np.logical_not fails; this is a constructed reachability witness, not typical sklearn behavior.",
+    "The bool mismatch names one failing overload's protocol; bool alone is accepted through another overload, so it may be misleading as the overall cause.",
+    "IDs 527 and 528 reproduce the new headline in four selected-file replays and their complete new messages in four full-project snapshots, including release; the original primer context mismatch remains unexplained.",
+    "No full scikit-learn import, original pytest run or real distance computation was performed."
+  ]
+}

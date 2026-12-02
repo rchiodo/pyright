@@ -1,0 +1,62 @@
+{
+  "records": [
+    {
+      "id": 248,
+      "proj": "mkdocs",
+      "file": "mkdocs/contrib/search/search_index.py",
+      "line": 75,
+      "col": 31,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"Self@weak_property | Unknown\" cannot be assigned to parameter \"title\" of type \"str | None\" in function \"_add_entry\"\n  Type \"Self@weak_property | Unknown\" is not assignable to type \"str | None\"\n    Type \"Self@weak_property\" is not assignable to type \"str | None\"\n      \"weak_property*\" is not assignable to \"str\"\n      \"weak_property*\" is not assignable to \"None\"",
+      "new": "Argument of type \"weak_property | Unknown\" cannot be assigned to parameter \"title\" of type \"str | None\" in function \"_add_entry\"\n  Type \"weak_property | Unknown\" is not assignable to type \"str | None\"\n    Type \"weak_property\" is not assignable to type \"str | None\"\n      \"weak_property\" is not assignable to \"str\"\n      \"weak_property\" is not assignable to \"None\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 249,
+      "proj": "mkdocs",
+      "file": "mkdocs/structure/pages.py",
+      "line": 186,
+      "col": 40,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"Self@weak_property | Unknown\" cannot be assigned to parameter \"p\" of type \"AnyOrLiteralStr@splitext\" in function \"splitext\"\n  Type \"Self@weak_property | Unknown\" is not assignable to constrained type variable \"AnyOrLiteralStr\"",
+      "new": "Argument of type \"weak_property | Unknown\" cannot be assigned to parameter \"p\" of type \"AnyOrLiteralStr@splitext\" in function \"splitext\"\n  Type \"weak_property | Unknown\" is not assignable to constrained type variable \"AnyOrLiteralStr\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 250,
+      "proj": "mkdocs",
+      "file": "mkdocs/structure/pages.py",
+      "line": 190,
+      "col": 29,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Operator \"+\" not supported for types \"str\" and \"Self@weak_property | Unknown\"\n  Operator \"+\" not supported for types \"str\" and \"weak_property*\"",
+      "new": "Operator \"+\" not supported for types \"str\" and \"weak_property | Unknown\"\n  Operator \"+\" not supported for types \"str\" and \"weak_property\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "recommendations": {
+    "248": "expected",
+    "249": "expected",
+    "250": "expected"
+  },
+  "static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\mkdocs-weak-property-static.json",
+  "static_runner": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\mkdocs_weak_property_replay.py",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\mkdocs-weak-property-runtime.json",
+  "runtime_runner": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\mkdocs_weak_property_runtime.py",
+  "observations": [
+    "Each selected two-file diagnostic multiset is identical to its cached sweep on release, exact parent bd343ad2a, commit b57fefae2 and main. Original-source in-memory reveal overlays preserve all ordinary diagnostics on all four builds. The complete exact-parent-to-commit file delta is only the three message replacements.",
+    "The same sites/ranges/rules/severities remain errors. The affected expression changes from Self@weak_property | Unknown to weak_property | Unknown in all three messages; the descriptor instances for the actual Page.title and File.edit_uri declarations are weak_property. This is a bounded diagnostic-detail change, not removal of the errors.",
+    "Six unchanged MkDocs tests pass with and without tracing. At the flagged search title site, title is str in two visits; at the two edit-uri sites, the runtime value is str in eight and 30 visits. The actual descriptor returns itself on class access and delegates to its getter or an instance override on instance access. A constructed MarkedProperty subclass returns its marker on class access; the parent incorrectly reports the marker missing, while the commit retains the concrete MarkedProperty alternative and accepts it. Unknown and instance-descriptor imprecision remain.",
+    "A constructed Markdown document with YAML title: 42 goes through the actual Page read_source and search-index methods and produces integer title 42; an explicitly assigned integer File.edit_uri raises TypeError when the edit-url branch concatenates it. These dynamic inputs are outside the nominal str-or-None expectation. The sampled string successes do not establish that every runtime value has the annotated type.",
+    "The fixture venv was missing Markdown and yaml_env_tag, and its MkDocs distribution entry-point metadata was absent. A session-local target provides Markdown 3.11.3, pyyaml-env-tag, and matching MkDocs 1.6.1 distribution metadata; the executed MkDocs source is the clean original fixture, not the installed package copy."
+  ]
+}

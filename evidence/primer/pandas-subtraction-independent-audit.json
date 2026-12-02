@@ -1,0 +1,20 @@
+{
+  "ids": [
+    1490
+  ],
+  "parent": "e4967c79c",
+  "commit": "a07bbdeae",
+  "checks": {
+    "original_overlay_witness_complete_multisets_match_coordinator_all_builds": true,
+    "three_cached_sweeps_match_and_parent_has_no_cached_sweep": true,
+    "parent_commit_file_delta_is_only_target_removal": true,
+    "original_overlays_preserve_non_information_diagnostics": true,
+    "separate_expression_and_isolated_assertions_pass_all_builds": true,
+    "incompatible_typed_series_and_subclass_controls_rejected_all_builds": true,
+    "original_test_and_eight_runtime_controls_replayed": true
+  },
+  "static": "pandas-subtraction-independent-static.json",
+  "runtime": "pandas-subtraction-independent-runtime.json",
+  "classification": "verified-expected",
+  "qualification": "The original timestamp fixture produces Timedelta values, and timestamp is the applicable declared overload. The file-specific old Any assertion mismatch remains unexplained. Other Series[Any] contents may fail, and the constructed counterexample subclasses are themselves rejected. Runtime pandas 3.1.1 differs from the 3.1.0 pin."
+}

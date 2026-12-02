@@ -1,0 +1,796 @@
+{
+  "name": "mongo-python-driver",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--pythonversion",
+        "3.11",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver",
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 11,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.782
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 12
+            },
+            "end": {
+              "line": 560,
+              "character": 18
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"CodecOptions[Any]\" cannot be assigned to parameter \"obj_end\" of type \"int\" in function \"_element_to_dict\"\n  \"CodecOptions[Any]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 61
+            },
+            "end": {
+              "line": 560,
+              "character": 65
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"bool\" cannot be assigned to parameter \"opts\" of type \"CodecOptions[Any]\" in function \"_element_to_dict\"\n  \"bool\" is not assignable to \"CodecOptions[Any]\"",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 67
+            },
+            "end": {
+              "line": 560,
+              "character": 76
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Function declaration \"_raw_to_dict\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 600,
+              "character": 8
+            },
+            "end": {
+              "line": 600,
+              "character": 20
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 608,
+              "character": 26
+            },
+            "end": {
+              "line": 608,
+              "character": 32
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 668,
+              "character": 20
+            },
+            "end": {
+              "line": 668,
+              "character": 26
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1052,
+              "character": 20
+            },
+            "end": {
+              "line": 1052,
+              "character": 26
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1165,
+              "character": 18
+            },
+            "end": {
+              "line": 1165,
+              "character": 24
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1256,
+              "character": 36
+            },
+            "end": {
+              "line": 1256,
+              "character": 42
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"CodecOptions[_DocumentType@decode_iter] | CodecOptions[dict[str, Any]]\" cannot be assigned to parameter \"opts\" of type \"CodecOptions[_DocumentType@_bson_to_dict]\" in function \"_bson_to_dict\"\n  Type \"CodecOptions[_DocumentType@decode_iter] | CodecOptions[dict[str, Any]]\" is not assignable to type \"CodecOptions[_DocumentType@decode_iter]\"\n    \"CodecOptions[dict[str, Any]]\" is not assignable to \"CodecOptions[_DocumentType@decode_iter]\"\n      Type parameter \"_DocumentType@CodecOptions\" is invariant, but \"dict[str, Any]\" is not the same as \"_DocumentType@decode_iter\"",
+          "range": {
+            "start": {
+              "line": 1362,
+              "character": 38
+            },
+            "end": {
+              "line": 1362,
+              "character": 42
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"register_at_fork\" is not a known attribute of module \"os\"",
+          "range": {
+            "start": {
+              "line": 1514,
+              "character": 7
+            },
+            "end": {
+              "line": 1514,
+              "character": 23
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ],
+      "selected_diagnostics_match_sweep": true,
+      "selected_only": [],
+      "sweep_only": []
+    },
+    "67b5c9489": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\67b5c9489\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--pythonversion",
+        "3.11",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\67b5c9489\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver",
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 11,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.677
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 12
+            },
+            "end": {
+              "line": 560,
+              "character": 18
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"CodecOptions[Any]\" cannot be assigned to parameter \"obj_end\" of type \"int\" in function \"_element_to_dict\"\n  \"CodecOptions[Any]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 61
+            },
+            "end": {
+              "line": 560,
+              "character": 65
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"bool\" cannot be assigned to parameter \"opts\" of type \"CodecOptions[Any]\" in function \"_element_to_dict\"\n  \"bool\" is not assignable to \"CodecOptions[Any]\"",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 67
+            },
+            "end": {
+              "line": 560,
+              "character": 76
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Function declaration \"_raw_to_dict\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 600,
+              "character": 8
+            },
+            "end": {
+              "line": 600,
+              "character": 20
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 608,
+              "character": 26
+            },
+            "end": {
+              "line": 608,
+              "character": 32
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 668,
+              "character": 20
+            },
+            "end": {
+              "line": 668,
+              "character": 26
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1052,
+              "character": 20
+            },
+            "end": {
+              "line": 1052,
+              "character": 26
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1165,
+              "character": 18
+            },
+            "end": {
+              "line": 1165,
+              "character": 24
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1256,
+              "character": 36
+            },
+            "end": {
+              "line": 1256,
+              "character": 42
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"CodecOptions[_DocumentType@decode_iter] | CodecOptions[dict[str, Any]]\" cannot be assigned to parameter \"opts\" of type \"CodecOptions[_DocumentType@_bson_to_dict]\" in function \"_bson_to_dict\"\n  Type \"CodecOptions[_DocumentType@decode_iter] | CodecOptions[dict[str, Any]]\" is not assignable to type \"CodecOptions[_DocumentType@decode_iter]\"\n    \"CodecOptions[dict[str, Any]]\" is not assignable to \"CodecOptions[_DocumentType@decode_iter]\"\n      Type parameter \"_DocumentType@CodecOptions\" is invariant, but \"dict[str, Any]\" is not the same as \"_DocumentType@decode_iter\"",
+          "range": {
+            "start": {
+              "line": 1362,
+              "character": 38
+            },
+            "end": {
+              "line": 1362,
+              "character": 42
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"register_at_fork\" is not a known attribute of module \"os\"",
+          "range": {
+            "start": {
+              "line": 1514,
+              "character": 7
+            },
+            "end": {
+              "line": 1514,
+              "character": 23
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ],
+      "selected_diagnostics_match_sweep": true,
+      "selected_only": [],
+      "sweep_only": []
+    },
+    "7104312c0": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\7104312c0\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--pythonversion",
+        "3.11",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\7104312c0\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver",
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 10,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.9
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 12
+            },
+            "end": {
+              "line": 560,
+              "character": 18
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"CodecOptions[Any]\" cannot be assigned to parameter \"obj_end\" of type \"int\" in function \"_element_to_dict\"\n  \"CodecOptions[Any]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 61
+            },
+            "end": {
+              "line": 560,
+              "character": 65
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"bool\" cannot be assigned to parameter \"opts\" of type \"CodecOptions[Any]\" in function \"_element_to_dict\"\n  \"bool\" is not assignable to \"CodecOptions[Any]\"",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 67
+            },
+            "end": {
+              "line": 560,
+              "character": 76
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 608,
+              "character": 26
+            },
+            "end": {
+              "line": 608,
+              "character": 32
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 668,
+              "character": 20
+            },
+            "end": {
+              "line": 668,
+              "character": 26
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1052,
+              "character": 20
+            },
+            "end": {
+              "line": 1052,
+              "character": 26
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1165,
+              "character": 18
+            },
+            "end": {
+              "line": 1165,
+              "character": 24
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1256,
+              "character": 36
+            },
+            "end": {
+              "line": 1256,
+              "character": 42
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"CodecOptions[_DocumentType@decode_iter] | CodecOptions[dict[str, Any]]\" cannot be assigned to parameter \"opts\" of type \"CodecOptions[_DocumentType@_bson_to_dict]\" in function \"_bson_to_dict\"\n  Type \"CodecOptions[_DocumentType@decode_iter] | CodecOptions[dict[str, Any]]\" is not assignable to type \"CodecOptions[_DocumentType@decode_iter]\"\n    \"CodecOptions[dict[str, Any]]\" is not assignable to \"CodecOptions[_DocumentType@decode_iter]\"\n      Type parameter \"_DocumentType@CodecOptions\" is invariant, but \"dict[str, Any]\" is not the same as \"_DocumentType@decode_iter\"",
+          "range": {
+            "start": {
+              "line": 1362,
+              "character": 38
+            },
+            "end": {
+              "line": 1362,
+              "character": 42
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"register_at_fork\" is not a known attribute of module \"os\"",
+          "range": {
+            "start": {
+              "line": 1514,
+              "character": 7
+            },
+            "end": {
+              "line": 1514,
+              "character": 23
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ],
+      "selected_diagnostics_match_sweep": true,
+      "selected_only": [],
+      "sweep_only": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--pythonversion",
+        "3.11",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver",
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 10,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.868
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 12
+            },
+            "end": {
+              "line": 560,
+              "character": 18
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"CodecOptions[Any]\" cannot be assigned to parameter \"obj_end\" of type \"int\" in function \"_element_to_dict\"\n  \"CodecOptions[Any]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 61
+            },
+            "end": {
+              "line": 560,
+              "character": 65
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"bool\" cannot be assigned to parameter \"opts\" of type \"CodecOptions[Any]\" in function \"_element_to_dict\"\n  \"bool\" is not assignable to \"CodecOptions[Any]\"",
+          "range": {
+            "start": {
+              "line": 560,
+              "character": 67
+            },
+            "end": {
+              "line": 560,
+              "character": 76
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 608,
+              "character": 26
+            },
+            "end": {
+              "line": 608,
+              "character": 32
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 668,
+              "character": 20
+            },
+            "end": {
+              "line": 668,
+              "character": 26
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1052,
+              "character": 20
+            },
+            "end": {
+              "line": 1052,
+              "character": 26
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1165,
+              "character": 18
+            },
+            "end": {
+              "line": 1165,
+              "character": 24
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"_cbson\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1256,
+              "character": 36
+            },
+            "end": {
+              "line": 1256,
+              "character": 42
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "Argument of type \"CodecOptions[_DocumentType@decode_iter] | CodecOptions[dict[str, Any]]\" cannot be assigned to parameter \"opts\" of type \"CodecOptions[_DocumentType@_bson_to_dict]\" in function \"_bson_to_dict\"\n  Type \"CodecOptions[_DocumentType@decode_iter] | CodecOptions[dict[str, Any]]\" is not assignable to type \"CodecOptions[_DocumentType@decode_iter]\"\n    \"CodecOptions[dict[str, Any]]\" is not assignable to \"CodecOptions[_DocumentType@decode_iter]\"\n      Type parameter \"_DocumentType@CodecOptions\" is invariant, but \"dict[str, Any]\" is not the same as \"_DocumentType@decode_iter\"",
+          "range": {
+            "start": {
+              "line": 1362,
+              "character": 38
+            },
+            "end": {
+              "line": 1362,
+              "character": 42
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+          "severity": "error",
+          "message": "\"register_at_fork\" is not a known attribute of module \"os\"",
+          "range": {
+            "start": {
+              "line": 1514,
+              "character": 7
+            },
+            "end": {
+              "line": 1514,
+              "character": 23
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ],
+      "selected_diagnostics_match_sweep": true,
+      "selected_only": [],
+      "sweep_only": []
+    }
+  },
+  "venv": "Q:\\src\\primer-cmp\\base\\projects\\_mongo-python-driver_venv",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\mongo-python-driver\\bson\\__init__.py",
+  "source_sha256": "93b27a56e881754faa03c5f69ee957f72f912aedf6d2cbf20cdaf0cdb2aa0ddf"
+}

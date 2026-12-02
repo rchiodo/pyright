@@ -1,0 +1,176 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py": "8366b99b1c596679ccbff742d683c2864def4e47741b96eb0d3ab73996110fd4",
+    "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\types.py": "3acddd9ab8961742cd56bc4fe04876f5e4c2ba5a25d228e018a459399489fe68",
+    "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\core\\state.py": "a81bf9d40b879777a9b2d934b52780d41accc78aa54219e2783cc431081b21df",
+    "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\utils\\event.py": "f8b9f1260a0b53b40ecc95928932219d974579330568e0d8d3afba9e230fd423",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_wasm_type_probe.py": "52cfede619eb8c5e77ee0195e813c29894609665fa6742b27903ecacc1bb8516"
+  },
+  "indirect_call_cases": {
+    "concrete_0": {
+      "invocations": [
+        0
+      ]
+    },
+    "concrete_1": {
+      "invocations": [
+        1
+      ]
+    },
+    "advised_1": {
+      "invocations": [
+        1
+      ]
+    },
+    "outside_table": {
+      "error_type": "NonExistentFunctionCallTrap",
+      "error": "Indirect call to non-existent function"
+    },
+    "empty_slot": {
+      "error_type": "NonExistentFunctionCallTrap",
+      "error": "Indirect call to non-existent function"
+    },
+    "advised_out_of_range": {
+      "error_type": "NonExistentFunctionCallTrap",
+      "error": "Indirect call to non-existent function"
+    },
+    "wrong_stack_type": {
+      "error_type": "AssertionError",
+      "error": "<class '__main__.F32'> is not an <class '__main__.I32'>!"
+    },
+    "symbolic_unadvised": {
+      "error_type": "ConcretizeCondition",
+      "error": ""
+    },
+    "symbolic_advised": {
+      "error_type": "ConcretizeStack",
+      "error": ""
+    }
+  },
+  "memory_element_types": {
+    "initial_integer_bytes": [
+      "int",
+      "int",
+      "int"
+    ],
+    "write_bytes_sequence": [
+      "int",
+      "bytes",
+      "int"
+    ],
+    "write_string": [
+      "int",
+      "bytes",
+      "str"
+    ]
+  },
+  "observer_alias": {
+    "subscriber_retains_returned_list": true,
+    "returned_list_mutation_error": "unsupported operand type(s) for +: 'int' and 'bytes'",
+    "backing_memory_unchanged": true
+  },
+  "traced_original_lines": [
+    {
+      "case": "concrete_0",
+      "line": 1670,
+      "item_type": "I32",
+      "index_type": "I32",
+      "index": 0
+    },
+    {
+      "case": "concrete_0",
+      "line": 1672,
+      "item_type": "I32",
+      "index_type": "I32",
+      "index": 0
+    },
+    {
+      "case": "concrete_1",
+      "line": 1670,
+      "item_type": "I32",
+      "index_type": "I32",
+      "index": 1
+    },
+    {
+      "case": "concrete_1",
+      "line": 1672,
+      "item_type": "I32",
+      "index_type": "I32",
+      "index": 1
+    },
+    {
+      "case": "advised_1",
+      "line": 1670,
+      "item_type": "I32",
+      "index_type": "I32",
+      "index": 1
+    },
+    {
+      "case": "advised_1",
+      "line": 1672,
+      "item_type": "I32",
+      "index_type": "I32",
+      "index": 1
+    },
+    {
+      "case": "empty_slot",
+      "line": 1670,
+      "item_type": "I32",
+      "index_type": "I32",
+      "index": 0
+    },
+    {
+      "case": "initial_integer_bytes",
+      "line": 664,
+      "element_types": [
+        "int",
+        "int",
+        "int"
+      ]
+    },
+    {
+      "case": "write_bytes_sequence",
+      "line": 664,
+      "element_types": [
+        "int",
+        "bytes",
+        "int"
+      ]
+    },
+    {
+      "case": "write_string",
+      "line": 664,
+      "element_types": [
+        "int",
+        "bytes",
+        "str"
+      ]
+    },
+    {
+      "case": "observer_retains_result",
+      "line": 664,
+      "element_types": [
+        "int",
+        "int",
+        "int"
+      ]
+    },
+    {
+      "case": "observer_retains_result",
+      "line": 664,
+      "element_types": [
+        "int",
+        "int",
+        "int"
+      ]
+    }
+  ],
+  "limitations": [
+    "The original ManticoreWASM import failed because its environment lacks yaml; wasm and other runtime dependencies are also absent, and the solver imports Unix-only fcntl. No WASM binary or full test_execution.py suite was run.",
+    "The listed Manticore classes and call_indirect method are source-extracted without modifying their bodies; postponed annotations and synthetic package initialization avoid unrelated imports.",
+    "Stack, AtomicStack, I32, concrete/symbolic expressions, memory, and event publishing use original implementations. ModuleHarness, module frame contents, and _invoke_inner are constructed; no actual WASM function is invoked.",
+    "The callback is a constructed subscriber using the public event API, not an observed first-party subscriber. Its list[int] annotation is not enforced by the untyped event subscription.",
+    "write_bytes accepts str and bytes, but the memory backing pages are annotated as lists of int; the str result also conflicts with the pre-existing read_bytes return annotation."
+  ]
+}

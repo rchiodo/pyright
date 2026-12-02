@@ -1,0 +1,44 @@
+{
+  "expected_ids": [
+    31,
+    102,
+    796,
+    803,
+    1129,
+    1135,
+    1136,
+    1137,
+    1242,
+    3418,
+    3428,
+    3429,
+    3451,
+    3463
+  ],
+  "refined_undetermined_ids": [
+    795
+  ],
+  "exact_parent": "e4967c79c",
+  "commit": "a07bbdeae",
+  "checks": {
+    "all_target_full_messages_rules_severities_and_positions_match": true,
+    "all_three_available_cached_file_multisets_match_for_every_project": true,
+    "each_selected_file_parent_commit_delta_contains_only_target_diagnostics": true,
+    "twelve_alias_details_are_mechanical_substitutions": true,
+    "pandas_both_branches_execute_and_injected_errors_remain_diagnosed": true,
+    "pandas_minimal_conditional_redeclaration_still_warns_on_all_builds": true,
+    "cloud_boolean_list_still_has_correct_warning_and_fails_at_runtime": true,
+    "cloud_primary_warning_loses_explanatory_detail": true,
+    "runtime_alias_checks_are_bounded_and_comtypes_conversion_failure_preserved": true
+  },
+  "limitations": [
+    "Alias-detail verdicts do not adjudicate the existing warning itself.",
+    "Cloud 795 remains undetermined because an unmarked explanatory hierarchy is lost.",
+    "Pandas runtime uses a source-extracted function with pandas 3.1.1, not a built project checkout.",
+    "The standalone conditional false-positive warning remains on all four builds.",
+    "PyTensor runs under Python 3.12 and NumPy 2.5.5 instead of the primer environment.",
+    "Comtypes conversion fails with the primer NumPy runtime after enabling interop.",
+    "PyMySQL uses session-local 1.2.0; the full ddtrace import lacks wrapt.",
+    "Tornado uses a real RequestHandler and Future but a synthetic HTTP connection."
+  ]
+}

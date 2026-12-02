@@ -1,0 +1,21 @@
+{
+ "id": 189,
+ "record": "xarray/tests/test_units.py:2188:45-2188:63 reportArgumentType error",
+ "replay": "xarray_dataarray_independent_replay.py -> xarray-dataarray-independent-replay.json",
+ "builds": [
+  "a28cce407",
+  "bcdd89225 (parent)",
+  "3c6d80ab9 (#11973)",
+  "2981f9f1c"
+ ],
+ "findings": [
+  "Selected-file replay of test_units.py equals cached 16-file sweep at 2188:45 on all four builds (2 diagnostics each); record matched by complete coordinator old text on release/parent and new text on commit/main",
+  "Sibling diagnostic at same position (DataVars | None, Dataset.copy) identical on all four builds",
+  "Probe identical reveals on all builds: DataArray.__getitem__ is (key: Any) -> DataArray; protocol __getitem__ overload 1 returns arrayfunction[Any, Any]; invalid_return (17:47) and invalid_protocol (18:51) error on all builds; valid_return no error",
+  "Only continuation text changes: old cited one unspecialized overload with return arrayfunction[Any, DType@arrayfunction]; new cites specialized overload set returning arrayfunction[Any, Any], which matches the revealed protocol member",
+  "Signature challenge: DataArray lacks __array_function__, so DataArray return is not arrayfunction[Any, Any]; incompatibility is real under the annotation",
+  "Tradeoffs: new line printed at sibling indentation; the 8-line cap pushes 'imag' out of the record's visible lines (truncation, not a lost check)"
+ ],
+ "verdict": "expected (continuation-only message change)",
+ "not_rerun": "coordinator runtime evidence"
+}

@@ -1,0 +1,20 @@
+{
+  "ids": [
+    1535,
+    1536
+  ],
+  "parent": "c2b4c6d71",
+  "commit": "bcdd89225",
+  "checks": {
+    "original_overlay_noignore_probe_complete_multisets_match_coordinator_all_builds": true,
+    "four_cached_sweeps_match_complete_selected_file_multisets": true,
+    "parent_commit_file_delta_is_only_two_target_additions": true,
+    "original_overlays_preserve_non_information_diagnostics": true,
+    "removing_ignores_exposes_exact_old_mismatches_and_no_new_mismatches": true,
+    "original_test_and_reflected_dispatch_controls_replayed": true
+  },
+  "static": "pandas-reflected-independent-static.json",
+  "runtime": "pandas-reflected-independent-runtime.json",
+  "classification": "verified-expected",
+  "qualification": "Verdict covers the original timedelta operands and controls, not every reflected operation. Runtime pandas 3.1.1 differs from the 3.1.0 pin; missing pytz was supplied from a separate session target."
+}

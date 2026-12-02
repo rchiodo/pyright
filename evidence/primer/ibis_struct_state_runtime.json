@@ -1,0 +1,54 @@
+{
+  "id": 1237,
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "ibis_version": "12.0.0",
+  "packages": {
+    "atpublic": "9.0.0",
+    "parsy": "2.2",
+    "python-dateutil": "4.0.0",
+    "sqlglot": "30.33.0",
+    "toolz": "1.2.0",
+    "typing-extensions": "4.16.0",
+    "tzdata": "2026.6"
+  },
+  "results": [
+    {
+      "class": "StructScalar",
+      "has_instance_dict": false,
+      "direct_setstate_error": "Attribute '__dict__' cannot be assigned to immutable instance of type <class 'ibis.expr.types.structs.StructScalar'>",
+      "pickle_same_class_and_op": true,
+      "pickle_setstate_calls": 0,
+      "mro": [
+        "ibis.expr.types.structs.StructScalar",
+        "ibis.expr.types.generic.Scalar",
+        "ibis.expr.types.structs.StructValue",
+        "ibis.expr.types.generic.Value",
+        "ibis.expr.types.core.Expr",
+        "ibis.common.bases.Immutable",
+        "ibis.common.typing.Coercible",
+        "ibis.common.bases.Abstract",
+        "builtins.object"
+      ]
+    },
+    {
+      "class": "StructColumn",
+      "has_instance_dict": true,
+      "direct_setstate_error": "Attribute '__dict__' cannot be assigned to immutable instance of type <class 'ibis.expr.types.structs.StructColumn'>",
+      "pickle_same_class_and_op": true,
+      "pickle_setstate_calls": 0,
+      "mro": [
+        "ibis.expr.types.structs.StructColumn",
+        "ibis.expr.types.generic.Column",
+        "ibis.expr.types.structs.StructValue",
+        "ibis.expr.types.generic.Value",
+        "ibis.expr.types.core.Expr",
+        "ibis.common.bases.Immutable",
+        "ibis.common.typing.Coercible",
+        "ibis.common.bases.Abstract",
+        "ibis.expr.types.rich.FixedTextJupyterMixin",
+        "builtins.object"
+      ]
+    }
+  ],
+  "limitations": "Two synthetic expressions and direct setstate calls; pickle uses Expr.__reduce__ and did not invoke StructValue.__setstate__. No original test or full-project proof."
+}

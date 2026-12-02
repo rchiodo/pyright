@@ -1,0 +1,967 @@
+{
+  "records": [
+    {
+      "id": 501,
+      "proj": "scikit-learn",
+      "file": "sklearn/gaussian_process/_gpr.py",
+      "line": 361,
+      "col": 32,
+      "attr": "3c6d80ab9",
+      "kind": "changed",
+      "old": "Argument of type \"tuple[Unknown, NDArray[Unknown]] | Unknown | Any\" cannot be assigned to parameter \"a\" of type \"SequenceND[Sequence[MutableSequence[complex]]]\" in function \"cholesky\"\n  Type \"tuple[Unknown, NDArray[Unknown]] | Unknown | Any\" is not assignable to type \"SequenceND[Sequence[MutableSequence[complex]]]\"\n    \"tuple[Unknown, NDArray[Unknown]]\" is incompatible with protocol \"SequenceND[Sequence[MutableSequence[complex]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (T_co@SequenceND | SequenceND[T_co@SequenceND])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n          Function return type \"Iterator[Unknown | NDArray[Unknown]]\" is incompatible with type \"Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n      \"__reversed__\" is an incompatible type\n  ...",
+      "new": "Argument of type \"tuple[Unknown, NDArray[Unknown]] | Unknown | Any\" cannot be assigned to parameter \"a\" of type \"SequenceND[Sequence[MutableSequence[complex]]]\" in function \"cholesky\"\n  Type \"tuple[Unknown, NDArray[Unknown]] | Unknown | Any\" is not assignable to type \"SequenceND[Sequence[MutableSequence[complex]]]\"\n    \"tuple[Unknown, NDArray[Unknown]]\" is incompatible with protocol \"SequenceND[Sequence[MutableSequence[complex]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (Unknown | NDArray[Unknown]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Unknown | NDArray[Unknown], ...]]\" is not assignable to type \"(index: int, /) -> (Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]]]\"\n      \"__reversed__\" is an incompatible type\n      Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]]]\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 504,
+      "proj": "scikit-learn",
+      "file": "sklearn/gaussian_process/_gpr.py",
+      "line": 600,
+      "col": 26,
+      "attr": "3c6d80ab9",
+      "kind": "changed",
+      "old": "Argument of type \"Unknown | Any | tuple[Unknown, NDArray[Unknown]]\" cannot be assigned to parameter \"a\" of type \"SequenceND[Sequence[MutableSequence[complex]]]\" in function \"cholesky\"\n  Type \"Unknown | Any | tuple[Unknown, NDArray[Unknown]]\" is not assignable to type \"SequenceND[Sequence[MutableSequence[complex]]]\"\n    \"tuple[Unknown, NDArray[Unknown]]\" is incompatible with protocol \"SequenceND[Sequence[MutableSequence[complex]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (T_co@SequenceND | SequenceND[T_co@SequenceND])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n          Function return type \"Iterator[Unknown | NDArray[Unknown]]\" is incompatible with type \"Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n      \"__reversed__\" is an incompatible type\n  ...",
+      "new": "Argument of type \"Unknown | Any | tuple[Unknown, NDArray[Unknown]]\" cannot be assigned to parameter \"a\" of type \"SequenceND[Sequence[MutableSequence[complex]]]\" in function \"cholesky\"\n  Type \"Unknown | Any | tuple[Unknown, NDArray[Unknown]]\" is not assignable to type \"SequenceND[Sequence[MutableSequence[complex]]]\"\n    \"tuple[Unknown, NDArray[Unknown]]\" is incompatible with protocol \"SequenceND[Sequence[MutableSequence[complex]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (Unknown | NDArray[Unknown]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Unknown | NDArray[Unknown], ...]]\" is not assignable to type \"(index: int, /) -> (Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]]]\"\n      \"__reversed__\" is an incompatible type\n      Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]]]\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 508,
+      "proj": "scikit-learn",
+      "file": "sklearn/gaussian_process/tests/test_gpr.py",
+      "line": 93,
+      "col": 12,
+      "attr": "e6d4bda98",
+      "kind": "changed",
+      "old": "Operator \">\" not supported for types \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\" and \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\"\n  Operator \">\" not supported for types \"tuple[float, Unknown]\" and \"float\"\n  Operator \">\" not supported for types \"float\" and \"tuple[float, Unknown]\"\n  Operator \">\" not supported for types \"float\" and \"tuple[Unknown, Any | Unbound]\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"float\"",
+      "new": "Operator \">\" not supported for types \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\" and \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\"\n  Operator \">\" not supported for types \"tuple[float, Unknown]\" and \"float\"\n  Operator \">\" not supported for types \"float\" and \"tuple[float, Unknown]\"\n  Operator \">\" not supported for types \"float\" and \"tuple[Unknown, Any | Unbound]\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"float\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"tuple[Unknown, Any | Unbound]\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 509,
+      "proj": "scikit-learn",
+      "file": "sklearn/gaussian_process/tests/test_gpr.py",
+      "line": 431,
+      "col": 12,
+      "attr": "e6d4bda98",
+      "kind": "changed",
+      "old": "Operator \">\" not supported for types \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\" and \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\"\n  Operator \">\" not supported for types \"tuple[float, Unknown]\" and \"float\"\n  Operator \">\" not supported for types \"float\" and \"tuple[float, Unknown]\"\n  Operator \">\" not supported for types \"float\" and \"tuple[Unknown, Any | Unbound]\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"float\"",
+      "new": "Operator \">\" not supported for types \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\" and \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\"\n  Operator \">\" not supported for types \"tuple[float, Unknown]\" and \"float\"\n  Operator \">\" not supported for types \"float\" and \"tuple[float, Unknown]\"\n  Operator \">\" not supported for types \"float\" and \"tuple[Unknown, Any | Unbound]\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"float\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"tuple[Unknown, Any | Unbound]\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "source_sha256": {
+    "sklearn\\gaussian_process\\kernels.py": "20d3ff2d31e454b29a3fba529716757ff599420381a50a6d5649bd2a2fddc8cb",
+    "sklearn\\gaussian_process\\_gpr.py": "0c1bcab8aa126b4bfddfb12a651f291ef195027b15604b2b5642dfd7ec2736fc",
+    "sklearn\\gaussian_process\\tests\\test_gpr.py": "242baa048fb4678b7cf7746a953cb401b52d20032766a80c4da712918ec0b23e"
+  },
+  "full_project": {
+    "a28cce407": {
+      "sha256": "c9ecd3aad01b2f920df4c9597ed8286e8fb00241cc0db90d276bc6ca4c8d184e",
+      "matches": {
+        "501": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 360,
+              "character": 31
+            },
+            "end": {
+              "line": 360,
+              "character": 32
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "504": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 599,
+              "character": 25
+            },
+            "end": {
+              "line": 599,
+              "character": 26
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "508": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 92,
+              "character": 11
+            },
+            "end": {
+              "line": 94,
+              "character": 5
+            }
+          },
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "same_range_and_rule_count": 1
+        },
+        "509": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 430,
+              "character": 11
+            },
+            "end": {
+              "line": 432,
+              "character": 5
+            }
+          },
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "same_range_and_rule_count": 1
+        }
+      }
+    },
+    "bd343ad2a": {
+      "sha256": "8085528b7da7dc0c971f9cae6e35c6d111e4a4ad930668c0ae4cfb47ebe2f0be",
+      "matches": {
+        "501": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 360,
+              "character": 31
+            },
+            "end": {
+              "line": 360,
+              "character": 32
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "504": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 599,
+              "character": 25
+            },
+            "end": {
+              "line": 599,
+              "character": 26
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "508": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 92,
+              "character": 11
+            },
+            "end": {
+              "line": 94,
+              "character": 5
+            }
+          },
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "same_range_and_rule_count": 1
+        },
+        "509": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 430,
+              "character": 11
+            },
+            "end": {
+              "line": 432,
+              "character": 5
+            }
+          },
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "same_range_and_rule_count": 1
+        }
+      }
+    },
+    "b57fefae2": {
+      "sha256": "04cd8e22b00167663db6e9c6547ce4e6e4000c0a3461cbf7a8fc8fa8e4eaa480",
+      "matches": {
+        "501": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 360,
+              "character": 31
+            },
+            "end": {
+              "line": 360,
+              "character": 32
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "504": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 599,
+              "character": 25
+            },
+            "end": {
+              "line": 599,
+              "character": 26
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "508": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 92,
+              "character": 11
+            },
+            "end": {
+              "line": 94,
+              "character": 5
+            }
+          },
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "same_range_and_rule_count": 1
+        },
+        "509": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 430,
+              "character": 11
+            },
+            "end": {
+              "line": 432,
+              "character": 5
+            }
+          },
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "same_range_and_rule_count": 1
+        }
+      }
+    },
+    "2981f9f1c": {
+      "sha256": "fe8cd38e5256a86cd9fa9d422b34a50ac03c04e5adecb9e8bb143df958ba92fb",
+      "matches": {
+        "501": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 360,
+              "character": 31
+            },
+            "end": {
+              "line": 360,
+              "character": 32
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "504": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 599,
+              "character": 25
+            },
+            "end": {
+              "line": 599,
+              "character": 26
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "508": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 92,
+              "character": 11
+            },
+            "end": {
+              "line": 94,
+              "character": 5
+            }
+          },
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "same_range_and_rule_count": 1
+        },
+        "509": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 430,
+              "character": 11
+            },
+            "end": {
+              "line": 432,
+              "character": 5
+            }
+          },
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "same_range_and_rule_count": 1
+        }
+      }
+    }
+  },
+  "selected_file": {
+    "bcdd89225": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bcdd89225\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 145,
+        "warningCount": 2,
+        "informationCount": 0,
+        "timeInSec": 3.894
+      },
+      "matches": {
+        "501": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Unknown, NDArray[Unknown]] | Unknown | Any\" cannot be assigned to parameter \"a\" of type \"SequenceND[Sequence[MutableSequence[complex]]]\" in function \"cholesky\"\n  Type \"tuple[Unknown, NDArray[Unknown]] | Unknown | Any\" is not assignable to type \"SequenceND[Sequence[MutableSequence[complex]]]\"\n    \"tuple[Unknown, NDArray[Unknown]]\" is incompatible with protocol \"SequenceND[Sequence[MutableSequence[complex]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (T_co@SequenceND | SequenceND[T_co@SequenceND])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n          Function return type \"Iterator[Unknown | NDArray[Unknown]]\" is incompatible with type \"Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n      \"__reversed__\" is an incompatible type\n  ...",
+              "range": {
+                "start": {
+                  "line": 360,
+                  "character": 31
+                },
+                "end": {
+                  "line": 360,
+                  "character": 32
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "504": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | tuple[Unknown, NDArray[Unknown]]\" cannot be assigned to parameter \"a\" of type \"SequenceND[Sequence[MutableSequence[complex]]]\" in function \"cholesky\"\n  Type \"Unknown | Any | tuple[Unknown, NDArray[Unknown]]\" is not assignable to type \"SequenceND[Sequence[MutableSequence[complex]]]\"\n    \"tuple[Unknown, NDArray[Unknown]]\" is incompatible with protocol \"SequenceND[Sequence[MutableSequence[complex]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (T_co@SequenceND | SequenceND[T_co@SequenceND])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n          Function return type \"Iterator[Unknown | NDArray[Unknown]]\" is incompatible with type \"Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n      \"__reversed__\" is an incompatible type\n  ...",
+              "range": {
+                "start": {
+                  "line": 599,
+                  "character": 25
+                },
+                "end": {
+                  "line": 599,
+                  "character": 26
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    },
+    "3c6d80ab9": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3c6d80ab9\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 145,
+        "warningCount": 2,
+        "informationCount": 0,
+        "timeInSec": 3.543
+      },
+      "matches": {
+        "501": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Unknown, NDArray[Unknown]] | Unknown | Any\" cannot be assigned to parameter \"a\" of type \"SequenceND[Sequence[MutableSequence[complex]]]\" in function \"cholesky\"\n  Type \"tuple[Unknown, NDArray[Unknown]] | Unknown | Any\" is not assignable to type \"SequenceND[Sequence[MutableSequence[complex]]]\"\n    \"tuple[Unknown, NDArray[Unknown]]\" is incompatible with protocol \"SequenceND[Sequence[MutableSequence[complex]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (Unknown | NDArray[Unknown]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Unknown | NDArray[Unknown], ...]]\" is not assignable to type \"(index: int, /) -> (Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]]]\"\n      \"__reversed__\" is an incompatible type\n      Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]]]\"",
+              "range": {
+                "start": {
+                  "line": 360,
+                  "character": 31
+                },
+                "end": {
+                  "line": 360,
+                  "character": 32
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "504": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | Any | tuple[Unknown, NDArray[Unknown]]\" cannot be assigned to parameter \"a\" of type \"SequenceND[Sequence[MutableSequence[complex]]]\" in function \"cholesky\"\n  Type \"Unknown | Any | tuple[Unknown, NDArray[Unknown]]\" is not assignable to type \"SequenceND[Sequence[MutableSequence[complex]]]\"\n    \"tuple[Unknown, NDArray[Unknown]]\" is incompatible with protocol \"SequenceND[Sequence[MutableSequence[complex]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (Unknown | NDArray[Unknown]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[Unknown | NDArray[Unknown], ...]]\" is not assignable to type \"(index: int, /) -> (Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]]]\"\n      \"__reversed__\" is an incompatible type\n      Type \"() -> Iterator[Unknown | NDArray[Unknown]]\" is not assignable to type \"() -> Iterator[Sequence[MutableSequence[complex]] | SequenceND[Sequence[MutableSequence[complex]]]]\"",
+              "range": {
+                "start": {
+                  "line": 599,
+                  "character": 25
+                },
+                "end": {
+                  "line": 599,
+                  "character": 26
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    },
+    "e55d93481": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\e55d93481\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\e55d93481\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\tests\\test_gpr.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 156,
+        "warningCount": 1,
+        "informationCount": 0,
+        "timeInSec": 4.518
+      },
+      "matches": {
+        "508": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\tests\\test_gpr.py",
+              "severity": "error",
+              "message": "Operator \">\" not supported for types \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\" and \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\"\n  Operator \">\" not supported for types \"tuple[float, Unknown]\" and \"float\"\n  Operator \">\" not supported for types \"float\" and \"tuple[float, Unknown]\"\n  Operator \">\" not supported for types \"float\" and \"tuple[Unknown, Any | Unbound]\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"float\"",
+              "range": {
+                "start": {
+                  "line": 92,
+                  "character": 11
+                },
+                "end": {
+                  "line": 94,
+                  "character": 5
+                }
+              },
+              "rule": "reportOperatorIssue"
+            }
+          ]
+        },
+        "509": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\tests\\test_gpr.py",
+              "severity": "error",
+              "message": "Operator \">\" not supported for types \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\" and \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\"\n  Operator \">\" not supported for types \"tuple[float, Unknown]\" and \"float\"\n  Operator \">\" not supported for types \"float\" and \"tuple[float, Unknown]\"\n  Operator \">\" not supported for types \"float\" and \"tuple[Unknown, Any | Unbound]\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"float\"",
+              "range": {
+                "start": {
+                  "line": 430,
+                  "character": 11
+                },
+                "end": {
+                  "line": 432,
+                  "character": 5
+                }
+              },
+              "rule": "reportOperatorIssue"
+            }
+          ]
+        }
+      }
+    },
+    "e6d4bda98": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\e6d4bda98\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\e6d4bda98\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\tests\\test_gpr.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 156,
+        "warningCount": 1,
+        "informationCount": 0,
+        "timeInSec": 4.26
+      },
+      "matches": {
+        "508": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\tests\\test_gpr.py",
+              "severity": "error",
+              "message": "Operator \">\" not supported for types \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\" and \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\"\n  Operator \">\" not supported for types \"tuple[float, Unknown]\" and \"float\"\n  Operator \">\" not supported for types \"float\" and \"tuple[float, Unknown]\"\n  Operator \">\" not supported for types \"float\" and \"tuple[Unknown, Any | Unbound]\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"float\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"tuple[Unknown, Any | Unbound]\"",
+              "range": {
+                "start": {
+                  "line": 92,
+                  "character": 11
+                },
+                "end": {
+                  "line": 94,
+                  "character": 5
+                }
+              },
+              "rule": "reportOperatorIssue"
+            }
+          ]
+        },
+        "509": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\tests\\test_gpr.py",
+              "severity": "error",
+              "message": "Operator \">\" not supported for types \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\" and \"Any | tuple[float, Unknown] | float | tuple[Unknown, Any | Unbound] | Unknown\"\n  Operator \">\" not supported for types \"tuple[float, Unknown]\" and \"float\"\n  Operator \">\" not supported for types \"float\" and \"tuple[float, Unknown]\"\n  Operator \">\" not supported for types \"float\" and \"tuple[Unknown, Any | Unbound]\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"float\"\n  Operator \">\" not supported for types \"tuple[Unknown, Any | Unbound]\" and \"tuple[Unknown, Any | Unbound]\"",
+              "range": {
+                "start": {
+                  "line": 430,
+                  "character": 11
+                },
+                "end": {
+                  "line": 432,
+                  "character": 5
+                }
+              },
+              "rule": "reportOperatorIssue"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "test_fixture_X": [
+      [
+        1.0
+      ],
+      [
+        3.0
+      ],
+      [
+        5.0
+      ],
+      [
+        6.0
+      ],
+      [
+        7.0
+      ],
+      [
+        8.0
+      ]
+    ],
+    "test_fixture_y": [
+      0.8414709848078965,
+      0.4233600241796016,
+      -4.794621373315692,
+      -1.6764929891935552,
+      4.598906191031523,
+      7.914865972987054
+    ],
+    "likelihoods": {
+      "0.25": -60.74199950058861,
+      "0.5": -56.28487013062963,
+      "1.0": -48.88020995744037,
+      "2.0": -125.13285948674171,
+      "4.0": -28244.00040624748
+    },
+    "selected_best_scale": 0.9574114408236148,
+    "selected_best_likelihood": -48.834271451882515,
+    "test_assert_returns": [
+      {
+        "caller_line": 93,
+        "eval_gradient": false,
+        "return_type": "float64",
+        "value": -48.834271451882515
+      },
+      {
+        "caller_line": 93,
+        "eval_gradient": false,
+        "return_type": "float64",
+        "value": -48.88020995744037
+      },
+      {
+        "caller_line": 431,
+        "eval_gradient": false,
+        "return_type": "float64",
+        "value": -48.834271451882515
+      },
+      {
+        "caller_line": 431,
+        "eval_gradient": false,
+        "return_type": "float64",
+        "value": -48.88020995744037
+      }
+    ],
+    "cholesky_calls": [
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 361,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      },
+      {
+        "caller": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\gaussian_process\\_gpr.py",
+        "line": 600,
+        "argument_type": "ndarray",
+        "shape": [
+          6,
+          6
+        ],
+        "dtype": "float64"
+      }
+    ],
+    "gradient_control": {
+      "return_type": "tuple",
+      "gradient_type": "ndarray",
+      "gradient_shape": [
+        1
+      ]
+    },
+    "tuple_controls": {
+      "different_likelihoods": {
+        "value": false
+      },
+      "equal_likelihoods": {
+        "exception": "ValueError",
+        "message": "The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()"
+      }
+    }
+  },
+  "limitations": [
+    "The original RBF implementation, likelihood method, fit statements, test fixtures and two test assertions were extracted from the pinned source.",
+    "A synthetic fitted estimator and synthetic theta/cloning wrapper around the original RBF method replaced estimator construction, training and the real kernel base class.",
+    "The selected kernel length scale was found with scipy.optimize.minimize_scalar, not by running either original optimizer.",
+    "The Cholesky calls were observed only on the selected RBF data and gradient settings; arbitrary custom kernels were not evaluated.",
+    "The original comparisons returned scalar values with their default eval_gradient=False; gradient-enabled calls returned a pair.",
+    "Tuples with differing scalar values compared successfully, whereas equal leading values with multi-element array gradients raised ValueError; this does not prove all tuple comparisons safe.",
+    "No full scikit-learn import, optimizer fit, or pytest run occurred.",
+    "The paired primer records describe changed messages at locations that were already diagnostic, not new top-level errors."
+  ]
+}

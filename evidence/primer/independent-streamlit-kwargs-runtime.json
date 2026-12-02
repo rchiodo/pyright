@@ -1,0 +1,246 @@
+{
+  "project": "Q:\\src\\primer-cmp\\base\\projects\\streamlit",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\streamlit\\util.py": "409b9d8dc188165c3e3132a4c81a0b46fea9c70eab338c96556e524c7315d7d9",
+    "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\streamlit\\runtime\\state\\common.py": "feb644deede4ae41d864ebd6f22115bf32fc90910509260d0cf91c89905ddd32",
+    "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\streamlit\\elements\\lib\\utils.py": "4cc5b2b30fa60591200ecac9951e979faa2ed8ae1db0fd84dfb488af184a13b5",
+    "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\delta_generator_test.py": "ea93956d223ca52841155463044fd971c1a0671aa43bbf4a9b01bff0ed2d42f0"
+  },
+  "execution": "Original function and test bodies compiled from the checkout with decorators removed; script context, registries, form lookup, and DeltaGenerator are test doubles. The original create_fast_hasher and user_key_from_element_id implementations are used.",
+  "cases_passed": [
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "parameters": "('set_empty_ignores_dg_context', set(), True)"
+    },
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "parameters": "('set_with_label_ignores_dg_context', {'label'}, True)"
+    },
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "parameters": "('bool_true_ignores_dg_context', True, True)"
+    },
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "parameters": "('bool_false_includes_dg_context', False, False)"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "parameters": "('whitelist_label_change_default', {'label'}, 'default', True, \"With user_key and whitelist={'label'}, changing default should not affect ID\")"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "parameters": "('whitelist_label_change_label', {'label'}, 'label', False, \"With user_key and whitelist={'label'}, changing label should affect ID\")"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "parameters": "('whitelist_label_default_change_default', {'label', 'default'}, 'default', False, \"With user_key and whitelist contains 'default', changing default should affect ID\")"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "parameters": "('empty_whitelist_change_label', set(), 'label', True, 'With user_key and empty whitelist, changing label should not affect ID')"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "parameters": "('empty_whitelist_change_default', set(), 'default', True, 'With user_key and empty whitelist, changing default should not affect ID')"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_without_user_key",
+      "parameters": "()"
+    }
+  ],
+  "target_calls": [
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "line": 1057,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "line": 1064,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "line": 1057,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "line": 1064,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "line": 1057,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "bool"
+    },
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "line": 1064,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "bool"
+    },
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "line": 1057,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "bool"
+    },
+    {
+      "test": "test_key_as_main_identity_dg_context_effect",
+      "line": 1064,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "bool"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "line": 1131,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "line": 1144,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "line": 1131,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "line": 1144,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "line": 1131,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "line": 1144,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "line": 1131,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "line": 1144,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "line": 1131,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_with_user_key",
+      "line": 1144,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "str",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_without_user_key",
+      "line": 1165,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "NoneType",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_without_user_key",
+      "line": 1175,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "NoneType",
+      "identity_type": "set"
+    },
+    {
+      "test": "test_key_as_main_identity_whitelist_without_user_key",
+      "line": 1183,
+      "label_type": "str",
+      "default_type": "str",
+      "element_type_type": "str",
+      "key_type": "NoneType",
+      "identity_type": "set"
+    }
+  ],
+  "invalid_label_error": "RuntimeError: invalid label cannot be stringified",
+  "builtin_ellipsis_exists": false,
+  "types_EllipsisType_is_type_of_Ellipsis": true
+}

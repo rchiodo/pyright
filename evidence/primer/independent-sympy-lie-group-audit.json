@@ -1,0 +1,3078 @@
+{
+  "unmodified_tests": {
+    "test_heuristic1": 1.282,
+    "test_heuristic_function_sum": 1.89,
+    "test_heuristic_abaco2_unique_unknown": 2.266,
+    "test_user_infinitesimals": 0.937,
+    "lie_group_06": 1.032,
+    "lie_group_08": 1.984
+  },
+  "instrumented_tests": {
+    "test_heuristic1": 4.016,
+    "test_heuristic_function_sum": 5.5,
+    "test_heuristic_abaco2_unique_unknown": 6.343,
+    "test_user_infinitesimals": 2.032,
+    "lie_group_06": 2.25,
+    "lie_group_08": 4.891
+  },
+  "target_line_events": [
+    {
+      "kind": "line",
+      "test": "test_heuristic1",
+      "line": 468,
+      "values": {
+        "inf": {
+          "x": {
+            "repr": "x",
+            "type": "Symbol",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "_y": {
+            "repr": "(_y - 1)/_y**2",
+            "type": "Mul",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "'coeff'": {
+            "repr": "-2",
+            "type": "Integer",
+            "is_basic": true,
+            "is_expr": true
+          }
+        },
+        "fx": {
+          "repr": "x",
+          "type": "Symbol",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "h": {
+          "repr": "-_y*(-x*log(x**2/_y) - 2)/x",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hinv": {
+          "repr": "-_y/(x*(-_y*log(_y**2/x) - 2))",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        }
+      }
+    },
+    {
+      "kind": "line",
+      "test": "test_heuristic_function_sum",
+      "line": 679,
+      "values": {
+        "sep": {
+          "x": {
+            "repr": "x**4",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "_y": {
+            "repr": "_y**(-3)",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "'coeff'": {
+            "repr": "-1/3",
+            "type": "Rational",
+            "is_basic": true,
+            "is_expr": true
+          }
+        },
+        "h": {
+          "repr": "-2*_y/x + 3*atan(_y/x) + 1/x - 3*x/_y + 3*x**2*atan(_y/x)/_y**2 + x/_y**2",
+          "type": "Add",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hinv": {
+          "repr": "1/(3*_y**2*atan(x/_y)/x**2 - 3*_y/x + _y/x**2 + 3*atan(x/_y) - 2*x/_y + 1/_y)",
+          "type": "Pow",
+          "is_basic": true,
+          "is_expr": true
+        }
+      }
+    },
+    {
+      "kind": "line",
+      "test": "test_heuristic_abaco2_unique_unknown",
+      "line": 880,
+      "values": {
+        "sep": {
+          "x": {
+            "repr": "x/x**a",
+            "type": "Mul",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "_y": {
+            "repr": "_y**b/_y",
+            "type": "Mul",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "'coeff'": {
+            "repr": "1",
+            "type": "One",
+            "is_basic": true,
+            "is_expr": true
+          }
+        },
+        "h": {
+          "repr": "_y**(1 - b)*x**(a - 1)*F(_y**b/b + x**a/a)",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "xitry1": {
+          "repr": "x/x**a",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hx": {
+          "repr": "_y**(1 - b)*x**a*x**(a - 1)*Subs(Derivative(F(_xi_1), _xi_1), _xi_1, _y**b/b + x**a/a)/x + _y**(1 - b)*x**(a - 1)*(a - 1)*F(_y**b/b + x**a/a)/x",
+          "type": "Add",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hy": {
+          "repr": "_y**b*_y**(1 - b)*x**(a - 1)*Subs(Derivative(F(_xi_1), _xi_1), _xi_1, _y**b/b + x**a/a)/_y + _y**(1 - b)*x**(a - 1)*(1 - b)*F(_y**b/b + x**a/a)/_y",
+          "type": "Add",
+          "is_basic": true,
+          "is_expr": true
+        }
+      }
+    },
+    {
+      "kind": "line",
+      "test": "test_heuristic_abaco2_unique_unknown",
+      "line": 881,
+      "values": {
+        "sep": {
+          "x": {
+            "repr": "x/x**a",
+            "type": "Mul",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "_y": {
+            "repr": "_y**b/_y",
+            "type": "Mul",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "'coeff'": {
+            "repr": "1",
+            "type": "One",
+            "is_basic": true,
+            "is_expr": true
+          }
+        },
+        "h": {
+          "repr": "_y**(1 - b)*x**(a - 1)*F(_y**b/b + x**a/a)",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "xitry1": {
+          "repr": "x/x**a",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "etatry1": {
+          "repr": "-_y/_y**b",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hx": {
+          "repr": "_y**(1 - b)*x**a*x**(a - 1)*Subs(Derivative(F(_xi_1), _xi_1), _xi_1, _y**b/b + x**a/a)/x + _y**(1 - b)*x**(a - 1)*(a - 1)*F(_y**b/b + x**a/a)/x",
+          "type": "Add",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hy": {
+          "repr": "_y**b*_y**(1 - b)*x**(a - 1)*Subs(Derivative(F(_xi_1), _xi_1), _xi_1, _y**b/b + x**a/a)/_y + _y**(1 - b)*x**(a - 1)*(1 - b)*F(_y**b/b + x**a/a)/_y",
+          "type": "Add",
+          "is_basic": true,
+          "is_expr": true
+        }
+      }
+    },
+    {
+      "kind": "line",
+      "test": "test_heuristic_abaco2_unique_unknown",
+      "line": 880,
+      "values": {
+        "sep": {
+          "x": {
+            "repr": "1/x",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "_y": {
+            "repr": "_y",
+            "type": "Dummy",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "'coeff'": {
+            "repr": "1",
+            "type": "One",
+            "is_basic": true,
+            "is_expr": true
+          }
+        },
+        "h": {
+          "repr": "-tan(F(_y**2 + x**2) + atan(x/_y))",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "xitry1": {
+          "repr": "1/x",
+          "type": "Pow",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hx": {
+          "repr": "-(2*x*Subs(Derivative(F(_xi_1), _xi_1), _xi_1, _y**2 + x**2) + 1/(_y*(1 + x**2/_y**2)))*(tan(F(_y**2 + x**2) + atan(x/_y))**2 + 1)",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hy": {
+          "repr": "-(2*_y*Subs(Derivative(F(_xi_1), _xi_1), _xi_1, _y**2 + x**2) - x/(_y**2*(1 + x**2/_y**2)))*(tan(F(_y**2 + x**2) + atan(x/_y))**2 + 1)",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        }
+      }
+    },
+    {
+      "kind": "line",
+      "test": "test_heuristic_abaco2_unique_unknown",
+      "line": 881,
+      "values": {
+        "sep": {
+          "x": {
+            "repr": "1/x",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "_y": {
+            "repr": "_y",
+            "type": "Dummy",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "'coeff'": {
+            "repr": "1",
+            "type": "One",
+            "is_basic": true,
+            "is_expr": true
+          }
+        },
+        "h": {
+          "repr": "-tan(F(_y**2 + x**2) + atan(x/_y))",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "xitry1": {
+          "repr": "1/x",
+          "type": "Pow",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "etatry1": {
+          "repr": "-1/_y",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hx": {
+          "repr": "-(2*x*Subs(Derivative(F(_xi_1), _xi_1), _xi_1, _y**2 + x**2) + 1/(_y*(1 + x**2/_y**2)))*(tan(F(_y**2 + x**2) + atan(x/_y))**2 + 1)",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hy": {
+          "repr": "-(2*_y*Subs(Derivative(F(_xi_1), _xi_1), _xi_1, _y**2 + x**2) - x/(_y**2*(1 + x**2/_y**2)))*(tan(F(_y**2 + x**2) + atan(x/_y))**2 + 1)",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        }
+      }
+    },
+    {
+      "kind": "line",
+      "test": "test_heuristic_abaco2_unique_unknown",
+      "line": 885,
+      "values": {
+        "sep": {
+          "x": {
+            "repr": "1/x",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "_y": {
+            "repr": "_y",
+            "type": "Dummy",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "'coeff'": {
+            "repr": "1",
+            "type": "One",
+            "is_basic": true,
+            "is_expr": true
+          }
+        },
+        "h": {
+          "repr": "-tan(F(_y**2 + x**2) + atan(x/_y))",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "xitry1": {
+          "repr": "1/x",
+          "type": "Pow",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "etatry1": {
+          "repr": "-1/_y",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hx": {
+          "repr": "-(2*x*Subs(Derivative(F(_xi_1), _xi_1), _xi_1, _y**2 + x**2) + 1/(_y*(1 + x**2/_y**2)))*(tan(F(_y**2 + x**2) + atan(x/_y))**2 + 1)",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hy": {
+          "repr": "-(2*_y*Subs(Derivative(F(_xi_1), _xi_1), _xi_1, _y**2 + x**2) - x/(_y**2*(1 + x**2/_y**2)))*(tan(F(_y**2 + x**2) + atan(x/_y))**2 + 1)",
+          "type": "Mul",
+          "is_basic": true,
+          "is_expr": true
+        }
+      }
+    },
+    {
+      "kind": "line",
+      "test": "constructed_direct_product",
+      "line": 454,
+      "values": {
+        "inf": {
+          "x": {
+            "repr": "1",
+            "type": "One",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "_y": {
+            "repr": "1",
+            "type": "One",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "'coeff'": {
+            "repr": "-1",
+            "type": "NegativeOne",
+            "is_basic": true,
+            "is_expr": true
+          }
+        },
+        "fx": {
+          "repr": "1",
+          "type": "One",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "h": {
+          "repr": "1/(_y*x + 1)",
+          "type": "Pow",
+          "is_basic": true,
+          "is_expr": true
+        },
+        "hinv": {
+          "repr": "_y*x + 1",
+          "type": "Add",
+          "is_basic": true,
+          "is_expr": true
+        }
+      }
+    },
+    {
+      "kind": "line",
+      "test": "lie_group_08",
+      "line": 104,
+      "values": {
+        "sep": {
+          "_r": {
+            "repr": "_r",
+            "type": "Dummy",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "_s": {
+            "repr": "1",
+            "type": "One",
+            "is_basic": true,
+            "is_expr": true
+          },
+          "'coeff'": {
+            "repr": "1",
+            "type": "One",
+            "is_basic": true,
+            "is_expr": true
+          }
+        },
+        "inf": {
+          "repr": "[{xi(x, f(x)): 0, eta(x, f(x)): exp(-x**2)}]",
+          "type": "list",
+          "is_basic": false,
+          "is_expr": false
+        },
+        "h": {
+          "repr": "x*exp(-x**2) - 2*_y*x",
+          "type": "Add",
+          "is_basic": true,
+          "is_expr": true
+        }
+      }
+    }
+  ],
+  "normal_dictionary": {
+    "x": {
+      "repr": "x",
+      "type": "Symbol"
+    },
+    "y": {
+      "repr": "y",
+      "type": "Symbol"
+    },
+    "'coeff'": {
+      "repr": "1",
+      "type": "One"
+    }
+  },
+  "invalid_subscript": "TypeError: 'Symbol' object is not subscriptable",
+  "deprecated_non_expression_control": {
+    "dictionary_value": "Basic(x)",
+    "value_type": "Basic",
+    "runtime_error": "AttributeError: 'Basic' object has no attribute 'diff'",
+    "warnings": [
+      "\n\nUsing non-Expr arguments in Mul is deprecated (in this case, one of\nthe arguments has type 'Basic').\n\nIf you really did intend to use a multiplication or addition operation with\nthis object, use the * or + operator instead.\n\nSee https://docs.sympy.org/latest/explanation/active-deprecations.html#non-expr-args-deprecated\nfor details.\n\nThis has been deprecated since SymPy version 1.7. It\nwill be removed in a future version of SymPy.\n"
+    ]
+  },
+  "probe_diagnostics": {
+    "a28cce407": [
+      {
+        "line": 6,
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\""
+      },
+      {
+        "line": 6,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Expr\""
+      },
+      {
+        "line": 6,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Abs\""
+      },
+      {
+        "line": 6,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Basic\""
+      },
+      {
+        "line": 7,
+        "severity": "information",
+        "message": "Type of \"value\" is \"Expr | Abs | Unknown | Basic | list[Unknown]\""
+      },
+      {
+        "line": 8,
+        "severity": "error",
+        "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"Basic\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+      },
+      {
+        "line": 8,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      },
+      {
+        "line": 9,
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Abs\" and \"Basic\"\n  Operator \"*\" not supported for types \"Abs\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Abs\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"list[Unknown]\"\n  ..."
+      },
+      {
+        "line": 9,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      },
+      {
+        "line": 10,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"Basic\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 10,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 12,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Expr\""
+      },
+      {
+        "line": 12,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Abs\""
+      },
+      {
+        "line": 12,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Basic\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Expr\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Abs\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Basic\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"Basic\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 18,
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\""
+      },
+      {
+        "line": 18,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      }
+    ],
+    "543798c27": [
+      {
+        "line": 6,
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\""
+      },
+      {
+        "line": 6,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Expr\""
+      },
+      {
+        "line": 6,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Abs\""
+      },
+      {
+        "line": 6,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Basic\""
+      },
+      {
+        "line": 7,
+        "severity": "information",
+        "message": "Type of \"value\" is \"Expr | Abs | Unknown | Basic | list[Unknown]\""
+      },
+      {
+        "line": 8,
+        "severity": "error",
+        "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"Basic\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+      },
+      {
+        "line": 8,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      },
+      {
+        "line": 9,
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Abs\" and \"Basic\"\n  Operator \"*\" not supported for types \"Abs\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Abs\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"list[Unknown]\"\n  ..."
+      },
+      {
+        "line": 9,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      },
+      {
+        "line": 10,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"Basic\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 10,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 12,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Expr\""
+      },
+      {
+        "line": 12,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Abs\""
+      },
+      {
+        "line": 12,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Basic\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Expr\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Abs\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Basic\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"Basic\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 18,
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\""
+      },
+      {
+        "line": 18,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      }
+    ],
+    "cd578624f": [
+      {
+        "line": 6,
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\""
+      },
+      {
+        "line": 7,
+        "severity": "information",
+        "message": "Type of \"value\" is \"Unknown | list[Unknown]\""
+      },
+      {
+        "line": 8,
+        "severity": "error",
+        "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Unknown | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+      },
+      {
+        "line": 8,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      },
+      {
+        "line": 9,
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"list[Unknown]\""
+      },
+      {
+        "line": 9,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      },
+      {
+        "line": 10,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 18,
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\""
+      },
+      {
+        "line": 18,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      }
+    ],
+    "2981f9f1c": [
+      {
+        "line": 6,
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\""
+      },
+      {
+        "line": 7,
+        "severity": "information",
+        "message": "Type of \"value\" is \"Unknown | list[Unknown]\""
+      },
+      {
+        "line": 8,
+        "severity": "error",
+        "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Unknown | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+      },
+      {
+        "line": 8,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      },
+      {
+        "line": 9,
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"list[Unknown]\""
+      },
+      {
+        "line": 9,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      },
+      {
+        "line": 10,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\""
+      },
+      {
+        "line": 16,
+        "severity": "error",
+        "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+      },
+      {
+        "line": 18,
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\""
+      },
+      {
+        "line": 18,
+        "severity": "warning",
+        "message": "Expression value is unused"
+      }
+    ]
+  },
+  "diagnostic_identities": {
+    "2598": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"Basic\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"Basic\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"Basic\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Unknown | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Unknown | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 36
+              },
+              "end": {
+                "line": 103,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Unknown | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      }
+    },
+    "2602": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Expr\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Abs\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Basic\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Abs\" and \"Basic\"\n  Operator \"*\" not supported for types \"Abs\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Abs\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"list[Unknown]\"\n  ..."
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Expr\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Abs\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Basic\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Abs\" and \"Basic\"\n  Operator \"*\" not supported for types \"Abs\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Abs\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"list[Unknown]\"\n  ..."
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Expr\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Abs\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Basic\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Abs\" and \"Basic\"\n  Operator \"*\" not supported for types \"Abs\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Abs\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"list[Unknown]\"\n  ..."
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"list[Unknown]\""
+          }
+        ]
+      }
+    },
+    "2605": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Expr\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Abs\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Basic\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Abs\" and \"Basic\"\n  Operator \"*\" not supported for types \"Abs\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Abs\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"list[Unknown]\"\n  ..."
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Expr\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Abs\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Basic\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Abs\" and \"Basic\"\n  Operator \"*\" not supported for types \"Abs\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Abs\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"list[Unknown]\"\n  ..."
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Expr\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Abs\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 71
+              }
+            },
+            "rule": "reportIndexIssue",
+            "severity": "error",
+            "message": "\"__getitem__\" method not defined on type \"Basic\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Abs\" and \"Basic\"\n  Operator \"*\" not supported for types \"Abs\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Abs\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"list[Unknown]\"\n  ..."
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_selected": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_full": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 103,
+                "character": 68
+              },
+              "end": {
+                "line": 103,
+                "character": 87
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"list[Unknown]\""
+          }
+        ]
+      }
+    },
+    "2617": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      },
+      "main_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      },
+      "main_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 453,
+                "character": 36
+              },
+              "end": {
+                "line": 453,
+                "character": 43
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      }
+    },
+    "2624": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      },
+      "main_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      },
+      "main_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 467,
+                "character": 21
+              },
+              "end": {
+                "line": 467,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Expr\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"Expr\""
+          }
+        ]
+      }
+    },
+    "2637": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 24
+              },
+              "end": {
+                "line": 678,
+                "character": 47
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 24
+              },
+              "end": {
+                "line": 678,
+                "character": 47
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Unknown\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 24
+              },
+              "end": {
+                "line": 678,
+                "character": 47
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 24
+              },
+              "end": {
+                "line": 678,
+                "character": 47
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Unknown\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 24
+              },
+              "end": {
+                "line": 678,
+                "character": 47
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 24
+              },
+              "end": {
+                "line": 678,
+                "character": 47
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Unknown\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [],
+        "same_start": []
+      },
+      "main_selected": {
+        "matching": [],
+        "same_start": []
+      },
+      "main_full": {
+        "matching": [],
+        "same_start": []
+      }
+    },
+    "2638": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Dummy\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Dummy\" and \"Basic\"\n  Operator \"*\" not supported for types \"Dummy\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Dummy\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Dummy\" and \"Basic\"\n  Operator \"*\" not supported for types \"Dummy\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Dummy\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Dummy\" and \"Basic\"\n  Operator \"*\" not supported for types \"Dummy\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Dummy\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"Dummy\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Dummy\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"Dummy\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 678,
+                "character": 25
+              },
+              "end": {
+                "line": 678,
+                "character": 33
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Dummy\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"Dummy\" and \"list[Unknown]\""
+          }
+        ]
+      }
+    },
+    "2651": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Abs\" and \"Basic\"\n  Operator \"*\" not supported for types \"Abs\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Abs\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"list[Unknown]\"\n  ..."
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Abs\" and \"Basic\"\n  Operator \"*\" not supported for types \"Abs\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Abs\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"list[Unknown]\"\n  ..."
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Expr | Abs | Unknown | Basic | list[Unknown]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Abs\" and \"Basic\"\n  Operator \"*\" not supported for types \"Abs\" and \"list[Unknown]\"\n  Operator \"*\" not supported for types \"Basic\" and \"Expr\"\n  Operator \"*\" not supported for types \"Basic\" and \"Abs\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"list[Unknown]\"\n  ..."
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 879,
+                "character": 25
+              },
+              "end": {
+                "line": 879,
+                "character": 46
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"*\" not supported for types \"Unknown | list[Unknown]\" and \"Unknown | list[Unknown]\"\n  Operator \"*\" not supported for types \"list[Unknown]\" and \"list[Unknown]\""
+          }
+        ]
+      }
+    },
+    "2658": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"diff\" for class \"Basic\"\n  Attribute \"diff\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"diff\" for class \"Basic\"\n  Attribute \"diff\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"diff\" for class \"Basic\"\n  Attribute \"diff\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+          }
+        ]
+      },
+      "main_selected": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+          }
+        ]
+      },
+      "main_full": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 880,
+                "character": 46
+              },
+              "end": {
+                "line": 880,
+                "character": 50
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"diff\" for class \"list[Unknown]\"\n  Attribute \"diff\" is unknown"
+          }
+        ]
+      }
+    },
+    "2659": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"Basic\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"Basic\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Expr | Abs | Unknown | Basic | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"Basic\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Unknown | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Unknown | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      },
+      "main_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 884,
+                "character": 22
+              },
+              "end": {
+                "line": 884,
+                "character": 30
+              }
+            },
+            "rule": "reportOperatorIssue",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Unknown | list[Unknown]\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"list[Unknown]\""
+          }
+        ]
+      }
+    }
+  }
+}

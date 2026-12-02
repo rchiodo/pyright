@@ -1,0 +1,33 @@
+{
+  "expected_ids": [
+    1827,
+    1829,
+    2917,
+    2918
+  ],
+  "undetermined_ids": [
+    1619,
+    3359,
+    3360
+  ],
+  "snapshot_paths_verified": 8,
+  "full_sweep_multisets_match": true,
+  "parent_commit": "bd343ad2a",
+  "commit": "b57fefae2",
+  "runtime_fingerprints_verified": [
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-function-return-runtime.json",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-function-return-typed-runtime.json",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-subfield-sqf-norm-runtime.json",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-dyadic-eval-power-runtime.json",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-crv-integration-symbols-runtime.json",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-function-return-alternatives-runtime.json"
+  ],
+  "limitations": [
+    "The fully annotated custom Function override and mixin both have existing override errors.",
+    "The statically accepted custom Function override returns Any, so its bad result is gradual rather than a clean static counterexample.",
+    "Public construction is already typed as type[AppliedUndef] and the Expr consumer is rejected on all builds.",
+    "Interval.start is inferred as Basic across all builds; ordinary runtime bounds were Expr but custom distributions were not exhausted.",
+    "Subfield's retained tuple warnings are false on the witnessed calls; the int refinement is checked against factor-pair multiplicities, not actual returned tuples.",
+    "Dyadic power calls are constructed controls on objects created in original tests; custom subclasses were not covered."
+  ]
+}

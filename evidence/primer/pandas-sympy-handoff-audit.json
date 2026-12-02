@@ -1,0 +1,27 @@
+{
+  "pandas_id": 1524,
+  "sympy_ids": [
+    3367,
+    3368,
+    3369,
+    3370,
+    3371
+  ],
+  "pandas_first_message_change": "361c8ffc3",
+  "pandas_actual_disappearance": "a07bbdeae",
+  "checks": {
+    "pandas_six_builds_match_all_independent_and_coordinator_multisets": true,
+    "pandas_original_parent_commit_disappearance_and_reveal_verified": true,
+    "pandas_timedelta_result_newly_rejected_and_wrong_timestamp_assertion_accepted": true,
+    "pandas_original_test_and_typed_and_invalid_runtime_controls_run": true,
+    "sympy_original_and_matrix_inputs_replay_and_execute": true,
+    "sympy_generic_scalar_and_basic_controls_support_new_checks": true,
+    "sympy_four_static_builds_match_coordinator": true
+  },
+  "limitations": [
+    "Pandas runtime 3.1.1 differs from the fixture's 3.1.0 pin; pytz was session-local.",
+    "The old Any already allowed the failing timestamp-only consumer.",
+    "SymPy matrix warnings are bounded compatibility regressions, not proof the generic alternatives are impossible.",
+    "SymPy generic scalar and Basic warnings catch genuine errors; its version shim is in memory."
+  ]
+}

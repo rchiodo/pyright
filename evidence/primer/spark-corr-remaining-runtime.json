@@ -1,0 +1,77 @@
+{
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pytensor_runtime_venv\\Scripts\\python.exe",
+  "pandas": "2.2.3",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\tests\\computation\\test_corr.py",
+  "source_sha256": "cf555959ee66e424bf456e953334a2df40a8602864ddc20df3f79e9ef2a85747",
+  "original_fixture": "Original AST-extracted DataFrame constructor with seeded random index and all-NaN float data",
+  "methods": [
+    [
+      "pearson",
+      "spearman",
+      "kendall"
+    ],
+    [
+      "pearson",
+      "spearman",
+      "kendall"
+    ]
+  ],
+  "original_calls": [
+    {
+      "line": 153,
+      "method": "pearson",
+      "is_nan": true
+    },
+    {
+      "line": 153,
+      "method": "spearman",
+      "is_nan": true
+    },
+    {
+      "line": 153,
+      "method": "kendall",
+      "is_nan": true
+    },
+    {
+      "line": 184,
+      "method": "pearson",
+      "is_nan": true
+    },
+    {
+      "line": 184,
+      "method": "spearman",
+      "is_nan": true
+    },
+    {
+      "line": 184,
+      "method": "kendall",
+      "is_nan": true
+    }
+  ],
+  "nonempty_controls": [
+    {
+      "method": "pearson",
+      "value": -1.0
+    },
+    {
+      "method": "spearman",
+      "value": -1.0
+    },
+    {
+      "method": "kendall",
+      "value": -1.0
+    }
+  ],
+  "invalid_control": {
+    "type": "ValueError",
+    "message": "method must be either 'pearson', 'spearman', 'kendall', or a callable, 'std' was supplied"
+  },
+  "runtime_warnings": [],
+  "limitations": [
+    "Only the original pandas reference expressions and DataFrame construction ran, not the Spark JVM or pytest.",
+    "The runtime uses pandas 2.2.3/NumPy 2.5.5/SciPy 1.18.1, not the static primer's pandas-stubs environment."
+  ]
+}

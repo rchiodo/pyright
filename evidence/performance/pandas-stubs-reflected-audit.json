@@ -1,0 +1,27 @@
+{
+  "ids": [
+    1535,
+    1536
+  ],
+  "recommendations": {
+    "1535": "expected; datetime.timedelta plus pandas.Timedelta returns pandas.Timedelta",
+    "1536": "expected; datetime.timedelta minus pandas.Timedelta returns pandas.Timedelta"
+  },
+  "parent": "c2b4c6d71",
+  "commit": "bcdd89225",
+  "checks": {
+    "both_target_full_messages_ranges_rules_and_severities_match": true,
+    "all_four_cached_sweeps_match_complete_selected_file_multisets": true,
+    "all_four_source_overlays_preserve_ordinary_diagnostics": true,
+    "exact_parent_commit_delta_contains_only_target_additions": true,
+    "removing_ignores_exposes_two_old_assertion_mismatches_and_no_new_mismatches": true,
+    "original_test_passes_twice_with_actual_check_helper": true,
+    "actual_results_match_reflected_and_not_forward_return_classes": true,
+    "incorrect_timestamp_assertions_remain_rejected": true,
+    "same_type_and_inherited_subclass_controls_remain_timedelta": true
+  },
+  "analysis": "The original test uses datetime.timedelta on the left and its pandas.Timedelta subclass on the right. Both operators produce pandas.Timedelta in the actual runtime. A direct call to the left forward method instead returns the base datetime.timedelta, whereas direct reflected calls return the same pandas types and values as the operators. Release/parent infer the base type and suppress the two resulting assert_type mismatches; commit/main infer pandas.Timedelta, so those exact ignores are now unnecessary. Removing only those ignores in an overlay exposes the old mismatches and leaves neither new mismatch.",
+  "limitations": "The verdict covers these concrete operands, not all reflected-operation cases. The primer venv has pandas 3.1.1 although pyproject pins 3.1.0; the test module's missing pytz dependency was installed separately in a session-local target and was version 2026.6.",
+  "static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-reflected-static.json",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-reflected-runtime.json"
+}

@@ -1,0 +1,1528 @@
+{
+  "runtime": {
+    "3.11": {
+      "command": [
+        "Q:\\src\\primer-cmp\\base\\projects\\_kornia_venv\\Scripts\\python.exe",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_runtime.py"
+      ],
+      "result": {
+        "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+        "results": {
+          "own_member": {
+            "kornia_extracted": {
+              "result": true
+            },
+            "plain_enum": {
+              "result": true
+            }
+          },
+          "foreign_member": {
+            "kornia_extracted": {
+              "result": false
+            },
+            "plain_enum": {
+              "result": false
+            }
+          },
+          "name": {
+            "kornia_extracted": {
+              "result": true
+            },
+            "plain_enum": {
+              "error": "TypeError: unsupported operand type(s) for 'in': 'str' and 'EnumType'"
+            }
+          },
+          "integer": {
+            "kornia_extracted": {
+              "result": true
+            },
+            "plain_enum": {
+              "error": "TypeError: unsupported operand type(s) for 'in': 'int' and 'EnumType'"
+            }
+          },
+          "float_equal_to_value": {
+            "kornia_extracted": {
+              "result": false
+            },
+            "plain_enum": {
+              "error": "TypeError: unsupported operand type(s) for 'in': 'float' and 'EnumType'"
+            }
+          },
+          "none": {
+            "kornia_extracted": {
+              "result": false
+            },
+            "plain_enum": {
+              "error": "TypeError: unsupported operand type(s) for 'in': 'NoneType' and 'EnumType'"
+            }
+          },
+          "object": {
+            "kornia_extracted": {
+              "result": false
+            },
+            "plain_enum": {
+              "error": "TypeError: unsupported operand type(s) for 'in': 'object' and 'EnumType'"
+            }
+          }
+        }
+      }
+    },
+    "3.14": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_runtime.py"
+      ],
+      "result": {
+        "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+        "results": {
+          "own_member": {
+            "kornia_extracted": {
+              "result": true
+            },
+            "plain_enum": {
+              "result": true
+            }
+          },
+          "foreign_member": {
+            "kornia_extracted": {
+              "result": false
+            },
+            "plain_enum": {
+              "result": false
+            }
+          },
+          "name": {
+            "kornia_extracted": {
+              "result": true
+            },
+            "plain_enum": {
+              "result": false
+            }
+          },
+          "integer": {
+            "kornia_extracted": {
+              "result": true
+            },
+            "plain_enum": {
+              "result": true
+            }
+          },
+          "float_equal_to_value": {
+            "kornia_extracted": {
+              "result": false
+            },
+            "plain_enum": {
+              "result": true
+            }
+          },
+          "none": {
+            "kornia_extracted": {
+              "result": false
+            },
+            "plain_enum": {
+              "result": false
+            }
+          },
+          "object": {
+            "kornia_extracted": {
+              "result": false
+            },
+            "plain_enum": {
+              "result": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "static": {
+    "3.11:original": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_311.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.696
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Import \"torch\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 7
+              },
+              "end": {
+                "line": 38,
+                "character": 12
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Type \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to return type \"Iterator[Enum]\"\n  \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to \"Iterator[Enum]\"\n    Type parameter \"_T_co@Iterator\" is covariant, but \"_KORNIA_EnumMeta*\" is not a subtype of \"Enum\"\n      \"_KORNIA_EnumMeta*\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 53,
+                "character": 15
+              },
+              "end": {
+                "line": 53,
+                "character": 33
+              }
+            },
+            "rule": "reportReturnType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"TKEnum[Enum]\"\n    Type \"object\" is not assignable to type \"TKEnum[Enum]\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 55,
+                "character": 8
+              },
+              "end": {
+                "line": 55,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"str\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"int\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"DType\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ]
+      },
+      "361c8ffc3": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_311.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.702
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Import \"torch\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 7
+              },
+              "end": {
+                "line": 38,
+                "character": 12
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Type \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to return type \"Iterator[Enum]\"\n  \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to \"Iterator[Enum]\"\n    Type parameter \"_T_co@Iterator\" is covariant, but \"_KORNIA_EnumMeta*\" is not a subtype of \"Enum\"\n      \"_KORNIA_EnumMeta*\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 53,
+                "character": 15
+              },
+              "end": {
+                "line": 53,
+                "character": 33
+              }
+            },
+            "rule": "reportReturnType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"TKEnum[Enum]\"\n    Type \"object\" is not assignable to type \"TKEnum[Enum]\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 55,
+                "character": 8
+              },
+              "end": {
+                "line": 55,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"str\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"int\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"DType\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ]
+      },
+      "81d8253e1": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_311.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 5,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.779
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Import \"torch\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 7
+              },
+              "end": {
+                "line": 38,
+                "character": 12
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Type \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to return type \"Iterator[Enum]\"\n  \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to \"Iterator[Enum]\"\n    Type parameter \"_T_co@Iterator\" is covariant, but \"_KORNIA_EnumMeta*\" is not a subtype of \"Enum\"\n      \"_KORNIA_EnumMeta*\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 53,
+                "character": 15
+              },
+              "end": {
+                "line": 53,
+                "character": 33
+              }
+            },
+            "rule": "reportReturnType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"str\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"int\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"DType\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ]
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_311.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 5,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.788
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Import \"torch\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 7
+              },
+              "end": {
+                "line": 38,
+                "character": 12
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Type \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to return type \"Iterator[Enum]\"\n  \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to \"Iterator[Enum]\"\n    Type parameter \"_T_co@Iterator\" is covariant, but \"_KORNIA_EnumMeta*\" is not a subtype of \"Enum\"\n      \"_KORNIA_EnumMeta*\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 53,
+                "character": 15
+              },
+              "end": {
+                "line": 53,
+                "character": 33
+              }
+            },
+            "rule": "reportReturnType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"str\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"int\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"DType\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ]
+      }
+    },
+    "3.11:probe": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_311.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.552
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str | int | Enum\"\n    Type \"object\" is not assignable to type \"str | int | Enum\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 4,
+                "character": 8
+              },
+              "end": {
+                "line": 4,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str\"\n    \"object\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 8
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          }
+        ]
+      },
+      "361c8ffc3": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_311.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.446
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str | int | Enum\"\n    Type \"object\" is not assignable to type \"str | int | Enum\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 4,
+                "character": 8
+              },
+              "end": {
+                "line": 4,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str\"\n    \"object\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 8
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          }
+        ]
+      },
+      "81d8253e1": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_311.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 1,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.418
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"Enum\", override parameter is type \"str\"\n    \"Enum\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 8
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          }
+        ]
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_311.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 1,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.583
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"Enum\", override parameter is type \"str\"\n    \"Enum\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 8
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          }
+        ]
+      }
+    },
+    "3.12:original": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_312.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.74
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Import \"torch\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 7
+              },
+              "end": {
+                "line": 38,
+                "character": 12
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Type \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to return type \"Iterator[Enum]\"\n  \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to \"Iterator[Enum]\"\n    Type parameter \"_T_co@Iterator\" is covariant, but \"_KORNIA_EnumMeta*\" is not a subtype of \"Enum\"\n      \"_KORNIA_EnumMeta*\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 53,
+                "character": 15
+              },
+              "end": {
+                "line": 53,
+                "character": 33
+              }
+            },
+            "rule": "reportReturnType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"TKEnum[Enum]\"\n    Type \"object\" is not assignable to type \"TKEnum[Enum]\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 55,
+                "character": 8
+              },
+              "end": {
+                "line": 55,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"str\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"int\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"DType\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ]
+      },
+      "361c8ffc3": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_312.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.901
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Import \"torch\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 7
+              },
+              "end": {
+                "line": 38,
+                "character": 12
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Type \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to return type \"Iterator[Enum]\"\n  \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to \"Iterator[Enum]\"\n    Type parameter \"_T_co@Iterator\" is covariant, but \"_KORNIA_EnumMeta*\" is not a subtype of \"Enum\"\n      \"_KORNIA_EnumMeta*\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 53,
+                "character": 15
+              },
+              "end": {
+                "line": 53,
+                "character": 33
+              }
+            },
+            "rule": "reportReturnType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"TKEnum[Enum]\"\n    Type \"object\" is not assignable to type \"TKEnum[Enum]\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 55,
+                "character": 8
+              },
+              "end": {
+                "line": 55,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"str\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"int\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"DType\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ]
+      },
+      "81d8253e1": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_312.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.697
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Import \"torch\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 7
+              },
+              "end": {
+                "line": 38,
+                "character": 12
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Type \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to return type \"Iterator[Enum]\"\n  \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to \"Iterator[Enum]\"\n    Type parameter \"_T_co@Iterator\" is covariant, but \"_KORNIA_EnumMeta*\" is not a subtype of \"Enum\"\n      \"_KORNIA_EnumMeta*\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 53,
+                "character": 15
+              },
+              "end": {
+                "line": 53,
+                "character": 33
+              }
+            },
+            "rule": "reportReturnType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"TKEnum[Enum]\"\n    Type \"object\" is not assignable to type \"TKEnum[Enum]\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 55,
+                "character": 8
+              },
+              "end": {
+                "line": 55,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"str\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"int\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"DType\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ]
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_312.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.413
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Import \"torch\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 7
+              },
+              "end": {
+                "line": 38,
+                "character": 12
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Type \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to return type \"Iterator[Enum]\"\n  \"Iterator[_KORNIA_EnumMeta*]\" is not assignable to \"Iterator[Enum]\"\n    Type parameter \"_T_co@Iterator\" is covariant, but \"_KORNIA_EnumMeta*\" is not a subtype of \"Enum\"\n      \"_KORNIA_EnumMeta*\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 53,
+                "character": 15
+              },
+              "end": {
+                "line": 53,
+                "character": 33
+              }
+            },
+            "rule": "reportReturnType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"TKEnum[Enum]\"\n    Type \"object\" is not assignable to type \"TKEnum[Enum]\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 55,
+                "character": 8
+              },
+              "end": {
+                "line": 55,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"str\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"int\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\kornia\\kornia\\constants.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"item\" for class \"DType\"\n  Attribute \"item\" is unknown",
+            "range": {
+              "start": {
+                "line": 214,
+                "character": 25
+              },
+              "end": {
+                "line": 214,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ]
+      }
+    },
+    "3.12:probe": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_312.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.62
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str | int | Enum\"\n    Type \"object\" is not assignable to type \"str | int | Enum\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 4,
+                "character": 8
+              },
+              "end": {
+                "line": 4,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str\"\n    \"object\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 8
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          }
+        ]
+      },
+      "361c8ffc3": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_312.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.745
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str | int | Enum\"\n    Type \"object\" is not assignable to type \"str | int | Enum\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 4,
+                "character": 8
+              },
+              "end": {
+                "line": 4,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str\"\n    \"object\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 8
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          }
+        ]
+      },
+      "81d8253e1": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_312.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.736
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str | int | Enum\"\n    Type \"object\" is not assignable to type \"str | int | Enum\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 4,
+                "character": 8
+              },
+              "end": {
+                "line": 4,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str\"\n    \"object\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 8
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          }
+        ]
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_pyright_312.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\kornia",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.788
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str | int | Enum\"\n    Type \"object\" is not assignable to type \"str | int | Enum\"\n      \"object\" is not assignable to \"str\"\n      \"object\" is not assignable to \"int\"\n      \"object\" is not assignable to \"Enum\"",
+            "range": {
+              "start": {
+                "line": 4,
+                "character": 8
+              },
+              "end": {
+                "line": 4,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\kornia_enum_probe.py",
+            "severity": "error",
+            "message": "Method \"__contains__\" overrides class \"EnumMeta\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"object\", override parameter is type \"str\"\n    \"object\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 8
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          }
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Torch is absent, so runtime uses the original AST nodes for the pure-Python metaclass and Resample enum, rather than importing the full Kornia package.",
+    "The primer configured Python 3.11; the Python 3.12 static and Python 3.14 runtime cases are additional controls."
+  ]
+}

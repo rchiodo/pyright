@@ -1,0 +1,169 @@
+{
+  "record_ids": [
+    246,
+    247
+  ],
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\aiohttp-devtools\\tests\\conftest.py",
+  "source_sha256": "224aa0b23bb8dd612d5b6dd5d7a224363fdc9cf021fdbed870a6c32511568f02",
+  "primer_path": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\parsed_run2.json",
+  "primer_sha256": "e36b6b32faa7234401b5cf201933ed370be781146f8c41623a940e2cfebdf618",
+  "primer_exact_message_matches": {
+    "246": {
+      "old": 0,
+      "new": 1
+    },
+    "247": {
+      "old": 0,
+      "new": 1
+    }
+  },
+  "parent": "3960102e06641955abb7d9418a8b0667791939ef",
+  "commit": "ad782841286eb39f11d643ea018a306fcedec172",
+  "commit_subject": "Treat assignments in unreachable code as local bindings (#11666)",
+  "snapshots": {
+    "a28cce407": {
+      "path": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\aiohttp-devtools.json",
+      "sha256": "6ad55b97e0be74b3d011ce8a083d47cda7c5c50aa6873497489c45d884f3a438",
+      "files_analyzed": 1,
+      "matches": {
+        "246": [],
+        "247": []
+      }
+    },
+    "3960102e0": {
+      "path": "Q:\\src\\primer-cmp\\sweep\\3960102e0\\aiohttp-devtools.json",
+      "sha256": "1d69377794ed77bfd904a65022c0d075678bd38ea3d6f1f514ca47a8f2de3c73",
+      "files_analyzed": 1,
+      "matches": {
+        "246": [],
+        "247": []
+      }
+    },
+    "ad7828412": {
+      "path": "Q:\\src\\primer-cmp\\sweep\\ad7828412\\aiohttp-devtools.json",
+      "sha256": "fd7c924d4edbd916989f77b015e03dc7ce71919991cb1f78789bfeb798d2a3f8",
+      "files_analyzed": 1,
+      "matches": {
+        "246": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\aiohttp-devtools\\tests\\conftest.py",
+            "severity": "error",
+            "message": "\"trustme\" is unbound",
+            "range": {
+              "start": {
+                "line": 45,
+                "character": 11
+              },
+              "end": {
+                "line": 45,
+                "character": 18
+              }
+            },
+            "rule": "reportUnboundVariable"
+          }
+        ],
+        "247": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\aiohttp-devtools\\tests\\conftest.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"CA\" for class \"Unbound\"",
+            "range": {
+              "start": {
+                "line": 45,
+                "character": 19
+              },
+              "end": {
+                "line": 45,
+                "character": 21
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ]
+      }
+    },
+    "2981f9f1c": {
+      "path": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\aiohttp-devtools.json",
+      "sha256": "b9469d08506c3eee6131e12d8cef781ca68f9218a327d3e2bcbc0d89ae4475fc",
+      "files_analyzed": 1,
+      "matches": {
+        "246": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\aiohttp-devtools\\tests\\conftest.py",
+            "severity": "error",
+            "message": "\"trustme\" is unbound",
+            "range": {
+              "start": {
+                "line": 45,
+                "character": 11
+              },
+              "end": {
+                "line": 45,
+                "character": 18
+              }
+            },
+            "rule": "reportUnboundVariable"
+          }
+        ],
+        "247": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\aiohttp-devtools\\tests\\conftest.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"CA\" for class \"Unbound\"",
+            "range": {
+              "start": {
+                "line": 45,
+                "character": 19
+              },
+              "end": {
+                "line": 45,
+                "character": 21
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ]
+      }
+    }
+  },
+  "parent_to_commit_removed_count": 0,
+  "parent_to_commit_added": [
+    {
+      "file": "q:\\src\\primer-cmp\\base\\projects\\aiohttp-devtools\\tests\\conftest.py",
+      "message": "\"trustme\" is unbound",
+      "range": {
+        "end": {
+          "character": 18,
+          "line": 45
+        },
+        "start": {
+          "character": 11,
+          "line": 45
+        }
+      },
+      "rule": "reportUnboundVariable",
+      "severity": "error"
+    },
+    {
+      "file": "q:\\src\\primer-cmp\\base\\projects\\aiohttp-devtools\\tests\\conftest.py",
+      "message": "Cannot access attribute \"CA\" for class \"Unbound\"",
+      "range": {
+        "end": {
+          "character": 21,
+          "line": 45
+        },
+        "start": {
+          "character": 19,
+          "line": 45
+        }
+      },
+      "rule": "reportAttributeAccessIssue",
+      "severity": "error"
+    }
+  ],
+  "limitations": [
+    "The parent/commit comparisons are cached one-file sweeps, not full-project replays.",
+    "The runtime evidence separately records installed-dependency, missing-dependency and constructed TYPE_CHECKING controls.",
+    "The new diagnostics are consistent with Pyright's documented static TYPE_CHECKING reachability; runtime success alone does not establish a typing-spec violation."
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "xarray": "9999",
+  "sources": {
+    "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\accessor_str.py": "23e333251ccce2acc3b631807baa2bc7ecb7b30b255c353f6aa12a3862149a12",
+    "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py": "83a9594cf7962039745cf91c62f79ef3527dcb793c036dc0854d1e10e02b09c2"
+  },
+  "results": {
+    "extract": {
+      "ordinary": {
+        "type": "DataArray",
+        "line_hits": 2
+      },
+      "numpy_namespace": {
+        "type": "DataArray",
+        "line_hits": 2
+      },
+      "custom_namespace": {
+        "type": "ndarray",
+        "line_hits": 2,
+        "consumer_error": "'numpy.ndarray' object has no attribute 'dims'"
+      }
+    },
+    "extractall": {
+      "ordinary": {
+        "type": "DataArray",
+        "line_hits": 2
+      },
+      "numpy_namespace": {
+        "type": "DataArray",
+        "line_hits": 2
+      },
+      "custom_namespace": {
+        "type": "ndarray",
+        "line_hits": 2,
+        "consumer_error": "'numpy.ndarray' object has no attribute 'dims'"
+      }
+    },
+    "partition": {
+      "ordinary": {
+        "type": "DataArray",
+        "line_hits": 2
+      },
+      "numpy_namespace": {
+        "type": "DataArray",
+        "line_hits": 2
+      },
+      "custom_namespace": {
+        "type": "ndarray",
+        "line_hits": 2,
+        "consumer_error": "'numpy.ndarray' object has no attribute 'dims'"
+      }
+    },
+    "split": {
+      "ordinary": {
+        "type": "DataArray",
+        "line_hits": 2
+      },
+      "numpy_namespace": {
+        "type": "DataArray",
+        "line_hits": 2
+      },
+      "custom_namespace": {
+        "type": "ndarray",
+        "line_hits": 2,
+        "consumer_error": "'numpy.ndarray' object has no attribute 'dims'"
+      }
+    }
+  },
+  "limitations": [
+    "The custom __array_namespace__ is exposed dynamically through DataArray metadata.",
+    "The runtime uses Python 3.12 and separate dependencies, not primer Python 3.11."
+  ]
+}

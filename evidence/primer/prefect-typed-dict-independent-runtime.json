@@ -1,0 +1,466 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "pydantic": "2.14.3",
+  "fixture_uv_lock_pydantic": "2.14.1",
+  "jsonpatch": "1.33",
+  "jsonpointer": "3.0.0",
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\prefect_gcp\\workers\\vertex.py": "c6348203e76580f9071d5a2a060c99c819fecfbc5118ba0ad4e358e4ac3c394d",
+    "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py": "3f6d7c2c9bc932e43dccc2bffbb2851bef4c6dce7a58a13abbd2d77c2bcd6ac2",
+    "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py": "6ecb47fe9ec402787814532e69873bf0323ccc6a4c8947696b4cbc7f98cda217"
+  },
+  "vertex_scope": "Original two async test method bodies, source-extracted original _get_base_job_spec and original Pydantic validator with locked jsonpatch. Worker template and async constructor are fakes; the constructor validates the exact job_spec assigned by each test. No real GCP or full Prefect import.",
+  "test_results": [
+    {
+      "name": "test_validate_empty_job_spec",
+      "traced": false,
+      "result": "passed"
+    },
+    {
+      "name": "test_validate_incomplete_worker_pool_spec",
+      "traced": false,
+      "result": "passed"
+    },
+    {
+      "name": "test_validate_empty_job_spec",
+      "traced": true,
+      "result": "passed"
+    },
+    {
+      "name": "test_validate_incomplete_worker_pool_spec",
+      "traced": true,
+      "result": "passed"
+    }
+  ],
+  "vertex_target_observations": [
+    {
+      "function": "test_validate_empty_job_spec",
+      "line": 75,
+      "loc": [
+        "job_spec"
+      ],
+      "msg": "Value error, Job is missing required attributes at the following paths: /maximum_run_time_hours, /worker_pool_specs",
+      "type": "value_error",
+      "msg_runtime_type": "str"
+    },
+    {
+      "function": "test_validate_empty_job_spec",
+      "line": 76,
+      "loc": [
+        "job_spec"
+      ],
+      "msg": "Value error, Job is missing required attributes at the following paths: /maximum_run_time_hours, /worker_pool_specs",
+      "type": "value_error",
+      "msg_runtime_type": "str"
+    },
+    {
+      "function": "test_validate_incomplete_worker_pool_spec",
+      "line": 103,
+      "loc": [
+        "job_spec"
+      ],
+      "msg": "Value error, Job is missing required attributes at the following paths: /worker_pool_specs/0/container_spec/image_uri, /worker_pool_specs/0/disk_spec, /worker_pool_specs/0/machine_spec/machine_type",
+      "type": "value_error",
+      "msg_runtime_type": "str"
+    },
+    {
+      "function": "test_validate_incomplete_worker_pool_spec",
+      "line": 104,
+      "loc": [
+        "job_spec"
+      ],
+      "msg": "Value error, Job is missing required attributes at the following paths: /worker_pool_specs/0/container_spec/image_uri, /worker_pool_specs/0/disk_spec, /worker_pool_specs/0/machine_spec/machine_type",
+      "type": "value_error",
+      "msg_runtime_type": "str"
+    },
+    {
+      "function": "test_validate_incomplete_worker_pool_spec",
+      "line": 105,
+      "loc": [
+        "job_spec"
+      ],
+      "msg": "Value error, Job is missing required attributes at the following paths: /worker_pool_specs/0/container_spec/image_uri, /worker_pool_specs/0/disk_spec, /worker_pool_specs/0/machine_spec/machine_type",
+      "type": "value_error",
+      "msg_runtime_type": "str"
+    }
+  ],
+  "optional_control": {
+    "error": {
+      "type": "int_parsing",
+      "loc": [
+        "number"
+      ],
+      "msg": "Input should be a valid integer, unable to parse string as an integer"
+    },
+    "exception": "AttributeError",
+    "message": "'NoneType' object has no attribute 'upper'"
+  },
+  "launcher_scope": "Original entire launchers.py imported directly from fixture; no full Prefect import.",
+  "launcher_results": [
+    {
+      "input": null,
+      "side": "upload",
+      "traced": false,
+      "passed": true
+    },
+    {
+      "input": null,
+      "side": "execution",
+      "traced": false,
+      "passed": true
+    },
+    {
+      "input": [
+        "python",
+        "-m",
+        "worker"
+      ],
+      "side": "upload",
+      "traced": false,
+      "passed": true
+    },
+    {
+      "input": [
+        "python",
+        "-m",
+        "worker"
+      ],
+      "side": "execution",
+      "traced": false,
+      "passed": true
+    },
+    {
+      "input": {
+        "upload": [
+          "uv",
+          "run"
+        ]
+      },
+      "side": "upload",
+      "traced": false,
+      "passed": true
+    },
+    {
+      "input": {
+        "upload": [
+          "uv",
+          "run"
+        ]
+      },
+      "side": "execution",
+      "traced": false,
+      "passed": true
+    },
+    {
+      "input": {
+        "execution": [
+          "python"
+        ]
+      },
+      "side": "upload",
+      "traced": false,
+      "passed": true
+    },
+    {
+      "input": {
+        "execution": [
+          "python"
+        ]
+      },
+      "side": "execution",
+      "traced": false,
+      "passed": true
+    },
+    {
+      "input": {
+        "upload": [
+          "u"
+        ],
+        "execution": [
+          "e"
+        ]
+      },
+      "side": "upload",
+      "traced": false,
+      "passed": true
+    },
+    {
+      "input": {
+        "upload": [
+          "u"
+        ],
+        "execution": [
+          "e"
+        ]
+      },
+      "side": "execution",
+      "traced": false,
+      "passed": true
+    },
+    {
+      "input": null,
+      "side": "upload",
+      "traced": true,
+      "passed": true
+    },
+    {
+      "input": null,
+      "side": "execution",
+      "traced": true,
+      "passed": true
+    },
+    {
+      "input": [
+        "python",
+        "-m",
+        "worker"
+      ],
+      "side": "upload",
+      "traced": true,
+      "passed": true
+    },
+    {
+      "input": [
+        "python",
+        "-m",
+        "worker"
+      ],
+      "side": "execution",
+      "traced": true,
+      "passed": true
+    },
+    {
+      "input": {
+        "upload": [
+          "uv",
+          "run"
+        ]
+      },
+      "side": "upload",
+      "traced": true,
+      "passed": true
+    },
+    {
+      "input": {
+        "upload": [
+          "uv",
+          "run"
+        ]
+      },
+      "side": "execution",
+      "traced": true,
+      "passed": true
+    },
+    {
+      "input": {
+        "execution": [
+          "python"
+        ]
+      },
+      "side": "upload",
+      "traced": true,
+      "passed": true
+    },
+    {
+      "input": {
+        "execution": [
+          "python"
+        ]
+      },
+      "side": "execution",
+      "traced": true,
+      "passed": true
+    },
+    {
+      "input": {
+        "upload": [
+          "u"
+        ],
+        "execution": [
+          "e"
+        ]
+      },
+      "side": "upload",
+      "traced": true,
+      "passed": true
+    },
+    {
+      "input": {
+        "upload": [
+          "u"
+        ],
+        "execution": [
+          "e"
+        ]
+      },
+      "side": "execution",
+      "traced": true,
+      "passed": true
+    }
+  ],
+  "launcher_target_observations": [
+    {
+      "side": "upload",
+      "launcher": [
+        "python",
+        "-m",
+        "worker"
+      ],
+      "normalized": {
+        "upload": [
+          "python",
+          "-m",
+          "worker"
+        ],
+        "execution": [
+          "python",
+          "-m",
+          "worker"
+        ]
+      }
+    },
+    {
+      "side": "execution",
+      "launcher": [
+        "python",
+        "-m",
+        "worker"
+      ],
+      "normalized": {
+        "upload": [
+          "python",
+          "-m",
+          "worker"
+        ],
+        "execution": [
+          "python",
+          "-m",
+          "worker"
+        ]
+      }
+    },
+    {
+      "side": "upload",
+      "launcher": [
+        "uv",
+        "run"
+      ],
+      "normalized": {
+        "upload": [
+          "uv",
+          "run"
+        ]
+      }
+    },
+    {
+      "side": "execution",
+      "launcher": null,
+      "normalized": {
+        "upload": [
+          "uv",
+          "run"
+        ]
+      }
+    },
+    {
+      "side": "upload",
+      "launcher": null,
+      "normalized": {
+        "execution": [
+          "python"
+        ]
+      }
+    },
+    {
+      "side": "execution",
+      "launcher": [
+        "python"
+      ],
+      "normalized": {
+        "execution": [
+          "python"
+        ]
+      }
+    },
+    {
+      "side": "upload",
+      "launcher": [
+        "u"
+      ],
+      "normalized": {
+        "upload": [
+          "u"
+        ],
+        "execution": [
+          "e"
+        ]
+      }
+    },
+    {
+      "side": "execution",
+      "launcher": [
+        "e"
+      ],
+      "normalized": {
+        "upload": [
+          "u"
+        ],
+        "execution": [
+          "e"
+        ]
+      }
+    }
+  ],
+  "invalid_launcher_results": [
+    {
+      "input": [],
+      "exception": "ValueError",
+      "message": "launcher must be a non-empty list[str]"
+    },
+    {
+      "input": {},
+      "exception": "ValueError",
+      "message": "launcher must specify at least one of 'upload' or 'execution'"
+    },
+    {
+      "input": {
+        "upload": []
+      },
+      "exception": "ValueError",
+      "message": "launcher['upload'] must be a non-empty list[str]"
+    },
+    {
+      "input": {
+        "execution": [
+          ""
+        ]
+      },
+      "exception": "ValueError",
+      "message": "launcher['execution'][0] must be a non-empty string"
+    },
+    {
+      "input": {
+        "upload": [
+          3
+        ]
+      },
+      "exception": "ValueError",
+      "message": "launcher['upload'][0] must be a non-empty string"
+    },
+    {
+      "input": {
+        "download": [
+          "python"
+        ]
+      },
+      "exception": "ValueError",
+      "message": "launcher may only specify 'upload' and 'execution'; got ['download']"
+    },
+    {
+      "input": 42,
+      "exception": "TypeError",
+      "message": "launcher must be a list[str] or a mapping with 'upload'/'execution' keys"
+    }
+  ]
+}

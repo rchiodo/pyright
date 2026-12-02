@@ -1,0 +1,67 @@
+{
+  "scope": "Two changed rot13 decode override message details",
+  "records": [
+    "69",
+    "70"
+  ],
+  "verdict": "expected diagnostic details within the declared codecs.Codec contract",
+  "fixture_revision": "dd565a8767b1fac1476a8d79c074216bc347bfb6",
+  "parent_eight_file_replay": {
+    "metadata": "mypy-librt-independent-replay.json",
+    "output": "mypy-librt-independent-parent-eight-b2df5a4fc.json"
+  },
+  "selected_file_swap_variants": {
+    "original-b2df5a4fc": {
+      "record_form": "a28cce407",
+      "target_read": {
+        "name": "codecs",
+        "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\typeshed\\stdlib\\codecs.pyi",
+        "target": true,
+        "replaced": false
+      }
+    },
+    "new-provider-b2df5a4fc": {
+      "record_form": "3fa4803aa",
+      "target_read": {
+        "name": "codecs",
+        "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\typeshed\\stdlib\\codecs.pyi",
+        "target": true,
+        "replaced": true
+      }
+    },
+    "original-3fa4803aa": {
+      "record_form": "3fa4803aa",
+      "target_read": {
+        "name": "codecs",
+        "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\typeshed\\stdlib\\codecs.pyi",
+        "target": true,
+        "replaced": false
+      }
+    },
+    "old-provider-3fa4803aa": {
+      "record_form": "a28cce407",
+      "target_read": {
+        "name": "codecs",
+        "filename": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\typeshed\\stdlib\\codecs.pyi",
+        "target": true,
+        "replaced": true
+      }
+    }
+  },
+  "other_diagnostics": "Both same-range encode incompatibilities remain in all four selected-file variants.",
+  "consumer": "On release/parent, bytes is accepted and bytearray/memoryview/str are rejected. On commit/main, all three buffer forms are accepted while str remains rejected.",
+  "runtime": {
+    "command": [
+      "Q:\\src\\primer-cmp\\base\\projects\\_mypy_venv\\Scripts\\python.exe",
+      "-B",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\mypy_rot13_runtime.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\mypy",
+    "output": "mypy-rot13-independent-runtime.json"
+  },
+  "limits": [
+    "Only direct decode on rot13 writer/reader and UTF-8 reader ran under Python 3.11.15.",
+    "The tests do not establish that the generic codec base accurately describes every codec subtype.",
+    "Stream read/write behavior was not tested."
+  ]
+}

@@ -1,0 +1,1648 @@
+{
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+  "probe_sha256": "7e613ffdb6d64e2e3ed6a85ae1272e4c8426f8f1db6bd1adf0912d9a130da1e6",
+  "config": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+  "config_sha256": "14f08a6508dff9ee3b880bfaeb20375fe8894a93d5b5b2788c1677b64b0b459d",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796176870346",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "\"_sort_factors\" is private and used outside of the module in which it is declared",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 34
+              },
+              "end": {
+                "line": 7,
+                "character": 47
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"_sort_factors\" is partially unknown\n  Type of \"_sort_factors\" is \"(factors: Unknown, **args: Unknown) -> list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 34
+              },
+              "end": {
+                "line": 7,
+                "character": 47
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"_new\" is partially unknown\n  Type of \"_new\" is \"(rep: Unknown, dom: Unknown, lev: Unknown) -> DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 13
+              },
+              "end": {
+                "line": 11,
+                "character": 27
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "\"_new\" is protected and used outside of the class in which it is declared",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 23
+              },
+              "end": {
+                "line": 11,
+                "character": 27
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Self@DUP_Flint[Er@DUP_Flint, _TFlintPoly@DUP_Flint]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"Self@DUP_Flint[Er@DUP_Flint, _TFlintPoly@DUP_Flint]\" is not assignable to declared type \"DUP_Flint[MPZ, FlintPoly]\"\n  \"DUP_Flint[Er@DUP_Flint, _TFlintPoly@DUP_Flint]*\" is not assignable to \"DUP_Flint[MPZ, FlintPoly]\"\n    Type parameter \"Er@DUP_Flint\" is invariant, but \"Er@DUP_Flint\" is not the same as \"MPZ\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 41
+              },
+              "end": {
+                "line": 13,
+                "character": 47
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"Self@DUP_Flint[Er@DUP_Flint, _TFlintPoly@DUP_Flint]\" is not assignable to declared type \"DUP_Flint[MPQ, FlintPoly]\"\n  \"DUP_Flint[Er@DUP_Flint, _TFlintPoly@DUP_Flint]*\" is not assignable to \"DUP_Flint[MPQ, FlintPoly]\"\n    Type parameter \"Er@DUP_Flint\" is invariant, but \"Er@DUP_Flint\" is not the same as \"MPQ\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 42
+              },
+              "end": {
+                "line": 14,
+                "character": 48
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"integer\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"rational\" is \"DUP_Flint[MPQ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 16
+              },
+              "end": {
+                "line": 16,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"generic_result\" is partially unknown\n  Type of \"generic_result\" is \"DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 18
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"new\" is partially unknown\n  Type of \"new\" is \"(rep: list[dmp], dom: Domain[Unknown], lev: int) -> (DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY])\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 21
+              },
+              "end": {
+                "line": 17,
+                "character": 28
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"generic_result\" is \"DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 16
+              },
+              "end": {
+                "line": 18,
+                "character": 30
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"DUP_Flint[MPZ, FlintPoly]\" is not assignable to declared type \"DUP_Flint[MPQ, FlintPoly]\"\n  \"DUP_Flint[MPZ, FlintPoly]\" is not assignable to \"DUP_Flint[MPQ, FlintPoly]\"\n    Type parameter \"Er@DUP_Flint\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 42
+              },
+              "end": {
+                "line": 25,
+                "character": 48
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"integer\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 26,
+                "character": 16
+              },
+              "end": {
+                "line": 26,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"rational\" is \"DUP_Flint[MPQ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 27,
+                "character": 16
+              },
+              "end": {
+                "line": 27,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"raw\" is \"list[tuple[list[MPZ], int]]\"",
+            "range": {
+              "start": {
+                "line": 33,
+                "character": 16
+              },
+              "end": {
+                "line": 33,
+                "character": 19
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"sorted_raw\" is partially unknown\n  Type of \"sorted_raw\" is \"list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 34,
+                "character": 4
+              },
+              "end": {
+                "line": 34,
+                "character": 14
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"sorted_raw\" is \"list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 35,
+                "character": 16
+              },
+              "end": {
+                "line": 35,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"raw_target\" is partially unknown\n  Type of \"raw_target\" is \"list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 36,
+                "character": 4
+              },
+              "end": {
+                "line": 36,
+                "character": 14
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"incorrect_target\" is partially unknown\n  Type of \"incorrect_target\" is \"list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 37,
+                "character": 4
+              },
+              "end": {
+                "line": 37,
+                "character": 20
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"list[tuple[list[MPZ], int]]\" is not assignable to declared type \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n  \"list[tuple[list[MPZ], int]]\" is not assignable to \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n    Type parameter \"_T@list\" is invariant, but \"tuple[list[MPZ], int]\" is not the same as \"tuple[DUP_Flint[MPZ, FlintPoly], int]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 66
+              },
+              "end": {
+                "line": 38,
+                "character": 69
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"raw_target\" is \"list[tuple[list[MPZ], int]]\"",
+            "range": {
+              "start": {
+                "line": 39,
+                "character": 16
+              },
+              "end": {
+                "line": 39,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"incorrect_target\" is \"list[tuple[DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY], int]]\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 16
+              },
+              "end": {
+                "line": 40,
+                "character": 32
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"direct_control\" is \"list[tuple[DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY], int]]\"",
+            "range": {
+              "start": {
+                "line": 41,
+                "character": 16
+              },
+              "end": {
+                "line": 41,
+                "character": 30
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 12,
+          "timeInSec": 1.69
+        }
+      }
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796176873151",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "\"_sort_factors\" is private and used outside of the module in which it is declared",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 34
+              },
+              "end": {
+                "line": 7,
+                "character": 47
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"_sort_factors\" is partially unknown\n  Type of \"_sort_factors\" is \"(factors: Unknown, **args: Unknown) -> list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 34
+              },
+              "end": {
+                "line": 7,
+                "character": 47
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"_new\" is partially unknown\n  Type of \"_new\" is \"(rep: Unknown, dom: Unknown, lev: Unknown) -> DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 13
+              },
+              "end": {
+                "line": 11,
+                "character": 27
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "\"_new\" is protected and used outside of the class in which it is declared",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 23
+              },
+              "end": {
+                "line": 11,
+                "character": 27
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Self@DUP_Flint[Er@DUP_Flint, _TFlintPoly@DUP_Flint]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"Self@DUP_Flint[Er@DUP_Flint, _TFlintPoly@DUP_Flint]\" is not assignable to declared type \"DUP_Flint[MPZ, FlintPoly]\"\n  \"DUP_Flint[Er@DUP_Flint, _TFlintPoly@DUP_Flint]*\" is not assignable to \"DUP_Flint[MPZ, FlintPoly]\"\n    Type parameter \"Er@DUP_Flint\" is invariant, but \"Er@DUP_Flint\" is not the same as \"MPZ\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 41
+              },
+              "end": {
+                "line": 13,
+                "character": 47
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"Self@DUP_Flint[Er@DUP_Flint, _TFlintPoly@DUP_Flint]\" is not assignable to declared type \"DUP_Flint[MPQ, FlintPoly]\"\n  \"DUP_Flint[Er@DUP_Flint, _TFlintPoly@DUP_Flint]*\" is not assignable to \"DUP_Flint[MPQ, FlintPoly]\"\n    Type parameter \"Er@DUP_Flint\" is invariant, but \"Er@DUP_Flint\" is not the same as \"MPQ\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 42
+              },
+              "end": {
+                "line": 14,
+                "character": 48
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"integer\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"rational\" is \"DUP_Flint[MPQ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 16
+              },
+              "end": {
+                "line": 16,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"generic_result\" is partially unknown\n  Type of \"generic_result\" is \"DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 18
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"new\" is partially unknown\n  Type of \"new\" is \"(rep: list[dmp[Unknown]], dom: Domain[Unknown], lev: int) -> (DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY])\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 21
+              },
+              "end": {
+                "line": 17,
+                "character": 28
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"generic_result\" is \"DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 16
+              },
+              "end": {
+                "line": 18,
+                "character": 30
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"DUP_Flint[MPZ, FlintPoly]\" is not assignable to declared type \"DUP_Flint[MPQ, FlintPoly]\"\n  \"DUP_Flint[MPZ, FlintPoly]\" is not assignable to \"DUP_Flint[MPQ, FlintPoly]\"\n    Type parameter \"Er@DUP_Flint\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 42
+              },
+              "end": {
+                "line": 25,
+                "character": 48
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"integer\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 26,
+                "character": 16
+              },
+              "end": {
+                "line": 26,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"rational\" is \"DUP_Flint[MPQ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 27,
+                "character": 16
+              },
+              "end": {
+                "line": 27,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"raw\" is \"list[tuple[list[MPZ], int]]\"",
+            "range": {
+              "start": {
+                "line": 33,
+                "character": 16
+              },
+              "end": {
+                "line": 33,
+                "character": 19
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"sorted_raw\" is partially unknown\n  Type of \"sorted_raw\" is \"list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 34,
+                "character": 4
+              },
+              "end": {
+                "line": 34,
+                "character": 14
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"sorted_raw\" is \"list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 35,
+                "character": 16
+              },
+              "end": {
+                "line": 35,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"raw_target\" is partially unknown\n  Type of \"raw_target\" is \"list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 36,
+                "character": 4
+              },
+              "end": {
+                "line": 36,
+                "character": 14
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"incorrect_target\" is partially unknown\n  Type of \"incorrect_target\" is \"list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 37,
+                "character": 4
+              },
+              "end": {
+                "line": 37,
+                "character": 20
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"list[tuple[list[MPZ], int]]\" is not assignable to declared type \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n  \"list[tuple[list[MPZ], int]]\" is not assignable to \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n    Type parameter \"_T@list\" is invariant, but \"tuple[list[MPZ], int]\" is not the same as \"tuple[DUP_Flint[MPZ, FlintPoly], int]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 66
+              },
+              "end": {
+                "line": 38,
+                "character": 69
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"raw_target\" is \"list[tuple[list[MPZ], int]]\"",
+            "range": {
+              "start": {
+                "line": 39,
+                "character": 16
+              },
+              "end": {
+                "line": 39,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"incorrect_target\" is \"list[tuple[DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY], int]]\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 16
+              },
+              "end": {
+                "line": 40,
+                "character": 32
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"direct_control\" is \"list[tuple[DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY], int]]\"",
+            "range": {
+              "start": {
+                "line": 41,
+                "character": 16
+              },
+              "end": {
+                "line": 41,
+                "character": 30
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 12,
+          "timeInSec": 1.542
+        }
+      }
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796176877034",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "\"_sort_factors\" is private and used outside of the module in which it is declared",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 34
+              },
+              "end": {
+                "line": 7,
+                "character": 47
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"_sort_factors\" is partially unknown\n  Type of \"_sort_factors\" is \"(factors: Unknown, **args: Unknown) -> list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 34
+              },
+              "end": {
+                "line": 7,
+                "character": 47
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 4
+              },
+              "end": {
+                "line": 11,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"_new\" is partially unknown\n  Type of \"_new\" is \"(rep: Unknown, dom: Unknown, lev: Unknown) -> DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 13
+              },
+              "end": {
+                "line": 11,
+                "character": 27
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "\"_new\" is protected and used outside of the class in which it is declared",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 23
+              },
+              "end": {
+                "line": 11,
+                "character": 27
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"integer\" is partially unknown\n  Type of \"integer\" is \"DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 4
+              },
+              "end": {
+                "line": 13,
+                "character": 11
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"rational\" is partially unknown\n  Type of \"rational\" is \"DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 4
+              },
+              "end": {
+                "line": 14,
+                "character": 12
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"integer\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"rational\" is \"DUP_Flint[MPQ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 16
+              },
+              "end": {
+                "line": 16,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"generic_result\" is partially unknown\n  Type of \"generic_result\" is \"DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 18
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"new\" is partially unknown\n  Type of \"new\" is \"(rep: list[dmp[Unknown]], dom: Domain[Unknown], lev: int) -> (DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY])\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 21
+              },
+              "end": {
+                "line": 17,
+                "character": 28
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"generic_result\" is \"DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 16
+              },
+              "end": {
+                "line": 18,
+                "character": 30
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"DUP_Flint[MPZ, FlintPoly]\" is not assignable to declared type \"DUP_Flint[MPQ, FlintPoly]\"\n  \"DUP_Flint[MPZ, FlintPoly]\" is not assignable to \"DUP_Flint[MPQ, FlintPoly]\"\n    Type parameter \"Er@DUP_Flint\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 42
+              },
+              "end": {
+                "line": 25,
+                "character": 48
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"integer\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 26,
+                "character": 16
+              },
+              "end": {
+                "line": 26,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"rational\" is \"DUP_Flint[MPQ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 27,
+                "character": 16
+              },
+              "end": {
+                "line": 27,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"raw\" is \"list[tuple[list[MPZ], int]]\"",
+            "range": {
+              "start": {
+                "line": 33,
+                "character": 16
+              },
+              "end": {
+                "line": 33,
+                "character": 19
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"sorted_raw\" is \"list[tuple[list[MPZ], int]]\"",
+            "range": {
+              "start": {
+                "line": 35,
+                "character": 16
+              },
+              "end": {
+                "line": 35,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"list[tuple[list[MPZ], int]]\" is not assignable to declared type \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n  \"list[tuple[list[MPZ], int]]\" is not assignable to \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n    Type parameter \"_T@list\" is invariant, but \"tuple[list[MPZ], int]\" is not the same as \"tuple[DUP_Flint[MPZ, FlintPoly], int]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 37,
+                "character": 68
+              },
+              "end": {
+                "line": 37,
+                "character": 78
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"list[tuple[list[MPZ], int]]\" is not assignable to declared type \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n  \"list[tuple[list[MPZ], int]]\" is not assignable to \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n    Type parameter \"_T@list\" is invariant, but \"tuple[list[MPZ], int]\" is not the same as \"tuple[DUP_Flint[MPZ, FlintPoly], int]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 66
+              },
+              "end": {
+                "line": 38,
+                "character": 69
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"raw_target\" is \"list[tuple[list[MPZ], int]]\"",
+            "range": {
+              "start": {
+                "line": 39,
+                "character": 16
+              },
+              "end": {
+                "line": 39,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"incorrect_target\" is \"list[tuple[DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY], int]]\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 16
+              },
+              "end": {
+                "line": 40,
+                "character": 32
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"direct_control\" is \"list[tuple[DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY], int]]\"",
+            "range": {
+              "start": {
+                "line": 41,
+                "character": 16
+              },
+              "end": {
+                "line": 41,
+                "character": 30
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 12,
+          "warningCount": 0,
+          "informationCount": 12,
+          "timeInSec": 1.685
+        }
+      }
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.415",
+        "time": "1796176880074",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "\"_sort_factors\" is private and used outside of the module in which it is declared",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 34
+              },
+              "end": {
+                "line": 7,
+                "character": 47
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"_sort_factors\" is partially unknown\n  Type of \"_sort_factors\" is \"(factors: Unknown, **args: Unknown) -> list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 34
+              },
+              "end": {
+                "line": 7,
+                "character": 47
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 4
+              },
+              "end": {
+                "line": 11,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"_new\" is partially unknown\n  Type of \"_new\" is \"(rep: Unknown, dom: Unknown, lev: Unknown) -> DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 13
+              },
+              "end": {
+                "line": 11,
+                "character": 27
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "\"_new\" is protected and used outside of the class in which it is declared",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 23
+              },
+              "end": {
+                "line": 11,
+                "character": 27
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"integer\" is partially unknown\n  Type of \"integer\" is \"DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 4
+              },
+              "end": {
+                "line": 13,
+                "character": 11
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"rational\" is partially unknown\n  Type of \"rational\" is \"DUP_Flint[Unknown, Unknown]\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 4
+              },
+              "end": {
+                "line": 14,
+                "character": 12
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"integer\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"rational\" is \"DUP_Flint[MPQ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 16
+              },
+              "end": {
+                "line": 16,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"generic_result\" is partially unknown\n  Type of \"generic_result\" is \"DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 18
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"new\" is partially unknown\n  Type of \"new\" is \"(rep: list[dmp[Unknown]], dom: Domain[Unknown], lev: int) -> (DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY])\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 21
+              },
+              "end": {
+                "line": 17,
+                "character": 28
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"generic_result\" is \"DMP_Python[Unknown] | DUP_Flint[Unknown, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 16
+              },
+              "end": {
+                "line": 18,
+                "character": 30
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"DUP_Flint[MPZ, FlintPoly]\" is not assignable to declared type \"DUP_Flint[MPQ, FlintPoly]\"\n  \"DUP_Flint[MPZ, FlintPoly]\" is not assignable to \"DUP_Flint[MPQ, FlintPoly]\"\n    Type parameter \"Er@DUP_Flint\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 42
+              },
+              "end": {
+                "line": 25,
+                "character": 48
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"integer\" is \"DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 26,
+                "character": 16
+              },
+              "end": {
+                "line": 26,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"rational\" is \"DUP_Flint[MPQ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY]\"",
+            "range": {
+              "start": {
+                "line": 27,
+                "character": 16
+              },
+              "end": {
+                "line": 27,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"raw\" is \"list[tuple[list[MPZ], int]]\"",
+            "range": {
+              "start": {
+                "line": 33,
+                "character": 16
+              },
+              "end": {
+                "line": 33,
+                "character": 19
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"sorted_raw\" is \"list[tuple[list[MPZ], int]]\"",
+            "range": {
+              "start": {
+                "line": 35,
+                "character": 16
+              },
+              "end": {
+                "line": 35,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"list[tuple[list[MPZ], int]]\" is not assignable to declared type \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n  \"list[tuple[list[MPZ], int]]\" is not assignable to \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n    Type parameter \"_T@list\" is invariant, but \"tuple[list[MPZ], int]\" is not the same as \"tuple[DUP_Flint[MPZ, FlintPoly], int]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 37,
+                "character": 68
+              },
+              "end": {
+                "line": 37,
+                "character": 78
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "error",
+            "message": "Type \"list[tuple[list[MPZ], int]]\" is not assignable to declared type \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n  \"list[tuple[list[MPZ], int]]\" is not assignable to \"list[tuple[DUP_Flint[MPZ, FlintPoly], int]]\"\n    Type parameter \"_T@list\" is invariant, but \"tuple[list[MPZ], int]\" is not the same as \"tuple[DUP_Flint[MPZ, FlintPoly], int]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 66
+              },
+              "end": {
+                "line": 38,
+                "character": 69
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"raw_target\" is \"list[tuple[list[MPZ], int]]\"",
+            "range": {
+              "start": {
+                "line": 39,
+                "character": 16
+              },
+              "end": {
+                "line": 39,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"incorrect_target\" is \"list[tuple[DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY], int]]\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 16
+              },
+              "end": {
+                "line": 40,
+                "character": 32
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_dup_flint_removals_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"direct_control\" is \"list[tuple[DUP_Flint[MPZ, FMPZ_POLY | FMPQ_POLY | NMOD_POLY | FMPZ_MOD_POLY], int]]\"",
+            "range": {
+              "start": {
+                "line": 41,
+                "character": 16
+              },
+              "end": {
+                "line": 41,
+                "character": 30
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 12,
+          "warningCount": 0,
+          "informationCount": 12,
+          "timeInSec": 1.621
+        }
+      }
+    }
+  }
+}

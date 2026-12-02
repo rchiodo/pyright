@@ -1,0 +1,219 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\tests\\test_c.py": "77d345face252e7a083402ef574d12e76a01b2dd43f89bc8d036ff6b3db32cbc",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\tests\\test_fortran.py": "bd20544533b626e8cd4a9a47e2bc2bdd0aad63db6b563928f28a1111273655c7",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\tests\\test_rcode.py": "692242662db72f948dbb229648cc649f9e1e2ac301eca49db875119c0beaea77",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_cse.py": "be221221c6073a9fe33c4eda3908d0117bf022d9611f3d2ea1b42b6d18168330"
+  },
+  "original_tests": {
+    "test_ccode_Indexed_without_looking_for_contraction": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.085,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.003
+    },
+    "test_fcode_Indexed_without_looking_for_contraction": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.002,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.002
+    },
+    "test_rcode_Indexed_without_looking_for_contraction": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.002,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.003
+    },
+    "test_cse_Indexed": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.003,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.003
+    }
+  },
+  "subtractions": [
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\tests\\test_c.py",
+      "line": 365,
+      "left": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "y[i + 1]"
+      },
+      "right": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "y[i]"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_indexed": false,
+        "value": "y[i + 1] - y[i]"
+      }
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\tests\\test_c.py",
+      "line": 365,
+      "left": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "x[i + 1]"
+      },
+      "right": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "x[i]"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_indexed": false,
+        "value": "x[i + 1] - x[i]"
+      }
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\tests\\test_fortran.py",
+      "line": 647,
+      "left": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "y[i + 1]"
+      },
+      "right": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "y[i]"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_indexed": false,
+        "value": "y[i + 1] - y[i]"
+      }
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\tests\\test_fortran.py",
+      "line": 647,
+      "left": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "x[i + 1]"
+      },
+      "right": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "x[i]"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_indexed": false,
+        "value": "x[i + 1] - x[i]"
+      }
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\tests\\test_rcode.py",
+      "line": 222,
+      "left": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "y[i + 1]"
+      },
+      "right": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "y[i]"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_indexed": false,
+        "value": "y[i + 1] - y[i]"
+      }
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\tests\\test_rcode.py",
+      "line": 222,
+      "left": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "x[i + 1]"
+      },
+      "right": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "x[i]"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_indexed": false,
+        "value": "x[i + 1] - x[i]"
+      }
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_cse.py",
+      "line": 429,
+      "left": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "y[i + 1]"
+      },
+      "right": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "y[i]"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_indexed": false,
+        "value": "y[i + 1] - y[i]"
+      }
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_cse.py",
+      "line": 429,
+      "left": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "x[i + 1]"
+      },
+      "right": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "x[i]"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_indexed": false,
+        "value": "x[i + 1] - x[i]"
+      }
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_cse.py",
+      "line": 430,
+      "left": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "x[i + 1]"
+      },
+      "right": {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_indexed": true,
+        "value": "x[i]"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_indexed": false,
+        "value": "x[i + 1] - x[i]"
+      }
+    }
+  ],
+  "constructed_controls": {
+    "tuple_minus_tuple": "unsupported operand type(s) for -: 'Tuple' and 'Tuple'",
+    "tuple_minus_indexed": "unsupported operand type(s) for -: 'Tuple' and 'Indexed'",
+    "indexed_minus_tuple": "unsupported operand type(s) for -: 'Indexed' and 'Tuple'"
+  },
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "Original test functions are called directly, not through the whole pytest suite or a downstream C, Fortran, or R compiler.",
+    "Expr.__sub__ is wrapped only in memory for the instrumented run, invoking the original implementation once without reevaluating operands.",
+    "The unsupported Tuple controls are constructed, not operands at the warned fixed-fixture sites."
+  ]
+}

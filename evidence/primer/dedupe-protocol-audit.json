@@ -1,0 +1,949 @@
+{
+  "expected_ids": [
+    88,
+    89,
+    92,
+    93
+  ],
+  "regression_ids": [
+    90,
+    91
+  ],
+  "identities": {
+    "88": {
+      "file": "dedupe/api.py",
+      "line": 210,
+      "col": 9,
+      "old": "Overloaded implementation is not consistent with signature of overload 1\n  Function return type \"ClustersInt\" is incompatible with type \"Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]\"\n    \"Iterable[ClusterInt]\" is incompatible with protocol \"Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]\"\n      \"__next__\" is not present\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[ClusterInt]\" is not assignable to type \"() -> Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"",
+      "new": "Overloaded implementation is not consistent with signature of overload 1\n  Function return type \"ClustersInt\" is incompatible with type \"Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]\"\n    \"Iterable[ClusterInt]\" is incompatible with protocol \"Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]\"\n      \"__next__\" is not present\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[ClusterInt]\" is not assignable to type \"() -> Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]\"",
+      "outer_target": "Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]",
+      "nested_target": "Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]",
+      "selected_file_versions": {
+        "a28cce407": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 209,
+              "character": 8
+            },
+            "end": {
+              "line": 209,
+              "character": 23
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "bcdd89225": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 209,
+              "character": 8
+            },
+            "end": {
+              "line": 209,
+              "character": 23
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "3c6d80ab9": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 209,
+              "character": 8
+            },
+            "end": {
+              "line": 209,
+              "character": 23
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "2981f9f1c": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 209,
+              "character": 8
+            },
+            "end": {
+              "line": 209,
+              "character": 23
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        }
+      }
+    },
+    "89": {
+      "file": "dedupe/api.py",
+      "line": 210,
+      "col": 9,
+      "old": "Overloaded implementation is not consistent with signature of overload 2\n  Function return type \"ClustersStr\" is incompatible with type \"Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]\"\n    \"Iterable[ClusterStr]\" is incompatible with protocol \"Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]\"\n      \"__next__\" is not present\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[ClusterStr]\" is not assignable to type \"() -> Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"",
+      "new": "Overloaded implementation is not consistent with signature of overload 2\n  Function return type \"ClustersStr\" is incompatible with type \"Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]\"\n    \"Iterable[ClusterStr]\" is incompatible with protocol \"Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]\"\n      \"__next__\" is not present\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[ClusterStr]\" is not assignable to type \"() -> Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]\"",
+      "outer_target": "Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]",
+      "nested_target": "Generator[tuple[Unknown, Unknown] | tuple[tuple[Unknown], tuple[float]], Any, None]",
+      "selected_file_versions": {
+        "a28cce407": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 209,
+              "character": 8
+            },
+            "end": {
+              "line": 209,
+              "character": 23
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "bcdd89225": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 209,
+              "character": 8
+            },
+            "end": {
+              "line": 209,
+              "character": 23
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "3c6d80ab9": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 209,
+              "character": 8
+            },
+            "end": {
+              "line": 209,
+              "character": 23
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "2981f9f1c": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 209,
+              "character": 8
+            },
+            "end": {
+              "line": 209,
+              "character": 23
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        }
+      }
+    },
+    "90": {
+      "file": "dedupe/api.py",
+      "line": 784,
+      "col": 9,
+      "old": "Overloaded implementation is not consistent with signature of overload 1\n  Function return type \"BlocksInt\" is incompatible with type \"Generator[list[tuple[tuple[Any, Unknown], tuple[Any, RecordDict]]], Any, None]\"\n    \"Iterator[BlockInt]\" is incompatible with protocol \"Generator[list[tuple[tuple[Any, Unknown], tuple[Any, RecordDict]]], Any, None]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[BlockInt]\" is not assignable to type \"() -> Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"",
+      "new": "Overloaded implementation is not consistent with signature of overload 1\n  Function return type \"BlocksInt\" is incompatible with type \"Generator[list[tuple[tuple[Any, Unknown], tuple[Any, RecordDict]]], Any, None]\"\n    \"Iterator[BlockInt]\" is incompatible with protocol \"Generator[list[tuple[tuple[Any, Unknown], tuple[Any, RecordDict]]], Any, None]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[BlockInt]\" is not assignable to type \"() -> Generator[BlockInt, Any, None]\"",
+      "outer_target": "Generator[list[tuple[tuple[Any, Unknown], tuple[Any, RecordDict]]], Any, None]",
+      "nested_target": "Generator[BlockInt, Any, None]",
+      "selected_file_versions": {
+        "a28cce407": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 783,
+              "character": 8
+            },
+            "end": {
+              "line": 783,
+              "character": 14
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "bcdd89225": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 783,
+              "character": 8
+            },
+            "end": {
+              "line": 783,
+              "character": 14
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "3c6d80ab9": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 783,
+              "character": 8
+            },
+            "end": {
+              "line": 783,
+              "character": 14
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "2981f9f1c": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 783,
+              "character": 8
+            },
+            "end": {
+              "line": 783,
+              "character": 14
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        }
+      }
+    },
+    "91": {
+      "file": "dedupe/api.py",
+      "line": 784,
+      "col": 9,
+      "old": "Overloaded implementation is not consistent with signature of overload 2\n  Function return type \"BlocksStr\" is incompatible with type \"Generator[list[tuple[tuple[Any, Unknown], tuple[Any, RecordDict]]], Any, None]\"\n    \"Iterator[BlockStr]\" is incompatible with protocol \"Generator[list[tuple[tuple[Any, Unknown], tuple[Any, RecordDict]]], Any, None]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[BlockStr]\" is not assignable to type \"() -> Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"",
+      "new": "Overloaded implementation is not consistent with signature of overload 2\n  Function return type \"BlocksStr\" is incompatible with type \"Generator[list[tuple[tuple[Any, Unknown], tuple[Any, RecordDict]]], Any, None]\"\n    \"Iterator[BlockStr]\" is incompatible with protocol \"Generator[list[tuple[tuple[Any, Unknown], tuple[Any, RecordDict]]], Any, None]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[BlockStr]\" is not assignable to type \"() -> Generator[BlockStr, Any, None]\"",
+      "outer_target": "Generator[list[tuple[tuple[Any, Unknown], tuple[Any, RecordDict]]], Any, None]",
+      "nested_target": "Generator[BlockStr, Any, None]",
+      "selected_file_versions": {
+        "a28cce407": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 783,
+              "character": 8
+            },
+            "end": {
+              "line": 783,
+              "character": 14
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "bcdd89225": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 783,
+              "character": 8
+            },
+            "end": {
+              "line": 783,
+              "character": 14
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "3c6d80ab9": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 783,
+              "character": 8
+            },
+            "end": {
+              "line": 783,
+              "character": 14
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "2981f9f1c": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 783,
+              "character": 8
+            },
+            "end": {
+              "line": 783,
+              "character": 14
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        }
+      }
+    },
+    "92": {
+      "file": "dedupe/api.py",
+      "line": 1007,
+      "col": 9,
+      "old": "Overloaded implementation is not consistent with signature of overload 1\n  Function return type \"LookupResultsInt\" is incompatible with type \"Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]\"\n    \"Iterable[Tuple[int, Tuple[Tuple[int, float], ...]]]\" is incompatible with protocol \"Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]\"\n      \"__next__\" is not present\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[Tuple[int, Tuple[Tuple[int, float], ...]]]\" is not assignable to type \"() -> Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"",
+      "new": "Overloaded implementation is not consistent with signature of overload 1\n  Function return type \"LookupResultsInt\" is incompatible with type \"Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]\"\n    \"Iterable[Tuple[int, Tuple[Tuple[int, float], ...]]]\" is incompatible with protocol \"Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]\"\n      \"__next__\" is not present\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Tuple[int, Tuple[Tuple[int, float], ...]]]\" is not assignable to type \"() -> Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]\"",
+      "outer_target": "Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]",
+      "nested_target": "Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]",
+      "selected_file_versions": {
+        "a28cce407": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 1006,
+              "character": 8
+            },
+            "end": {
+              "line": 1006,
+              "character": 30
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "bcdd89225": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 1006,
+              "character": 8
+            },
+            "end": {
+              "line": 1006,
+              "character": 30
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "3c6d80ab9": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 1006,
+              "character": 8
+            },
+            "end": {
+              "line": 1006,
+              "character": 30
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "2981f9f1c": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 1006,
+              "character": 8
+            },
+            "end": {
+              "line": 1006,
+              "character": 30
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        }
+      }
+    },
+    "93": {
+      "file": "dedupe/api.py",
+      "line": 1007,
+      "col": 9,
+      "old": "Overloaded implementation is not consistent with signature of overload 2\n  Function return type \"LookupResultsStr\" is incompatible with type \"Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]\"\n    \"Iterable[Tuple[str, Tuple[Tuple[str, float], ...]]]\" is incompatible with protocol \"Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]\"\n      \"__next__\" is not present\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[Tuple[str, Tuple[Tuple[str, float], ...]]]\" is not assignable to type \"() -> Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"",
+      "new": "Overloaded implementation is not consistent with signature of overload 2\n  Function return type \"LookupResultsStr\" is incompatible with type \"Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]\"\n    \"Iterable[Tuple[str, Tuple[Tuple[str, float], ...]]]\" is incompatible with protocol \"Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]\"\n      \"__next__\" is not present\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Tuple[str, Tuple[Tuple[str, float], ...]]]\" is not assignable to type \"() -> Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]\"",
+      "outer_target": "Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]",
+      "nested_target": "Generator[tuple[RecordID | Unknown, tuple[tuple[RecordID, float], ...]] | tuple[Unknown, tuple[()]], Any, None]",
+      "selected_file_versions": {
+        "a28cce407": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 1006,
+              "character": 8
+            },
+            "end": {
+              "line": 1006,
+              "character": 30
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "bcdd89225": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 1006,
+              "character": 8
+            },
+            "end": {
+              "line": 1006,
+              "character": 30
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "3c6d80ab9": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 1006,
+              "character": 8
+            },
+            "end": {
+              "line": 1006,
+              "character": 30
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        },
+        "2981f9f1c": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "same_location_rule_count": 2,
+          "range": {
+            "start": {
+              "line": 1006,
+              "character": 8
+            },
+            "end": {
+              "line": 1006,
+              "character": 30
+            }
+          },
+          "rule": "reportInconsistentOverload"
+        }
+      }
+    }
+  },
+  "controls": {
+    "a28cce407": {
+      "declared_object_target": "Type of \"value.__iter__\" is \"() -> Generator[object, Any, None]\"",
+      "invalid_iterator_diagnostic": "Argument of type \"Iterator[int]\" cannot be assigned to parameter \"value\" of type \"Generator[object, Any, None]\" in function \"accept_objects\"\n  \"Iterator[int]\" is incompatible with protocol \"Generator[object, Any, None]\"\n    \"send\" is not present\n    \"throw\" is not present\n    \"close\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[int]\" is not assignable to type \"() -> Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"\n          Function return type \"Iterator[int]\" is incompatible with type \"Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"",
+      "declared_block_target": "Type of \"value.__iter__\" is \"() -> Generator[list[tuple[tuple[Any, Any], tuple[Any, Mapping[str, Any]]]], Any, None]\"",
+      "accepted_broad_generator_lines": [
+        63,
+        64
+      ],
+      "rejected_opposite_narrow_generator_lines": [
+        65,
+        66
+      ]
+    },
+    "bcdd89225": {
+      "declared_object_target": "Type of \"value.__iter__\" is \"() -> Generator[object, Any, None]\"",
+      "invalid_iterator_diagnostic": "Argument of type \"Iterator[int]\" cannot be assigned to parameter \"value\" of type \"Generator[object, Any, None]\" in function \"accept_objects\"\n  \"Iterator[int]\" is incompatible with protocol \"Generator[object, Any, None]\"\n    \"send\" is not present\n    \"throw\" is not present\n    \"close\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[int]\" is not assignable to type \"() -> Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"\n          Function return type \"Iterator[int]\" is incompatible with type \"Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"",
+      "declared_block_target": "Type of \"value.__iter__\" is \"() -> Generator[list[tuple[tuple[Any, Any], tuple[Any, Mapping[str, Any]]]], Any, None]\"",
+      "accepted_broad_generator_lines": [
+        63,
+        64
+      ],
+      "rejected_opposite_narrow_generator_lines": [
+        65,
+        66
+      ]
+    },
+    "3c6d80ab9": {
+      "declared_object_target": "Type of \"value.__iter__\" is \"() -> Generator[object, Any, None]\"",
+      "invalid_iterator_diagnostic": "Argument of type \"Iterator[int]\" cannot be assigned to parameter \"value\" of type \"Generator[object, Any, None]\" in function \"accept_objects\"\n  \"Iterator[int]\" is incompatible with protocol \"Generator[object, Any, None]\"\n    \"send\" is not present\n    \"throw\" is not present\n    \"close\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[int]\" is not assignable to type \"() -> Generator[int, Any, None]\"",
+      "declared_block_target": "Type of \"value.__iter__\" is \"() -> Generator[list[tuple[tuple[Any, Any], tuple[Any, Mapping[str, Any]]]], Any, None]\"",
+      "accepted_broad_generator_lines": [
+        63,
+        64
+      ],
+      "rejected_opposite_narrow_generator_lines": [
+        65,
+        66
+      ]
+    },
+    "2981f9f1c": {
+      "declared_object_target": "Type of \"value.__iter__\" is \"() -> Generator[object, Any, None]\"",
+      "invalid_iterator_diagnostic": "Argument of type \"Iterator[int]\" cannot be assigned to parameter \"value\" of type \"Generator[object, Any, None]\" in function \"accept_objects\"\n  \"Iterator[int]\" is incompatible with protocol \"Generator[object, Any, None]\"\n    \"send\" is not present\n    \"throw\" is not present\n    \"close\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[int]\" is not assignable to type \"() -> Generator[int, Any, None]\"",
+      "declared_block_target": "Type of \"value.__iter__\" is \"() -> Generator[list[tuple[tuple[Any, Any], tuple[Any, Mapping[str, Any]]]], Any, None]\"",
+      "accepted_broad_generator_lines": [
+        63,
+        64
+      ],
+      "rejected_opposite_narrow_generator_lines": [
+        65,
+        66
+      ]
+    }
+  },
+  "runtime": {
+    "source": "Q:\\src\\primer-cmp\\base\\projects\\dedupe\\dedupe\\api.py",
+    "source_sha256": "15d527f0762820388df94ee710735b10772b6986724782853d2f18effa7dde06",
+    "witnesses": {
+      "int": {
+        "singletons": [
+          [
+            [
+              1,
+              2
+            ],
+            [
+              0.7,
+              0.8
+            ]
+          ],
+          [
+            [
+              3
+            ],
+            [
+              1.0
+            ]
+          ]
+        ],
+        "lookup": [
+          [
+            1,
+            [
+              [
+                2,
+                0.9
+              ]
+            ]
+          ],
+          [
+            2,
+            []
+          ],
+          [
+            3,
+            []
+          ]
+        ],
+        "blocks": [
+          [
+            [
+              [
+                1,
+                {
+                  "name": "search"
+                }
+              ],
+              [
+                2,
+                {
+                  "name": "indexed"
+                }
+              ]
+            ]
+          ]
+        ]
+      },
+      "str": {
+        "singletons": [
+          [
+            [
+              "a",
+              "b"
+            ],
+            [
+              0.7,
+              0.8
+            ]
+          ],
+          [
+            [
+              "c"
+            ],
+            [
+              1.0
+            ]
+          ]
+        ],
+        "lookup": [
+          [
+            "a",
+            [
+              [
+                "b",
+                0.9
+              ]
+            ]
+          ],
+          [
+            "c",
+            []
+          ],
+          [
+            "b",
+            []
+          ]
+        ],
+        "blocks": [
+          [
+            [
+              [
+                "a",
+                {
+                  "name": "search"
+                }
+              ],
+              [
+                "b",
+                {
+                  "name": "indexed"
+                }
+              ]
+            ]
+          ]
+        ]
+      }
+    },
+    "ordinary_iterator_type": "list_iterator",
+    "limitations": [
+      "Original method bodies were AST-extracted; the full dedupe package is not imported because scikit-learn is absent.",
+      "The blocks witness uses SQLite and original method logic with a synthetic fingerprinter and sqlite_id_type helper.",
+      "Both integer and string controls exercise selected data only and do not establish all project behavior."
+    ]
+  },
+  "replay_metadata": {
+    "a28cce407": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "dedupe\\api.py",
+          "dedupe\\predicates.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 14,
+          "warningCount": 1,
+          "informationCount": 0,
+          "timeInSec": 2.741
+        },
+        "output": "dedupe-protocol-original-a28cce407.json"
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 5,
+          "timeInSec": 0.455
+        },
+        "output": "dedupe-protocol-probe-a28cce407.json"
+      },
+      "repro": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_generator_message_repro.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.497
+        },
+        "output": "dedupe-protocol-repro-a28cce407.json"
+      }
+    },
+    "bcdd89225": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bcdd89225\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed",
+          "dedupe\\api.py",
+          "dedupe\\predicates.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 13,
+          "warningCount": 1,
+          "informationCount": 0,
+          "timeInSec": 2.18
+        },
+        "output": "dedupe-protocol-original-bcdd89225.json"
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bcdd89225\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 5,
+          "timeInSec": 0.578
+        },
+        "output": "dedupe-protocol-probe-bcdd89225.json"
+      },
+      "repro": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bcdd89225\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_generator_message_repro.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.557
+        },
+        "output": "dedupe-protocol-repro-bcdd89225.json"
+      }
+    },
+    "3c6d80ab9": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3c6d80ab9\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed",
+          "dedupe\\api.py",
+          "dedupe\\predicates.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 13,
+          "warningCount": 1,
+          "informationCount": 0,
+          "timeInSec": 1.918
+        },
+        "output": "dedupe-protocol-original-3c6d80ab9.json"
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3c6d80ab9\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 5,
+          "timeInSec": 0.609
+        },
+        "output": "dedupe-protocol-probe-3c6d80ab9.json"
+      },
+      "repro": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3c6d80ab9\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_generator_message_repro.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.769
+        },
+        "output": "dedupe-protocol-repro-3c6d80ab9.json"
+      }
+    },
+    "2981f9f1c": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "dedupe\\api.py",
+          "dedupe\\predicates.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 13,
+          "warningCount": 1,
+          "informationCount": 0,
+          "timeInSec": 2.862
+        },
+        "output": "dedupe-protocol-original-2981f9f1c.json"
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 5,
+          "timeInSec": 0.418
+        },
+        "output": "dedupe-protocol-probe-2981f9f1c.json"
+      },
+      "repro": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_protocol_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\dedupe_generator_message_repro.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\dedupe",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.562
+        },
+        "output": "dedupe-protocol-repro-2981f9f1c.json"
+      }
+    }
+  },
+  "scope_and_limits": [
+    "All six complete old/new messages appear exactly in primer endpoint text, and exact original-file replays cover the release, immediate parent, commit, and main.",
+    "Each location has two same-range, same-rule overload messages; exact complete text distinguishes them.",
+    "Four changes print the inferred outer target as the __iter__ target. Two print narrower BlockInt/BlockStr types not equal to the displayed inferred target.",
+    "The existing overload errors are not newly adjudicated; the regression concerns the new nested target text, and Any in a reduction approximates the original Unknown.",
+    "AST-extracted original generator bodies run for selected integer and string keys, but the full dedupe package is not imported and the blocks dependencies include synthetic helpers."
+  ]
+}

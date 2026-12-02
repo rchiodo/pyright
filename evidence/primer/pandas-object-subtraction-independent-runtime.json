@@ -1,0 +1,56 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "Q:\\src\\primer-cmp\\base\\projects\\_pandas-stubs_venv\\Scripts\\python.exe",
+  "pandas": "3.1.1",
+  "numpy": "2.4.6",
+  "pytz": "2026.6",
+  "original_test_passed_twice": [
+    {
+      "line": 1759,
+      "source_dtype": "object",
+      "source_first_type": "Timestamp",
+      "result_dtype": "object",
+      "result_first_type": "Timestamp",
+      "result_first_value": "2019-12-31 00:00:00",
+      "length": 32
+    }
+  ],
+  "controls": [
+    {
+      "case": "timestamp",
+      "input_dtype": "object",
+      "input_first_type": "Timestamp",
+      "result_dtype": "object",
+      "result_first_type": "Timestamp",
+      "result_first_value": "2019-12-31 00:00:00"
+    },
+    {
+      "case": "timedelta",
+      "input_dtype": "object",
+      "input_first_type": "Timedelta",
+      "result_dtype": "object",
+      "result_first_type": "Timedelta",
+      "result_first_value": "0 days 00:00:00"
+    },
+    {
+      "case": "python_date",
+      "input_dtype": "object",
+      "input_first_type": "date",
+      "result_dtype": "object",
+      "result_first_type": "date",
+      "result_first_value": "2019-12-31"
+    },
+    {
+      "case": "integer",
+      "input_dtype": "object",
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for -: 'int' and 'Timedelta'"
+    }
+  ],
+  "constructed_consumer_failure": {
+    "exception": "AttributeError",
+    "message": "'Timedelta' object has no attribute 'year'"
+  },
+  "all_runtime_observations_match_coordinator": true,
+  "fixture_note": "pyproject pins pandas 3.1.0; primer venv contains 3.1.1"
+}

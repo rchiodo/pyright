@@ -1,0 +1,27 @@
+{
+  "expected_ids": [
+    1811,
+    1812
+  ],
+  "undetermined_ids": [
+    1813
+  ],
+  "selected_file_all_targets_match": true,
+  "selected_file_has_other_diagnostics": true,
+  "full_and_sweep_file_multisets_match_four_builds": true,
+  "parent_commit_187_file_overlay_all_ordinary_match": true,
+  "parent_reports_injected_symbol_missing_method_candidate_does_not": true,
+  "runtime_singleton_symbol_and_multiple_mul_observed": true,
+  "evidence": [
+    "sympy-matrix-linsolve-runtime.json",
+    "sympy-linsolve-overlay-summary.json",
+    "sympy-linsolve-sweep-overlay-summary.json"
+  ],
+  "coordinator_audit": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-matrix-linsolve-audit.json",
+  "limitations": [
+    "Expected removals are limited to exercised valid Expr paths; bare Basic fails at runtime.",
+    "The old AssocOp alternative also misses the actual Symbol singleton; Unknown remains on both builds.",
+    "A missing-method consumer loses a check, but its effect on the existing operator message remains undetermined.",
+    "Selected-file runs add unrelated diagnostics; the 187-file parent/commit overlay matches the complete sweep."
+  ]
+}

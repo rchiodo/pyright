@@ -1,0 +1,20 @@
+{
+  "ids": [
+    806,
+    807,
+    808
+  ],
+  "recommendations": {
+    "806": "unverified",
+    "807": "unverified",
+    "808": "verified-expected"
+  },
+  "all_original_file_multisets_match_sweeps": true,
+  "all_overlays_preserve_original_diagnostics": true,
+  "parent_commit_file_delta_is_exactly_three_removals": true,
+  "explicit_typed_none_controls_still_report_optional_access": true,
+  "omitted_default_controls_still_report_optional_access": true,
+  "constructed_none_value_and_matching_header_cache_reach_line_208": true,
+  "constructed_none_keys_fail_at_line_292_before_line_306": true,
+  "qualification": "Generated normal caches use dictionaries for these keys, but arbitrary marshalled data or external mutation can put None there. The inferred Any|Unknown still admits None, and the old None may have arisen from the unspecialized default; do not treat the constructed runtime failure alone as a typing-spec violation. Explicitly known Optional controls remain diagnosed. The None subscript at 306 is unreachable if 292's get has already succeeded."
+}

@@ -1,0 +1,196 @@
+
+sympy/solvers/ode/lie_group.py:104:40 ids=[2599, 2600, 2601]
+SOURCE deq = integrate((1/sep[s]), s) + C1 - integrate(sep['coeff']*sep[r], r)
+EXPR sep[s]
+GUARD 102 sep
+GUARD 99 num and denom
+FUNCTION _ode_lie_group_try_heuristic 55
+ASSIGN 101 sep = separatevars(diffeq, symbols=[r, s], dict=True)
+
+sympy/solvers/ode/lie_group.py:104:69 ids=[2603, 2604]
+SOURCE deq = integrate((1/sep[s]), s) + C1 - integrate(sep['coeff']*sep[r], r)
+EXPR sep['coeff']
+GUARD 102 sep
+GUARD 99 num and denom
+FUNCTION _ode_lie_group_try_heuristic 55
+ASSIGN 101 sep = separatevars(diffeq, symbols=[r, s], dict=True)
+
+sympy/solvers/ode/lie_group.py:104:82 ids=[2606, 2607, 2608]
+SOURCE deq = integrate((1/sep[s]), s) + C1 - integrate(sep['coeff']*sep[r], r)
+EXPR sep[r]
+GUARD 102 sep
+GUARD 99 num and denom
+FUNCTION _ode_lie_group_try_heuristic 55
+ASSIGN 101 sep = separatevars(diffeq, symbols=[r, s], dict=True)
+
+sympy/solvers/ode/lie_group.py:448:16 ids=[2611, 2612, 2613]
+SOURCE if inf and inf['coeff']:
+EXPR inf['coeff']
+GUARD 448 inf and inf['coeff']
+FUNCTION lie_heuristic_abaco1_product 406
+ASSIGN 447 inf = separatevars(log(h).diff(y).diff(x) / h ** 2, dict=True, symbols=[x, y])
+
+sympy/solvers/ode/lie_group.py:449:14 ids=[2614, 2615, 2616]
+SOURCE fx = inf[x]
+EXPR inf[x]
+GUARD 448 inf and inf['coeff']
+FUNCTION lie_heuristic_abaco1_product 406
+ASSIGN 447 inf = separatevars(log(h).diff(y).diff(x) / h ** 2, dict=True, symbols=[x, y])
+
+sympy/solvers/ode/lie_group.py:462:16 ids=[2618, 2619, 2620]
+SOURCE if inf and inf['coeff']:
+EXPR inf['coeff']
+GUARD 462 inf and inf['coeff']
+FUNCTION lie_heuristic_abaco1_product 406
+ASSIGN 447 inf = separatevars(log(h).diff(y).diff(x) / h ** 2, dict=True, symbols=[x, y])
+ASSIGN 461 inf = separatevars(log(hinv).diff(y).diff(x) / hinv ** 2, dict=True, symbols=[x, y])
+ASSIGN 454 inf = {eta: S.Zero, xi: (fx * gy).subs(y, func)}
+
+sympy/solvers/ode/lie_group.py:463:14 ids=[2621, 2622, 2623]
+SOURCE fx = inf[x]
+EXPR inf[x]
+GUARD 462 inf and inf['coeff']
+FUNCTION lie_heuristic_abaco1_product 406
+ASSIGN 447 inf = separatevars(log(h).diff(y).diff(x) / h ** 2, dict=True, symbols=[x, y])
+ASSIGN 461 inf = separatevars(log(hinv).diff(y).diff(x) / hinv ** 2, dict=True, symbols=[x, y])
+ASSIGN 454 inf = {eta: S.Zero, xi: (fx * gy).subs(y, func)}
+
+sympy/solvers/ode/lie_group.py:672:20 ids=[2625, 2626, 2627]
+SOURCE if sep and sep['coeff'] and sep[x].has(x) and sep[y].has(y):
+EXPR sep['coeff']
+GUARD 672 sep and sep['coeff'] and sep[x].has(x) and sep[y].has(y)
+FUNCTION lie_heuristic_function_sum 622
+ASSIGN 671 sep = separatevars((1 / factor).diff(y), dict=True, symbols=[x, y])
+
+sympy/solvers/ode/lie_group.py:672:37 ids=[2628, 2629, 2630]
+SOURCE if sep and sep['coeff'] and sep[x].has(x) and sep[y].has(y):
+EXPR sep[x]
+GUARD 672 sep and sep['coeff'] and sep[x].has(x) and sep[y].has(y)
+FUNCTION lie_heuristic_function_sum 622
+ASSIGN 671 sep = separatevars((1 / factor).diff(y), dict=True, symbols=[x, y])
+
+sympy/solvers/ode/lie_group.py:672:55 ids=[2631, 2632, 2633]
+SOURCE if sep and sep['coeff'] and sep[x].has(x) and sep[y].has(y):
+EXPR sep[y]
+GUARD 672 sep and sep['coeff'] and sep[x].has(x) and sep[y].has(y)
+FUNCTION lie_heuristic_function_sum 622
+ASSIGN 671 sep = separatevars((1 / factor).diff(y), dict=True, symbols=[x, y])
+
+sympy/solvers/ode/lie_group.py:675:34 ids=[2634, 2635, 2636]
+SOURCE gy = k*integrate(sep[y], y)
+EXPR sep[y]
+GUARD 672 sep and sep['coeff'] and sep[x].has(x) and sep[y].has(y)
+FUNCTION lie_heuristic_function_sum 622
+ASSIGN 671 sep = separatevars((1 / factor).diff(y), dict=True, symbols=[x, y])
+
+sympy/solvers/ode/lie_group.py:679:28 ids=[2639, 2640, 2641]
+SOURCE fdd = 1/(k*sep[x]*sep['coeff'])
+EXPR sep[x]
+GUARD 672 sep and sep['coeff'] and sep[x].has(x) and sep[y].has(y)
+FUNCTION lie_heuristic_function_sum 622
+ASSIGN 671 sep = separatevars((1 / factor).diff(y), dict=True, symbols=[x, y])
+
+sympy/solvers/ode/lie_group.py:679:35 ids=[2642, 2643, 2644]
+SOURCE fdd = 1/(k*sep[x]*sep['coeff'])
+EXPR sep['coeff']
+GUARD 672 sep and sep['coeff'] and sep[x].has(x) and sep[y].has(y)
+FUNCTION lie_heuristic_function_sum 622
+ASSIGN 671 sep = separatevars((1 / factor).diff(y), dict=True, symbols=[x, y])
+
+sympy/solvers/ode/lie_group.py:878:20 ids=[2645, 2646, 2647]
+SOURCE if sep and sep['coeff']:
+EXPR sep['coeff']
+GUARD 878 sep and sep['coeff']
+FUNCTION lie_heuristic_abaco2_unique_unknown 823
+ASSIGN 877 sep = separatevars(frac, dict=True, symbols=[x, y])
+
+sympy/solvers/ode/lie_group.py:879:22 ids=[2648, 2649, 2650]
+SOURCE xitry1 = sep[x]
+EXPR sep[x]
+GUARD 878 sep and sep['coeff']
+FUNCTION lie_heuristic_abaco2_unique_unknown 823
+ASSIGN 877 sep = separatevars(frac, dict=True, symbols=[x, y])
+
+sympy/solvers/ode/lie_group.py:880:27 ids=[2652, 2653, 2654]
+SOURCE etatry1 = -1/(sep[y]*sep['coeff'])
+EXPR sep[y]
+GUARD 878 sep and sep['coeff']
+FUNCTION lie_heuristic_abaco2_unique_unknown 823
+ASSIGN 877 sep = separatevars(frac, dict=True, symbols=[x, y])
+
+sympy/solvers/ode/lie_group.py:880:34 ids=[2655, 2656, 2657]
+SOURCE etatry1 = -1/(sep[y]*sep['coeff'])
+EXPR sep['coeff']
+GUARD 878 sep and sep['coeff']
+FUNCTION lie_heuristic_abaco2_unique_unknown 823
+ASSIGN 877 sep = separatevars(frac, dict=True, symbols=[x, y])
+
+sympy/solvers/ode/nonhomogeneous.py:470:27 ids=[2660, 2661, 2662]
+SOURCE if coeffsdict.get(s[x]):
+EXPR s[x]
+GUARD 470 coeffsdict.get(s[x])
+FUNCTION _solve_undetermined_coefficients 421
+ASSIGN 469 s = separatevars(i, dict=True, symbols=[x])
+
+sympy/solvers/ode/nonhomogeneous.py:471:24 ids=[2665, 2666, 2667]
+SOURCE coeffsdict[s[x]] += s['coeff']
+EXPR s[x]
+GUARD 470 coeffsdict.get(s[x])
+FUNCTION _solve_undetermined_coefficients 421
+ASSIGN 469 s = separatevars(i, dict=True, symbols=[x])
+
+sympy/solvers/ode/nonhomogeneous.py:471:33 ids=[2668, 2669, 2670]
+SOURCE coeffsdict[s[x]] += s['coeff']
+EXPR s['coeff']
+GUARD 470 coeffsdict.get(s[x])
+FUNCTION _solve_undetermined_coefficients 421
+ASSIGN 469 s = separatevars(i, dict=True, symbols=[x])
+
+sympy/solvers/ode/nonhomogeneous.py:473:24 ids=[2672, 2673, 2674]
+SOURCE coeffsdict[s[x]] = s['coeff']
+EXPR s[x]
+GUARD 470 coeffsdict.get(s[x])
+FUNCTION _solve_undetermined_coefficients 421
+ASSIGN 469 s = separatevars(i, dict=True, symbols=[x])
+
+sympy/solvers/ode/nonhomogeneous.py:473:32 ids=[2675, 2676, 2677]
+SOURCE coeffsdict[s[x]] = s['coeff']
+EXPR s['coeff']
+GUARD 470 coeffsdict.get(s[x])
+FUNCTION _solve_undetermined_coefficients 421
+ASSIGN 469 s = separatevars(i, dict=True, symbols=[x])
+
+sympy/solvers/ode/ode.py:2347:11 ids=[2683, 2684, 2685]
+SOURCE eqs = separatevars(eq.subs([(i, t*i) for i in symset]), [t], dict=True)[t]
+EXPR separatevars(eq.subs([(i, t * i) for i in symset]), [t], dict=True)[t]
+FUNCTION homogeneous_order 2265
+
+sympy/solvers/ode/single.py:1277:24 ids=[2692, 2693]
+SOURCE int = Integral(m2['coeff']*m2[self.y]/m1[self.y],
+EXPR m2['coeff']
+FUNCTION _get_general_solution 1274
+
+sympy/solvers/ode/single.py:1277:36 ids=[2695, 2696, 2697]
+SOURCE int = Integral(m2['coeff']*m2[self.y]/m1[self.y],
+EXPR m2[self.y]
+FUNCTION _get_general_solution 1274
+
+sympy/solvers/ode/single.py:1277:47 ids=[2698, 2699, 2700]
+SOURCE int = Integral(m2['coeff']*m2[self.y]/m1[self.y],
+EXPR m1[self.y]
+FUNCTION _get_general_solution 1274
+
+sympy/solvers/ode/single.py:1279:37 ids=[2702, 2703, 2704]
+SOURCE gen_sol = Eq(int, Integral(-m1['coeff']*m1[x]/
+EXPR m1['coeff']
+FUNCTION _get_general_solution 1274
+
+sympy/solvers/ode/single.py:1279:49 ids=[2705, 2706, 2707]
+SOURCE gen_sol = Eq(int, Integral(-m1['coeff']*m1[x]/
+EXPR m1[x]
+FUNCTION _get_general_solution 1274
+
+sympy/solvers/ode/single.py:1280:9 ids=[2708, 2709, 2710]
+SOURCE m2[x], x) + C1)
+EXPR m2[x]
+FUNCTION _get_general_solution 1274

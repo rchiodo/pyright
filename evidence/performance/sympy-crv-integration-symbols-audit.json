@@ -1,0 +1,494 @@
+{
+  "records": [
+    {
+      "id": 3359,
+      "proj": "sympy",
+      "file": "sympy/stats/crv.py",
+      "line": 198,
+      "col": 37,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 3360,
+      "proj": "sympy",
+      "file": "sympy/stats/crv.py",
+      "line": 290,
+      "col": 30,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "commit": "b57fefae2650597bd1a0f7fb3ce821015c25d317",
+  "parent": "bd343ad2adbbdedbfb748fc96a0fae7c0558d304",
+  "snapshots": {
+    "a28cce407": {
+      "full": {
+        "path": "Q:\\src\\primer-cmp\\full\\a28cce407\\sympy.json",
+        "sha256": "3b2a4497aac6a4161ab3ae18984a65555c680a5d1b372283fa113d646b4b8416",
+        "files_analyzed": 1568,
+        "file_diagnostic_counts": {
+          "sympy\\stats\\crv.py": 60
+        },
+        "targets": {
+          "3359": [],
+          "3360": []
+        }
+      },
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\sympy.json",
+        "sha256": "847981bbbc0c7b707bf92055b0bfcb3b500efb3739f7c38d5ecd63fe6c6ead65",
+        "files_analyzed": 187,
+        "file_diagnostic_counts": {
+          "sympy\\stats\\crv.py": 60
+        },
+        "targets": {
+          "3359": [],
+          "3360": []
+        }
+      },
+      "full_sweep_file_multisets_match": {
+        "sympy\\stats\\crv.py": true
+      }
+    },
+    "bd343ad2a": {
+      "full": {
+        "path": "Q:\\src\\primer-cmp\\full\\bd343ad2a\\sympy.json",
+        "sha256": "07783128adea5bdd5022c1f0b9ad517d6f9328bbe29d035def2dba04634b136f",
+        "files_analyzed": 1568,
+        "file_diagnostic_counts": {
+          "sympy\\stats\\crv.py": 60
+        },
+        "targets": {
+          "3359": [],
+          "3360": []
+        }
+      },
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\sympy.json",
+        "sha256": "f5b0da705a587b1e02d10b509f3ddc45b8763579427d00f08c55f4220cd99871",
+        "files_analyzed": 187,
+        "file_diagnostic_counts": {
+          "sympy\\stats\\crv.py": 60
+        },
+        "targets": {
+          "3359": [],
+          "3360": []
+        }
+      },
+      "full_sweep_file_multisets_match": {
+        "sympy\\stats\\crv.py": true
+      }
+    },
+    "b57fefae2": {
+      "full": {
+        "path": "Q:\\src\\primer-cmp\\full\\b57fefae2\\sympy.json",
+        "sha256": "78628054f7448a739796f99560a69f1fd27c96d023d68403bd2fd091f48e7f6c",
+        "files_analyzed": 1568,
+        "file_diagnostic_counts": {
+          "sympy\\stats\\crv.py": 62
+        },
+        "targets": {
+          "3359": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+              "range": {
+                "start": {
+                  "line": 197,
+                  "character": 36
+                },
+                "end": {
+                  "line": 197,
+                  "character": 54
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "3360": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+              "range": {
+                "start": {
+                  "line": 289,
+                  "character": 29
+                },
+                "end": {
+                  "line": 289,
+                  "character": 47
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      },
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\sympy.json",
+        "sha256": "162ed22111f3e8e2ae92ae322de20ae3b13406e16c5cbd00309c4fb4080629fa",
+        "files_analyzed": 187,
+        "file_diagnostic_counts": {
+          "sympy\\stats\\crv.py": 62
+        },
+        "targets": {
+          "3359": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+              "range": {
+                "start": {
+                  "line": 197,
+                  "character": 36
+                },
+                "end": {
+                  "line": 197,
+                  "character": 54
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "3360": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+              "range": {
+                "start": {
+                  "line": 289,
+                  "character": 29
+                },
+                "end": {
+                  "line": 289,
+                  "character": 47
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      },
+      "full_sweep_file_multisets_match": {
+        "sympy\\stats\\crv.py": true
+      }
+    },
+    "2981f9f1c": {
+      "full": {
+        "path": "Q:\\src\\primer-cmp\\full\\2981f9f1c\\sympy.json",
+        "sha256": "561d02019d0c7e45ad93b3a572a4f3437570c0cb9a63d52888a001c2d9e983c1",
+        "files_analyzed": 1568,
+        "file_diagnostic_counts": {
+          "sympy\\stats\\crv.py": 62
+        },
+        "targets": {
+          "3359": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+              "range": {
+                "start": {
+                  "line": 197,
+                  "character": 36
+                },
+                "end": {
+                  "line": 197,
+                  "character": 54
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "3360": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+              "range": {
+                "start": {
+                  "line": 289,
+                  "character": 29
+                },
+                "end": {
+                  "line": 289,
+                  "character": 47
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      },
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\sympy.json",
+        "sha256": "cae9edb47592387a5911173595d2ef4a964f81f90c9e154d8eca207a2547b4f1",
+        "files_analyzed": 187,
+        "file_diagnostic_counts": {
+          "sympy\\stats\\crv.py": 62
+        },
+        "targets": {
+          "3359": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+              "range": {
+                "start": {
+                  "line": 197,
+                  "character": 36
+                },
+                "end": {
+                  "line": 197,
+                  "character": 54
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "3360": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+              "range": {
+                "start": {
+                  "line": 289,
+                  "character": 29
+                },
+                "end": {
+                  "line": 289,
+                  "character": 47
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      },
+      "full_sweep_file_multisets_match": {
+        "sympy\\stats\\crv.py": true
+      }
+    }
+  },
+  "parent_to_commit_sweep_deltas": {
+    "sympy\\stats\\crv.py": {
+      "removed": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"tuple[Any, Unknown | FiniteSet]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | FiniteSet]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | FiniteSet]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | FiniteSet]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | FiniteSet\" is not assignable to type \"Expr\"\n          \"FiniteSet\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | FiniteSet]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple size mismatch; expected 3 but received 2",
+          "range": {
+            "end": {
+              "character": 52,
+              "line": 221
+            },
+            "start": {
+              "character": 39,
+              "line": 221
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"tuple[Any, Unknown | FiniteSet]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | FiniteSet]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | FiniteSet]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | FiniteSet]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | FiniteSet\" is not assignable to type \"Expr\"\n          \"FiniteSet\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | FiniteSet]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple size mismatch; expected 3 but received 2",
+          "range": {
+            "end": {
+              "character": 55,
+              "line": 243
+            },
+            "start": {
+              "character": 42,
+              "line": 243
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"tuple[Unknown, Unknown | FiniteSet]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Unknown, Unknown | FiniteSet]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Unknown, Unknown | FiniteSet]\" is not assignable to \"Expr\"\n    \"tuple[Unknown, Unknown | FiniteSet]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | FiniteSet\" is not assignable to type \"Expr\"\n          \"FiniteSet\" is not assignable to \"Expr\"\n    \"tuple[Unknown, Unknown | FiniteSet]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple size mismatch; expected 3 but received 2",
+          "range": {
+            "end": {
+              "character": 74,
+              "line": 267
+            },
+            "start": {
+              "character": 59,
+              "line": 267
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"tuple[Unknown, Unknown | FiniteSet]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Unknown, Unknown | FiniteSet]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Unknown, Unknown | FiniteSet]\" is not assignable to \"Expr\"\n    \"tuple[Unknown, Unknown | FiniteSet]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | FiniteSet\" is not assignable to type \"Expr\"\n          \"FiniteSet\" is not assignable to \"Expr\"\n    \"tuple[Unknown, Unknown | FiniteSet]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple size mismatch; expected 3 but received 2",
+          "range": {
+            "end": {
+              "character": 70,
+              "line": 275
+            },
+            "start": {
+              "character": 55,
+              "line": 275
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"Unknown | FiniteSet\" cannot be assigned to parameter \"domain\" of type \"Complexes\" in function \"solveset\"\n  Type \"Unknown | FiniteSet\" is not assignable to type \"Complexes\"\n    \"FiniteSet\" is not assignable to \"Complexes\"",
+          "range": {
+            "end": {
+              "character": 48,
+              "line": 290
+            },
+            "start": {
+              "character": 40,
+              "line": 290
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        }
+      ],
+      "added": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+          "range": {
+            "end": {
+              "character": 54,
+              "line": 197
+            },
+            "start": {
+              "character": 36,
+              "line": 197
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"tuple[Any, Unknown | FiniteSet | Interval]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | FiniteSet | Interval]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | FiniteSet | Interval]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | FiniteSet | Interval]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | FiniteSet | Interval\" is not assignable to type \"Expr\"\n          \"FiniteSet\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | FiniteSet | Interval]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple size mismatch; expected 3 but received 2",
+          "range": {
+            "end": {
+              "character": 52,
+              "line": 221
+            },
+            "start": {
+              "character": 39,
+              "line": 221
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"tuple[Any, Unknown | FiniteSet | Interval]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | FiniteSet | Interval]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | FiniteSet | Interval]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | FiniteSet | Interval]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | FiniteSet | Interval\" is not assignable to type \"Expr\"\n          \"FiniteSet\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | FiniteSet | Interval]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple size mismatch; expected 3 but received 2",
+          "range": {
+            "end": {
+              "character": 55,
+              "line": 243
+            },
+            "start": {
+              "character": 42,
+              "line": 243
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"tuple[Unknown, Unknown | FiniteSet | Interval]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Unknown, Unknown | FiniteSet | Interval]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Unknown, Unknown | FiniteSet | Interval]\" is not assignable to \"Expr\"\n    \"tuple[Unknown, Unknown | FiniteSet | Interval]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | FiniteSet | Interval\" is not assignable to type \"Expr\"\n          \"FiniteSet\" is not assignable to \"Expr\"\n    \"tuple[Unknown, Unknown | FiniteSet | Interval]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple size mismatch; expected 3 but received 2",
+          "range": {
+            "end": {
+              "character": 74,
+              "line": 267
+            },
+            "start": {
+              "character": 59,
+              "line": 267
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"tuple[Unknown, Unknown | FiniteSet | Interval]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Unknown, Unknown | FiniteSet | Interval]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Unknown, Unknown | FiniteSet | Interval]\" is not assignable to \"Expr\"\n    \"tuple[Unknown, Unknown | FiniteSet | Interval]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | FiniteSet | Interval\" is not assignable to type \"Expr\"\n          \"FiniteSet\" is not assignable to \"Expr\"\n    \"tuple[Unknown, Unknown | FiniteSet | Interval]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple size mismatch; expected 3 but received 2",
+          "range": {
+            "end": {
+              "character": 70,
+              "line": 275
+            },
+            "start": {
+              "character": 55,
+              "line": 275
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"tuple[Any, Unknown | Basic, Any]\" cannot be assigned to parameter \"symbols\" of type \"SymbolLimits\" in function \"integrate\"\n  Type \"tuple[Any, Unknown | Basic, Any]\" is not assignable to type \"SymbolLimits\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"Expr\"\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr]\"\n      Tuple size mismatch; expected 2 but received 3\n    \"tuple[Any, Unknown | Basic, Any]\" is not assignable to \"tuple[Expr, Expr, Expr]\"\n      Tuple entry 2 is incorrect type\n        Type \"Unknown | Basic\" is not assignable to type \"Expr\"\n          \"Basic\" is not assignable to \"Expr\"",
+          "range": {
+            "end": {
+              "character": 47,
+              "line": 289
+            },
+            "start": {
+              "character": 29,
+              "line": 289
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\crv.py",
+          "message": "Argument of type \"Unknown | FiniteSet | Interval\" cannot be assigned to parameter \"domain\" of type \"Complexes\" in function \"solveset\"\n  Type \"Unknown | FiniteSet | Interval\" is not assignable to type \"Complexes\"\n    \"FiniteSet\" is not assignable to \"Complexes\"",
+          "range": {
+            "end": {
+              "character": 48,
+              "line": 290
+            },
+            "start": {
+              "character": 40,
+              "line": 290
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        }
+      ]
+    }
+  },
+  "runtime_evidence": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-crv-integration-symbols-runtime.json",
+  "limitations": [
+    "Intermediate analyzer evidence comes from previously cached changed-file sweeps.",
+    "Selected-file replays and their potential scope effects are separate.",
+    "Consult the linked runtime artifact for environment and scenario limitations."
+  ]
+}

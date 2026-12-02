@@ -1,0 +1,27 @@
+{
+ "replay": "xarray_lexsort_independent_replay.py -> xarray-lexsort-independent-replay.json; diagnostic counts release 0, bd343ad2a 0, b57fefae2 1, bcdd89225 1, 3c6d80ab9 1, main 1; all match cached sweeps",
+ "site": "xarray/core/dataset.py:8656:21",
+ "runtime": "coordinator: well-behaved arrays give same-shape ndarray keys; only a deliberately non-vectorized __array_ufunc__ subclass reaches int -1 and lexsort raises ValueError",
+ "record": 206,
+ "verdict": "undetermined (leaning expected for Pyright: inference change correct, diagnostic correct relative to inferred types; practical false positive caused by xarray protocol typing)",
+ "b57fefae2_change": "isnull/notnull returns gain ndarray[tuple[Any,...],dtype[Unknown]] (bound-receiver contextual return inference #11953). keys becomes tuple[Unknown|Any|int|ndarray,...]; mixed scalar/array element union is not ArrayLike under numpy stubs, so the error appears. Release keys tuple[Unknown|Any|int,...] was assignable (sequence of int).",
+ "three_c6d80ab9": "continuation-only change (#11973), first line unchanged",
+ "control": "typed tuple[int|NDArray[Any],...] errors identically on all builds: rule unchanged, only inference input changed",
+ "parent_edges": {
+  "introduces_error": "bd343ad2a -> b57fefae2 (#11953, git-verified direct parent)",
+  "continuation_only": "bcdd89225 -> 3c6d80ab9 (#11973, git-verified direct parent)"
+ },
+ "overlay_trace": {
+  "script": "xarray_lexsort_overlay_trace.py",
+  "output": "xarray-lexsort-overlay-trace.json",
+  "method": "in-memory reveal_type lines beside unchanged isnull/notnull returns and sortby lexsort tuple; overlay reads verified replaced on all six builds",
+  "findings": [
+   "Only isnull full_like branch (line 204) changes: Unknown on release/bd343ad2a -> ndarray[tuple[Any, ...], dtype[Unknown]] | Unknown from b57fefae2 onward (xp from get_array_namespace includes numpy module)",
+   "bool member: data == na_object (line 190) and data != data (line 213) reveal bool on all six builds; arrayfunction/arrayapi/array protocols in namedarray/_typing.py declare no __eq__/__ne__, so object comparison return bool applies",
+   "notnull = ~isnull: bool -> int on all six builds; int already in release tuple tuple[Unknown | Any | int, ...] which was accepted",
+   "b57fefae2+ tuple: tuple[Unknown | Any | int | ndarray[...], ...] -> reportArgumentType at 8656:21 on b57fefae2,bcdd89225,3c6d80ab9,main; none on release/bd343ad2a"
+  ],
+  "subclass_probe": "coordinator xarray_lexsort_subclass_type_probe.py yields only reportIncompatibleMethodOverride at 11:9 on all six builds; it is a static caller-side probe and does not establish or refute int reachability inside sortby"
+ },
+ "reachability": "int is a static artifact of undeclared elementwise __eq__/__ne__ on xarray protocols; line 213 branch is commented Not reachable yet; real ndarray == returns arrays. Runtime reachability by custom duck arrays not exhausted (coordinator runtime evidence not rerun)."
+}

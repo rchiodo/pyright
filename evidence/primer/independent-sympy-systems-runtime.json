@@ -1,0 +1,1110 @@
+{
+  "project": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\systems.py",
+  "equations": [
+    "Eq(Derivative(f(t), (t, 3)), (3*f(t) + 3*g(t))/t**3)",
+    "Eq(Derivative(g(t), (t, 3)), (3*f(t) + 3*g(t))/t**3)"
+  ],
+  "full_solver": {
+    "entrypoint": "dsolve_system",
+    "matcher": "type1",
+    "solution_count": 1,
+    "solutions": [
+      "Eq(f(t), -9*C1 - 6*C2*t - 3*C3*t**2 + 6*C4*t**3 + 9*C5*cos(sqrt(2)*log(t)) - 9*C6*sin(sqrt(2)*log(t)) + 3*sqrt(2)*(C5*sin(sqrt(2)*log(t)) + C6*cos(sqrt(2)*log(t))))",
+      "Eq(g(t), 9*C1 + 6*C2*t + 3*C3*t**2 + 6*C4*t**3 + 9*C5*cos(sqrt(2)*log(t)) - 9*C6*sin(sqrt(2)*log(t)) + 3*sqrt(2)*(C5*sin(sqrt(2)*log(t)) + C6*cos(sqrt(2)*log(t))))"
+    ],
+    "checksysodesol": "(True, [0, 0])",
+    "line_hits": {
+      "1899": 3,
+      "1907": 3,
+      "1910": 2,
+      "1918": 3
+    },
+    "helper_returns": [
+      {
+        "expression": "Add",
+        "return": "dict",
+        "count": 2
+      },
+      {
+        "expression": "Mul",
+        "return": "dict",
+        "count": 3
+      },
+      {
+        "expression": "Subs",
+        "return": "dict",
+        "count": 6
+      }
+    ],
+    "top_level_coefficients": [
+      {
+        "order": 1,
+        "type": "dict",
+        "keys": [
+          1
+        ]
+      },
+      {
+        "order": 2,
+        "type": "dict",
+        "keys": [
+          1,
+          2
+        ]
+      },
+      {
+        "order": 3,
+        "type": "dict",
+        "keys": [
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "update_arguments": [
+      {
+        "type": "dict",
+        "keys": [
+          1
+        ]
+      },
+      {
+        "type": "dict",
+        "keys": [
+          2
+        ]
+      },
+      {
+        "type": "dict",
+        "keys": [
+          1
+        ]
+      }
+    ]
+  },
+  "direct_reductions": [
+    {
+      "order": 3,
+      "matcher": "type1",
+      "reduced_equations": 6,
+      "reduced_functions": 6,
+      "line_hits": {
+        "1899": 3,
+        "1907": 3,
+        "1910": 2,
+        "1918": 3
+      },
+      "helper_returns": [
+        {
+          "expression": "Add",
+          "return": "dict",
+          "count": 2
+        },
+        {
+          "expression": "Mul",
+          "return": "dict",
+          "count": 3
+        },
+        {
+          "expression": "Subs",
+          "return": "dict",
+          "count": 6
+        }
+      ],
+      "top_level_coefficients": [
+        {
+          "order": 1,
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "order": 2,
+          "type": "dict",
+          "keys": [
+            1,
+            2
+          ]
+        },
+        {
+          "order": 3,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "update_arguments": [
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        }
+      ]
+    },
+    {
+      "order": 4,
+      "matcher": "type1",
+      "reduced_equations": 8,
+      "reduced_functions": 8,
+      "line_hits": {
+        "1899": 6,
+        "1907": 6,
+        "1910": 3,
+        "1918": 4
+      },
+      "helper_returns": [
+        {
+          "expression": "Add",
+          "return": "dict",
+          "count": 3
+        },
+        {
+          "expression": "Mul",
+          "return": "dict",
+          "count": 6
+        },
+        {
+          "expression": "Subs",
+          "return": "dict",
+          "count": 10
+        }
+      ],
+      "top_level_coefficients": [
+        {
+          "order": 1,
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "order": 2,
+          "type": "dict",
+          "keys": [
+            1,
+            2
+          ]
+        },
+        {
+          "order": 3,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "order": 4,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4
+          ]
+        }
+      ],
+      "update_arguments": [
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "order": 5,
+      "matcher": "type1",
+      "reduced_equations": 10,
+      "reduced_functions": 10,
+      "line_hits": {
+        "1899": 10,
+        "1907": 10,
+        "1910": 4,
+        "1918": 5
+      },
+      "helper_returns": [
+        {
+          "expression": "Add",
+          "return": "dict",
+          "count": 4
+        },
+        {
+          "expression": "Mul",
+          "return": "dict",
+          "count": 10
+        },
+        {
+          "expression": "Subs",
+          "return": "dict",
+          "count": 15
+        }
+      ],
+      "top_level_coefficients": [
+        {
+          "order": 1,
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "order": 2,
+          "type": "dict",
+          "keys": [
+            1,
+            2
+          ]
+        },
+        {
+          "order": 3,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "order": 4,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "order": 5,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "update_arguments": [
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            4
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "order": 6,
+      "matcher": "type1",
+      "reduced_equations": 12,
+      "reduced_functions": 12,
+      "line_hits": {
+        "1899": 15,
+        "1907": 15,
+        "1910": 5,
+        "1918": 6
+      },
+      "helper_returns": [
+        {
+          "expression": "Add",
+          "return": "dict",
+          "count": 5
+        },
+        {
+          "expression": "Mul",
+          "return": "dict",
+          "count": 15
+        },
+        {
+          "expression": "Subs",
+          "return": "dict",
+          "count": 21
+        }
+      ],
+      "top_level_coefficients": [
+        {
+          "order": 1,
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "order": 2,
+          "type": "dict",
+          "keys": [
+            1,
+            2
+          ]
+        },
+        {
+          "order": 3,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "order": 4,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "order": 5,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "order": 6,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        }
+      ],
+      "update_arguments": [
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            4
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            5
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            4
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        }
+      ]
+    },
+    {
+      "order": 7,
+      "matcher": "type1",
+      "reduced_equations": 14,
+      "reduced_functions": 14,
+      "line_hits": {
+        "1899": 21,
+        "1907": 21,
+        "1910": 6,
+        "1918": 7
+      },
+      "helper_returns": [
+        {
+          "expression": "Add",
+          "return": "dict",
+          "count": 6
+        },
+        {
+          "expression": "Mul",
+          "return": "dict",
+          "count": 21
+        },
+        {
+          "expression": "Subs",
+          "return": "dict",
+          "count": 28
+        }
+      ],
+      "top_level_coefficients": [
+        {
+          "order": 1,
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "order": 2,
+          "type": "dict",
+          "keys": [
+            1,
+            2
+          ]
+        },
+        {
+          "order": 3,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "order": 4,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "order": 5,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "order": 6,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "order": 7,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "update_arguments": [
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            4
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            5
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            4
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            4
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            6
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            5
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        }
+      ]
+    },
+    {
+      "order": 8,
+      "matcher": "type1",
+      "reduced_equations": 16,
+      "reduced_functions": 16,
+      "line_hits": {
+        "1899": 28,
+        "1907": 28,
+        "1910": 7,
+        "1918": 8
+      },
+      "helper_returns": [
+        {
+          "expression": "Add",
+          "return": "dict",
+          "count": 7
+        },
+        {
+          "expression": "Mul",
+          "return": "dict",
+          "count": 28
+        },
+        {
+          "expression": "Subs",
+          "return": "dict",
+          "count": 36
+        }
+      ],
+      "top_level_coefficients": [
+        {
+          "order": 1,
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "order": 2,
+          "type": "dict",
+          "keys": [
+            1,
+            2
+          ]
+        },
+        {
+          "order": 3,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3
+          ]
+        },
+        {
+          "order": 4,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4
+          ]
+        },
+        {
+          "order": 5,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "order": 6,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ]
+        },
+        {
+          "order": 7,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        },
+        {
+          "order": 8,
+          "type": "dict",
+          "keys": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ]
+        }
+      ],
+      "update_arguments": [
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            4
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            5
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            4
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            4
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            6
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            5
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            3
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            1
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            5
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            7
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            6
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            4
+          ]
+        },
+        {
+          "type": "dict",
+          "keys": [
+            2
+          ]
+        }
+      ]
+    }
+  ],
+  "unsupported_control": {
+    "input": "Symbol('plain')",
+    "helper_return": "None",
+    "keys": "AttributeError: 'NoneType' object has no attribute 'keys'",
+    "index": "TypeError: 'NoneType' object is not subscriptable",
+    "membership": "TypeError: argument of type 'NoneType' is not iterable",
+    "malformed_mul": "AttributeError: 'NoneType' object has no attribute 'keys'",
+    "malformed_add": "AttributeError: 'NoneType' object has no attribute 'keys'",
+    "scope": "The standalone copy is not a generated solver input.",
+    "probe_helper_ast_matches_original": true
+  }
+}

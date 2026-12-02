@@ -1,0 +1,824 @@
+{
+  "scope": "Independent replay only; no verdict for the four reserved records.",
+  "ids": [
+    3443,
+    3444,
+    3470,
+    3471
+  ],
+  "commit": "b57fefae2650597bd1a0f7fb3ce821015c25d317",
+  "parent": "bd343ad2adbbdedbfb748fc96a0fae7c0558d304",
+  "fixture_revision": "d9cea2908b5d87b16adfd4de9b7e20bcf3a30be7",
+  "replay_evidence": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pytensor-scalar-constant-independent-replay.json",
+  "runtime_control": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pytensor-scalar-constant-runtime-control.json",
+  "coordinator_runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-scalar-constant-runtime.json",
+  "files": {
+    "axis": {
+      "record_ids": [
+        3443,
+        3444
+      ],
+      "source": "Q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\basic.py",
+      "source_sha256": "2797beb0463dd2d3e6580a191dd077987343164ce7405bda79302bbbfb128c1c",
+      "site": [
+        2137,
+        24
+      ],
+      "selected_counts_release_parent_commit_main": [
+        129,
+        129,
+        127,
+        127
+      ],
+      "selected_file_equals_cached": false,
+      "unchanged_cached_only_diagnostic": [
+        [
+          3785,
+          27,
+          3785,
+          33,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"Variable[Unknown, Unknown] | list[Variable[Unknown, Unknown]] | Unknown\" cannot be assigned to parameter \"a\" of type \"ndarray[_AnyShape, dtype[Any]] | TensorVariable[Unknown, Unknown]\" in function \"moveaxis\"\n  Type \"Variable[Unknown, Unknown] | list[Variable[Unknown, Unknown]] | Unknown\" is not assignable to type \"ndarray[_AnyShape, dtype[Any]] | TensorVariable[Unknown, Unknown]\"\n    Type \"Variable[Unknown, Unknown]\" is not assignable to type \"ndarray[_AnyShape, dtype[Any]] | TensorVariable[Unknown, Unknown]\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"TensorVariable[Unknown, Unknown]\""
+        ]
+      ],
+      "full_file_parent_commit_delta": {
+        "removed": [
+          [
+            1533,
+            59,
+            1533,
+            63,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"item\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"item\" is unknown"
+          ],
+          [
+            2137,
+            24,
+            2137,
+            55,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Variable[Unknown, Unknown]\" is not assignable to type \"ConvertibleToInt\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"str\"\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"SupportsIndex\"\n  ..."
+          ],
+          [
+            2137,
+            24,
+            2137,
+            55,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Variable[Unknown, Unknown]\" is not assignable to type \"ConvertibleToInt\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"str\"\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"SupportsIndex\""
+          ]
+        ],
+        "added": [
+          [
+            1533,
+            59,
+            1533,
+            63,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"item\" for class \"TensorVariable[Unknown, Unknown]\"\n  Attribute \"item\" is unknown"
+          ]
+        ]
+      },
+      "argument_type_all_builds": "<subclass of int and Variable>",
+      "old_helper_result": "Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]",
+      "new_helper_result": "Unknown | <subclass of int and Variable> | <subclass of <subclass of int and Variable> and ndarray>"
+    },
+    "shape": {
+      "record_ids": [
+        3470,
+        3471
+      ],
+      "source": "Q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\xtensor\\shape.py",
+      "source_sha256": "4d6a8786cbafabf4f2e2ace05d13f5d4d77d09d18520f8d6898eb2ae3c3beb8f",
+      "site": [
+        451,
+        31
+      ],
+      "selected_counts_release_parent_commit_main": [
+        17,
+        17,
+        15,
+        15
+      ],
+      "selected_file_equals_cached": true,
+      "unchanged_cached_only_diagnostic": null,
+      "full_file_parent_commit_delta": {
+        "removed": [
+          [
+            451,
+            31,
+            451,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Variable[Unknown, Unknown]\" is not assignable to type \"ConvertibleToInt\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"str\"\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"SupportsIndex\"\n  ..."
+          ],
+          [
+            451,
+            31,
+            451,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Variable[Unknown, Unknown]\" is not assignable to type \"ConvertibleToInt\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"str\"\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Variable[Unknown, Unknown]\" is incompatible with protocol \"SupportsIndex\""
+          ]
+        ],
+        "added": []
+      },
+      "argument_type_all_builds": "TensorVariable[Unknown, Unknown]",
+      "old_helper_result": "Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]",
+      "new_helper_result": "Unknown | TensorVariable[Unknown, Unknown] | <subclass of TensorVariable and ndarray>"
+    }
+  },
+  "probes": {
+    "coordinator": {
+      "a28cce407": {
+        "error_locations": [
+          [
+            12,
+            24,
+            "reportArgumentType"
+          ],
+          [
+            12,
+            24,
+            "reportArgumentType"
+          ],
+          [
+            24,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            24,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            44,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            44,
+            16,
+            "reportArgumentType"
+          ]
+        ],
+        "reveals": [
+          "Type of \"constant\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"constant\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"constant\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"maybe_constant\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\""
+        ]
+      },
+      "bd343ad2a": {
+        "error_locations": [
+          [
+            12,
+            24,
+            "reportArgumentType"
+          ],
+          [
+            12,
+            24,
+            "reportArgumentType"
+          ],
+          [
+            24,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            24,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            44,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            44,
+            16,
+            "reportArgumentType"
+          ]
+        ],
+        "reveals": [
+          "Type of \"constant\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"constant\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"constant\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"maybe_constant\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\""
+        ]
+      },
+      "b57fefae2": {
+        "error_locations": [
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            44,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            44,
+            16,
+            "reportArgumentType"
+          ]
+        ],
+        "reveals": [
+          "Type of \"constant\" is \"Unknown | <subclass of int and Variable> | <subclass of <subclass of int and Variable> and ndarray>\"",
+          "Type of \"constant\" is \"Unknown | TensorVariable[Unknown, Unknown] | <subclass of TensorVariable and ndarray>\"",
+          "Type of \"constant\" is \"Unknown | Variable[Unknown, Unknown] | <subclass of Variable and ndarray>\"",
+          "Type of \"maybe_constant\" is \"Unknown | Variable[Unknown, Unknown] | <subclass of Variable and ndarray>\""
+        ]
+      },
+      "2981f9f1c": {
+        "error_locations": [
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            44,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            44,
+            16,
+            "reportArgumentType"
+          ]
+        ],
+        "reveals": [
+          "Type of \"constant\" is \"Unknown | <subclass of int and Variable> | <subclass of <subclass of int and Variable> and ndarray>\"",
+          "Type of \"constant\" is \"Unknown | TensorVariable[Unknown, Unknown] | <subclass of TensorVariable and ndarray>\"",
+          "Type of \"constant\" is \"Unknown | Variable[Unknown, Unknown] | <subclass of Variable and ndarray>\"",
+          "Type of \"maybe_constant\" is \"Unknown | Variable[Unknown, Unknown] | <subclass of Variable and ndarray>\""
+        ]
+      }
+    },
+    "controls": {
+      "a28cce407": {
+        "error_locations": [
+          [
+            8,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            8,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            12,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            12,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            20,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            20,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            26,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            26,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            46,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            46,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            55,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            55,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            61,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            61,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            65,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            65,
+            16,
+            "reportArgumentType"
+          ]
+        ],
+        "reveals": [
+          "Type of \"result\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"result\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"result\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"value.__int__\" is \"() -> NoReturn\"",
+          "Type of \"result\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\""
+        ]
+      },
+      "bd343ad2a": {
+        "error_locations": [
+          [
+            8,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            8,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            12,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            12,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            20,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            20,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            26,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            26,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            46,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            46,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            55,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            55,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            61,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            61,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            65,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            65,
+            16,
+            "reportArgumentType"
+          ]
+        ],
+        "reveals": [
+          "Type of \"result\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"result\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"result\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\"",
+          "Type of \"value.__int__\" is \"() -> NoReturn\"",
+          "Type of \"result\" is \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\""
+        ]
+      },
+      "b57fefae2": {
+        "error_locations": [
+          [
+            8,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            8,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            12,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            12,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            20,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            20,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            26,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            26,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            46,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            46,
+            16,
+            "reportArgumentType"
+          ]
+        ],
+        "reveals": [
+          "Type of \"result\" is \"Unknown | Variable[Unknown, Unknown] | <subclass of Variable and ndarray>\"",
+          "Type of \"result\" is \"Unknown | None\"",
+          "Type of \"result\" is \"Unknown | Constant[NoneTypeT] | <subclass of Constant[NoneTypeT] and ndarray>\"",
+          "Type of \"value.__int__\" is \"() -> NoReturn\"",
+          "Type of \"result\" is \"Unknown | TensorVariable[Unknown, Unknown] | <subclass of TensorVariable and ndarray>\""
+        ]
+      },
+      "2981f9f1c": {
+        "error_locations": [
+          [
+            8,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            8,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            12,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            12,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            20,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            20,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            26,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            26,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            30,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            36,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            40,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            46,
+            16,
+            "reportArgumentType"
+          ],
+          [
+            46,
+            16,
+            "reportArgumentType"
+          ]
+        ],
+        "reveals": [
+          "Type of \"result\" is \"Unknown | Variable[Unknown, Unknown] | <subclass of Variable and ndarray>\"",
+          "Type of \"result\" is \"Unknown | None\"",
+          "Type of \"result\" is \"Unknown | Constant[NoneTypeT] | <subclass of Constant[NoneTypeT] and ndarray>\"",
+          "Type of \"value.__int__\" is \"() -> NoReturn\"",
+          "Type of \"result\" is \"Unknown | TensorVariable[Unknown, Unknown] | <subclass of TensorVariable and ndarray>\""
+        ]
+      }
+    }
+  },
+  "false_flag_tensor_control": "Nested and staged int(get_scalar_constant_value(value, raise_not_constant=False)) with value: TensorVariable each lose two reportArgumentType errors after the commit. In the executed constructed control, a symbolic TensorVariable returns itself and int raises TypeError. However, int(value) directly is accepted on all builds and value.__int__ reveals () -> NoReturn, so this runtime failure alone does not establish a static typing-spec violation. The original assigned call sites use the default flag, not False.",
+  "preserved_controls": "Direct int(Variable), int(None), generic-Variable False (nested and staged), False with None (nested and staged), and NoneConst (nested and staged) retain their errors. The valid int control is accepted on every build.",
+  "limitations": [
+    "The axis selected-file replay consistently omits one unchanged cached moveaxis diagnostic at 3785:27; cause unestablished. The assigned same-line target diagnostics match exactly.",
+    "At axis 1533:59, the full selected-file parent/commit delta has an additional out-of-scope message replacement; the full delta is not limited to the assigned records.",
+    "The coordinator's NoneConst axis failure uses a runtime input outside the axis:int annotation.",
+    "The false-flag runtime control is constructed, not an original flagged call.",
+    "Runtime uses Python 3.12.13 and NumPy 2.5.5; the static primer uses Python 3.11.15 and NumPy 2.4.6.",
+    "Result types include Unknown; no claim that the displayed non-Unknown members model all possible runtime values.",
+    "No original-file full-project replay or evaluator-state trace; no product changes or publication."
+  ],
+  "replay_commands": [
+    "python -B C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pytensor_scalar_constant_replay.py",
+    "& 'C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pytensor_runtime_venv\\Scripts\\python.exe' -B 'C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pytensor_scalar_constant_runtime_control.py'",
+    "python -B C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pytensor_scalar_constant_assess.py"
+  ]
+}

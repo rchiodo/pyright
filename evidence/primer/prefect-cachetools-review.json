@@ -1,0 +1,9 @@
+{
+  "expected_removal_ids": [860, 869, 873, 875, 881, 885, 887, 889, 891, 893, 895, 897, 899, 902, 907],
+  "limitations": [
+    "The prior generic-constructor warnings were false for these empty caches.",
+    "Their disappearance in the primer is caused by removing the bundled stub when cachetools is missing, not by fixing inference; a missing-import diagnostic appears and invalid cache writes lose checking.",
+    "The separate cachetools 8.0.0 control uses Prefect's locked version and restores type checking on every build, but was not installed into the primer environment.",
+    "Runtime checks execute extracted original constructor expressions with stand-in values; no full Prefect project or integration test ran."
+  ]
+}

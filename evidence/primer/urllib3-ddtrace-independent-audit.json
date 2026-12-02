@@ -1,0 +1,24 @@
+{
+  "expected_ids": [
+    1134,
+    1157,
+    1158
+  ],
+  "qualified_regression_ids": [
+    307
+  ],
+  "exact_parent": "361c8ffc3",
+  "commit": "81d8253e1",
+  "all_original_selected_files_match_cached_sweeps": true,
+  "reciprocal_analyzer_typeshed_swaps_follow_stub": true,
+  "fresh_slice_and_unsafe_alias_controls": true,
+  "grpc_real_stream_returns_eof_in_isolated_runtime": true,
+  "httpretty_missing_source_rule_and_exit_change_confirmed": true,
+  "source_hashes_match": true,
+  "limitations": [
+    "Original analyses select one urllib3 and three dd-trace files, not full-project snapshots.",
+    "PySocks, grpcio, and httpretty were absent in the original primer environments.",
+    "grpcio and httpretty were installed separately for runtime checks without changing the primer venv.",
+    "The synthetic gRPC stream is not the dd-trace integration server; HTTPPretty made no request."
+  ]
+}

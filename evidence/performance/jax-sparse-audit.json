@@ -1,0 +1,66 @@
+{
+  "ids": [
+    354,
+    355,
+    356,
+    357,
+    358,
+    359
+  ],
+  "recommendations": {
+    "354": "expected bounded diagnostic detail change; false-positive warning persists",
+    "355": "expected wrapped callable detail change; keyword warning persists",
+    "356": "undetermined whether all removal of Unknown is justified",
+    "357": "expected bounded diagnostic detail change; false-positive warning persists",
+    "358": "undetermined whether all removal of Unknown is justified",
+    "359": "expected bounded diagnostic detail change; false-positive warning persists"
+  },
+  "parent": "bd343ad2adbbdedbfb748fc96a0fae7c0558d304",
+  "commit": "b57fefae2650597bd1a0f7fb3ce821015c25d317",
+  "selected_file_counts": {
+    "a28cce407": {
+      "filesAnalyzed": 1,
+      "errorCount": 20,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 5.858
+    },
+    "bd343ad2a": {
+      "filesAnalyzed": 1,
+      "errorCount": 19,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 7.028
+    },
+    "b57fefae2": {
+      "filesAnalyzed": 1,
+      "errorCount": 19,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 7.682
+    },
+    "2981f9f1c": {
+      "filesAnalyzed": 1,
+      "errorCount": 19,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 6.419
+    }
+  },
+  "checks": {
+    "all_target_full_messages_ranges_rules_and_severities_match": true,
+    "all_4_selected_file_multisets_match_sweeps": true,
+    "all_4_source_overlays_preserve_ordinary_diagnostics": true,
+    "exact_parent_commit_delta_contains_only_six_message_pairs": true,
+    "all_revealed_original_types_and_probe_diagnostics_match": true,
+    "five_source_extracted_original_test_bodies_pass_traced_and_untraced": true,
+    "direct_implementation_calls_and_high_level_jvp_succeed": true,
+    "24_input_shape_and_flag_combinations_match_runtime_tuple_contract": true
+  },
+  "unique_summary": "The original 418, 1418, 1534 warnings remain at the same ranges/rules, with the noniterable alternative widened from Literal[1] to int. In executed normal and zero-sparse/batched cases the actual fixed flags produce tuples, so the scalar alternative is still spurious at these sites. The 1418/1534 assignment messages also drop top-level Unknown; runtime samples do not prove this is correct for every dynamically supplied input. After unpacking, all three locals still contain Unknown.",
+  "wrapper_summary": "With zero vectorizations the nested result is unchanged; with one, functools.wraps supplies the original named signature as __wrapped__ but the actual wrapper accepts only *args and rejects keywords. The original code uses positional arguments. Both analyzer versions retain the assignment warning about keyword parameters; the new Wrapped type records the original signature and Unknown | Array return.",
+  "runtime_limitations": "Fixture JAX 0.12.2.dev source ran on CPU in a separate Python 3.12.13 environment with jaxlib 0.12.1 and NumPy 2.4.6, not the primer's Python 3.11 environment. Five unchanged test bodies were source-extracted with NumPy assertion shims, not run as the full JAX test suite. Runtime was instrumented only in-process to record calls and line hits.",
+  "static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-sparse-static.json",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-sparse-runtime.json",
+  "fixture_status": ""
+}

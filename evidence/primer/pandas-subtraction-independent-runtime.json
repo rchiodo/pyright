@@ -1,0 +1,62 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "Q:\\src\\primer-cmp\\base\\projects\\_pandas-stubs_venv\\Scripts\\python.exe",
+  "pandas": "3.1.1",
+  "numpy": "2.4.6",
+  "original_test_passed_with_real_fixtures_and_check_twice": {
+    "line": 263,
+    "type": "Series",
+    "dtype": "timedelta64[us]",
+    "length": 3,
+    "first_type": "Timedelta",
+    "first_seconds": 3600.0
+  },
+  "successful_controls": [
+    {
+      "case": "timestamp",
+      "dtype": "timedelta64[us]",
+      "first_type": "Timedelta"
+    },
+    {
+      "case": "timestamp_with_nat",
+      "dtype": "timedelta64[us]",
+      "first_type": "Timedelta"
+    }
+  ],
+  "failing_controls": [
+    {
+      "case": "integer",
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for -: 'numpy.ndarray' and 'Timestamp'"
+    },
+    {
+      "case": "timedelta",
+      "exception": "TypeError",
+      "message": "cannot subtract a datelike from a TimedeltaArray"
+    },
+    {
+      "case": "timezone_aware",
+      "exception": "TypeError",
+      "message": "Cannot subtract tz-naive and tz-aware datetime-like objects"
+    },
+    {
+      "case": "object_datetime",
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for -: 'numpy.ndarray' and 'Timestamp'"
+    }
+  ],
+  "subclass_controls": [
+    {
+      "class": "UntypedResultSeries",
+      "dtype": "int64",
+      "first_type": "int64"
+    },
+    {
+      "class": "TypedResultSeries",
+      "dtype": "int64",
+      "first_type": "int64"
+    }
+  ],
+  "all_runtime_observations_match_coordinator": true,
+  "fixture_note": "pyproject pins pandas 3.1.0; primer venv contains 3.1.1"
+}

@@ -1,0 +1,59 @@
+{
+  "python": "3.14.6 (main, Jun 11 2026, 00:00:00) [GCC 16.1.1 20260515 (Red Hat 16.1.1-2)]",
+  "pika": "1.4.4",
+  "tests": [
+    "/mnt/q/src/primer-cmp/base/projects/cki-lib/tests/test_messagequeue.py::TestMessageQueue::test_get_routing_key",
+    "/mnt/q/src/primer-cmp/base/projects/cki-lib/tests/test_messagequeue.py::TestMessageQueue::test_consume_one_error_on_timeout_callback_manual_ack",
+    "/mnt/q/src/primer-cmp/base/projects/cki-lib/tests/test_messagequeue.py::TestMessageQueue::test_consume_one_error_on_timeout_callback",
+    "/mnt/q/src/primer-cmp/base/projects/cki-lib/tests/test_misc.py::TestMisc::test_read_stream"
+  ],
+  "pytest_exit": 0,
+  "pytest_stdout": "....                                                                     [100%]\n4 passed in 6.58s\n",
+  "trace": {
+    "tuple": [
+      {
+        "type": "tuple",
+        "is_item": false,
+        "manual_ack": true
+      },
+      {
+        "type": "tuple",
+        "is_item": false,
+        "manual_ack": false
+      }
+    ],
+    "stream": [
+      {
+        "type": "BufferedReader",
+        "is_raw": false,
+        "is_buffered": true
+      }
+    ]
+  },
+  "consumer_cases": {
+    "normal": {
+      "type": "str",
+      "value": "test.route"
+    },
+    "empty": {
+      "type": "str",
+      "value": ""
+    },
+    "invalid_utf8": {
+      "type": "bytes",
+      "value": "ff"
+    },
+    "dead_letter": {
+      "type": "str",
+      "value": "original"
+    }
+  },
+  "none_encode_error": "AssertionError: A non-string value was supplied for self.routing_key",
+  "invalid_bytes_consumer_error": "AttributeError: 'bytes' object has no attribute 'casefold'",
+  "limitations": [
+    "Linux Python 3.14; static analysis targeted Python 3.11.",
+    "The unrelated cki_lib.gitlab import was replaced with a stub.",
+    "Delivery used real Pika framing and consume with constructed events, not a broker.",
+    "Broker acceptance of the invalid-UTF-8 control was not established."
+  ]
+}

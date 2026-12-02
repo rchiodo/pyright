@@ -1,0 +1,50 @@
+{
+  "ids": [
+    2728,
+    2729,
+    2730,
+    2731,
+    2751,
+    2752,
+    2753,
+    2754,
+    2921,
+    2922,
+    2923,
+    2924
+  ],
+  "expected_simplex_message_details": [
+    2728,
+    2729,
+    2730,
+    2731,
+    2751,
+    2752,
+    2753,
+    2754
+  ],
+  "expected_vector_override_details": [
+    2921,
+    2922
+  ],
+  "expected_vector_override_removals": [
+    2923,
+    2924
+  ],
+  "target_identities_match_cached_sweeps_on_four_revisions": true,
+  "simplex_file_multisets_match_cached_sweeps_on_four_revisions": true,
+  "vector_file_multisets_match_cached_sweeps": false,
+  "parent_commit_target_deltas_are_exact": true,
+  "original_tests_passed_twice": [
+    "test_simplex",
+    "test_lpmin_lpmax"
+  ],
+  "limitations": [
+    "The original matrix and list=False paths cannot return lists; both versions already diagnose those valid operations.",
+    "The list=True control demonstrates real nested and flat Expr lists but does not make the pre-existing false positives correct.",
+    "The vector selected-file runs differ from full sweeps at unrelated lines 320, 322, and 412.",
+    "Vector power controls cover ordinary VectorAdd and VectorMul instances; arbitrary subclasses are not proven safe.",
+    "The typed Expr consumer accepts a Vector.separate override that returns a dict and fails at runtime on both builds.",
+    "An in-memory generated sympy._version shim is needed in this shallow primer checkout."
+  ]
+}

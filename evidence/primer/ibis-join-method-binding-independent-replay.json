@@ -1,0 +1,890 @@
+{
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\ibis_join_method_binding_type_probe.py",
+  "probe_sha256": "8bfc86df7f562f4f9321961fc485b5b87ac2adc2587f07b16549a01393aedd8f",
+  "project": "Q:\\src\\primer-cmp\\base\\projects\\ibis",
+  "venv": "Q:\\src\\primer-cmp\\base\\projects\\_ibis_venv",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\pyrightconfig.json",
+        "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py"
+      ],
+      "cwd": "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796177117637",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "\"operation\" overrides method of same name in class \"Base\" with incompatible type \"_Wrapped[(self: Base, right: int, /, on: str), str, (self: Child, right: int, /, on: str), str]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 8
+              },
+              "end": {
+                "line": 15,
+                "character": 17
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"join.join\" is \"_Wrapped[(self: Table, right: Table, /, predicates: str | Sequence[str | BooleanColumn | tuple[str | Column | Deferred, str | Column | Deferred] | BooleanValue | bool] = (), *, how: Literal['inner', 'left', 'right', 'outer', 'asof', 'semi', 'anti', 'any_inner', 'any_left', 'cross', 'positional'] = \"inner\", lname: str = \"\", rname: str = \"{name}_right\"), Table, (self: Join, right: Table, /, predicates: Any = (), *, how: Literal['inner', 'left', 'right', 'outer', 'asof', 'semi', 'anti', 'any_inner', 'any_left', 'cross', 'positional'] = \"inner\", lname: str = \"\", rname: str = \"{name}_right\"), Join]\"",
+            "range": {
+              "start": {
+                "line": 21,
+                "character": 16
+              },
+              "end": {
+                "line": 21,
+                "character": 25
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"join.asof_join\" is \"_Wrapped[(self: Table, right: Table, /, on: str | BooleanColumn, predicates: str | Column | Sequence[str | Column] = (), *, tolerance: str | IntervalScalar | None = None, lname: str = \"\", rname: str = \"{name}_right\"), Table, (self: Table, right: Table, /, on: str | BooleanColumn, predicates: str | Column | Sequence[str | Column] = (), *, tolerance: str | IntervalScalar | None = None, lname: str = \"\", rname: str = \"{name}_right\"), Table]\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 16
+              },
+              "end": {
+                "line": 22,
+                "character": 30
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"list[str]\" cannot be assigned to parameter \"right\" of type \"Table\" in function \"__call__\"\n  \"list[str]\" is not assignable to \"Table\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 21
+              },
+              "end": {
+                "line": 23,
+                "character": 29
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 1 more positional argument",
+            "range": {
+              "start": {
+                "line": 24,
+                "character": 29
+              },
+              "end": {
+                "line": 24,
+                "character": 35
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 1 more positional argument",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 4
+              },
+              "end": {
+                "line": 25,
+                "character": 25
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 1 more positional argument",
+            "range": {
+              "start": {
+                "line": 26,
+                "character": 37
+              },
+              "end": {
+                "line": 26,
+                "character": 43
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 2 more positional arguments",
+            "range": {
+              "start": {
+                "line": 27,
+                "character": 4
+              },
+              "end": {
+                "line": 27,
+                "character": 15
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal['not a table']\" cannot be assigned to parameter \"self\" of type \"Join\" in function \"__call__\"\n  \"Literal['not a table']\" is not assignable to \"Join\"",
+            "range": {
+              "start": {
+                "line": 28,
+                "character": 14
+              },
+              "end": {
+                "line": 28,
+                "character": 27
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"list[str]\" cannot be assigned to parameter \"right\" of type \"Table\" in function \"__call__\"\n  \"list[str]\" is not assignable to \"Table\"",
+            "range": {
+              "start": {
+                "line": 28,
+                "character": 29
+              },
+              "end": {
+                "line": 28,
+                "character": 37
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"simple.operation\" is \"_Wrapped[(self: Base, right: int, /, on: str), str, (self: Child, right: int, /, on: str), str]\"",
+            "range": {
+              "start": {
+                "line": 29,
+                "character": 16
+              },
+              "end": {
+                "line": 29,
+                "character": 32
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument missing for parameter \"on\"",
+            "range": {
+              "start": {
+                "line": 30,
+                "character": 4
+              },
+              "end": {
+                "line": 30,
+                "character": 30
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 2 more positional arguments",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 4
+              },
+              "end": {
+                "line": 31,
+                "character": 22
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument missing for parameter \"on\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 4
+              },
+              "end": {
+                "line": 32,
+                "character": 45
+              }
+            },
+            "rule": "reportCallIssue"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 11,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 1.499
+        }
+      }
+    },
+    "373ab6471": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\373ab6471\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\pyrightconfig.json",
+        "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py"
+      ],
+      "cwd": "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796177121290",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "\"operation\" overrides method of same name in class \"Base\" with incompatible type \"_Wrapped[(self: Base, right: int, /, on: str), str, (self: Child, right: int, /, on: str), str]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 8
+              },
+              "end": {
+                "line": 15,
+                "character": 17
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"join.join\" is \"_Wrapped[(self: Table, right: Table, /, predicates: str | Sequence[str | BooleanColumn | tuple[str | Column | Deferred, str | Column | Deferred] | BooleanValue | bool] = (), *, how: Literal['inner', 'left', 'right', 'outer', 'asof', 'semi', 'anti', 'any_inner', 'any_left', 'cross', 'positional'] = \"inner\", lname: str = \"\", rname: str = \"{name}_right\"), Table, (self: Join, right: Table, /, predicates: Any = (), *, how: Literal['inner', 'left', 'right', 'outer', 'asof', 'semi', 'anti', 'any_inner', 'any_left', 'cross', 'positional'] = \"inner\", lname: str = \"\", rname: str = \"{name}_right\"), Join]\"",
+            "range": {
+              "start": {
+                "line": 21,
+                "character": 16
+              },
+              "end": {
+                "line": 21,
+                "character": 25
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"join.asof_join\" is \"_Wrapped[(self: Table, right: Table, /, on: str | BooleanColumn, predicates: str | Column | Sequence[str | Column] = (), *, tolerance: str | IntervalScalar | None = None, lname: str = \"\", rname: str = \"{name}_right\"), Table, (self: Table, right: Table, /, on: str | BooleanColumn, predicates: str | Column | Sequence[str | Column] = (), *, tolerance: str | IntervalScalar | None = None, lname: str = \"\", rname: str = \"{name}_right\"), Table]\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 16
+              },
+              "end": {
+                "line": 22,
+                "character": 30
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"list[str]\" cannot be assigned to parameter \"right\" of type \"Table\" in function \"__call__\"\n  \"list[str]\" is not assignable to \"Table\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 21
+              },
+              "end": {
+                "line": 23,
+                "character": 29
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 1 more positional argument",
+            "range": {
+              "start": {
+                "line": 24,
+                "character": 29
+              },
+              "end": {
+                "line": 24,
+                "character": 35
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 1 more positional argument",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 4
+              },
+              "end": {
+                "line": 25,
+                "character": 25
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 1 more positional argument",
+            "range": {
+              "start": {
+                "line": 26,
+                "character": 37
+              },
+              "end": {
+                "line": 26,
+                "character": 43
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 2 more positional arguments",
+            "range": {
+              "start": {
+                "line": 27,
+                "character": 4
+              },
+              "end": {
+                "line": 27,
+                "character": 15
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal['not a table']\" cannot be assigned to parameter \"self\" of type \"Join\" in function \"__call__\"\n  \"Literal['not a table']\" is not assignable to \"Join\"",
+            "range": {
+              "start": {
+                "line": 28,
+                "character": 14
+              },
+              "end": {
+                "line": 28,
+                "character": 27
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"list[str]\" cannot be assigned to parameter \"right\" of type \"Table\" in function \"__call__\"\n  \"list[str]\" is not assignable to \"Table\"",
+            "range": {
+              "start": {
+                "line": 28,
+                "character": 29
+              },
+              "end": {
+                "line": 28,
+                "character": 37
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"simple.operation\" is \"_Wrapped[(self: Base, right: int, /, on: str), str, (self: Child, right: int, /, on: str), str]\"",
+            "range": {
+              "start": {
+                "line": 29,
+                "character": 16
+              },
+              "end": {
+                "line": 29,
+                "character": 32
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument missing for parameter \"on\"",
+            "range": {
+              "start": {
+                "line": 30,
+                "character": 4
+              },
+              "end": {
+                "line": 30,
+                "character": 30
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 2 more positional arguments",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 4
+              },
+              "end": {
+                "line": 31,
+                "character": 22
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument missing for parameter \"on\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 4
+              },
+              "end": {
+                "line": 32,
+                "character": 45
+              }
+            },
+            "rule": "reportCallIssue"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 11,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 1.333
+        }
+      }
+    },
+    "4975f4534": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\4975f4534\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\pyrightconfig.json",
+        "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py"
+      ],
+      "cwd": "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796177125423",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "\"operation\" overrides method of same name in class \"Base\" with incompatible type \"_Wrapped[(self: Base, right: int, /, on: str), str, (self: Child, right: int, /, on: str), str]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 8
+              },
+              "end": {
+                "line": 15,
+                "character": 17
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"join.join\" is \"(right: Table, /, predicates: Any = (), *, how: Literal['inner', 'left', 'right', 'outer', 'asof', 'semi', 'anti', 'any_inner', 'any_left', 'cross', 'positional'] = \"inner\", lname: str = \"\", rname: str = \"{name}_right\") -> Join\"",
+            "range": {
+              "start": {
+                "line": 21,
+                "character": 16
+              },
+              "end": {
+                "line": 21,
+                "character": 25
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"join.asof_join\" is \"(right: Table, /, on: str | BooleanColumn, predicates: str | Column | Sequence[str | Column] = (), *, tolerance: str | IntervalScalar | None = None, lname: str = \"\", rname: str = \"{name}_right\") -> Table\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 16
+              },
+              "end": {
+                "line": 22,
+                "character": 30
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument missing for parameter \"on\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 4
+              },
+              "end": {
+                "line": 25,
+                "character": 25
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal['not a table']\" cannot be assigned to parameter \"right\" of type \"Table\"\n  \"Literal['not a table']\" is not assignable to \"Table\"",
+            "range": {
+              "start": {
+                "line": 26,
+                "character": 19
+              },
+              "end": {
+                "line": 26,
+                "character": 32
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 1 more positional argument",
+            "range": {
+              "start": {
+                "line": 27,
+                "character": 4
+              },
+              "end": {
+                "line": 27,
+                "character": 15
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal['not a table']\" cannot be assigned to parameter \"right\" of type \"Table\"\n  \"Literal['not a table']\" is not assignable to \"Table\"",
+            "range": {
+              "start": {
+                "line": 28,
+                "character": 14
+              },
+              "end": {
+                "line": 28,
+                "character": 27
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"simple.operation\" is \"(right: int, /, on: str) -> str\"",
+            "range": {
+              "start": {
+                "line": 29,
+                "character": 16
+              },
+              "end": {
+                "line": 29,
+                "character": 32
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 1 more positional argument",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 4
+              },
+              "end": {
+                "line": 31,
+                "character": 22
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal['not an integer']\" cannot be assigned to parameter \"right\" of type \"int\"\n  \"Literal['not an integer']\" is not assignable to \"int\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 21
+              },
+              "end": {
+                "line": 32,
+                "character": 37
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 7,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 1.393
+        }
+      }
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\pyrightconfig.json",
+        "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py"
+      ],
+      "cwd": "C:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.415",
+        "time": "1796177128810",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "\"operation\" overrides method of same name in class \"Base\" with incompatible type \"_Wrapped[(self: Base, right: int, /, on: str), str, (self: Child, right: int, /, on: str), str]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 8
+              },
+              "end": {
+                "line": 15,
+                "character": 17
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"join.join\" is \"(right: Table, /, predicates: Any = (), *, how: Literal['inner', 'left', 'right', 'outer', 'asof', 'semi', 'anti', 'any_inner', 'any_left', 'cross', 'positional'] = \"inner\", lname: str = \"\", rname: str = \"{name}_right\") -> Join\"",
+            "range": {
+              "start": {
+                "line": 21,
+                "character": 16
+              },
+              "end": {
+                "line": 21,
+                "character": 25
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"join.asof_join\" is \"(right: Table, /, on: str | BooleanColumn, predicates: str | Column | Sequence[str | Column] = (), *, tolerance: str | IntervalScalar | None = None, lname: str = \"\", rname: str = \"{name}_right\") -> Table\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 16
+              },
+              "end": {
+                "line": 22,
+                "character": 30
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument missing for parameter \"on\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 4
+              },
+              "end": {
+                "line": 25,
+                "character": 25
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal['not a table']\" cannot be assigned to parameter \"right\" of type \"Table\"\n  \"Literal['not a table']\" is not assignable to \"Table\"",
+            "range": {
+              "start": {
+                "line": 26,
+                "character": 19
+              },
+              "end": {
+                "line": 26,
+                "character": 32
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 1 more positional argument",
+            "range": {
+              "start": {
+                "line": 27,
+                "character": 4
+              },
+              "end": {
+                "line": 27,
+                "character": 15
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal['not a table']\" cannot be assigned to parameter \"right\" of type \"Table\"\n  \"Literal['not a table']\" is not assignable to \"Table\"",
+            "range": {
+              "start": {
+                "line": 28,
+                "character": 14
+              },
+              "end": {
+                "line": 28,
+                "character": 27
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"simple.operation\" is \"(right: int, /, on: str) -> str\"",
+            "range": {
+              "start": {
+                "line": 29,
+                "character": 16
+              },
+              "end": {
+                "line": 29,
+                "character": 32
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Expected 1 more positional argument",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 4
+              },
+              "end": {
+                "line": 31,
+                "character": 22
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\AppData\\Local\\Temp\\ibis_join_binding_njzhqxhr\\ibis_join_method_binding_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal['not an integer']\" cannot be assigned to parameter \"right\" of type \"int\"\n  \"Literal['not an integer']\" is not assignable to \"int\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 21
+              },
+              "end": {
+                "line": 32,
+                "character": 37
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 7,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 1.402
+        }
+      }
+    }
+  },
+  "config": {
+    "extraPaths": [
+      "Q:\\src\\primer-cmp\\base\\projects\\ibis"
+    ],
+    "typeCheckingMode": "standard"
+  }
+}

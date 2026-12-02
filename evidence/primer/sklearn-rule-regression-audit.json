@@ -1,0 +1,60 @@
+{
+  "ids": [
+    576,
+    577
+  ],
+  "runtime_python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "minimal_probe_sha256": "46a348087a43711e49aebf089a17efb9fc6625e5071c9154018fadc0689fcd39",
+  "minimal_runtime_shape": [
+    1
+  ],
+  "minimal_results": {
+    "function-a28cce407": {
+      "error_count": 0,
+      "sha256": "2e4965c4d2d29e2dc5275d9b288767a01f5d98e795beb5a4f3f80871e4c281ea"
+    },
+    "function-373ab6471": {
+      "error_count": 0,
+      "sha256": "6c35019d877cc71a907405389d6282af10569c73d4ff8e536d60822044fa6f99"
+    },
+    "function-4975f4534": {
+      "error_count": 1,
+      "sha256": "8c5d3e9bc086ed8952bf94c9900345e1c044ddd7397fadd44692999fa338103d"
+    },
+    "function-2981f9f1c": {
+      "error_count": 1,
+      "sha256": "0a197609b0efcaf0d3fb04ec0226ac3fc4221ed1f7b7a3d239132be4700f8d27"
+    },
+    "attribute-a28cce407": {
+      "error_count": 1,
+      "sha256": "d5d9b0675fc6fc3907b1f59b95d82fdc7951d37d9dc9ceba6e6770d88ca71d00"
+    },
+    "attribute-373ab6471": {
+      "error_count": 1,
+      "sha256": "91de3868602553ac4804e68c8cc7244cde38f1664d3653d2c8ba75e72befb6be"
+    },
+    "attribute-4975f4534": {
+      "error_count": 0,
+      "sha256": "19fcc124cf79f4de4b539cb603beff61403c0acb4963817b61860802dd77af12"
+    },
+    "attribute-2981f9f1c": {
+      "error_count": 0,
+      "sha256": "10e50fc252cc688d16dbb258b0dbf1c00866f6c6ee6ba10c3185cf3d95663ca7"
+    }
+  },
+  "original_rule_replay": "sklearn-rule-original-audit.json",
+  "original_default_and_runtime_replay": "sklearn-message-refinements-audit.json",
+  "isolated_stub_replay": "sklearn-functools-isolation.json",
+  "isolation_counts": {
+    "4975f4534-4975f4534-commit": 2,
+    "4975f4534-4975f4534-parent": 0,
+    "4975f4534-4975f4534-commit-without-get": 0,
+    "373ab6471-373ab6471-commit": 2
+  },
+  "limitations": [
+    "The original warnings already existed under the primer's saved default configuration.",
+    "The newly visible false warnings are conditional on enabling reportFunctionMemberAccess while disabling reportAttributeAccessIssue.",
+    "The original getter ran on a synthetic fitted instance; no full sklearn import, estimator fit, or pytest ran.",
+    "The stub isolation shows a causal effect in this selected context, not that the overload is generally wrong."
+  ]
+}

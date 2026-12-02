@@ -1,0 +1,73 @@
+{
+  "expected_protocol_detail_ids": [
+    501,
+    504
+  ],
+  "incorrect_tuple_detail_ids": [
+    508,
+    509
+  ],
+  "original_audit_sha256": "39caf93bf4dbb0045c5441edb2ae9409f51de7566a9f0db08facb1785a6c4c76",
+  "probe_sha256": "cf73ecad737ecc07932598eaaac62811693197a47216e173e2fc759f1dd247dd",
+  "probe_runtime_command": [
+    "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_gpr_unbound_tuple_regression.py"
+  ],
+  "probe_runtime_exit": 0,
+  "probe_runtime_stderr": "",
+  "probe_replays": {
+    "a28cce407": {
+      "sha256": "2960e239c095ebb06284fa2e91795916a3a15bc90802b507f74a339aed6fbb4c",
+      "reveals": [
+        "Type of \"left\" is \"tuple[Unknown, Any | Unbound]\"",
+        "Type of \"left\" is \"tuple[int, Any | Unbound]\""
+      ],
+      "error_lines": []
+    },
+    "e55d93481": {
+      "sha256": "5d4513c8bfdb8d6c70cbf69c30e346977ed2f4353ad6ead2ef6535b6b6c8091e",
+      "reveals": [
+        "Type of \"left\" is \"tuple[Unknown, Any | Unbound]\"",
+        "Type of \"left\" is \"tuple[int, Any | Unbound]\""
+      ],
+      "error_lines": []
+    },
+    "e6d4bda98": {
+      "sha256": "a122aa3b29e7bb87b9ed3b0a7bc8eea574b359a6a6ce061e42fea1c50526d02c",
+      "reveals": [
+        "Type of \"left\" is \"tuple[Unknown, Any | Unbound]\"",
+        "Type of \"left\" is \"tuple[int, Any | Unbound]\""
+      ],
+      "error_lines": [
+        17,
+        33,
+        41
+      ]
+    },
+    "2981f9f1c": {
+      "sha256": "90e231162ddf1e2fcf0bce3077f1382075a637baae2fced1300a530d09602a83",
+      "reveals": [
+        "Type of \"left\" is \"tuple[Unknown, Any | Unbound]\"",
+        "Type of \"left\" is \"tuple[int, Any | Unbound]\""
+      ],
+      "error_lines": [
+        17,
+        33,
+        41
+      ]
+    }
+  },
+  "probe_lines": {
+    "compare": 17,
+    "compare_typed": 33,
+    "gradual": 37,
+    "invalid": 41
+  },
+  "limitations": [
+    "501/504 assess protocol explanation text, not validity of the existing warnings for all custom kernels.",
+    "508/509 are changed details at already-diagnosed spans, not newly added top-level primer messages.",
+    "The original tests and Cholesky calls were source-extracted and exercised for selected synthetic fitted state and RBF data; no full sklearn import, estimator fit, or pytest ran.",
+    "The reduced gradual comparison repro suppresses an existing false possibly-unbound warning at the return; both checks use the same unmodified bool.",
+    "Array-gradient tuple comparisons can raise on equal leading values; the claim is not that arbitrary tuple comparisons always succeed."
+  ]
+}

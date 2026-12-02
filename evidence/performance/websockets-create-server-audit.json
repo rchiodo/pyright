@@ -1,0 +1,882 @@
+{
+  "runtime": {
+    "host_without_port": {
+      "addresses": [
+        [
+          "127.0.0.1",
+          52288
+        ]
+      ],
+      "success": true
+    },
+    "preexisting_socket": {
+      "addresses": [
+        [
+          "127.0.0.1",
+          52289
+        ]
+      ],
+      "success": true
+    },
+    "missing_host_port_and_socket": "ValueError: Neither host/port nor sock were specified",
+    "conflicting_host_and_socket": "ValueError: host/port and sock can not be specified at the same time"
+  },
+  "static": {
+    "original": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\websockets",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.38
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 685,
+                "character": 25
+              },
+              "end": {
+                "line": 685,
+                "character": 83
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Argument of type \"int | None\" cannot be assigned to parameter \"port\" of type \"int\" in function \"create_server\"\n  Type \"int | None\" is not assignable to type \"int\"\n    \"None\" is not assignable to \"int\"",
+            "range": {
+              "start": {
+                "line": 685,
+                "character": 68
+              },
+              "end": {
+                "line": 685,
+                "character": 72
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Declaration \"protocol_select_subprotocol\" is obscured by a declaration of the same name",
+            "range": {
+              "start": {
+                "line": 693,
+                "character": 8
+              },
+              "end": {
+                "line": 693,
+                "character": 35
+              }
+            },
+            "rule": "reportRedeclaration"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Type \"None\" is not assignable to declared type \"(protocol: ServerProtocol, subprotocols: Sequence[Subprotocol]) -> (Subprotocol | None)\"\n  Type \"None\" is not assignable to type \"(protocol: ServerProtocol, subprotocols: Sequence[Subprotocol]) -> (Subprotocol | None)\"",
+            "range": {
+              "start": {
+                "line": 699,
+                "character": 12
+              },
+              "end": {
+                "line": 699,
+                "character": 16
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Parameter declaration \"check_credentials\" is obscured by a declaration of the same name",
+            "range": {
+              "start": {
+                "line": 815,
+                "character": 4
+              },
+              "end": {
+                "line": 815,
+                "character": 21
+              }
+            },
+            "rule": "reportRedeclaration"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "\"Never\" is not awaitable",
+            "range": {
+              "start": {
+                "line": 912,
+                "character": 38
+              },
+              "end": {
+                "line": 912,
+                "character": 55
+              }
+            },
+            "rule": "reportGeneralTypeIssues"
+          }
+        ]
+      },
+      "361c8ffc3": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\websockets",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.315
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 685,
+                "character": 25
+              },
+              "end": {
+                "line": 685,
+                "character": 83
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Argument of type \"int | None\" cannot be assigned to parameter \"port\" of type \"int\" in function \"create_server\"\n  Type \"int | None\" is not assignable to type \"int\"\n    \"None\" is not assignable to \"int\"",
+            "range": {
+              "start": {
+                "line": 685,
+                "character": 68
+              },
+              "end": {
+                "line": 685,
+                "character": 72
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Declaration \"protocol_select_subprotocol\" is obscured by a declaration of the same name",
+            "range": {
+              "start": {
+                "line": 693,
+                "character": 8
+              },
+              "end": {
+                "line": 693,
+                "character": 35
+              }
+            },
+            "rule": "reportRedeclaration"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Type \"None\" is not assignable to declared type \"(protocol: ServerProtocol, subprotocols: Sequence[Subprotocol]) -> (Subprotocol | None)\"\n  Type \"None\" is not assignable to type \"(protocol: ServerProtocol, subprotocols: Sequence[Subprotocol]) -> (Subprotocol | None)\"",
+            "range": {
+              "start": {
+                "line": 699,
+                "character": 12
+              },
+              "end": {
+                "line": 699,
+                "character": 16
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Parameter declaration \"check_credentials\" is obscured by a declaration of the same name",
+            "range": {
+              "start": {
+                "line": 815,
+                "character": 4
+              },
+              "end": {
+                "line": 815,
+                "character": 21
+              }
+            },
+            "rule": "reportRedeclaration"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "\"Never\" is not awaitable",
+            "range": {
+              "start": {
+                "line": 912,
+                "character": 38
+              },
+              "end": {
+                "line": 912,
+                "character": 55
+              }
+            },
+            "rule": "reportGeneralTypeIssues"
+          }
+        ]
+      },
+      "81d8253e1": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\websockets",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 4,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.252
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Declaration \"protocol_select_subprotocol\" is obscured by a declaration of the same name",
+            "range": {
+              "start": {
+                "line": 693,
+                "character": 8
+              },
+              "end": {
+                "line": 693,
+                "character": 35
+              }
+            },
+            "rule": "reportRedeclaration"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Type \"None\" is not assignable to declared type \"(protocol: ServerProtocol, subprotocols: Sequence[Subprotocol]) -> (Subprotocol | None)\"\n  Type \"None\" is not assignable to type \"(protocol: ServerProtocol, subprotocols: Sequence[Subprotocol]) -> (Subprotocol | None)\"",
+            "range": {
+              "start": {
+                "line": 699,
+                "character": 12
+              },
+              "end": {
+                "line": 699,
+                "character": 16
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Parameter declaration \"check_credentials\" is obscured by a declaration of the same name",
+            "range": {
+              "start": {
+                "line": 815,
+                "character": 4
+              },
+              "end": {
+                "line": 815,
+                "character": 21
+              }
+            },
+            "rule": "reportRedeclaration"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "\"Never\" is not awaitable",
+            "range": {
+              "start": {
+                "line": 912,
+                "character": 38
+              },
+              "end": {
+                "line": 912,
+                "character": 55
+              }
+            },
+            "rule": "reportGeneralTypeIssues"
+          }
+        ]
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\websockets",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 4,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.182
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Declaration \"protocol_select_subprotocol\" is obscured by a declaration of the same name",
+            "range": {
+              "start": {
+                "line": 693,
+                "character": 8
+              },
+              "end": {
+                "line": 693,
+                "character": 35
+              }
+            },
+            "rule": "reportRedeclaration"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Type \"None\" is not assignable to declared type \"(protocol: ServerProtocol, subprotocols: Sequence[Subprotocol]) -> (Subprotocol | None)\"\n  Type \"None\" is not assignable to type \"(protocol: ServerProtocol, subprotocols: Sequence[Subprotocol]) -> (Subprotocol | None)\"",
+            "range": {
+              "start": {
+                "line": 699,
+                "character": 12
+              },
+              "end": {
+                "line": 699,
+                "character": 16
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "Parameter declaration \"check_credentials\" is obscured by a declaration of the same name",
+            "range": {
+              "start": {
+                "line": 815,
+                "character": 4
+              },
+              "end": {
+                "line": 815,
+                "character": 21
+              }
+            },
+            "rule": "reportRedeclaration"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\websockets\\src\\websockets\\asyncio\\server.py",
+            "severity": "error",
+            "message": "\"Never\" is not awaitable",
+            "range": {
+              "start": {
+                "line": 912,
+                "character": 38
+              },
+              "end": {
+                "line": 912,
+                "character": 55
+              }
+            },
+            "rule": "reportGeneralTypeIssues"
+          }
+        ]
+      }
+    },
+    "probe": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\websockets",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.743
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 17
+              },
+              "end": {
+                "line": 17,
+                "character": 66
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"int | None\" cannot be assigned to parameter \"port\" of type \"int\" in function \"create_server\"\n  Type \"int | None\" is not assignable to type \"int\"\n    \"None\" is not assignable to \"int\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 51
+              },
+              "end": {
+                "line": 17,
+                "character": 55
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 17
+              },
+              "end": {
+                "line": 22,
+                "character": 63
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"port\" of type \"int\" in function \"create_server\"\n  \"None\" is not assignable to \"int\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 58
+              },
+              "end": {
+                "line": 22,
+                "character": 62
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 17
+              },
+              "end": {
+                "line": 42,
+                "character": 74
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal['127.0.0.1']\" cannot be assigned to parameter \"host\" of type \"None\" in function \"create_server\"\n  \"Literal['127.0.0.1']\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 45
+              },
+              "end": {
+                "line": 42,
+                "character": 56
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "361c8ffc3": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\websockets",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.853
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 17
+              },
+              "end": {
+                "line": 17,
+                "character": 66
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"int | None\" cannot be assigned to parameter \"port\" of type \"int\" in function \"create_server\"\n  Type \"int | None\" is not assignable to type \"int\"\n    \"None\" is not assignable to \"int\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 51
+              },
+              "end": {
+                "line": 17,
+                "character": 55
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 17
+              },
+              "end": {
+                "line": 22,
+                "character": 63
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"port\" of type \"int\" in function \"create_server\"\n  \"None\" is not assignable to \"int\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 58
+              },
+              "end": {
+                "line": 22,
+                "character": 62
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 17
+              },
+              "end": {
+                "line": 42,
+                "character": 74
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal['127.0.0.1']\" cannot be assigned to parameter \"host\" of type \"None\" in function \"create_server\"\n  \"Literal['127.0.0.1']\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 45
+              },
+              "end": {
+                "line": 42,
+                "character": 56
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "81d8253e1": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\websockets",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 4,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.449
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 17
+              },
+              "end": {
+                "line": 32,
+                "character": 56
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"port\" of type \"int\" in function \"create_server\"\n  \"None\" is not assignable to \"int\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 51
+              },
+              "end": {
+                "line": 32,
+                "character": 55
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 17
+              },
+              "end": {
+                "line": 42,
+                "character": 74
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"socket\" cannot be assigned to parameter \"sock\" of type \"None\" in function \"create_server\"\n  \"socket\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 69
+              },
+              "end": {
+                "line": 42,
+                "character": 73
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\websockets",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 4,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.699
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 17
+              },
+              "end": {
+                "line": 32,
+                "character": 56
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"port\" of type \"int\" in function \"create_server\"\n  \"None\" is not assignable to \"int\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 51
+              },
+              "end": {
+                "line": 32,
+                "character": 55
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "No overloads for \"create_server\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 17
+              },
+              "end": {
+                "line": 42,
+                "character": 74
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\websockets_create_server_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"socket\" cannot be assigned to parameter \"sock\" of type \"None\" in function \"create_server\"\n  \"socket\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 69
+              },
+              "end": {
+                "line": 42,
+                "character": 73
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "Servers bind only 127.0.0.1 and close before the process exits.",
+    "The generic **kwargs controls reflect the actual forwarding signature, not a fully statically known socket argument."
+  ]
+}

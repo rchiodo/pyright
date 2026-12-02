@@ -1,0 +1,73 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "project_revision": "6bc6ba28868ca67d99d42329361fbda60cdbe85a",
+  "source_sha256": {
+    "flows": "a71575a115423b890b2fe2da2fa70b5d30c927d37c1380ecc1e6ca9da7a76c83",
+    "credentials": "46694d134b07905b293a9ee116cb7c7594e8b17c0439d060f7f3d09ae0cac3ab",
+    "azure_tests": "cf17ae5c98c5b08bc5810d131546167e5daf88d1b517a3f4baff75273fa4f4b2",
+    "azure_fixtures": "09c1e02fe0980c9e950afcd38e03ba3bd7a09850b75589579275d7b9f1282fcc",
+    "dask_tests": "ccc7740f21b88ec4220cbccb859dbb7f7d408145496b8dc757985e934f3b5185",
+    "dbt_runner": "a82329e78a6b62765839a522710f4b6e12491d821e8e93ad2306e29ca677bc60",
+    "dbt_tests": "2f4d7a7a56285bc4d43392639131fe01874fe4ddc9bce4be3e6130647f125aaf"
+  },
+  "dependency_versions": {
+    "azure-storage-blob": "12.31.1",
+    "aiohttp": "3.14.5",
+    "dask": "2026.11.0",
+    "pandas": "3.1.1",
+    "numpy": "2.4.6"
+  },
+  "test_cases": [
+    "test_get_blob_container_client",
+    "test_get_blob_client",
+    "test_successful_dataframe_flow_run",
+    "test_invoke_with_callbacks_in_flow_context"
+  ],
+  "target_visits": [
+    {
+      "id": 909,
+      "type": "ContainerClient",
+      "is_none": false
+    },
+    {
+      "id": 910,
+      "type": "BlobClient",
+      "is_none": false
+    },
+    {
+      "id": 911,
+      "type": "BlobClient",
+      "is_none": false
+    },
+    {
+      "id": 912,
+      "type": "Series",
+      "is_none": false
+    },
+    {
+      "id": 1091,
+      "type": "Mock",
+      "is_none": false
+    }
+  ],
+  "flow_result_types": [
+    "ContainerClient",
+    "BlobClient",
+    "NoneType",
+    "NoneType",
+    "Series",
+    "Mock"
+  ],
+  "guard_rejects_none": [
+    "test_get_blob_container_client",
+    "test_get_blob_client"
+  ],
+  "dbt_mock_callbacks": 1,
+  "limitations": [
+    "Original Flow.__call__ is source-extracted, but the flow engine directly invokes the function.",
+    "Azure credential methods are source-extracted with a synthetic credential receiver; actual Azure SDK client constructors use the original fake connection string, with no network request.",
+    "Dask and pandas are real, but task submission runs immediately instead of using a Prefect Dask runner or cluster.",
+    "The original dbt invoke and _invoke_with_hooks methods run with synthetic settings, context, CLI and a mocked dbt runner; dbt and a Prefect server do not run.",
+    "Azure and Dask were installed in session scratch because the primer environment lacks them; its static input remains unchanged."
+  ]
+}

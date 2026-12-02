@@ -1,0 +1,71 @@
+{
+  "expected_ids": [
+    610,
+    677,
+    811,
+    812,
+    1234,
+    1235,
+    1627,
+    1638,
+    1659,
+    1702,
+    1852,
+    1853,
+    1869,
+    2418,
+    2419,
+    2423,
+    2551,
+    2552
+  ],
+  "regression_ids": [
+    1537,
+    1538,
+    2446,
+    2447,
+    2448,
+    2927,
+    2992,
+    3016,
+    3017
+  ],
+  "undetermined_ids": [],
+  "snapshot_paths_verified": 28,
+  "parent_commits_verified": {
+    "b57fefae2": "bd343ad2a",
+    "e6d4bda98": "e55d93481",
+    "bcdd89225": "c2b4c6d71",
+    "4975f4534": "373ab6471",
+    "3c6d80ab9": "bcdd89225"
+  },
+  "runtime_source_fingerprints_verified": [
+    "sklearn-label-dtype-runtime.json",
+    "sympy-sort-key-literals-runtime.json",
+    "sympy-mpz-division-runtime-python.json",
+    "sympy-mpz-division-runtime-gmpy.json",
+    "sympy-mpz-division-runtime-flint.json",
+    "sympy-dup-flint-removals-runtime.json",
+    "sympy-quaternion-reverse-mul-runtime.json",
+    "sympy-bcdd-refine-egypt-runtime.json",
+    "ibis-join-method-binding-runtime.json",
+    "sympy-fourier-series-sequences-runtime.json",
+    "static-frame-iterator-arguments-runtime.json",
+    "sympy-mathml-ordered-factors-runtime.json",
+    "sympy-hyperexpand-index-runtime.json"
+  ],
+  "ordinary_overlay_scope_checked": {
+    "mpz_187_file": true,
+    "flint_selected_file": true,
+    "refine_selected_equals_sweep": true,
+    "sklearn_label_selected_file": true
+  },
+  "limitations": [
+    "Selected-file FLINT diagnostics do not all match the sweep; target messages do.",
+    "Selected multiclass test and full/sweep snapshots contain unrelated scope-sensitive differences.",
+    "Intermediate sort-key, quaternion and Egyptian/refine full-project snapshots are unavailable.",
+    "Ibis evidence uses 15-file sweeps without full-project JSON.",
+    "Static-frame evidence uses six-file sweeps and a Python 3.12 runtime, not the primer's Python 3.11.",
+    "Fourier precision regression is bounded to the witnessed nonempty helper paths; finite empty sequences are a separate real constructor behavior."
+  ]
+}

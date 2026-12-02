@@ -1,0 +1,176 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "Q:\\src\\primer-cmp\\base\\projects\\_pandas-stubs_venv\\Scripts\\python.exe",
+  "pandas": "3.1.1",
+  "numpy": "2.4.6",
+  "original_tests_passed_with_real_and_recording_check": [
+    {
+      "test": "test_types_unique",
+      "observation": {
+        "line": 1736,
+        "type": "ndarray",
+        "is_ndarray": true,
+        "ndim": 1,
+        "length": 2,
+        "dtype": "int64"
+      },
+      "total_check_calls": 1
+    },
+    {
+      "test": "test_types_to_numpy",
+      "observation": {
+        "line": 2159,
+        "type": "ndarray",
+        "is_ndarray": true,
+        "ndim": 1,
+        "length": 0,
+        "dtype": "object"
+      },
+      "total_check_calls": 117
+    }
+  ],
+  "cases": [
+    {
+      "case": "integer",
+      "series_dtype": "int64",
+      "unique_type": "ndarray",
+      "unique_is_ndarray": true,
+      "unique_has_tobytes": true,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "int64"
+    },
+    {
+      "case": "float",
+      "series_dtype": "float64",
+      "unique_type": "ndarray",
+      "unique_is_ndarray": true,
+      "unique_has_tobytes": true,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "float64"
+    },
+    {
+      "case": "bool",
+      "series_dtype": "bool",
+      "unique_type": "ndarray",
+      "unique_is_ndarray": true,
+      "unique_has_tobytes": true,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "bool"
+    },
+    {
+      "case": "timestamp",
+      "series_dtype": "datetime64[us]",
+      "unique_type": "DatetimeArray",
+      "unique_is_ndarray": false,
+      "unique_has_tobytes": false,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "datetime64[us]"
+    },
+    {
+      "case": "timedelta",
+      "series_dtype": "timedelta64[us]",
+      "unique_type": "TimedeltaArray",
+      "unique_is_ndarray": false,
+      "unique_has_tobytes": false,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "timedelta64[us]"
+    },
+    {
+      "case": "timezone",
+      "series_dtype": "datetime64[us, UTC]",
+      "unique_type": "DatetimeArray",
+      "unique_is_ndarray": false,
+      "unique_has_tobytes": false,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "object"
+    },
+    {
+      "case": "period",
+      "series_dtype": "period[M]",
+      "unique_type": "PeriodArray",
+      "unique_is_ndarray": false,
+      "unique_has_tobytes": false,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "object"
+    },
+    {
+      "case": "categorical",
+      "series_dtype": "category",
+      "unique_type": "Categorical",
+      "unique_is_ndarray": false,
+      "unique_has_tobytes": false,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "object"
+    },
+    {
+      "case": "nullable_integer",
+      "series_dtype": "Int64",
+      "unique_type": "IntegerArray",
+      "unique_is_ndarray": false,
+      "unique_has_tobytes": false,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "float64"
+    },
+    {
+      "case": "nullable_string",
+      "series_dtype": "string",
+      "unique_type": "ArrowStringArray",
+      "unique_is_ndarray": false,
+      "unique_has_tobytes": false,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "object"
+    },
+    {
+      "case": "object",
+      "series_dtype": "object",
+      "unique_type": "ndarray",
+      "unique_is_ndarray": true,
+      "unique_has_tobytes": true,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "object"
+    },
+    {
+      "case": "empty",
+      "series_dtype": "object",
+      "unique_type": "ndarray",
+      "unique_is_ndarray": true,
+      "unique_has_tobytes": true,
+      "to_numpy_type": "ndarray",
+      "to_numpy_ndim": 1,
+      "to_numpy_dtype": "object"
+    }
+  ],
+  "unique_tobytes_failures": {
+    "timestamp": {
+      "type": "AttributeError",
+      "message": "'DatetimeArray' object has no attribute 'tobytes'"
+    },
+    "timedelta": {
+      "type": "AttributeError",
+      "message": "'TimedeltaArray' object has no attribute 'tobytes'"
+    },
+    "categorical": {
+      "type": "AttributeError",
+      "message": "'Categorical' object has no attribute 'tobytes'"
+    },
+    "nullable_integer": {
+      "type": "AttributeError",
+      "message": "'IntegerArray' object has no attribute 'tobytes'"
+    }
+  },
+  "matrix_and_original_observations_match_coordinator": true,
+  "minimal_stdout": "AttributeError 'DatetimeArray' object has no attribute 'tobytes'\n",
+  "minimal_stderr": "Runtime type is 'ndarray'\nRuntime type is 'DatetimeArray'\n",
+  "fixture_note": "pyproject pins pandas 3.1.0; primer venv contains 3.1.1"
+}

@@ -1,0 +1,661 @@
+{
+  "records": [
+    {
+      "id": 151,
+      "proj": "xarray",
+      "file": "xarray/computation/computation.py",
+      "line": 967,
+      "col": 58,
+      "attr": "b57fefae2",
+      "kind": "removed",
+      "old": "Cannot access attribute \"where\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"where\" is unknown",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 176,
+      "proj": "xarray",
+      "file": "xarray/core/variable.py",
+      "line": 2492,
+      "col": 22,
+      "attr": "b57fefae2",
+      "kind": "removed",
+      "old": "Cannot access attribute \"pad\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"pad\" is unknown",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+      "sha256": "83a9594cf7962039745cf91c62f79ef3527dcb793c036dc0854d1e10e02b09c2"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\computation.py",
+      "sha256": "94253a8e527a64810294e6c08822ba57005811814944d0b04ac31dc7420aa81d"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\variable.py",
+      "sha256": "b1e837791ad75c3fbb5adc0ac178c9e2c21c8c7562dde2e7d6c99efc5e14b9e6"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\compat\\array_api_compat.py",
+      "sha256": "a98d3984a75a035c7d7235a2011faac0033aab4239956d6768a74d32aa883902"
+    }
+  ],
+  "cached_sweeps": {
+    "a28cce407": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\xarray.json",
+    "bd343ad2a": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\xarray.json",
+    "b57fefae2": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\xarray.json",
+    "2981f9f1c": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\xarray.json"
+  },
+  "diagnostics": {
+    "151": {
+      "a28cce407": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\computation.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"where\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"where\" is unknown",
+        "range": {
+          "start": {
+            "line": 966,
+            "character": 57
+          },
+          "end": {
+            "line": 966,
+            "character": 62
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      "bd343ad2a": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\computation.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"where\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"where\" is unknown",
+        "range": {
+          "start": {
+            "line": 966,
+            "character": 57
+          },
+          "end": {
+            "line": 966,
+            "character": 62
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      "b57fefae2": null,
+      "2981f9f1c": null
+    },
+    "176": {
+      "a28cce407": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\variable.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"pad\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"pad\" is unknown",
+        "range": {
+          "start": {
+            "line": 2491,
+            "character": 21
+          },
+          "end": {
+            "line": 2491,
+            "character": 24
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      "bd343ad2a": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\variable.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"pad\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"pad\" is unknown",
+        "range": {
+          "start": {
+            "line": 2491,
+            "character": 21
+          },
+          "end": {
+            "line": 2491,
+            "character": 24
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      "b57fefae2": null,
+      "2981f9f1c": null
+    }
+  },
+  "runtime": {
+    "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\rchiodo\\AppData\\Roaming\\uv\\python\\cpython-3.12.13-windows-x86_64-none\\python.exe",
+    "xarray_source": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\__init__.py",
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "dask": "2026.11.0"
+    },
+    "original_tests": {
+      "test_polyval_timedelta_nat": "passed",
+      "test_rolling_construct[False-3]": "passed",
+      "cast_events": [
+        {
+          "file": "computation.py",
+          "line": 967,
+          "following_member": "where",
+          "input_type": "xarray.core.dataarray.DataArray",
+          "output_type": "xarray.core.dataarray.DataArray",
+          "output_has_member": true
+        },
+        {
+          "file": "variable.py",
+          "line": 2447,
+          "following_member": "pad",
+          "input_type": "xarray.core.variable.Variable",
+          "output_type": "xarray.core.variable.Variable",
+          "output_has_member": true
+        },
+        {
+          "file": "variable.py",
+          "line": 2447,
+          "following_member": "pad",
+          "input_type": "xarray.core.variable.Variable",
+          "output_type": "xarray.core.variable.Variable",
+          "output_has_member": true
+        }
+      ]
+    },
+    "ndarray_control": {
+      "output_type": "numpy.ndarray",
+      "has_where": false,
+      "has_pad": false
+    },
+    "custom_namespace_controls": {
+      "ensure_numeric": {
+        "exception": "AttributeError",
+        "message": "'numpy.ndarray' object has no attribute 'where'"
+      },
+      "rolling_window": {
+        "exception": "AttributeError",
+        "message": "'numpy.ndarray' object has no attribute 'pad'"
+      }
+    },
+    "scope": "Runs two original tests directly in an isolated Python 3.12 process, not pytest. The actual DaskManager is registered in memory because the source checkout lacks installed xarray entry-point metadata. Runtime dependencies differ from the primer's Python 3.11 and pandas-stubs-only environment. The deliberately constructed DataArray and Variable subclasses supply a custom array namespace whose astype returns ndarray; neither occurs in the original tests and no claim is made that xarray promises to support them."
+  },
+  "runtime_path": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray-astype-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_astype_runtime.py",
+  "static_probes": [
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_astype_type_probe.py",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_astype_namespace_type_probe.py"
+  ],
+  "independent_probe_results": [
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-astype-probe-independent.json",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-astype-namespace-probe-independent.json"
+  ],
+  "static_probe_results": {
+    "xarray-astype-probe-independent.json": {
+      "a28cce407": [
+        [
+          11,
+          17,
+          11,
+          27,
+          "information",
+          null,
+          "Type of \"cast_array\" is \"DataArray | ndarray[Unknown, dtype[Unknown]] | Unknown\""
+        ],
+        [
+          12,
+          17,
+          12,
+          30,
+          "information",
+          null,
+          "Type of \"cast_variable\" is \"Variable[Unknown, Any, Hashable] | ndarray[Unknown, dtype[Unknown]] | Unknown\""
+        ],
+        [
+          13,
+          17,
+          13,
+          29,
+          "information",
+          null,
+          "Type of \"cast_ndarray\" is \"ndarray[tuple[Any, ...], dtype[Any]] | ndarray[Unknown, dtype[Unknown]] | Unknown\""
+        ],
+        [
+          15,
+          16,
+          15,
+          21,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          16,
+          19,
+          16,
+          22,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"pad\" is unknown"
+        ],
+        [
+          17,
+          18,
+          17,
+          23,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          17,
+          18,
+          17,
+          23,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          18,
+          18,
+          18,
+          21,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"pad\" is unknown"
+        ],
+        [
+          18,
+          18,
+          18,
+          21,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"pad\" is unknown"
+        ],
+        [
+          19,
+          13,
+          19,
+          18,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          20,
+          13,
+          20,
+          16,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"pad\" is unknown"
+        ]
+      ],
+      "bd343ad2a": [
+        [
+          11,
+          17,
+          11,
+          27,
+          "information",
+          null,
+          "Type of \"cast_array\" is \"DataArray | ndarray[Unknown, dtype[Unknown]] | Unknown\""
+        ],
+        [
+          12,
+          17,
+          12,
+          30,
+          "information",
+          null,
+          "Type of \"cast_variable\" is \"Variable[Unknown, Any, Hashable] | ndarray[Unknown, dtype[Unknown]] | Unknown\""
+        ],
+        [
+          13,
+          17,
+          13,
+          29,
+          "information",
+          null,
+          "Type of \"cast_ndarray\" is \"ndarray[tuple[Any, ...], dtype[Any]] | ndarray[Unknown, dtype[Unknown]] | Unknown\""
+        ],
+        [
+          15,
+          16,
+          15,
+          21,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          16,
+          19,
+          16,
+          22,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"pad\" is unknown"
+        ],
+        [
+          17,
+          18,
+          17,
+          23,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          17,
+          18,
+          17,
+          23,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          18,
+          18,
+          18,
+          21,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"pad\" is unknown"
+        ],
+        [
+          18,
+          18,
+          18,
+          21,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"pad\" is unknown"
+        ],
+        [
+          19,
+          13,
+          19,
+          18,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          20,
+          13,
+          20,
+          16,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"pad\" is unknown"
+        ]
+      ],
+      "b57fefae2": [
+        [
+          11,
+          17,
+          11,
+          27,
+          "information",
+          null,
+          "Type of \"cast_array\" is \"DataArray | Unknown\""
+        ],
+        [
+          12,
+          17,
+          12,
+          30,
+          "information",
+          null,
+          "Type of \"cast_variable\" is \"Variable[Unknown, Any, Hashable] | Unknown\""
+        ],
+        [
+          13,
+          17,
+          13,
+          29,
+          "information",
+          null,
+          "Type of \"cast_ndarray\" is \"ndarray[tuple[Any, ...], dtype[Any]] | Unknown\""
+        ],
+        [
+          17,
+          18,
+          17,
+          23,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          18,
+          18,
+          18,
+          21,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"pad\" is unknown"
+        ],
+        [
+          19,
+          13,
+          19,
+          18,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          20,
+          13,
+          20,
+          16,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"pad\" is unknown"
+        ]
+      ],
+      "2981f9f1c": [
+        [
+          11,
+          17,
+          11,
+          27,
+          "information",
+          null,
+          "Type of \"cast_array\" is \"DataArray | Unknown\""
+        ],
+        [
+          12,
+          17,
+          12,
+          30,
+          "information",
+          null,
+          "Type of \"cast_variable\" is \"Variable[Unknown, Any, Hashable] | Unknown\""
+        ],
+        [
+          13,
+          17,
+          13,
+          29,
+          "information",
+          null,
+          "Type of \"cast_ndarray\" is \"ndarray[tuple[Any, ...], dtype[Any]] | Unknown\""
+        ],
+        [
+          17,
+          18,
+          17,
+          23,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          18,
+          18,
+          18,
+          21,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"pad\" is unknown"
+        ],
+        [
+          19,
+          13,
+          19,
+          18,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          20,
+          13,
+          20,
+          16,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"pad\" is unknown"
+        ]
+      ]
+    },
+    "xarray-astype-namespace-probe-independent.json": {
+      "a28cce407": [
+        [
+          34,
+          17,
+          34,
+          27,
+          "information",
+          null,
+          "Type of \"cast_array\" is \"ArrayWithNamespace | ndarray[Unknown, dtype[Unknown]] | Unknown\""
+        ],
+        [
+          35,
+          17,
+          35,
+          30,
+          "information",
+          null,
+          "Type of \"cast_variable\" is \"Variable[Unknown, Any, Hashable] | ndarray[Unknown, dtype[Unknown]] | Unknown\""
+        ],
+        [
+          36,
+          16,
+          36,
+          21,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          37,
+          19,
+          37,
+          22,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"pad\" is unknown"
+        ]
+      ],
+      "bd343ad2a": [
+        [
+          34,
+          17,
+          34,
+          27,
+          "information",
+          null,
+          "Type of \"cast_array\" is \"ArrayWithNamespace | ndarray[Unknown, dtype[Unknown]] | Unknown\""
+        ],
+        [
+          35,
+          17,
+          35,
+          30,
+          "information",
+          null,
+          "Type of \"cast_variable\" is \"Variable[Unknown, Any, Hashable] | ndarray[Unknown, dtype[Unknown]] | Unknown\""
+        ],
+        [
+          36,
+          16,
+          36,
+          21,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"where\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"where\" is unknown"
+        ],
+        [
+          37,
+          19,
+          37,
+          22,
+          "error",
+          "reportAttributeAccessIssue",
+          "Cannot access attribute \"pad\" for class \"ndarray[Unknown, dtype[Unknown]]\"\n  Attribute \"pad\" is unknown"
+        ]
+      ],
+      "b57fefae2": [
+        [
+          34,
+          17,
+          34,
+          27,
+          "information",
+          null,
+          "Type of \"cast_array\" is \"ArrayWithNamespace | Unknown\""
+        ],
+        [
+          35,
+          17,
+          35,
+          30,
+          "information",
+          null,
+          "Type of \"cast_variable\" is \"Variable[Unknown, Any, Hashable] | Unknown\""
+        ]
+      ],
+      "2981f9f1c": [
+        [
+          34,
+          17,
+          34,
+          27,
+          "information",
+          null,
+          "Type of \"cast_array\" is \"ArrayWithNamespace | Unknown\""
+        ],
+        [
+          35,
+          17,
+          35,
+          30,
+          "information",
+          null,
+          "Type of \"cast_variable\" is \"Variable[Unknown, Any, Hashable] | Unknown\""
+        ]
+      ]
+    }
+  },
+  "independent_audit": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-astype-independent-audit.json",
+  "independent_trace": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-astype-trace.json",
+  "observations": [
+    "Each complete release message, full range, severity and rule matches the 16-file parent sweep; no diagnostic remains at its start position in the commit or main sweeps.",
+    "Both original tests passed; the actual cast results were DataArray at the where call and Variable at the pad call.",
+    "An ndarray returned by duck_array_ops.astype has neither where nor pad.",
+    "Deliberately constructed DataArray and Variable subclasses provide a custom array namespace with astype returning ndarray. The original _ensure_numeric and rolling_window functions then raise at the exact where and pad accesses. The custom namespace is not part of the original test inputs and xarray's support for these subclasses has not been established.",
+    "Independent static replays retain the direct ndarray member-access errors on all four builds. An overlay trace attributes the removed ndarray type to a NumPy namespace branch unreachable at runtime for these arguments, while the custom namespace remains Unknown on all four builds.",
+    "The old warnings coincidentally flagged the demonstrated custom namespace hazard; the static trace did not model that hazard in either version. Whether xarray supports the constructed subclasses is unproven.",
+    "The runtime's Python and library versions differ from the primer environment."
+  ]
+}

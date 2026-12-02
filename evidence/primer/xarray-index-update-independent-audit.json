@@ -1,0 +1,28 @@
+{
+ "ids": [
+  207,
+  208
+ ],
+ "site": "xarray/core/indexes.py:2263 new_indexes.update(dict.fromkeys(index_vars, new_index)) in _apply_indexes",
+ "parent_edge": "a07bbdeae (#11739 revert of #11601/#11621 nested overload materialization and #11732) direct parent e4967c79c; #11601 25641ef11 and #11621 27001c2eb are ancestors of release a28cce407",
+ "replay": {
+  "script": "xarray_index_update_independent_replay.py",
+  "json": "xarray-index-update-independent-replay.json",
+  "result": "indexes.py alone: no diagnostic 2229-2270 on release/e4967c79c; 2263:17 reportCallIssue + 2263:36 reportArgumentType on a07bbdeae/main (matches cached sweeps). Line 2237 (_apply_indexes_fast, same text) has none on any build"
+ },
+ "overlay": {
+  "script": "xarray_index_update_overlay.py",
+  "json": "xarray-index-update-overlay.json",
+  "result": "new_index Any on all builds; index_vars dict[Hashable, Variable[Unknown, Unknown, Hashable]]; dict.fromkeys(index_vars,new_index): release Unknown, e4967c79c dict[Hashable, Unknown], a07bbdeae/main dict[Hashable, Any | None]. _apply_indexes_fast: Unknown / dict[Any, Unknown] / dict[Any, Any | None] but no update error because key type Any"
+ },
+ "coordinator_probe": "xarray_index_update_type_probe.py identical on release/e4967c79c/a07bbdeae/main: its index_vars dict[Hashable, object] is fully known, which takes the first-overload path on every build; does not isolate the change",
+ "minimal_repro": {
+  "script": "fromkeys_ambiguity_probe.py",
+  "json": "fromkeys-ambiguity-probe.json",
+  "source": "class Box(Generic[T]): ...\ndef b(vs: dict[Hashable, Box], v: Any):\n    d: dict[Hashable, Index] = {}\n    d.update(dict.fromkeys(vs, v))",
+  "result": "release: fromkeys Unknown, no error; 361c8ffc3/e4967c79c: dict[Hashable, Unknown], no error; a07bbdeae/main: dict[Hashable, Any | None] + reportCallIssue/reportArgumentType. Fully-known control dict[Hashable, object]: dict[Hashable, Any | None] + error on ALL builds. None/missing value controls dict[Hashable, Any | None] on all builds"
+ },
+ "spec": "Typing spec overload step 5 (https://typing.python.org/en/latest/spec/overload.html#step-5): Any argument for value matches both fromkeys(value: None)->dict[_T, Any|None] and fromkeys(value: _S)->dict[_T,_S]; not all materializations of Any are assignable to None, and dict[H, Any|None] vs dict[H, Any] are not equivalent (invariant value). Ambiguous matching permits Any OR a more precise gradual type assignable to each remaining return type and permitting operations supported by any of them without errors. It does not require exactly Any. The observed failure is that main's inferred dict[Hashable, Any | None] rejects the update that the applicable dict[Hashable, Any] return should permit; release accepts it. The fully-known control shows the same limitation predates the release",
+ "runtime": "new_index is guarded by 'is not None', so fromkeys(..., non-None) can only produce non-None values at runtime; the None in Any | None is unreachable here. Coordinator reports that the original multi-index test and numeric-coordinate roll reach the update with actual Index values, while base Index returning None reaches only the removal branch. Not independently executed by me; coordinator evidence: C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray-index-update-runtime.json",
+ "verdict": "regression (false positive) relative to release, caused by intentional revert #11739 restoring a pre-existing, documented overload-ambiguity limitation; recommend 'regression - known/accepted limitation via intentional revert' rather than expected"
+}

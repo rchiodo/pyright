@@ -1,0 +1,38 @@
+{
+ "verdict": "expected continuation-only message changes (4); first line, range, severity and rule unchanged",
+ "commit": "3c6d80ab96eb0d197479157e1ffaca3d757dc9c5 (#11973, cyclic protocol matching hang fix)",
+ "selected_replay": "duck_array_ops.py + indexing.py with _xarray_venv (Python 3.11.15) on four snapshots; paths normalized to core/<file> and exactly one diagnostic asserted per record in both cached sweep and selected replay (non-vacuous); each equals the cached full-sweep diagnostic exactly on every build, and parent/commit messages equal the coordinator audit's old/new text",
+ "replay_fix": "earlier replay revision compared rel(d) (prefix-stripped) against an 'xarray/'-prefixed path; replaced with normalized comparison plus count assertions, then rerun",
+ "probe": "coordinator xarray_protocol_type_probe.py with extraPaths=xarray fixture: revealed types and diagnostic first lines/rules identical on all four builds; assert_type(array[mask], arrayfunction[Any, Any]) and the valid assignment pass; invalid return, protocol and key cases error on all builds",
+ "signature_challenge": [
+  "PandasExtensionArray.__getitem__ is unannotated in key (Unknown) and returns PandasExtensionArray[T]; overload 1 requires arrayfunction return, wrapper lacks real/imag, so the mismatch is correct",
+  "old project detail printed an unspecialized/reversed 'array[ShapeType@arrayfunction, DType@arrayfunction] is not assignable to PandasExtensionArray[...]' line; new detail is specialized and accurate",
+  "tradeoff: new detail names the whole overload set instead of identifying the failing first overload (old probe text did), and the Type line is printed at sibling rather than child indentation"
+ ],
+ "first_lines": {
+  "158": {
+   "a28cce407": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"",
+   "bcdd89225": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"",
+   "3c6d80ab9": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"",
+   "2981f9f1c": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\""
+  },
+  "159": {
+   "a28cce407": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"",
+   "bcdd89225": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"",
+   "3c6d80ab9": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"",
+   "2981f9f1c": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\""
+  },
+  "164": {
+   "a28cce407": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"",
+   "bcdd89225": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"",
+   "3c6d80ab9": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"",
+   "2981f9f1c": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\""
+  },
+  "165": {
+   "a28cce407": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | PandasExtensionArray[Unknown] | Any | Unknown\" cannot be assigned to parameter \"data\" of type \"duckarray[Any, Any]\" in function \"to_numpy\"",
+   "bcdd89225": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | PandasExtensionArray[Unknown] | Any | Unknown\" cannot be assigned to parameter \"data\" of type \"duckarray[Any, Any]\" in function \"to_numpy\"",
+   "3c6d80ab9": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | PandasExtensionArray[Unknown] | Any | Unknown\" cannot be assigned to parameter \"data\" of type \"duckarray[Any, Any]\" in function \"to_numpy\"",
+   "2981f9f1c": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | PandasExtensionArray[Unknown] | Any | Unknown\" cannot be assigned to parameter \"data\" of type \"duckarray[Any, Any]\" in function \"to_numpy\""
+  }
+ }
+}

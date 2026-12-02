@@ -1,0 +1,79 @@
+{
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\indexing.py",
+  "source_sha256": "86ef2a582c008cc56ec63e3b5d2540b7c8ab68fb46d91786e08cc39f024d46a7",
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.5.5",
+  "pandas": "2.3.3",
+  "scope": "The original NetCDF4 backend is extracted from a real scalar open_dataset and passed directly to MemoryCachedArray; this direct construction is not the normal open_dataset wrapper chain. Each operation reaches its original source line and fails because the direct scalar backend becomes an ndarray. Normal open_dataset scalar loading and equivalent NumPy inputs succeed. The normal file-opening chain wraps the backend in LazilyIndexedArray and CopyOnWriteArray before MemoryCachedArray.",
+  "normal_open_dataset_layers": [
+    "xarray.core.indexing.MemoryCachedArray",
+    "xarray.core.indexing.CopyOnWriteArray",
+    "xarray.core.indexing.LazilyIndexedArray",
+    "xarray.backends.netCDF4_.NetCDF4ArrayWrapper"
+  ],
+  "results": [
+    {
+      "id": 167,
+      "operation": "get_duck_array",
+      "source_line": 1006,
+      "actual_inner_type": "numpy.ndarray",
+      "exception": "AttributeError",
+      "message": "'numpy.ndarray' object has no attribute 'get_duck_array'",
+      "control": "same operation succeeded on a cached zero-dimensional numpy array"
+    },
+    {
+      "id": 168,
+      "operation": "async_get_duck_array",
+      "source_line": 1013,
+      "actual_inner_type": "numpy.ndarray",
+      "exception": "AttributeError",
+      "message": "'numpy.ndarray' object has no attribute 'async_get_duck_array'",
+      "control": "same operation succeeded on a cached zero-dimensional numpy array"
+    },
+    {
+      "id": 169,
+      "operation": "outer_get",
+      "source_line": 1020,
+      "actual_inner_type": "numpy.ndarray",
+      "exception": "AttributeError",
+      "message": "'numpy.ndarray' object has no attribute 'oindex'",
+      "control": "same operation succeeded on a cached zero-dimensional numpy array"
+    },
+    {
+      "id": 170,
+      "operation": "vector_get",
+      "source_line": 1024,
+      "actual_inner_type": "numpy.ndarray",
+      "exception": "AttributeError",
+      "message": "'numpy.ndarray' object has no attribute 'vindex'",
+      "control": "same operation succeeded on a cached zero-dimensional numpy array"
+    },
+    {
+      "id": 171,
+      "operation": "basic_get",
+      "source_line": 1029,
+      "actual_inner_type": "numpy.ndarray",
+      "exception": "IndexError",
+      "message": "only integers, slices (`:`), ellipsis (`...`), numpy.newaxis (`None`) and integer or boolean arrays are valid indices",
+      "control": "same operation succeeded on a cached zero-dimensional numpy array"
+    },
+    {
+      "id": 172,
+      "operation": "vector_set",
+      "source_line": 1036,
+      "actual_inner_type": "numpy.ndarray",
+      "exception": "AttributeError",
+      "message": "'numpy.ndarray' object has no attribute 'vindex'",
+      "control": "same operation succeeded on a cached zero-dimensional numpy array"
+    },
+    {
+      "id": 173,
+      "operation": "outer_set",
+      "source_line": 1040,
+      "actual_inner_type": "numpy.ndarray",
+      "exception": "AttributeError",
+      "message": "'numpy.ndarray' object has no attribute 'oindex'",
+      "control": "same operation succeeded on a cached zero-dimensional numpy array"
+    }
+  ]
+}

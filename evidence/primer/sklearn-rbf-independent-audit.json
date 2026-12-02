@@ -1,0 +1,529 @@
+{
+  "record": {
+    "id": 505,
+    "proj": "scikit-learn",
+    "file": "sklearn/gaussian_process/kernels.py",
+    "line": 1501,
+    "col": 9,
+    "attr": "b57fefae2",
+    "kind": "changed",
+    "old": "Method \"__call__\" overrides class \"Kernel\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"tuple[ArrayND[Incomplete, AnyShape], _Array[tuple[int, int, int], float64]] | tuple[ArrayND[Incomplete, AnyShape], ndarray[_AnyShape, dtype[Incomplete]]] | tuple[ArrayND[Incomplete, AnyShape], Unknown] | ArrayND[Incomplete, AnyShape] | None\"\n    Type \"tuple[ArrayND[Incomplete, AnyShape], _Array[tuple[int, int, int], float64]] | tuple[ArrayND[Incomplete, AnyShape], ndarray[_AnyShape, dtype[Incomplete]]] | tuple[ArrayND[Incomplete, AnyShape], Unknown] | ArrayND[Incomplete, AnyShape] | None\" is not assignable to type \"None\"\n      \"ndarray[AnyShape, dtype[Incomplete]]\" is not assignable to \"None\"",
+    "new": "Method \"__call__\" overrides class \"Kernel\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"tuple[ArrayND[Incomplete, AnyShape], _Array[tuple[int, int, int], float64]] | tuple[ArrayND[Incomplete, AnyShape], ndarray[_AnyShape, dtype[Incomplete]]] | tuple[ArrayND[Incomplete, AnyShape], NDArray[float64]] | ArrayND[Incomplete, AnyShape] | None\"\n    Type \"tuple[ArrayND[Incomplete, AnyShape], _Array[tuple[int, int, int], float64]] | tuple[ArrayND[Incomplete, AnyShape], ndarray[_AnyShape, dtype[Incomplete]]] | tuple[ArrayND[Incomplete, AnyShape], NDArray[float64]] | ArrayND[Incomplete, AnyShape] | None\" is not assignable to type \"None\"\n      \"ndarray[AnyShape, dtype[Incomplete]]\" is not assignable to \"None\"",
+    "category": "unverified",
+    "reason": "group sampled only",
+    "attribution": "exact"
+  },
+  "source_sha256": "20d3ff2d31e454b29a3fba529716757ff599420381a50a6d5649bd2a2fddc8cb",
+  "fixture_sha256": "7d3a278783a186f9642519e9e8b955af312809aa0252804f06fcb344df22e83b",
+  "config_sha256": "a6c0cc49f8d5882ed745de914529421fcfdfcd4c5110960ad0b67a1bf638c722",
+  "full_project": {
+    "a28cce407": {
+      "sha256": "c9ecd3aad01b2f920df4c9597ed8286e8fb00241cc0db90d276bc6ca4c8d184e",
+      "side": "old",
+      "range": {
+        "start": {
+          "line": 1500,
+          "character": 8
+        },
+        "end": {
+          "line": 1500,
+          "character": 16
+        }
+      },
+      "rule": "reportIncompatibleMethodOverride",
+      "severity": "error",
+      "same_range_rule_count": 1
+    },
+    "bd343ad2a": {
+      "sha256": "8085528b7da7dc0c971f9cae6e35c6d111e4a4ad930668c0ae4cfb47ebe2f0be",
+      "side": "old",
+      "range": {
+        "start": {
+          "line": 1500,
+          "character": 8
+        },
+        "end": {
+          "line": 1500,
+          "character": 16
+        }
+      },
+      "rule": "reportIncompatibleMethodOverride",
+      "severity": "error",
+      "same_range_rule_count": 1
+    },
+    "b57fefae2": {
+      "sha256": "04cd8e22b00167663db6e9c6547ce4e6e4000c0a3461cbf7a8fc8fa8e4eaa480",
+      "side": "new",
+      "range": {
+        "start": {
+          "line": 1500,
+          "character": 8
+        },
+        "end": {
+          "line": 1500,
+          "character": 16
+        }
+      },
+      "rule": "reportIncompatibleMethodOverride",
+      "severity": "error",
+      "same_range_rule_count": 1
+    },
+    "2981f9f1c": {
+      "sha256": "fe8cd38e5256a86cd9fa9d422b34a50ac03c04e5adecb9e8bb143df958ba92fb",
+      "side": "new",
+      "range": {
+        "start": {
+          "line": 1500,
+          "character": 8
+        },
+        "end": {
+          "line": 1500,
+          "character": 16
+        }
+      },
+      "rule": "reportIncompatibleMethodOverride",
+      "severity": "error",
+      "same_range_rule_count": 1
+    }
+  },
+  "replays": {
+    "a28cce407": {
+      "fixture": "sklearn-rbf-independent-a28cce407.json",
+      "original_message_exact": true,
+      "branch_reveals": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"np.empty((X.shape[0], X.shape[0], 0))\" is \"ndarray[tuple[int, int, int], dtype[float64]]\"",
+          "range": {
+            "start": {
+              "line": 236,
+              "character": 28
+            },
+            "end": {
+              "line": 236,
+              "character": 65
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"K_gradient\" is \"ndarray[tuple[Any, ...], dtype[Any]]\"",
+          "range": {
+            "start": {
+              "line": 240,
+              "character": 28
+            },
+            "end": {
+              "line": 240,
+              "character": 38
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"K_gradient\" is \"Unknown\"",
+          "range": {
+            "start": {
+              "line": 245,
+              "character": 28
+            },
+            "end": {
+              "line": 245,
+              "character": 38
+            }
+          }
+        }
+      ],
+      "downstream_diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"result\" is \"tuple[ndarray[tuple[Any, ...], dtype[Any]], ndarray[tuple[int, int, int], dtype[float64]]] | tuple[ndarray[tuple[Any, ...], dtype[Any]], ndarray[tuple[Any, ...], dtype[Any]]] | tuple[ndarray[tuple[Any, ...], dtype[Any]], Unknown] | ndarray[tuple[Any, ...], dtype[Any]] | None\"",
+          "range": {
+            "start": {
+              "line": 261,
+              "character": 16
+            },
+            "end": {
+              "line": 261,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"gradient\" is \"ndarray[tuple[int, int, int], dtype[float64]] | ndarray[tuple[Any, ...], dtype[Any]] | Unknown\"",
+          "range": {
+            "start": {
+              "line": 264,
+              "character": 20
+            },
+            "end": {
+              "line": 264,
+              "character": 28
+            }
+          }
+        }
+      ]
+    },
+    "bd343ad2a": {
+      "fixture": "sklearn-rbf-independent-bd343ad2a.json",
+      "original_message_exact": true,
+      "branch_reveals": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"np.empty((X.shape[0], X.shape[0], 0))\" is \"ndarray[tuple[int, int, int], dtype[float64]]\"",
+          "range": {
+            "start": {
+              "line": 236,
+              "character": 28
+            },
+            "end": {
+              "line": 236,
+              "character": 65
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"K_gradient\" is \"ndarray[tuple[Any, ...], dtype[Any]]\"",
+          "range": {
+            "start": {
+              "line": 240,
+              "character": 28
+            },
+            "end": {
+              "line": 240,
+              "character": 38
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"K_gradient\" is \"Unknown\"",
+          "range": {
+            "start": {
+              "line": 245,
+              "character": 28
+            },
+            "end": {
+              "line": 245,
+              "character": 38
+            }
+          }
+        }
+      ],
+      "downstream_diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"result\" is \"tuple[ndarray[tuple[Any, ...], dtype[Any]], ndarray[tuple[int, int, int], dtype[float64]]] | tuple[ndarray[tuple[Any, ...], dtype[Any]], ndarray[tuple[Any, ...], dtype[Any]]] | tuple[ndarray[tuple[Any, ...], dtype[Any]], Unknown] | ndarray[tuple[Any, ...], dtype[Any]] | None\"",
+          "range": {
+            "start": {
+              "line": 261,
+              "character": 16
+            },
+            "end": {
+              "line": 261,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"gradient\" is \"ndarray[tuple[int, int, int], dtype[float64]] | ndarray[tuple[Any, ...], dtype[Any]] | Unknown\"",
+          "range": {
+            "start": {
+              "line": 264,
+              "character": 20
+            },
+            "end": {
+              "line": 264,
+              "character": 28
+            }
+          }
+        }
+      ]
+    },
+    "b57fefae2": {
+      "fixture": "sklearn-rbf-independent-b57fefae2.json",
+      "original_message_exact": true,
+      "branch_reveals": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"np.empty((X.shape[0], X.shape[0], 0))\" is \"ndarray[tuple[int, int, int], dtype[float64]]\"",
+          "range": {
+            "start": {
+              "line": 236,
+              "character": 28
+            },
+            "end": {
+              "line": 236,
+              "character": 65
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"K_gradient\" is \"ndarray[tuple[Any, ...], dtype[Any]]\"",
+          "range": {
+            "start": {
+              "line": 240,
+              "character": 28
+            },
+            "end": {
+              "line": 240,
+              "character": 38
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"K_gradient\" is \"ndarray[tuple[Any, ...], dtype[float64]]\"",
+          "range": {
+            "start": {
+              "line": 245,
+              "character": 28
+            },
+            "end": {
+              "line": 245,
+              "character": 38
+            }
+          }
+        }
+      ],
+      "downstream_diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"result\" is \"tuple[ndarray[tuple[Any, ...], dtype[Any]], ndarray[tuple[int, int, int], dtype[float64]]] | tuple[ndarray[tuple[Any, ...], dtype[Any]], ndarray[tuple[Any, ...], dtype[Any]]] | tuple[ndarray[tuple[Any, ...], dtype[Any]], ndarray[tuple[Any, ...], dtype[float64]]] | ndarray[tuple[Any, ...], dtype[Any]] | None\"",
+          "range": {
+            "start": {
+              "line": 261,
+              "character": 16
+            },
+            "end": {
+              "line": 261,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"gradient\" is \"ndarray[tuple[int, int, int], dtype[float64]] | ndarray[tuple[Any, ...], dtype[Any]] | ndarray[tuple[Any, ...], dtype[float64]]\"",
+          "range": {
+            "start": {
+              "line": 264,
+              "character": 20
+            },
+            "end": {
+              "line": 264,
+              "character": 28
+            }
+          }
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "fixture": "sklearn-rbf-independent-2981f9f1c.json",
+      "original_message_exact": true,
+      "branch_reveals": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"np.empty((X.shape[0], X.shape[0], 0))\" is \"ndarray[tuple[int, int, int], dtype[float64]]\"",
+          "range": {
+            "start": {
+              "line": 236,
+              "character": 28
+            },
+            "end": {
+              "line": 236,
+              "character": 65
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"K_gradient\" is \"ndarray[tuple[Any, ...], dtype[Any]]\"",
+          "range": {
+            "start": {
+              "line": 240,
+              "character": 28
+            },
+            "end": {
+              "line": 240,
+              "character": 38
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"K_gradient\" is \"ndarray[tuple[Any, ...], dtype[float64]]\"",
+          "range": {
+            "start": {
+              "line": 245,
+              "character": 28
+            },
+            "end": {
+              "line": 245,
+              "character": 38
+            }
+          }
+        }
+      ],
+      "downstream_diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"result\" is \"tuple[ndarray[tuple[Any, ...], dtype[Any]], ndarray[tuple[int, int, int], dtype[float64]]] | tuple[ndarray[tuple[Any, ...], dtype[Any]], ndarray[tuple[Any, ...], dtype[Any]]] | tuple[ndarray[tuple[Any, ...], dtype[Any]], ndarray[tuple[Any, ...], dtype[float64]]] | ndarray[tuple[Any, ...], dtype[Any]] | None\"",
+          "range": {
+            "start": {
+              "line": 261,
+              "character": 16
+            },
+            "end": {
+              "line": 261,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_rbf_independent_fixture.py",
+          "severity": "information",
+          "message": "Type of \"gradient\" is \"ndarray[tuple[int, int, int], dtype[float64]] | ndarray[tuple[Any, ...], dtype[Any]] | ndarray[tuple[Any, ...], dtype[float64]]\"",
+          "range": {
+            "start": {
+              "line": 264,
+              "character": 20
+            },
+            "end": {
+              "line": 264,
+              "character": 28
+            }
+          }
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "source_sha256": "20d3ff2d31e454b29a3fba529716757ff599420381a50a6d5649bd2a2fddc8cb",
+    "cases": [
+      {
+        "input": "ndarray",
+        "branch": "fixed",
+        "return_line": 1546,
+        "X_type": "ndarray",
+        "kernel_dtype": "float64",
+        "gradient_type": "ndarray",
+        "gradient_dtype": "float64",
+        "gradient_shape": [
+          5,
+          5,
+          0
+        ]
+      },
+      {
+        "input": "ndarray",
+        "branch": "isotropic",
+        "return_line": 1549,
+        "X_type": "ndarray",
+        "kernel_dtype": "float64",
+        "gradient_type": "ndarray",
+        "gradient_dtype": "float64",
+        "gradient_shape": [
+          5,
+          5,
+          1
+        ]
+      },
+      {
+        "input": "ndarray",
+        "branch": "anisotropic",
+        "return_line": 1556,
+        "X_type": "ndarray",
+        "kernel_dtype": "float64",
+        "gradient_type": "ndarray",
+        "gradient_dtype": "float64",
+        "gradient_shape": [
+          5,
+          5,
+          2
+        ]
+      },
+      {
+        "input": "subclass",
+        "branch": "fixed",
+        "return_line": 1546,
+        "X_type": "Float32Array",
+        "kernel_dtype": "float64",
+        "gradient_type": "ndarray",
+        "gradient_dtype": "float64",
+        "gradient_shape": [
+          5,
+          5,
+          0
+        ]
+      },
+      {
+        "input": "subclass",
+        "branch": "isotropic",
+        "return_line": 1549,
+        "X_type": "Float32Array",
+        "kernel_dtype": "float64",
+        "gradient_type": "ndarray",
+        "gradient_dtype": "float64",
+        "gradient_shape": [
+          5,
+          5,
+          1
+        ]
+      },
+      {
+        "input": "subclass",
+        "branch": "anisotropic",
+        "return_line": 1556,
+        "X_type": "Float32Array",
+        "kernel_dtype": "float64",
+        "gradient_type": "Float32Array",
+        "gradient_dtype": "float32",
+        "gradient_shape": [
+          5,
+          5,
+          2
+        ]
+      }
+    ],
+    "anisotropic_kernel_and_gradient_agree": true,
+    "limitations": [
+      "The original five classes and _check_length_scale were extracted, not imported from the complete package.",
+      "The ndarray subclass deliberately implements custom NumPy ufunc behavior; it is not evidence that ordinary arrays yield float32.",
+      "No full scikit-learn import, estimator fit or pytest ran."
+    ]
+  },
+  "assessment": "The reduced fixture exactly reproduces the complete override messages and its anisotropic branch reveal becomes float64 although a custom ndarray subclass produces a float32 gradient. The full override union also retains an ndarray with an incomplete dtype, which can represent that float32 value; a downstream float64 consumer is accepted on all revisions. The branch reveal was not obtained in the original full-project context, and no new downstream misdiagnosis was established. Keep record 505 undetermined rather than label the full union inaccurate solely from this float32 witness.",
+  "limitations": [
+    "The static fixture retains the actual RBF class, its helper and mixins, and the original Kernel.__call__ signature/body, but removes other Kernel members and uses useLibraryCodeForTypes=false.",
+    "The runtime executes the original extracted base and mixin classes and RBF/helper methods, not a full scikit-learn import.",
+    "The custom ndarray subclass handles the exercised numerical path but does not establish correct behavior for every NumPy operation.",
+    "The anisotropic branch's full-project inferred type was not independently revealed; exact complete diagnostic matching supports but does not prove branch identity in that context.",
+    "No new consumer error or accepted formerly-rejected invalid operation is established."
+  ]
+}

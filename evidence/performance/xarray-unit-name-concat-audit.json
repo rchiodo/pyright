@@ -1,0 +1,428 @@
+{
+  "records": [
+    {
+      "id": 182,
+      "proj": "xarray",
+      "file": "xarray/tests/test_units.py",
+      "line": 171,
+      "col": 18,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\"",
+      "new": "Argument of type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 186,
+      "proj": "xarray",
+      "file": "xarray/tests/test_units.py",
+      "line": 975,
+      "col": 13,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"",
+      "new": "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py",
+      "sha256": "0544e17b3fdb84847ae4150f382805f9172a894bd3665d41958253381c44d05f"
+    }
+  ],
+  "cached_sweeps": {
+    "a28cce407": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\xarray.json",
+    "bd343ad2a": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\xarray.json",
+    "b57fefae2": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\xarray.json",
+    "2981f9f1c": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\xarray.json"
+  },
+  "diagnostics": {
+    "182": {
+      "a28cce407": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 170,
+            "character": 17
+          },
+          "end": {
+            "line": 170,
+            "character": 38
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "bd343ad2a": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 170,
+            "character": 17
+          },
+          "end": {
+            "line": 170,
+            "character": 38
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "b57fefae2": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 170,
+            "character": 17
+          },
+          "end": {
+            "line": 170,
+            "character": 38
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "2981f9f1c": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 170,
+            "character": 17
+          },
+          "end": {
+            "line": 170,
+            "character": 38
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    },
+    "186": {
+      "a28cce407": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py",
+        "severity": "error",
+        "message": "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"",
+        "range": {
+          "start": {
+            "line": 974,
+            "character": 12
+          },
+          "end": {
+            "line": 974,
+            "character": 72
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "bd343ad2a": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py",
+        "severity": "error",
+        "message": "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"",
+        "range": {
+          "start": {
+            "line": 974,
+            "character": 12
+          },
+          "end": {
+            "line": 974,
+            "character": 72
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "b57fefae2": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"",
+        "range": {
+          "start": {
+            "line": 974,
+            "character": 12
+          },
+          "end": {
+            "line": 974,
+            "character": 72
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "2981f9f1c": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"",
+        "range": {
+          "start": {
+            "line": 974,
+            "character": 12
+          },
+          "end": {
+            "line": 974,
+            "character": 72
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    }
+  },
+  "same_position_siblings": {
+    "182": {
+      "a28cce407": [],
+      "bd343ad2a": [],
+      "b57fefae2": [],
+      "2981f9f1c": []
+    },
+    "186": {
+      "a28cce407": [],
+      "bd343ad2a": [],
+      "b57fefae2": [],
+      "2981f9f1c": []
+    }
+  },
+  "selected_file_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-unit-dict-replay.json",
+  "selected_file_replay_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray_unit_dict_replay.py",
+  "selected_file_diagnostic_counts": {
+    "a28cce407": 74,
+    "bd343ad2a": 74,
+    "b57fefae2": 69,
+    "2981f9f1c": 69
+  },
+  "runtime": {
+    "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\rchiodo\\AppData\\Roaming\\uv\\python\\cpython-3.12.13-windows-x86_64-none\\python.exe",
+    "xarray_source": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\__init__.py",
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "pint": "0.26.2",
+      "dask": "2026.11.0"
+    },
+    "original_tests": {
+      "test_concat_dataarray[data/coords,meters/millimeters]": "passed",
+      "calls": [
+        {
+          "scenario": "concat_data_meter",
+          "location": "test_units.py:171",
+          "input_type": "builtins.NoneType",
+          "input_repr": "None",
+          "output_type": "builtins.NoneType",
+          "output_repr": "None"
+        },
+        {
+          "scenario": "concat_data_meter",
+          "location": "test_units.py:171",
+          "input_type": "builtins.NoneType",
+          "input_repr": "None",
+          "output_type": "builtins.NoneType",
+          "output_repr": "None"
+        },
+        {
+          "scenario": "concat_data_meter",
+          "location": "test_units.py:974",
+          "object_types": [
+            "xarray.core.dataarray.DataArray",
+            "xarray.core.dataarray.DataArray"
+          ],
+          "names": [
+            "None",
+            "None"
+          ]
+        },
+        {
+          "scenario": "concat_data_meter",
+          "location": "test_units.py:979",
+          "object_types": [
+            "xarray.core.dataarray.DataArray",
+            "xarray.core.dataarray.DataArray"
+          ],
+          "names": [
+            "None",
+            "None"
+          ]
+        },
+        {
+          "scenario": "concat_data_millimeter",
+          "location": "test_units.py:171",
+          "input_type": "builtins.NoneType",
+          "input_repr": "None",
+          "output_type": "builtins.NoneType",
+          "output_repr": "None"
+        },
+        {
+          "scenario": "concat_data_millimeter",
+          "location": "test_units.py:171",
+          "input_type": "builtins.NoneType",
+          "input_repr": "None",
+          "output_type": "builtins.NoneType",
+          "output_repr": "None"
+        },
+        {
+          "scenario": "concat_data_millimeter",
+          "location": "test_units.py:974",
+          "object_types": [
+            "xarray.core.dataarray.DataArray",
+            "xarray.core.dataarray.DataArray"
+          ],
+          "names": [
+            "None",
+            "None"
+          ]
+        },
+        {
+          "scenario": "concat_data_millimeter",
+          "location": "test_units.py:979",
+          "object_types": [
+            "xarray.core.dataarray.DataArray",
+            "xarray.core.dataarray.DataArray"
+          ],
+          "names": [
+            "None",
+            "None"
+          ]
+        },
+        {
+          "scenario": "concat_coords_meter",
+          "location": "test_units.py:171",
+          "input_type": "builtins.NoneType",
+          "input_repr": "None",
+          "output_type": "builtins.NoneType",
+          "output_repr": "None"
+        },
+        {
+          "scenario": "concat_coords_meter",
+          "location": "test_units.py:171",
+          "input_type": "builtins.NoneType",
+          "input_repr": "None",
+          "output_type": "builtins.NoneType",
+          "output_repr": "None"
+        },
+        {
+          "scenario": "concat_coords_meter",
+          "location": "test_units.py:974",
+          "object_types": [
+            "xarray.core.dataarray.DataArray",
+            "xarray.core.dataarray.DataArray"
+          ],
+          "names": [
+            "None",
+            "None"
+          ]
+        },
+        {
+          "scenario": "concat_coords_meter",
+          "location": "test_units.py:979",
+          "object_types": [
+            "xarray.core.dataarray.DataArray",
+            "xarray.core.dataarray.DataArray"
+          ],
+          "names": [
+            "None",
+            "None"
+          ]
+        },
+        {
+          "scenario": "concat_coords_millimeter",
+          "location": "test_units.py:171",
+          "input_type": "builtins.NoneType",
+          "input_repr": "None",
+          "output_type": "builtins.NoneType",
+          "output_repr": "None"
+        },
+        {
+          "scenario": "concat_coords_millimeter",
+          "location": "test_units.py:171",
+          "input_type": "builtins.NoneType",
+          "input_repr": "None",
+          "output_type": "builtins.NoneType",
+          "output_repr": "None"
+        },
+        {
+          "scenario": "concat_coords_millimeter",
+          "location": "test_units.py:974",
+          "object_types": [
+            "xarray.core.dataarray.DataArray",
+            "xarray.core.dataarray.DataArray"
+          ],
+          "names": [
+            "None",
+            "None"
+          ]
+        },
+        {
+          "scenario": "concat_coords_millimeter",
+          "location": "test_units.py:979",
+          "object_types": [
+            "xarray.core.dataarray.DataArray",
+            "xarray.core.dataarray.DataArray"
+          ],
+          "names": [
+            "None",
+            "None"
+          ]
+        },
+        {
+          "scenario": "name_None",
+          "location": "test_units.py:171",
+          "input_type": "builtins.NoneType",
+          "input_repr": "None",
+          "output_type": "builtins.NoneType",
+          "output_repr": "None"
+        },
+        {
+          "scenario": "name_'measurement'",
+          "location": "test_units.py:171",
+          "input_type": "builtins.str",
+          "input_repr": "'measurement'",
+          "output_type": "builtins.str",
+          "output_repr": "'measurement'"
+        },
+        {
+          "scenario": "name_('measurement', 1)",
+          "location": "test_units.py:171",
+          "input_type": "builtins.tuple",
+          "input_repr": "('measurement', 1)",
+          "output_type": "builtins.tuple",
+          "output_repr": "('measurement', 1)"
+        }
+      ]
+    },
+    "named_array_controls": {
+      "None": "None",
+      "'measurement'": "'measurement'",
+      "('measurement', 1)": "('measurement', 1)"
+    },
+    "invalid_concat_controls": {
+      "mixed_dataset": {
+        "exception": "TypeError",
+        "message": "The elements in the input list need to be either all 'Dataset's or all 'DataArray's"
+      },
+      "list": {
+        "exception": "TypeError",
+        "message": "The elements in the input list need to be either all 'Dataset's or all 'DataArray's"
+      }
+    },
+    "scope": "Runs original test functions directly in an isolated Python 3.12 process, not pytest. The actual DaskManager is registered in memory because the source checkout lacks installed xarray entry-point metadata. Runtime dependencies differ from the primer's Python 3.11 and pandas-stubs-only environment. Named-array and invalid-concat controls are separate from the original tests."
+  },
+  "runtime_path": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray-unit-name-concat-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_unit_name_concat_runtime.py",
+  "static_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_unit_name_concat_type_probe.py",
+  "independent_static_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-unit-name-concat-independent.json",
+  "independent_controls": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-unit-name-concat-controls.json",
+  "observations": [
+    "Each complete release message and full range matches parent, and each complete candidate message matches the commit; severity and rule remain unchanged. Selected-file replays match the full cached diagnostic multisets.",
+    "Four original concat tests pass for data/coordinate unit variants in meters and millimeters. The expected-result concat call receives two DataArrays. Mixed DataArray/Dataset and DataArray/list controls raise.",
+    "Original tests reach the strip_units name expression with None; separate controls preserve string and tuple names. The error remains on both builds.",
+    "Independent static probes retain array.name as Hashable | None. The name result drops an ordinary list alternative while preserving Hashable | None; the warning and pre-existing false positives for literal string/tuple names remain. The first concat element narrows to Dataset | DataArray, while call diagnostics show the second still contributes the broad union. The requested separate converted/right reveals produced no diagnostic, so their exact types are not asserted.",
+    "Runtime libraries differ from the primer environment. These concrete cases do not prove every possible hashable name."
+  ]
+}

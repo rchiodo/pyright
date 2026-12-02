@@ -1,0 +1,1228 @@
+{
+  "records": [
+    {
+      "id": 207,
+      "proj": "xarray",
+      "file": "xarray/core/indexes.py",
+      "line": 2263,
+      "col": 17,
+      "attr": "a07bbdeae",
+      "kind": "added",
+      "old": null,
+      "new": "No overloads for \"update\" match the provided arguments",
+      "category": "unverified",
+      "reason": "intentional revert (#11739); sampled",
+      "attribution": "exact"
+    },
+    {
+      "id": 208,
+      "proj": "xarray",
+      "file": "xarray/core/indexes.py",
+      "line": 2263,
+      "col": 36,
+      "attr": "a07bbdeae",
+      "kind": "added",
+      "old": null,
+      "new": "Argument of type \"dict[Hashable, Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Index]]\" in function \"update\"\n  \"dict[Hashable, Any | None]\" is not assignable to \"Iterable[tuple[str, Index]]\"\n    Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[str, Index]\"\n      \"Hashable\" is not assignable to \"tuple[str, Index]\"",
+      "category": "unverified",
+      "reason": "intentional revert (#11739); sampled",
+      "attribution": "exact"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\indexes.py",
+      "sha256": "d82932559e0ead2d6d5f94dbbc4024efa6386d57f9fc7520e3eec03e2d03fc47"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_dataarray.py",
+      "sha256": "fb35e62b59ef0071aae06d3cb1d4820f22b25331fb57507fd4ab3f9be8c87b3c"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a07bbdeae\\typeshed\\stdlib\\builtins.pyi",
+      "sha256": "fe3a144dc74ca43e13adde23596b0ba72f53ed97c7b0ae48a43a98d686cda728"
+    }
+  ],
+  "cached_sweeps": {
+    "a28cce407": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\xarray.json",
+    "a07bbdeae": "Q:\\src\\primer-cmp\\sweep\\a07bbdeae\\xarray.json",
+    "2981f9f1c": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\xarray.json"
+  },
+  "diagnostics": {
+    "207": {
+      "a28cce407": null,
+      "a07bbdeae": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\indexes.py",
+        "severity": "error",
+        "message": "No overloads for \"update\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 2262,
+            "character": 16
+          },
+          "end": {
+            "line": 2262,
+            "character": 72
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      "2981f9f1c": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\indexes.py",
+        "severity": "error",
+        "message": "No overloads for \"update\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 2262,
+            "character": 16
+          },
+          "end": {
+            "line": 2262,
+            "character": 72
+          }
+        },
+        "rule": "reportCallIssue"
+      }
+    },
+    "208": {
+      "a28cce407": null,
+      "a07bbdeae": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\indexes.py",
+        "severity": "error",
+        "message": "Argument of type \"dict[Hashable, Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Index]]\" in function \"update\"\n  \"dict[Hashable, Any | None]\" is not assignable to \"Iterable[tuple[str, Index]]\"\n    Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[str, Index]\"\n      \"Hashable\" is not assignable to \"tuple[str, Index]\"",
+        "range": {
+          "start": {
+            "line": 2262,
+            "character": 35
+          },
+          "end": {
+            "line": 2262,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "2981f9f1c": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\indexes.py",
+        "severity": "error",
+        "message": "Argument of type \"dict[Hashable, Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Index]]\" in function \"update\"\n  \"dict[Hashable, Any | None]\" is not assignable to \"Iterable[tuple[str, Index]]\"\n    Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[str, Index]\"\n      \"Hashable\" is not assignable to \"tuple[str, Index]\"",
+        "range": {
+          "start": {
+            "line": 2262,
+            "character": 35
+          },
+          "end": {
+            "line": 2262,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\rchiodo\\AppData\\Roaming\\uv\\python\\cpython-3.12.13-windows-x86_64-none\\python.exe",
+    "xarray_source": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\__init__.py",
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "dask": "2026.11.0"
+    },
+    "original_test": {
+      "name": "TestDataArray.test_selection_multiindex",
+      "passed": true
+    },
+    "numeric_coordinate_roll": {
+      "data": [
+        3,
+        1,
+        2
+      ],
+      "coordinate": [
+        7,
+        5,
+        6
+      ]
+    },
+    "base_index_none": {
+      "remaining_indexes": 0,
+      "new_variables": 0
+    },
+    "events": [
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ]
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "original_multiindex_test",
+        "line": 2263,
+        "function": "isel",
+        "index_type": "xarray.core.indexes.PandasMultiIndex",
+        "key_types": [
+          "str",
+          "str",
+          "str",
+          "str"
+        ],
+        "keys": [
+          "'x'",
+          "'one'",
+          "'two'",
+          "'three'"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "integer_coordinate_roll",
+        "line": 2263,
+        "function": "roll",
+        "index_type": "xarray.core.indexes.PandasIndex",
+        "key_types": [
+          "int"
+        ],
+        "keys": [
+          "0"
+        ],
+        "is_xarray_index": true,
+        "all_mapped_values_are_same_index": true
+      },
+      {
+        "scenario": "base_index_none",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str"
+        ],
+        "keys": [
+          "'x'"
+        ]
+      },
+      {
+        "scenario": "base_index_none",
+        "line": 2267,
+        "function": "isel",
+        "index_type": "builtins.NoneType",
+        "key_types": [
+          "str"
+        ],
+        "keys": [
+          "'x'"
+        ]
+      }
+    ],
+    "scope": "Runs an original multi-index test directly, plus representative numeric-coordinate and base Index controls, in an isolated Python 3.12 process, not pytest. The actual DaskManager is registered in memory because the source checkout lacks installed xarray entry-point metadata. Runtime dependencies differ from the primer's Python 3.11 and pandas-stubs-only environment. The traced custom Index and PandasIndex cases do not prove all subclasses obey the annotated Index-or-None contract."
+  },
+  "runtime_path": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray-index-update-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_index_update_runtime.py",
+  "independent_audit": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-index-update-independent-audit.json",
+  "independent_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-index-update-independent-replay.json",
+  "independent_overlay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-index-update-overlay.json",
+  "independent_minimal_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\fromkeys-ambiguity-probe.json",
+  "typing_spec": "https://typing.python.org/en/latest/spec/overload.html#step-5",
+  "observations": [
+    "The two complete added messages, full ranges, severities and rules match the 16-file commit/main sweeps. The independent single-file replay has neither diagnostic on release or exact parent e4967c79c and both on a07bbdeae and main.",
+    "The original multi-index selection test and an integer-coordinate roll passed and reached the update with Index objects. A base Index returning None reached the removal branch instead. The guard makes None impossible as a fromkeys value on the update path.",
+    "The independent overlay and minimal repro show the fromkeys result changing from Unknown or dict[Hashable, Unknown] to dict[Hashable, Any | None]. A fully known iterable exposes the limitation even on release.",
+    "Typing overload step 5 permits Any or a more precise gradual type for ambiguous return types; it need not infer exactly Any. This candidate result produces a false-positive update diagnostic at the real site.",
+    "The change comes from the intentional a07bbdeae revert. The runtime's Python and library versions differ from the primer environment."
+  ]
+}

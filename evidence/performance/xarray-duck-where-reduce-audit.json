@@ -1,0 +1,830 @@
+{
+  "records": [
+    {
+      "id": 160,
+      "proj": "xarray",
+      "file": "xarray/core/duck_array_ops.py",
+      "line": 419,
+      "col": 21,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"condition\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+      "new": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"condition\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 163,
+      "proj": "xarray",
+      "file": "xarray/core/duck_array_ops.py",
+      "line": 559,
+      "col": 39,
+      "attr": "b57fefae2>3c6d80ab9",
+      "kind": "changed",
+      "old": "Argument of type \"duckarray[Any, Any] | Unknown | Any | ndarray[Unknown, dtype[Unknown]] | PandasExtensionArray[ExtensionArray]\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"\n  Type \"duckarray[Any, Any] | Unknown | Any | ndarray[Unknown, dtype[Unknown]] | PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n    Type \"PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n      \"PandasExtensionArray[ExtensionArray]\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n        \"imag\" is not present\n        \"real\" is not present\n          \"__getitem__\" is an incompatible type\n          \"__array__\" is an incompatible type\n          \"array[ShapeType@arrayfunction, DType@arrayfunction]\" is not assignable to \"PandasExtensionArray[ExtensionArray]\"\n  ...",
+      "new": "Argument of type \"duckarray[Any, Any] | Unknown | Any | PandasExtensionArray[ExtensionArray]\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"\n  Type \"duckarray[Any, Any] | Unknown | Any | PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n    Type \"PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n      \"PandasExtensionArray[ExtensionArray]\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n        \"imag\" is not present\n        \"real\" is not present\n          \"__getitem__\" is an incompatible type\n          Type \"(key: Unknown) -> PandasExtensionArray[ExtensionArray]\" is not assignable to type \"Overload[(key: arrayfunction[Any, Any] | tuple[arrayfunction[Any, Any], ...], /) -> arrayfunction[Any, Any], (key: IndexKeyLike, /) -> Any]\"\n          \"__array__\" is an incompatible type\n  ...",
+      "category": "unverified",
+      "reason": "two-commit interaction; sampled",
+      "attribution": "interaction"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+      "sha256": "83a9594cf7962039745cf91c62f79ef3527dcb793c036dc0854d1e10e02b09c2"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\namedarray\\utils.py",
+      "sha256": "053a70e26b6d3babcb328b49ccf75a2cdceb415b4325f65b8ed68c3c0d6d8b82"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_duck_array_ops.py",
+      "sha256": "a3a1dffcdc4886d6a0ebcf2a4f8c9fabbd0802fa57583cd5914efdf0c01d4840"
+    }
+  ],
+  "cached_sweeps": {
+    "a28cce407": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\xarray.json",
+    "bd343ad2a": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\xarray.json",
+    "b57fefae2": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\xarray.json",
+    "bcdd89225": "Q:\\src\\primer-cmp\\sweep\\bcdd89225\\xarray.json",
+    "3c6d80ab9": "Q:\\src\\primer-cmp\\sweep\\3c6d80ab9\\xarray.json",
+    "2981f9f1c": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\xarray.json"
+  },
+  "diagnostics": {
+    "160": {
+      "a28cce407": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"condition\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 20
+          },
+          "end": {
+            "line": 418,
+            "character": 29
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "bd343ad2a": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"condition\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 20
+          },
+          "end": {
+            "line": 418,
+            "character": 29
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "b57fefae2": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"condition\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 20
+          },
+          "end": {
+            "line": 418,
+            "character": 29
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "bcdd89225": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"condition\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 20
+          },
+          "end": {
+            "line": 418,
+            "character": 29
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "3c6d80ab9": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"condition\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 20
+          },
+          "end": {
+            "line": 418,
+            "character": 29
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "2981f9f1c": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"condition\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 20
+          },
+          "end": {
+            "line": 418,
+            "character": 29
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    },
+    "163": {
+      "a28cce407": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | Unknown | Any | ndarray[Unknown, dtype[Unknown]] | PandasExtensionArray[ExtensionArray]\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"\n  Type \"duckarray[Any, Any] | Unknown | Any | ndarray[Unknown, dtype[Unknown]] | PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n    Type \"PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n      \"PandasExtensionArray[ExtensionArray]\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n        \"imag\" is not present\n        \"real\" is not present\n          \"__getitem__\" is an incompatible type\n          \"__array__\" is an incompatible type\n          \"array[ShapeType@arrayfunction, DType@arrayfunction]\" is not assignable to \"PandasExtensionArray[ExtensionArray]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 558,
+            "character": 38
+          },
+          "end": {
+            "line": 558,
+            "character": 44
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "bd343ad2a": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | Unknown | Any | ndarray[Unknown, dtype[Unknown]] | PandasExtensionArray[ExtensionArray]\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"\n  Type \"duckarray[Any, Any] | Unknown | Any | ndarray[Unknown, dtype[Unknown]] | PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n    Type \"PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n      \"PandasExtensionArray[ExtensionArray]\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n        \"imag\" is not present\n        \"real\" is not present\n          \"__getitem__\" is an incompatible type\n          \"__array__\" is an incompatible type\n          \"array[ShapeType@arrayfunction, DType@arrayfunction]\" is not assignable to \"PandasExtensionArray[ExtensionArray]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 558,
+            "character": 38
+          },
+          "end": {
+            "line": 558,
+            "character": 44
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "b57fefae2": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | Unknown | Any | PandasExtensionArray[ExtensionArray]\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"\n  Type \"duckarray[Any, Any] | Unknown | Any | PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n    Type \"PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n      \"PandasExtensionArray[ExtensionArray]\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n        \"imag\" is not present\n        \"real\" is not present\n          \"__getitem__\" is an incompatible type\n          \"__array__\" is an incompatible type\n          \"array[ShapeType@arrayfunction, DType@arrayfunction]\" is not assignable to \"PandasExtensionArray[ExtensionArray]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 558,
+            "character": 38
+          },
+          "end": {
+            "line": 558,
+            "character": 44
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "bcdd89225": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | Unknown | Any | PandasExtensionArray[ExtensionArray]\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"\n  Type \"duckarray[Any, Any] | Unknown | Any | PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n    Type \"PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n      \"PandasExtensionArray[ExtensionArray]\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n        \"imag\" is not present\n        \"real\" is not present\n          \"__getitem__\" is an incompatible type\n          \"__array__\" is an incompatible type\n          \"array[ShapeType@arrayfunction, DType@arrayfunction]\" is not assignable to \"PandasExtensionArray[ExtensionArray]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 558,
+            "character": 38
+          },
+          "end": {
+            "line": 558,
+            "character": 44
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "3c6d80ab9": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | Unknown | Any | PandasExtensionArray[ExtensionArray]\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"\n  Type \"duckarray[Any, Any] | Unknown | Any | PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n    Type \"PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n      \"PandasExtensionArray[ExtensionArray]\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n        \"imag\" is not present\n        \"real\" is not present\n          \"__getitem__\" is an incompatible type\n          Type \"(key: Unknown) -> PandasExtensionArray[ExtensionArray]\" is not assignable to type \"Overload[(key: arrayfunction[Any, Any] | tuple[arrayfunction[Any, Any], ...], /) -> arrayfunction[Any, Any], (key: IndexKeyLike, /) -> Any]\"\n          \"__array__\" is an incompatible type\n  ...",
+        "range": {
+          "start": {
+            "line": 558,
+            "character": 38
+          },
+          "end": {
+            "line": 558,
+            "character": 44
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "2981f9f1c": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | Unknown | Any | PandasExtensionArray[ExtensionArray]\" cannot be assigned to parameter \"x\" of type \"duckarray[Any, Any]\" in function \"is_duck_dask_array\"\n  Type \"duckarray[Any, Any] | Unknown | Any | PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n    Type \"PandasExtensionArray[ExtensionArray]\" is not assignable to type \"duckarray[Any, Any]\"\n      \"PandasExtensionArray[ExtensionArray]\" is incompatible with protocol \"arrayfunction[Any, Any]\"\n        \"imag\" is not present\n        \"real\" is not present\n          \"__getitem__\" is an incompatible type\n          Type \"(key: Unknown) -> PandasExtensionArray[ExtensionArray]\" is not assignable to type \"Overload[(key: arrayfunction[Any, Any] | tuple[arrayfunction[Any, Any], ...], /) -> arrayfunction[Any, Any], (key: IndexKeyLike, /) -> Any]\"\n          \"__array__\" is an incompatible type\n  ...",
+        "range": {
+          "start": {
+            "line": 558,
+            "character": 38
+          },
+          "end": {
+            "line": 558,
+            "character": 44
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    }
+  },
+  "where_same_line_siblings": {
+    "a28cce407": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "No overloads for \"where\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 11
+          },
+          "end": {
+            "line": 418,
+            "character": 54
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 31
+          },
+          "end": {
+            "line": 418,
+            "character": 41
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"y\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 43
+          },
+          "end": {
+            "line": 418,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "bd343ad2a": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "No overloads for \"where\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 11
+          },
+          "end": {
+            "line": 418,
+            "character": 54
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 31
+          },
+          "end": {
+            "line": 418,
+            "character": 41
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"y\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 43
+          },
+          "end": {
+            "line": 418,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "b57fefae2": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "No overloads for \"where\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 11
+          },
+          "end": {
+            "line": 418,
+            "character": 54
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 31
+          },
+          "end": {
+            "line": 418,
+            "character": 41
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"y\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 43
+          },
+          "end": {
+            "line": 418,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "bcdd89225": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "No overloads for \"where\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 11
+          },
+          "end": {
+            "line": 418,
+            "character": 54
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 31
+          },
+          "end": {
+            "line": 418,
+            "character": 41
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"y\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 43
+          },
+          "end": {
+            "line": 418,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "3c6d80ab9": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "No overloads for \"where\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 11
+          },
+          "end": {
+            "line": 418,
+            "character": 54
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 31
+          },
+          "end": {
+            "line": 418,
+            "character": 41
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"y\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 43
+          },
+          "end": {
+            "line": 418,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "2981f9f1c": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "No overloads for \"where\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 11
+          },
+          "end": {
+            "line": 418,
+            "character": 54
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 31
+          },
+          "end": {
+            "line": 418,
+            "character": 41
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+        "severity": "error",
+        "message": "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"y\" of type \"ArrayLike\" in function \"where\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"ArrayLike\"\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"arrayapi[Any, Any]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 418,
+            "character": 43
+          },
+          "end": {
+            "line": 418,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "runtime": {
+    "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\rchiodo\\AppData\\Roaming\\uv\\python\\cpython-3.12.13-windows-x86_64-none\\python.exe",
+    "xarray_source": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\__init__.py",
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "dask": "2026.11.0"
+    },
+    "original_tests": {
+      "test_where_type_promotion": "passed",
+      "test_where_extension_duck_array": "passed",
+      "test_reduce[numpy,dask;sum]": "passed"
+    },
+    "calls_at_diagnostic_locations": [
+      {
+        "scenario": "original_where_type_promotion",
+        "location": "duck_array_ops.py:419",
+        "namespace": "numpy",
+        "condition_type": "numpy.ndarray",
+        "condition_dtype": "bool"
+      },
+      {
+        "scenario": "original_where_type_promotion",
+        "location": "duck_array_ops.py:419",
+        "namespace": "numpy",
+        "condition_type": "numpy.ndarray",
+        "condition_dtype": "bool"
+      },
+      {
+        "scenario": "original_where_extension",
+        "location": "duck_array_ops.py:419",
+        "namespace": "numpy",
+        "condition_type": "numpy.ndarray",
+        "condition_dtype": "bool"
+      },
+      {
+        "scenario": "dask_where",
+        "location": "duck_array_ops.py:419",
+        "namespace": "numpy",
+        "condition_type": "dask.array.core.Array",
+        "condition_dtype": "bool"
+      },
+      {
+        "scenario": "constructed_dask_retry",
+        "location": "duck_array_ops.py:559",
+        "guard_input_type": "dask.array.core.Array",
+        "guard_result": true
+      },
+      {
+        "scenario": "constructed_numpy_reraise",
+        "location": "duck_array_ops.py:559",
+        "guard_input_type": "numpy.ndarray",
+        "guard_result": false
+      }
+    ],
+    "constructed_fallback": {
+      "dask": "retried with dtype and returned 3",
+      "numpy": "reraised AttributeError: constructed dtype-required backend"
+    },
+    "pandas_extension_guard": false,
+    "scope": "Runs original test functions and methods directly in an isolated Python 3.12 process, not pytest. The actual DaskManager is registered in memory because the source checkout lacks installed xarray entry-point metadata. Runtime dependencies differ from the primer's Python 3.11 and pandas-stubs-only environment. The dtype-required backend is deliberately constructed to reach the exception handler, not a naturally observed Dask failure."
+  },
+  "runtime_path": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray-duck-where-reduce-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_duck_where_reduce_runtime.py",
+  "static_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_duck_where_reduce_type_probe.py",
+  "independent_static_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-duck-where-reduce-probe-independent.json",
+  "independent_original_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-duck-where-reduce-validate-indexers-original-replay.json",
+  "independent_original_replay_summary": {
+    "a28cce407": {
+      "diagnostic_count": 45,
+      "cached_equal_file": false,
+      "cached_only": [],
+      "selected_only": [
+        [
+          183,
+          16,
+          183,
+          27,
+          "error",
+          "reportCallIssue",
+          "No overloads for \"__call__\" match the provided arguments"
+        ],
+        [
+          183,
+          22,
+          183,
+          26,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present"
+        ]
+      ],
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "CONDITION": "Type of \"condition\" is \"arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown | ndarray[Unknown, dtype[Unknown]]\"",
+        "WHERE_NAMESPACE": "Type of \"xp\" is \"Unknown | Module(\"cupy\") | Module(\"numpy\")\"",
+        "WHERE_DTYPE": "Type of \"dtype\" is \"Unknown | type[bool[_BoolItemT_co@bool]]\"",
+        "REDUCE_VALUES": "Type of \"values\" is \"Unknown | Any | ndarray[Unknown, dtype[Unknown]] | arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray]\"",
+        "REDUCE_DTYPE": "Type of \"values.dtype\" is \"Unknown | Any | dtype[Unknown] | dtype[Any]\""
+      }
+    },
+    "bd343ad2a": {
+      "diagnostic_count": 45,
+      "cached_equal_file": false,
+      "cached_only": [],
+      "selected_only": [
+        [
+          183,
+          16,
+          183,
+          27,
+          "error",
+          "reportCallIssue",
+          "No overloads for \"__call__\" match the provided arguments"
+        ],
+        [
+          183,
+          22,
+          183,
+          26,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present"
+        ]
+      ],
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "CONDITION": "Type of \"condition\" is \"arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown | ndarray[Unknown, dtype[Unknown]]\"",
+        "WHERE_NAMESPACE": "Type of \"xp\" is \"Unknown | Module(\"cupy\") | Module(\"numpy\")\"",
+        "WHERE_DTYPE": "Type of \"dtype\" is \"Unknown | type[bool[_BoolItemT_co@bool]]\"",
+        "REDUCE_VALUES": "Type of \"values\" is \"Unknown | Any | ndarray[Unknown, dtype[Unknown]] | arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray]\"",
+        "REDUCE_DTYPE": "Type of \"values.dtype\" is \"Unknown | Any | dtype[Unknown] | dtype[Any]\""
+      }
+    },
+    "b57fefae2": {
+      "diagnostic_count": 45,
+      "cached_equal_file": false,
+      "cached_only": [],
+      "selected_only": [
+        [
+          183,
+          16,
+          183,
+          27,
+          "error",
+          "reportCallIssue",
+          "No overloads for \"__call__\" match the provided arguments"
+        ],
+        [
+          183,
+          22,
+          183,
+          26,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present"
+        ]
+      ],
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "CONDITION": "Type of \"condition\" is \"arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\"",
+        "WHERE_NAMESPACE": "Type of \"xp\" is \"Unknown | Module(\"cupy\") | Module(\"numpy\")\"",
+        "WHERE_DTYPE": "Type of \"dtype\" is \"Unknown | type[bool[_BoolItemT_co@bool]]\"",
+        "REDUCE_VALUES": "Type of \"values\" is \"Unknown | Any | arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray]\"",
+        "REDUCE_DTYPE": "Type of \"values.dtype\" is \"Unknown | Any | dtype[Any]\""
+      }
+    },
+    "bcdd89225": {
+      "diagnostic_count": 45,
+      "cached_equal_file": false,
+      "cached_only": [],
+      "selected_only": [
+        [
+          183,
+          16,
+          183,
+          27,
+          "error",
+          "reportCallIssue",
+          "No overloads for \"__call__\" match the provided arguments"
+        ],
+        [
+          183,
+          22,
+          183,
+          26,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present"
+        ]
+      ],
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "CONDITION": "Type of \"condition\" is \"arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\"",
+        "WHERE_NAMESPACE": "Type of \"xp\" is \"Unknown | Module(\"cupy\") | Module(\"numpy\")\"",
+        "WHERE_DTYPE": "Type of \"dtype\" is \"Unknown | type[bool[_BoolItemT_co@bool]]\"",
+        "REDUCE_VALUES": "Type of \"values\" is \"Unknown | Any | arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray]\"",
+        "REDUCE_DTYPE": "Type of \"values.dtype\" is \"Unknown | Any | dtype[Any]\""
+      }
+    },
+    "3c6d80ab9": {
+      "diagnostic_count": 45,
+      "cached_equal_file": false,
+      "cached_only": [],
+      "selected_only": [
+        [
+          183,
+          16,
+          183,
+          27,
+          "error",
+          "reportCallIssue",
+          "No overloads for \"__call__\" match the provided arguments"
+        ],
+        [
+          183,
+          22,
+          183,
+          26,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present"
+        ]
+      ],
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "CONDITION": "Type of \"condition\" is \"arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\"",
+        "WHERE_NAMESPACE": "Type of \"xp\" is \"Unknown | Module(\"cupy\") | Module(\"numpy\")\"",
+        "WHERE_DTYPE": "Type of \"dtype\" is \"Unknown | type[bool[_BoolItemT_co@bool]]\"",
+        "REDUCE_VALUES": "Type of \"values\" is \"Unknown | Any | arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray]\"",
+        "REDUCE_DTYPE": "Type of \"values.dtype\" is \"Unknown | Any | dtype[Any]\""
+      }
+    },
+    "2981f9f1c": {
+      "diagnostic_count": 45,
+      "cached_equal_file": false,
+      "cached_only": [],
+      "selected_only": [
+        [
+          183,
+          16,
+          183,
+          27,
+          "error",
+          "reportCallIssue",
+          "No overloads for \"__call__\" match the provided arguments"
+        ],
+        [
+          183,
+          22,
+          183,
+          26,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" cannot be assigned to parameter \"x1\" of type \"_SupportsArrayUFunc\" in function \"__call__\"\n  Type \"duckarray[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\" is not assignable to type \"_SupportsArrayUFunc\"\n    \"arrayapi[Any, Any]\" is incompatible with protocol \"_SupportsArrayUFunc\"\n      \"__array_ufunc__\" is not present"
+        ]
+      ],
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "CONDITION": "Type of \"condition\" is \"arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray] | Any | Unknown\"",
+        "WHERE_NAMESPACE": "Type of \"xp\" is \"Unknown | Module(\"cupy\") | Module(\"numpy\")\"",
+        "WHERE_DTYPE": "Type of \"dtype\" is \"Unknown | type[bool[_BoolItemT_co@bool]]\"",
+        "REDUCE_VALUES": "Type of \"values\" is \"Unknown | Any | arrayfunction[Any, Any] | arrayapi[Any, Any] | PandasExtensionArray[ExtensionArray]\"",
+        "REDUCE_DTYPE": "Type of \"values.dtype\" is \"Unknown | Any | dtype[Any]\""
+      }
+    }
+  },
+  "observations": [
+    "Six cached sweeps match both complete release/main messages and retain all ranges, severities and rules. At 419, three other same-line diagnostics remain identical across all six versions.",
+    "At 559 the b57fefae2 change removes an ndarray[Unknown, dtype[Unknown]] union member; the later 3c6d80ab9 change leaves the first line unchanged but changes the PandasExtensionArray protocol continuation. Keep these two effects distinct.",
+    "Original where tests and NumPy/Dask reductions pass. The where call receives ndarray conditions for original tests and dispatches a Dask condition through np.where in a separate control.",
+    "A deliberately dtype-required namespace reaches the reduction fallback: Dask retries with dtype and NumPy reraises. PandasExtensionArray returns False from the guard rather than failing at runtime.",
+    "Each selected-file target exactly matches its cached message, range, severity, and rule on all six builds; every overlay preserves ordinary diagnostics. The complete selected files contain the same two additional isnat errors at line 183 on every build, absent from cached sweeps; the invocation-scope difference is unexplained.",
+    "The independent caller probe retains the same invalid array-API and list errors across all builds. The pandas error's __getitem__ continuation changes at 3c6d80ab9, while its first line and location remain. The probe reports a missing pandas source warning, and runtime libraries differ from the primer environment."
+  ]
+}

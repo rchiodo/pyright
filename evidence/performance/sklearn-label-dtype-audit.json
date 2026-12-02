@@ -1,0 +1,616 @@
+{
+  "records": [
+    {
+      "id": 610,
+      "proj": "scikit-learn",
+      "file": "sklearn/preprocessing/_label.py",
+      "line": 449,
+      "col": 55,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+      "new": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 677,
+      "proj": "scikit-learn",
+      "file": "sklearn/tests/test_multiclass.py",
+      "line": 229,
+      "col": 59,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Unknown]]\"\n  Attribute \"toarray\" is unknown",
+      "new": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"toarray\" is unknown",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "commit": "b57fefae2650597bd1a0f7fb3ce821015c25d317",
+  "parent": "bd343ad2adbbdedbfb748fc96a0fae7c0558d304",
+  "snapshots": {
+    "a28cce407": {
+      "full": {
+        "path": "Q:\\src\\primer-cmp\\full\\a28cce407\\scikit-learn.json",
+        "sha256": "c9ecd3aad01b2f920df4c9597ed8286e8fb00241cc0db90d276bc6ca4c8d184e",
+        "files_analyzed": 1036,
+        "file_diagnostic_counts": {
+          "sklearn\\preprocessing\\_label.py": 43,
+          "sklearn\\tests\\test_multiclass.py": 177
+        },
+        "targets": {
+          "610": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\preprocessing\\_label.py",
+              "severity": "error",
+              "message": "Argument of type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+              "range": {
+                "start": {
+                  "line": 448,
+                  "character": 54
+                },
+                "end": {
+                  "line": 448,
+                  "character": 59
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "677": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+              "severity": "error",
+              "message": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Unknown]]\"\n  Attribute \"toarray\" is unknown",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 58
+                },
+                "end": {
+                  "line": 228,
+                  "character": 65
+                }
+              },
+              "rule": "reportAttributeAccessIssue"
+            }
+          ]
+        }
+      },
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\scikit-learn.json",
+        "sha256": "6f4719319a0bdcad494d5c49ca7fef0fe67830a9949ba6124481000ed87f1a93",
+        "files_analyzed": 68,
+        "file_diagnostic_counts": {
+          "sklearn\\preprocessing\\_label.py": 43,
+          "sklearn\\tests\\test_multiclass.py": 177
+        },
+        "targets": {
+          "610": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\preprocessing\\_label.py",
+              "severity": "error",
+              "message": "Argument of type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+              "range": {
+                "start": {
+                  "line": 448,
+                  "character": 54
+                },
+                "end": {
+                  "line": 448,
+                  "character": 59
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "677": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+              "severity": "error",
+              "message": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Unknown]]\"\n  Attribute \"toarray\" is unknown",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 58
+                },
+                "end": {
+                  "line": 228,
+                  "character": 65
+                }
+              },
+              "rule": "reportAttributeAccessIssue"
+            }
+          ]
+        }
+      },
+      "full_sweep_file_multisets_match": {
+        "sklearn\\preprocessing\\_label.py": true,
+        "sklearn\\tests\\test_multiclass.py": false
+      }
+    },
+    "bd343ad2a": {
+      "full": {
+        "path": "Q:\\src\\primer-cmp\\full\\bd343ad2a\\scikit-learn.json",
+        "sha256": "8085528b7da7dc0c971f9cae6e35c6d111e4a4ad930668c0ae4cfb47ebe2f0be",
+        "files_analyzed": 1036,
+        "file_diagnostic_counts": {
+          "sklearn\\preprocessing\\_label.py": 43,
+          "sklearn\\tests\\test_multiclass.py": 177
+        },
+        "targets": {
+          "610": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\preprocessing\\_label.py",
+              "severity": "error",
+              "message": "Argument of type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+              "range": {
+                "start": {
+                  "line": 448,
+                  "character": 54
+                },
+                "end": {
+                  "line": 448,
+                  "character": 59
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "677": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+              "severity": "error",
+              "message": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Unknown]]\"\n  Attribute \"toarray\" is unknown",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 58
+                },
+                "end": {
+                  "line": 228,
+                  "character": 65
+                }
+              },
+              "rule": "reportAttributeAccessIssue"
+            }
+          ]
+        }
+      },
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\scikit-learn.json",
+        "sha256": "2069d3366eb7e9f92342562f3417c77949cda6cc34de1c4d5bb6e6a062bcbe59",
+        "files_analyzed": 68,
+        "file_diagnostic_counts": {
+          "sklearn\\preprocessing\\_label.py": 43,
+          "sklearn\\tests\\test_multiclass.py": 177
+        },
+        "targets": {
+          "610": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\preprocessing\\_label.py",
+              "severity": "error",
+              "message": "Argument of type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+              "range": {
+                "start": {
+                  "line": 448,
+                  "character": 54
+                },
+                "end": {
+                  "line": 448,
+                  "character": 59
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "677": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+              "severity": "error",
+              "message": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Unknown]]\"\n  Attribute \"toarray\" is unknown",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 58
+                },
+                "end": {
+                  "line": 228,
+                  "character": 65
+                }
+              },
+              "rule": "reportAttributeAccessIssue"
+            }
+          ]
+        }
+      },
+      "full_sweep_file_multisets_match": {
+        "sklearn\\preprocessing\\_label.py": true,
+        "sklearn\\tests\\test_multiclass.py": false
+      }
+    },
+    "b57fefae2": {
+      "full": {
+        "path": "Q:\\src\\primer-cmp\\full\\b57fefae2\\scikit-learn.json",
+        "sha256": "04cd8e22b00167663db6e9c6547ce4e6e4000c0a3461cbf7a8fc8fa8e4eaa480",
+        "files_analyzed": 1036,
+        "file_diagnostic_counts": {
+          "sklearn\\preprocessing\\_label.py": 43,
+          "sklearn\\tests\\test_multiclass.py": 177
+        },
+        "targets": {
+          "610": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\preprocessing\\_label.py",
+              "severity": "error",
+              "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+              "range": {
+                "start": {
+                  "line": 448,
+                  "character": 54
+                },
+                "end": {
+                  "line": 448,
+                  "character": 59
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "677": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+              "severity": "error",
+              "message": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"toarray\" is unknown",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 58
+                },
+                "end": {
+                  "line": 228,
+                  "character": 65
+                }
+              },
+              "rule": "reportAttributeAccessIssue"
+            }
+          ]
+        }
+      },
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\scikit-learn.json",
+        "sha256": "3b5fb4e0e3ad60ee19e50d068bb6d112260f40cb486a17c6c19352dd537ae004",
+        "files_analyzed": 68,
+        "file_diagnostic_counts": {
+          "sklearn\\preprocessing\\_label.py": 43,
+          "sklearn\\tests\\test_multiclass.py": 177
+        },
+        "targets": {
+          "610": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\preprocessing\\_label.py",
+              "severity": "error",
+              "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+              "range": {
+                "start": {
+                  "line": 448,
+                  "character": 54
+                },
+                "end": {
+                  "line": 448,
+                  "character": 59
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "677": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+              "severity": "error",
+              "message": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"toarray\" is unknown",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 58
+                },
+                "end": {
+                  "line": 228,
+                  "character": 65
+                }
+              },
+              "rule": "reportAttributeAccessIssue"
+            }
+          ]
+        }
+      },
+      "full_sweep_file_multisets_match": {
+        "sklearn\\preprocessing\\_label.py": true,
+        "sklearn\\tests\\test_multiclass.py": false
+      }
+    },
+    "2981f9f1c": {
+      "full": {
+        "path": "Q:\\src\\primer-cmp\\full\\2981f9f1c\\scikit-learn.json",
+        "sha256": "fe8cd38e5256a86cd9fa9d422b34a50ac03c04e5adecb9e8bb143df958ba92fb",
+        "files_analyzed": 1036,
+        "file_diagnostic_counts": {
+          "sklearn\\preprocessing\\_label.py": 43,
+          "sklearn\\tests\\test_multiclass.py": 177
+        },
+        "targets": {
+          "610": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\preprocessing\\_label.py",
+              "severity": "error",
+              "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+              "range": {
+                "start": {
+                  "line": 448,
+                  "character": 54
+                },
+                "end": {
+                  "line": 448,
+                  "character": 59
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "677": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+              "severity": "error",
+              "message": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"toarray\" is unknown",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 58
+                },
+                "end": {
+                  "line": 228,
+                  "character": 65
+                }
+              },
+              "rule": "reportAttributeAccessIssue"
+            }
+          ]
+        }
+      },
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\scikit-learn.json",
+        "sha256": "96287bb001536e1b7487d4672547e0c094d4b6e2a3ef084d0b05db652d167bc8",
+        "files_analyzed": 68,
+        "file_diagnostic_counts": {
+          "sklearn\\preprocessing\\_label.py": 43,
+          "sklearn\\tests\\test_multiclass.py": 177
+        },
+        "targets": {
+          "610": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\preprocessing\\_label.py",
+              "severity": "error",
+              "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+              "range": {
+                "start": {
+                  "line": 448,
+                  "character": 54
+                },
+                "end": {
+                  "line": 448,
+                  "character": 59
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "677": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+              "severity": "error",
+              "message": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"toarray\" is unknown",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 58
+                },
+                "end": {
+                  "line": 228,
+                  "character": 65
+                }
+              },
+              "rule": "reportAttributeAccessIssue"
+            }
+          ]
+        }
+      },
+      "full_sweep_file_multisets_match": {
+        "sklearn\\preprocessing\\_label.py": true,
+        "sklearn\\tests\\test_multiclass.py": false
+      }
+    }
+  },
+  "parent_to_commit_sweep_deltas": {
+    "sklearn\\preprocessing\\_label.py": {
+      "removed": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\preprocessing\\_label.py",
+          "message": "Argument of type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Unknown]] | Any | Unknown | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+          "range": {
+            "end": {
+              "character": 59,
+              "line": 448
+            },
+            "start": {
+              "character": 54,
+              "line": 448
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        }
+      ],
+      "added": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\preprocessing\\_label.py",
+          "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" cannot be assigned to parameter \"arg1\" of type \"ToComplex1D | ToComplex2D\" in function \"__init__\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | Unknown | Any | SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n    Type \"SparseABC\" is not assignable to type \"ToComplex1D | ToComplex2D\"\n      \"SparseABC\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n        \"__len__\" is not present\n        \"__array__\" is not present\n      \"SparseABC\" is not assignable to \"Sequence[complexfloating_co | complex]\"\n      \"SparseABC\" is not assignable to \"Sequence[_To1D2[complex, complexfloating_co]]\"",
+          "range": {
+            "end": {
+              "character": 59,
+              "line": 448
+            },
+            "start": {
+              "character": 54,
+              "line": 448
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        }
+      ]
+    },
+    "sklearn\\tests\\test_multiclass.py": {
+      "removed": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+          "message": "Argument of type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Unknown]]\" cannot be assigned to parameter \"actual\" of type \"_NumericArrayLike\" in function \"assert_almost_equal\"\n  Type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Unknown]]\" is not assignable to type \"_NumericArrayLike\"\n    Type \"csr_array[Incomplete, tuple[int, int]]\" is not assignable to type \"_NumericArrayLike\"\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, int | float | complex]]]\"\n        \"__array__\" is not present\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, int | float | complex]]]]\"\n        \"__contains__\" is not present\n        \"__reversed__\" is not present\n        \"count\" is not present\n  ...",
+          "range": {
+            "end": {
+              "character": 28,
+              "line": 129
+            },
+            "start": {
+              "character": 24,
+              "line": 129
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+          "message": "Argument of type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Unknown]]\" cannot be assigned to parameter \"desired\" of type \"_NumericArrayLike\" in function \"assert_almost_equal\"\n  Type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Unknown]]\" is not assignable to type \"_NumericArrayLike\"\n    Type \"csr_array[Incomplete, tuple[int, int]]\" is not assignable to type \"_NumericArrayLike\"\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, int | float | complex]]]\"\n        \"__array__\" is not present\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, int | float | complex]]]]\"\n        \"__contains__\" is not present\n        \"__reversed__\" is not present\n        \"count\" is not present\n  ...",
+          "range": {
+            "end": {
+              "character": 35,
+              "line": 129
+            },
+            "start": {
+              "character": 30,
+              "line": 129
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+          "message": "Argument of type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Unknown]]\" cannot be assigned to parameter \"ar\" of type \"ArrayLike\" in function \"unique\"\n  Type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Unknown]]\" is not assignable to type \"ArrayLike\"\n    Type \"csr_array[Incomplete, tuple[int, int]]\" is not assignable to type \"ArrayLike\"\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "end": {
+              "character": 37,
+              "line": 174
+            },
+            "start": {
+              "character": 33,
+              "line": 174
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+          "message": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Unknown]]\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "end": {
+              "character": 65,
+              "line": 228
+            },
+            "start": {
+              "character": 58,
+              "line": 228
+            }
+          },
+          "rule": "reportAttributeAccessIssue",
+          "severity": "error"
+        }
+      ],
+      "added": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+          "message": "Argument of type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Any]]\" cannot be assigned to parameter \"actual\" of type \"_NumericArrayLike\" in function \"assert_almost_equal\"\n  Type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Any]]\" is not assignable to type \"_NumericArrayLike\"\n    Type \"csr_array[Incomplete, tuple[int, int]]\" is not assignable to type \"_NumericArrayLike\"\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, int | float | complex]]]\"\n        \"__array__\" is not present\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, int | float | complex]]]]\"\n        \"__contains__\" is not present\n        \"__reversed__\" is not present\n        \"count\" is not present\n  ...",
+          "range": {
+            "end": {
+              "character": 28,
+              "line": 129
+            },
+            "start": {
+              "character": 24,
+              "line": 129
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+          "message": "Argument of type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Any]]\" cannot be assigned to parameter \"desired\" of type \"_NumericArrayLike\" in function \"assert_almost_equal\"\n  Type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Any]]\" is not assignable to type \"_NumericArrayLike\"\n    Type \"csr_array[Incomplete, tuple[int, int]]\" is not assignable to type \"_NumericArrayLike\"\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, int | float | complex]]]\"\n        \"__array__\" is not present\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | number[Any, int | float | complex]]]]\"\n        \"__contains__\" is not present\n        \"__reversed__\" is not present\n        \"count\" is not present\n  ...",
+          "range": {
+            "end": {
+              "character": 35,
+              "line": 129
+            },
+            "start": {
+              "character": 30,
+              "line": 129
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+          "message": "Argument of type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Any]]\" cannot be assigned to parameter \"ar\" of type \"ArrayLike\" in function \"unique\"\n  Type \"Any | csr_array[Incomplete, tuple[int, int]] | <subclass of csr_array[Incomplete, tuple[int, int]] and spmatrix[Any]> | Unknown | ndarray[_AnyShape, dtype[Any]]\" is not assignable to type \"ArrayLike\"\n    Type \"csr_array[Incomplete, tuple[int, int]]\" is not assignable to type \"ArrayLike\"\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is not present\n      \"csr_array[Incomplete, tuple[int, int]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n        \"__contains__\" is not present\n  ...",
+          "range": {
+            "end": {
+              "character": 37,
+              "line": 174
+            },
+            "start": {
+              "character": 33,
+              "line": 174
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py",
+          "message": "Cannot access attribute \"toarray\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "end": {
+              "character": 65,
+              "line": 228
+            },
+            "start": {
+              "character": 58,
+              "line": 228
+            }
+          },
+          "rule": "reportAttributeAccessIssue",
+          "severity": "error"
+        }
+      ]
+    }
+  },
+  "runtime_evidence": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn-label-dtype-runtime.json",
+  "limitations": [
+    "Intermediate analyzer evidence comes from previously cached changed-file sweeps.",
+    "Selected-file replays and their potential scope effects are separate.",
+    "Consult the linked runtime artifact for environment and scenario limitations."
+  ]
+}

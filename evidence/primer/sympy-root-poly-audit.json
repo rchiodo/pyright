@@ -1,0 +1,1548 @@
+{
+  "sources": {
+    "root": {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+      "sha256": "6465f104b876d8cc5bda1e0867bd1ef0e62a8b55aff1662766949117632542c2"
+    },
+    "poly": {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+      "sha256": "96cff8132e484885ad13c065ba4c8308b1207756c6dbd18b10123a8d9b62884b"
+    }
+  },
+  "snapshots": {
+    "a28cce407": {
+      "full": "Q:\\src\\primer-cmp\\full\\a28cce407\\sympy.json",
+      "sweep": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\sympy.json",
+      "targets": {
+        "root": {
+          "full_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"dup[MPQ] | dup[MPZ] | list[Unknown]\" cannot be assigned to parameter \"p\" of type \"dup[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  Type \"dup[MPQ] | dup[MPZ] | list[Unknown]\" is not assignable to type \"dup[MPQ]\"\n    \"list[MPZ]\" is not assignable to \"list[MPQ]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"MPQ\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 55
+                },
+                "end": {
+                  "line": 49,
+                  "character": 57
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"Domain[Er@dup_routh_hurwitz]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[Er@dup_routh_hurwitz]\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"Er@dup_routh_hurwitz\" is not the same as \"MPQ\"",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 59
+                },
+                "end": {
+                  "line": 49,
+                  "character": 60
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "sweep_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"dup[MPQ] | dup[MPZ] | list[Unknown]\" cannot be assigned to parameter \"p\" of type \"dup[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  Type \"dup[MPQ] | dup[MPZ] | list[Unknown]\" is not assignable to type \"dup[MPQ]\"\n    \"list[MPZ]\" is not assignable to \"list[MPQ]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"MPQ\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 55
+                },
+                "end": {
+                  "line": 49,
+                  "character": 57
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"Domain[Er@dup_routh_hurwitz]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[Er@dup_routh_hurwitz]\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"Er@dup_routh_hurwitz\" is not the same as \"MPQ\"",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 59
+                },
+                "end": {
+                  "line": 49,
+                  "character": 60
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "full_and_sweep_multiset_match": true
+        },
+        "poly": {
+          "full_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "No overloads for \"subs\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 34
+                },
+                "end": {
+                  "line": 228,
+                  "character": 47
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Expr, int] | Zero | Unknown | Expr | Self@AssocOp | NaN | Piecewise\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int] | Zero | Unknown | Expr | Self@AssocOp | NaN | Piecewise\" is not assignable to type \"Basic | complex\"\n    Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n      \"tuple[Expr, int]\" is not assignable to \"Basic\"\n      \"tuple[Expr, int]\" is not assignable to \"complex\"",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 45
+                },
+                "end": {
+                  "line": 228,
+                  "character": 46
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "sweep_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "No overloads for \"subs\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 34
+                },
+                "end": {
+                  "line": 228,
+                  "character": 47
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Expr, int] | Zero | Unknown | Expr | Self@AssocOp | NaN | Piecewise\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int] | Zero | Unknown | Expr | Self@AssocOp | NaN | Piecewise\" is not assignable to type \"Basic | complex\"\n    Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n      \"tuple[Expr, int]\" is not assignable to \"Basic\"\n      \"tuple[Expr, int]\" is not assignable to \"complex\"",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 45
+                },
+                "end": {
+                  "line": 228,
+                  "character": 46
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "full_and_sweep_multiset_match": true
+        }
+      }
+    },
+    "bd343ad2a": {
+      "full": "Q:\\src\\primer-cmp\\full\\bd343ad2a\\sympy.json",
+      "sweep": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\sympy.json",
+      "targets": {
+        "root": {
+          "full_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"dup[MPQ] | dup[MPZ] | list[Unknown]\" cannot be assigned to parameter \"p\" of type \"dup[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  Type \"dup[MPQ] | dup[MPZ] | list[Unknown]\" is not assignable to type \"dup[MPQ]\"\n    \"list[MPZ]\" is not assignable to \"list[MPQ]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"MPQ\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 55
+                },
+                "end": {
+                  "line": 49,
+                  "character": 57
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"Domain[Er@dup_routh_hurwitz]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[Er@dup_routh_hurwitz]\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"Er@dup_routh_hurwitz\" is not the same as \"MPQ\"",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 59
+                },
+                "end": {
+                  "line": 49,
+                  "character": 60
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "sweep_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"dup[MPQ] | dup[MPZ] | list[Unknown]\" cannot be assigned to parameter \"p\" of type \"dup[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  Type \"dup[MPQ] | dup[MPZ] | list[Unknown]\" is not assignable to type \"dup[MPQ]\"\n    \"list[MPZ]\" is not assignable to \"list[MPQ]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"MPQ\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 55
+                },
+                "end": {
+                  "line": 49,
+                  "character": 57
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"Domain[Er@dup_routh_hurwitz]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[Er@dup_routh_hurwitz]\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"Er@dup_routh_hurwitz\" is not the same as \"MPQ\"",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 59
+                },
+                "end": {
+                  "line": 49,
+                  "character": 60
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "full_and_sweep_multiset_match": true
+        },
+        "poly": {
+          "full_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "No overloads for \"subs\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 34
+                },
+                "end": {
+                  "line": 228,
+                  "character": 47
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Expr, int] | Zero | Unknown | Expr | Self@AssocOp | NaN | Piecewise\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int] | Zero | Unknown | Expr | Self@AssocOp | NaN | Piecewise\" is not assignable to type \"Basic | complex\"\n    Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n      \"tuple[Expr, int]\" is not assignable to \"Basic\"\n      \"tuple[Expr, int]\" is not assignable to \"complex\"",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 45
+                },
+                "end": {
+                  "line": 228,
+                  "character": 46
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "sweep_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "No overloads for \"subs\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 34
+                },
+                "end": {
+                  "line": 228,
+                  "character": 47
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Expr, int] | Zero | Unknown | Expr | Self@AssocOp | NaN | Piecewise\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int] | Zero | Unknown | Expr | Self@AssocOp | NaN | Piecewise\" is not assignable to type \"Basic | complex\"\n    Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n      \"tuple[Expr, int]\" is not assignable to \"Basic\"\n      \"tuple[Expr, int]\" is not assignable to \"complex\"",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 45
+                },
+                "end": {
+                  "line": 228,
+                  "character": 46
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "full_and_sweep_multiset_match": true
+        }
+      }
+    },
+    "b57fefae2": {
+      "full": "Q:\\src\\primer-cmp\\full\\b57fefae2\\sympy.json",
+      "sweep": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\sympy.json",
+      "targets": {
+        "root": {
+          "full_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"Domain[Er@dup_routh_hurwitz]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[Er@dup_routh_hurwitz]\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"Er@dup_routh_hurwitz\" is not the same as \"MPQ\"",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 59
+                },
+                "end": {
+                  "line": 49,
+                  "character": 60
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "sweep_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"Domain[Er@dup_routh_hurwitz]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[Er@dup_routh_hurwitz]\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"Er@dup_routh_hurwitz\" is not the same as \"MPQ\"",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 59
+                },
+                "end": {
+                  "line": 49,
+                  "character": 60
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "full_and_sweep_multiset_match": true
+        },
+        "poly": {
+          "full_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "No overloads for \"subs\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 34
+                },
+                "end": {
+                  "line": 228,
+                  "character": 47
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Expr, int] | Zero | Unknown | Expr | Add | NaN | Piecewise\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int] | Zero | Unknown | Expr | Add | NaN | Piecewise\" is not assignable to type \"Basic | complex\"\n    Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n      \"tuple[Expr, int]\" is not assignable to \"Basic\"\n      \"tuple[Expr, int]\" is not assignable to \"complex\"",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 45
+                },
+                "end": {
+                  "line": 228,
+                  "character": 46
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "sweep_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "No overloads for \"subs\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 34
+                },
+                "end": {
+                  "line": 228,
+                  "character": 47
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Expr, int] | Zero | Unknown | Expr | Add | NaN | Piecewise\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int] | Zero | Unknown | Expr | Add | NaN | Piecewise\" is not assignable to type \"Basic | complex\"\n    Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n      \"tuple[Expr, int]\" is not assignable to \"Basic\"\n      \"tuple[Expr, int]\" is not assignable to \"complex\"",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 45
+                },
+                "end": {
+                  "line": 228,
+                  "character": 46
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "full_and_sweep_multiset_match": true
+        }
+      }
+    },
+    "2981f9f1c": {
+      "full": "Q:\\src\\primer-cmp\\full\\2981f9f1c\\sympy.json",
+      "sweep": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\sympy.json",
+      "targets": {
+        "root": {
+          "full_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"Domain[Er@dup_routh_hurwitz]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[Er@dup_routh_hurwitz]\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"Er@dup_routh_hurwitz\" is not the same as \"MPQ\"",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 59
+                },
+                "end": {
+                  "line": 49,
+                  "character": 60
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "sweep_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+              "severity": "error",
+              "message": "Argument of type \"Domain[Er@dup_routh_hurwitz]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[Er@dup_routh_hurwitz]\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"Er@dup_routh_hurwitz\" is not the same as \"MPQ\"",
+              "range": {
+                "start": {
+                  "line": 49,
+                  "character": 59
+                },
+                "end": {
+                  "line": 49,
+                  "character": 60
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "full_and_sweep_multiset_match": true
+        },
+        "poly": {
+          "full_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "No overloads for \"subs\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 34
+                },
+                "end": {
+                  "line": 228,
+                  "character": 47
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Expr, int] | Zero | Unknown | Expr | Add | NaN | Piecewise\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int] | Zero | Unknown | Expr | Add | NaN | Piecewise\" is not assignable to type \"Basic | complex\"\n    Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n      \"tuple[Expr, int]\" is not assignable to \"Basic\"\n      \"tuple[Expr, int]\" is not assignable to \"complex\"",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 45
+                },
+                "end": {
+                  "line": 228,
+                  "character": 46
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "sweep_targets": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "No overloads for \"subs\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 34
+                },
+                "end": {
+                  "line": 228,
+                  "character": 47
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Expr, int] | Zero | Unknown | Expr | Add | NaN | Piecewise\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int] | Zero | Unknown | Expr | Add | NaN | Piecewise\" is not assignable to type \"Basic | complex\"\n    Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n      \"tuple[Expr, int]\" is not assignable to \"Basic\"\n      \"tuple[Expr, int]\" is not assignable to \"complex\"",
+              "range": {
+                "start": {
+                  "line": 228,
+                  "character": 45
+                },
+                "end": {
+                  "line": 228,
+                  "character": 46
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "full_and_sweep_multiset_match": true
+        }
+      }
+    }
+  },
+  "overlays": {
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\sympy_root_poly_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\sympy\\\\sympy\\\\polys\\\\rootconditions.py\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\sympy\\\\sympy\\\\polys\\\\tests\\\\test_polyroots.py\")",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "sympy\\algebras\\quaternion.py",
+        "sympy\\assumptions\\ask.py",
+        "sympy\\assumptions\\refine.py",
+        "sympy\\calculus\\tests\\test_singularities.py",
+        "sympy\\calculus\\tests\\test_util.py",
+        "sympy\\codegen\\tests\\test_rewriting.py",
+        "sympy\\combinatorics\\partitions.py",
+        "sympy\\combinatorics\\perm_groups.py",
+        "sympy\\concrete\\expr_with_limits.py",
+        "sympy\\concrete\\products.py",
+        "sympy\\concrete\\summations.py",
+        "sympy\\concrete\\tests\\test_products.py",
+        "sympy\\concrete\\tests\\test_sums_products.py",
+        "sympy\\core\\add.py",
+        "sympy\\core\\cache.py",
+        "sympy\\core\\evalf.py",
+        "sympy\\core\\expr.py",
+        "sympy\\core\\exprtools.py",
+        "sympy\\core\\function.py",
+        "sympy\\core\\mul.py",
+        "sympy\\core\\numbers.py",
+        "sympy\\core\\power.py",
+        "sympy\\core\\relational.py",
+        "sympy\\core\\symbol.py",
+        "sympy\\core\\tests\\test_exprtools.py",
+        "sympy\\core\\tests\\test_function.py",
+        "sympy\\core\\tests\\test_subs.py",
+        "sympy\\diffgeom\\diffgeom.py",
+        "sympy\\diffgeom\\tests\\test_diffgeom.py",
+        "sympy\\diffgeom\\tests\\test_hyperbolic_space.py",
+        "sympy\\functions\\combinatorial\\factorials.py",
+        "sympy\\functions\\elementary\\exponential.py",
+        "sympy\\functions\\elementary\\miscellaneous.py",
+        "sympy\\functions\\elementary\\tests\\test_integers.py",
+        "sympy\\functions\\special\\bsplines.py",
+        "sympy\\functions\\special\\hyper.py",
+        "sympy\\geometry\\polygon.py",
+        "sympy\\geometry\\tests\\test_ellipse.py",
+        "sympy\\geometry\\tests\\test_entity.py",
+        "sympy\\geometry\\tests\\test_plane.py",
+        "sympy\\holonomic\\holonomic.py",
+        "sympy\\holonomic\\tests\\test_holonomic.py",
+        "sympy\\integrals\\heurisch.py",
+        "sympy\\integrals\\integrals.py",
+        "sympy\\integrals\\manualintegrate.py",
+        "sympy\\integrals\\meijerint.py",
+        "sympy\\integrals\\prde.py",
+        "sympy\\matrices\\eigen.py",
+        "sympy\\matrices\\expressions\\kronecker.py",
+        "sympy\\matrices\\expressions\\matexpr.py",
+        "sympy\\matrices\\expressions\\tests\\test_derivatives.py",
+        "sympy\\matrices\\repmatrix.py",
+        "sympy\\ntheory\\egyptian_fraction.py",
+        "sympy\\parsing\\latex\\lark\\latex_parser.py",
+        "sympy\\physics\\control\\lti.py",
+        "sympy\\physics\\mechanics\\kane.py",
+        "sympy\\physics\\mechanics\\tests\\test_kane2.py",
+        "sympy\\physics\\mechanics\\tests\\test_linearize.py",
+        "sympy\\physics\\units\\util.py",
+        "sympy\\polys\\compatibility.py",
+        "sympy\\polys\\domains\\gaussiandomains.py",
+        "sympy\\polys\\domains\\polynomialring.py",
+        "sympy\\polys\\euclidtools.py",
+        "sympy\\polys\\factortools.py",
+        "sympy\\polys\\fields.py",
+        "sympy\\polys\\matrices\\domainmatrix.py",
+        "sympy\\polys\\matrices\\eigen.py",
+        "sympy\\polys\\matrices\\linsolve.py",
+        "sympy\\polys\\matrices\\tests\\test_domainmatrix.py",
+        "sympy\\polys\\matrices\\tests\\test_domainscalar.py",
+        "sympy\\polys\\numberfields\\minpoly.py",
+        "sympy\\polys\\numberfields\\subfield.py",
+        "sympy\\polys\\numberfields\\tests\\test_modules.py",
+        "sympy\\polys\\numberfields\\tests\\test_numbers.py",
+        "sympy\\polys\\numberfields\\tests\\test_utilities.py",
+        "sympy\\polys\\polyclasses.py",
+        "sympy\\polys\\polytools.py",
+        "sympy\\polys\\rings.py",
+        "sympy\\polys\\rootconditions.py",
+        "sympy\\polys\\rootoftools.py",
+        "sympy\\polys\\series\\tests\\test_hypothesis.py",
+        "sympy\\polys\\series\\tests\\test_ring.py",
+        "sympy\\polys\\tests\\test_densearith.py",
+        "sympy\\polys\\tests\\test_densebasic.py",
+        "sympy\\polys\\tests\\test_densetools.py",
+        "sympy\\polys\\tests\\test_groebnertools.py",
+        "sympy\\polys\\tests\\test_multivariate_resultants.py",
+        "sympy\\polys\\tests\\test_polyclasses.py",
+        "sympy\\polys\\tests\\test_polyroots.py",
+        "sympy\\polys\\tests\\test_polytools.py",
+        "sympy\\polys\\tests\\test_ring_series.py",
+        "sympy\\polys\\tests\\test_rings.py",
+        "sympy\\printing\\dot.py",
+        "sympy\\printing\\mathml.py",
+        "sympy\\printing\\pretty\\tests\\test_pretty.py",
+        "sympy\\printing\\pycode.py",
+        "sympy\\printing\\str.py",
+        "sympy\\printing\\tests\\test_c.py",
+        "sympy\\printing\\tests\\test_fortran.py",
+        "sympy\\printing\\tests\\test_latex.py",
+        "sympy\\printing\\tests\\test_mathml.py",
+        "sympy\\printing\\tests\\test_rcode.py",
+        "sympy\\printing\\tests\\test_repr.py",
+        "sympy\\sandbox\\tests\\test_indexed_integrals.py",
+        "sympy\\series\\formal.py",
+        "sympy\\series\\fourier.py",
+        "sympy\\series\\limits.py",
+        "sympy\\series\\order.py",
+        "sympy\\series\\sequences.py",
+        "sympy\\series\\tests\\test_formal.py",
+        "sympy\\series\\tests\\test_fourier.py",
+        "sympy\\series\\tests\\test_series.py",
+        "sympy\\sets\\conditionset.py",
+        "sympy\\sets\\sets.py",
+        "sympy\\sets\\tests\\test_conditionset.py",
+        "sympy\\sets\\tests\\test_fancysets.py",
+        "sympy\\sets\\tests\\test_setexpr.py",
+        "sympy\\sets\\tests\\test_sets.py",
+        "sympy\\simplify\\cse_opts.py",
+        "sympy\\simplify\\fu.py",
+        "sympy\\simplify\\hyperexpand.py",
+        "sympy\\simplify\\radsimp.py",
+        "sympy\\simplify\\simplify.py",
+        "sympy\\simplify\\sqrtdenest.py",
+        "sympy\\simplify\\tests\\test_cse.py",
+        "sympy\\simplify\\tests\\test_hyperexpand.py",
+        "sympy\\simplify\\tests\\test_powsimp.py",
+        "sympy\\simplify\\tests\\test_simplify.py",
+        "sympy\\simplify\\trigsimp.py",
+        "sympy\\solvers\\bivariate.py",
+        "sympy\\solvers\\diophantine\\diophantine.py",
+        "sympy\\solvers\\diophantine\\tests\\test_diophantine.py",
+        "sympy\\solvers\\ode\\lie_group.py",
+        "sympy\\solvers\\ode\\nonhomogeneous.py",
+        "sympy\\solvers\\ode\\ode.py",
+        "sympy\\solvers\\ode\\riccati.py",
+        "sympy\\solvers\\ode\\single.py",
+        "sympy\\solvers\\ode\\subscheck.py",
+        "sympy\\solvers\\ode\\systems.py",
+        "sympy\\solvers\\ode\\tests\\test_riccati.py",
+        "sympy\\solvers\\recurr.py",
+        "sympy\\solvers\\simplex.py",
+        "sympy\\solvers\\solvers.py",
+        "sympy\\solvers\\solveset.py",
+        "sympy\\solvers\\tests\\test_inequalities.py",
+        "sympy\\solvers\\tests\\test_numeric.py",
+        "sympy\\solvers\\tests\\test_simplex.py",
+        "sympy\\solvers\\tests\\test_solvers.py",
+        "sympy\\solvers\\tests\\test_solveset.py",
+        "sympy\\stats\\crv.py",
+        "sympy\\stats\\drv.py",
+        "sympy\\stats\\drv_types.py",
+        "sympy\\stats\\random_matrix_models.py",
+        "sympy\\stats\\rv.py",
+        "sympy\\stats\\sampling\\sample_scipy.py",
+        "sympy\\stats\\stochastic_process_types.py",
+        "sympy\\stats\\symbolic_multivariate_probability.py",
+        "sympy\\stats\\symbolic_probability.py",
+        "sympy\\stats\\tests\\test_continuous_rv.py",
+        "sympy\\stats\\tests\\test_discrete_rv.py",
+        "sympy\\stats\\tests\\test_finite_rv.py",
+        "sympy\\stats\\tests\\test_joint_rv.py",
+        "sympy\\stats\\tests\\test_mix.py",
+        "sympy\\stats\\tests\\test_random_matrix.py",
+        "sympy\\stats\\tests\\test_symbolic_multivariate.py",
+        "sympy\\stats\\tests\\test_symbolic_probability.py",
+        "sympy\\tensor\\array\\arrayop.py",
+        "sympy\\tensor\\array\\dense_ndim_array.py",
+        "sympy\\tensor\\array\\expressions\\array_expressions.py",
+        "sympy\\tensor\\array\\expressions\\from_array_to_matrix.py",
+        "sympy\\tensor\\array\\expressions\\tests\\test_array_expressions.py",
+        "sympy\\tensor\\array\\expressions\\tests\\test_convert_array_to_indexed.py",
+        "sympy\\tensor\\array\\expressions\\tests\\test_convert_indexed_to_array.py",
+        "sympy\\tensor\\array\\tests\\test_immutable_ndim_array.py",
+        "sympy\\tensor\\array\\tests\\test_mutable_ndim_array.py",
+        "sympy\\tensor\\tensor.py",
+        "sympy\\tensor\\tests\\test_index_methods.py",
+        "sympy\\tensor\\tests\\test_indexed.py",
+        "sympy\\tensor\\tests\\test_tensor.py",
+        "sympy\\utilities\\matchpy_connector.py",
+        "sympy\\utilities\\tests\\test_decorator.py",
+        "sympy\\utilities\\tests\\test_iterables.py",
+        "sympy\\utilities\\tests\\test_pickling.py",
+        "sympy\\utilities\\tests\\test_wester.py",
+        "sympy\\vector\\dyadic.py",
+        "sympy\\vector\\functions.py",
+        "sympy\\vector\\vector.py"
+      ],
+      "stderr": "Instrumented q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py in memory\nInstrumented q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py in memory\n",
+      "raw": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-root-poly-overlay-bd343ad2a.json",
+      "ordinary_diagnostic_multiset_matches": true,
+      "baseline_only": [],
+      "overlay_only": [],
+      "probe_errors": [],
+      "reveals": {
+        "root": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+            "severity": "information",
+            "message": "Type of \"pz\" is \"list[MPQ] | list[MPZ] | list[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 49,
+                "character": 20
+              },
+              "end": {
+                "line": 49,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+            "severity": "information",
+            "message": "Type of \"K\" is \"Domain[Er@dup_routh_hurwitz]\"",
+            "range": {
+              "start": {
+                "line": 49,
+                "character": 37
+              },
+              "end": {
+                "line": 49,
+                "character": 38
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+            "severity": "information",
+            "message": "Type of \"pq\" is \"list[MPQ]\"",
+            "range": {
+              "start": {
+                "line": 49,
+                "character": 53
+              },
+              "end": {
+                "line": 49,
+                "character": 55
+              }
+            }
+          }
+        ],
+        "poly": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+            "severity": "information",
+            "message": "Type of \"sol\" is \"list[tuple[Expr, int] | Zero] | list[Zero | Unknown | Expr | Self@AssocOp] | list[Unknown] | list[NaN | Unknown | Piecewise]\"",
+            "range": {
+              "start": {
+                "line": 228,
+                "character": 16
+              },
+              "end": {
+                "line": 228,
+                "character": 19
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+            "severity": "information",
+            "message": "Type of \"sol[0]\" is \"tuple[Expr, int] | Zero | Unknown | Expr | Self@AssocOp | NaN | Piecewise\"",
+            "range": {
+              "start": {
+                "line": 228,
+                "character": 34
+              },
+              "end": {
+                "line": 228,
+                "character": 40
+              }
+            }
+          }
+        ]
+      }
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\sympy_root_poly_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\sympy\\\\sympy\\\\polys\\\\rootconditions.py\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\sympy\\\\sympy\\\\polys\\\\tests\\\\test_polyroots.py\")",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "sympy\\algebras\\quaternion.py",
+        "sympy\\assumptions\\ask.py",
+        "sympy\\assumptions\\refine.py",
+        "sympy\\calculus\\tests\\test_singularities.py",
+        "sympy\\calculus\\tests\\test_util.py",
+        "sympy\\codegen\\tests\\test_rewriting.py",
+        "sympy\\combinatorics\\partitions.py",
+        "sympy\\combinatorics\\perm_groups.py",
+        "sympy\\concrete\\expr_with_limits.py",
+        "sympy\\concrete\\products.py",
+        "sympy\\concrete\\summations.py",
+        "sympy\\concrete\\tests\\test_products.py",
+        "sympy\\concrete\\tests\\test_sums_products.py",
+        "sympy\\core\\add.py",
+        "sympy\\core\\cache.py",
+        "sympy\\core\\evalf.py",
+        "sympy\\core\\expr.py",
+        "sympy\\core\\exprtools.py",
+        "sympy\\core\\function.py",
+        "sympy\\core\\mul.py",
+        "sympy\\core\\numbers.py",
+        "sympy\\core\\power.py",
+        "sympy\\core\\relational.py",
+        "sympy\\core\\symbol.py",
+        "sympy\\core\\tests\\test_exprtools.py",
+        "sympy\\core\\tests\\test_function.py",
+        "sympy\\core\\tests\\test_subs.py",
+        "sympy\\diffgeom\\diffgeom.py",
+        "sympy\\diffgeom\\tests\\test_diffgeom.py",
+        "sympy\\diffgeom\\tests\\test_hyperbolic_space.py",
+        "sympy\\functions\\combinatorial\\factorials.py",
+        "sympy\\functions\\elementary\\exponential.py",
+        "sympy\\functions\\elementary\\miscellaneous.py",
+        "sympy\\functions\\elementary\\tests\\test_integers.py",
+        "sympy\\functions\\special\\bsplines.py",
+        "sympy\\functions\\special\\hyper.py",
+        "sympy\\geometry\\polygon.py",
+        "sympy\\geometry\\tests\\test_ellipse.py",
+        "sympy\\geometry\\tests\\test_entity.py",
+        "sympy\\geometry\\tests\\test_plane.py",
+        "sympy\\holonomic\\holonomic.py",
+        "sympy\\holonomic\\tests\\test_holonomic.py",
+        "sympy\\integrals\\heurisch.py",
+        "sympy\\integrals\\integrals.py",
+        "sympy\\integrals\\manualintegrate.py",
+        "sympy\\integrals\\meijerint.py",
+        "sympy\\integrals\\prde.py",
+        "sympy\\matrices\\eigen.py",
+        "sympy\\matrices\\expressions\\kronecker.py",
+        "sympy\\matrices\\expressions\\matexpr.py",
+        "sympy\\matrices\\expressions\\tests\\test_derivatives.py",
+        "sympy\\matrices\\repmatrix.py",
+        "sympy\\ntheory\\egyptian_fraction.py",
+        "sympy\\parsing\\latex\\lark\\latex_parser.py",
+        "sympy\\physics\\control\\lti.py",
+        "sympy\\physics\\mechanics\\kane.py",
+        "sympy\\physics\\mechanics\\tests\\test_kane2.py",
+        "sympy\\physics\\mechanics\\tests\\test_linearize.py",
+        "sympy\\physics\\units\\util.py",
+        "sympy\\polys\\compatibility.py",
+        "sympy\\polys\\domains\\gaussiandomains.py",
+        "sympy\\polys\\domains\\polynomialring.py",
+        "sympy\\polys\\euclidtools.py",
+        "sympy\\polys\\factortools.py",
+        "sympy\\polys\\fields.py",
+        "sympy\\polys\\matrices\\domainmatrix.py",
+        "sympy\\polys\\matrices\\eigen.py",
+        "sympy\\polys\\matrices\\linsolve.py",
+        "sympy\\polys\\matrices\\tests\\test_domainmatrix.py",
+        "sympy\\polys\\matrices\\tests\\test_domainscalar.py",
+        "sympy\\polys\\numberfields\\minpoly.py",
+        "sympy\\polys\\numberfields\\subfield.py",
+        "sympy\\polys\\numberfields\\tests\\test_modules.py",
+        "sympy\\polys\\numberfields\\tests\\test_numbers.py",
+        "sympy\\polys\\numberfields\\tests\\test_utilities.py",
+        "sympy\\polys\\polyclasses.py",
+        "sympy\\polys\\polytools.py",
+        "sympy\\polys\\rings.py",
+        "sympy\\polys\\rootconditions.py",
+        "sympy\\polys\\rootoftools.py",
+        "sympy\\polys\\series\\tests\\test_hypothesis.py",
+        "sympy\\polys\\series\\tests\\test_ring.py",
+        "sympy\\polys\\tests\\test_densearith.py",
+        "sympy\\polys\\tests\\test_densebasic.py",
+        "sympy\\polys\\tests\\test_densetools.py",
+        "sympy\\polys\\tests\\test_groebnertools.py",
+        "sympy\\polys\\tests\\test_multivariate_resultants.py",
+        "sympy\\polys\\tests\\test_polyclasses.py",
+        "sympy\\polys\\tests\\test_polyroots.py",
+        "sympy\\polys\\tests\\test_polytools.py",
+        "sympy\\polys\\tests\\test_ring_series.py",
+        "sympy\\polys\\tests\\test_rings.py",
+        "sympy\\printing\\dot.py",
+        "sympy\\printing\\mathml.py",
+        "sympy\\printing\\pretty\\tests\\test_pretty.py",
+        "sympy\\printing\\pycode.py",
+        "sympy\\printing\\str.py",
+        "sympy\\printing\\tests\\test_c.py",
+        "sympy\\printing\\tests\\test_fortran.py",
+        "sympy\\printing\\tests\\test_latex.py",
+        "sympy\\printing\\tests\\test_mathml.py",
+        "sympy\\printing\\tests\\test_rcode.py",
+        "sympy\\printing\\tests\\test_repr.py",
+        "sympy\\sandbox\\tests\\test_indexed_integrals.py",
+        "sympy\\series\\formal.py",
+        "sympy\\series\\fourier.py",
+        "sympy\\series\\limits.py",
+        "sympy\\series\\order.py",
+        "sympy\\series\\sequences.py",
+        "sympy\\series\\tests\\test_formal.py",
+        "sympy\\series\\tests\\test_fourier.py",
+        "sympy\\series\\tests\\test_series.py",
+        "sympy\\sets\\conditionset.py",
+        "sympy\\sets\\sets.py",
+        "sympy\\sets\\tests\\test_conditionset.py",
+        "sympy\\sets\\tests\\test_fancysets.py",
+        "sympy\\sets\\tests\\test_setexpr.py",
+        "sympy\\sets\\tests\\test_sets.py",
+        "sympy\\simplify\\cse_opts.py",
+        "sympy\\simplify\\fu.py",
+        "sympy\\simplify\\hyperexpand.py",
+        "sympy\\simplify\\radsimp.py",
+        "sympy\\simplify\\simplify.py",
+        "sympy\\simplify\\sqrtdenest.py",
+        "sympy\\simplify\\tests\\test_cse.py",
+        "sympy\\simplify\\tests\\test_hyperexpand.py",
+        "sympy\\simplify\\tests\\test_powsimp.py",
+        "sympy\\simplify\\tests\\test_simplify.py",
+        "sympy\\simplify\\trigsimp.py",
+        "sympy\\solvers\\bivariate.py",
+        "sympy\\solvers\\diophantine\\diophantine.py",
+        "sympy\\solvers\\diophantine\\tests\\test_diophantine.py",
+        "sympy\\solvers\\ode\\lie_group.py",
+        "sympy\\solvers\\ode\\nonhomogeneous.py",
+        "sympy\\solvers\\ode\\ode.py",
+        "sympy\\solvers\\ode\\riccati.py",
+        "sympy\\solvers\\ode\\single.py",
+        "sympy\\solvers\\ode\\subscheck.py",
+        "sympy\\solvers\\ode\\systems.py",
+        "sympy\\solvers\\ode\\tests\\test_riccati.py",
+        "sympy\\solvers\\recurr.py",
+        "sympy\\solvers\\simplex.py",
+        "sympy\\solvers\\solvers.py",
+        "sympy\\solvers\\solveset.py",
+        "sympy\\solvers\\tests\\test_inequalities.py",
+        "sympy\\solvers\\tests\\test_numeric.py",
+        "sympy\\solvers\\tests\\test_simplex.py",
+        "sympy\\solvers\\tests\\test_solvers.py",
+        "sympy\\solvers\\tests\\test_solveset.py",
+        "sympy\\stats\\crv.py",
+        "sympy\\stats\\drv.py",
+        "sympy\\stats\\drv_types.py",
+        "sympy\\stats\\random_matrix_models.py",
+        "sympy\\stats\\rv.py",
+        "sympy\\stats\\sampling\\sample_scipy.py",
+        "sympy\\stats\\stochastic_process_types.py",
+        "sympy\\stats\\symbolic_multivariate_probability.py",
+        "sympy\\stats\\symbolic_probability.py",
+        "sympy\\stats\\tests\\test_continuous_rv.py",
+        "sympy\\stats\\tests\\test_discrete_rv.py",
+        "sympy\\stats\\tests\\test_finite_rv.py",
+        "sympy\\stats\\tests\\test_joint_rv.py",
+        "sympy\\stats\\tests\\test_mix.py",
+        "sympy\\stats\\tests\\test_random_matrix.py",
+        "sympy\\stats\\tests\\test_symbolic_multivariate.py",
+        "sympy\\stats\\tests\\test_symbolic_probability.py",
+        "sympy\\tensor\\array\\arrayop.py",
+        "sympy\\tensor\\array\\dense_ndim_array.py",
+        "sympy\\tensor\\array\\expressions\\array_expressions.py",
+        "sympy\\tensor\\array\\expressions\\from_array_to_matrix.py",
+        "sympy\\tensor\\array\\expressions\\tests\\test_array_expressions.py",
+        "sympy\\tensor\\array\\expressions\\tests\\test_convert_array_to_indexed.py",
+        "sympy\\tensor\\array\\expressions\\tests\\test_convert_indexed_to_array.py",
+        "sympy\\tensor\\array\\tests\\test_immutable_ndim_array.py",
+        "sympy\\tensor\\array\\tests\\test_mutable_ndim_array.py",
+        "sympy\\tensor\\tensor.py",
+        "sympy\\tensor\\tests\\test_index_methods.py",
+        "sympy\\tensor\\tests\\test_indexed.py",
+        "sympy\\tensor\\tests\\test_tensor.py",
+        "sympy\\utilities\\matchpy_connector.py",
+        "sympy\\utilities\\tests\\test_decorator.py",
+        "sympy\\utilities\\tests\\test_iterables.py",
+        "sympy\\utilities\\tests\\test_pickling.py",
+        "sympy\\utilities\\tests\\test_wester.py",
+        "sympy\\vector\\dyadic.py",
+        "sympy\\vector\\functions.py",
+        "sympy\\vector\\vector.py"
+      ],
+      "stderr": "Instrumented q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py in memory\nInstrumented q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py in memory\n",
+      "raw": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-root-poly-overlay-b57fefae2.json",
+      "ordinary_diagnostic_multiset_matches": true,
+      "baseline_only": [],
+      "overlay_only": [],
+      "probe_errors": [],
+      "reveals": {
+        "root": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+            "severity": "information",
+            "message": "Type of \"pz\" is \"list[MPQ] | list[MPZ] | list[Unknown | MPQ]\"",
+            "range": {
+              "start": {
+                "line": 49,
+                "character": 20
+              },
+              "end": {
+                "line": 49,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+            "severity": "information",
+            "message": "Type of \"K\" is \"Domain[Er@dup_routh_hurwitz]\"",
+            "range": {
+              "start": {
+                "line": 49,
+                "character": 37
+              },
+              "end": {
+                "line": 49,
+                "character": 38
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+            "severity": "information",
+            "message": "Type of \"pq\" is \"list[MPQ]\"",
+            "range": {
+              "start": {
+                "line": 49,
+                "character": 53
+              },
+              "end": {
+                "line": 49,
+                "character": 55
+              }
+            }
+          }
+        ],
+        "poly": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+            "severity": "information",
+            "message": "Type of \"sol\" is \"list[tuple[Expr, int] | Zero] | list[Zero | Unknown | Expr | Add] | list[Unknown] | list[NaN | Unknown | Piecewise]\"",
+            "range": {
+              "start": {
+                "line": 228,
+                "character": 16
+              },
+              "end": {
+                "line": 228,
+                "character": 19
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py",
+            "severity": "information",
+            "message": "Type of \"sol[0]\" is \"tuple[Expr, int] | Zero | Unknown | Expr | Add | NaN | Piecewise\"",
+            "range": {
+              "start": {
+                "line": 228,
+                "character": 34
+              },
+              "end": {
+                "line": 228,
+                "character": 40
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "controls": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py"
+      ],
+      "result": {
+        "version": "1.1.414",
+        "time": "1796230713601",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "Argument of type \"Domain[MPQ]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[MPQ]\" is not assignable to \"Domain[MPZ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPQ\" is not the same as \"MPZ\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 51
+              },
+              "end": {
+                "line": 32,
+                "character": 57
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "No overloads for \"subs\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 4
+              },
+              "end": {
+                "line": 40,
+                "character": 38
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[Expr, int]\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n    \"tuple[Expr, int]\" is not assignable to \"Basic\"\n    \"tuple[Expr, int]\" is not assignable to \"complex\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 33
+              },
+              "end": {
+                "line": 40,
+                "character": 37
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.614
+        }
+      }
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py"
+      ],
+      "result": {
+        "version": "1.1.414",
+        "time": "1796230715948",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "Argument of type \"Domain[MPQ]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[MPQ]\" is not assignable to \"Domain[MPZ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPQ\" is not the same as \"MPZ\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 51
+              },
+              "end": {
+                "line": 32,
+                "character": 57
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "No overloads for \"subs\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 4
+              },
+              "end": {
+                "line": 40,
+                "character": 38
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[Expr, int]\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n    \"tuple[Expr, int]\" is not assignable to \"Basic\"\n    \"tuple[Expr, int]\" is not assignable to \"complex\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 33
+              },
+              "end": {
+                "line": 40,
+                "character": 37
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.387
+        }
+      }
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py"
+      ],
+      "result": {
+        "version": "1.1.414",
+        "time": "1796230718999",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "Argument of type \"Domain[MPQ]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[MPQ]\" is not assignable to \"Domain[MPZ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPQ\" is not the same as \"MPZ\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 51
+              },
+              "end": {
+                "line": 32,
+                "character": 57
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "No overloads for \"subs\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 4
+              },
+              "end": {
+                "line": 40,
+                "character": 38
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[Expr, int]\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n    \"tuple[Expr, int]\" is not assignable to \"Basic\"\n    \"tuple[Expr, int]\" is not assignable to \"complex\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 33
+              },
+              "end": {
+                "line": 40,
+                "character": 37
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.761
+        }
+      }
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py"
+      ],
+      "result": {
+        "version": "1.1.415",
+        "time": "1796230721226",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "Argument of type \"Domain[MPQ]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@_dup_routh_hurwitz_fraction_free]\" in function \"_dup_routh_hurwitz_fraction_free\"\n  \"Domain[MPQ]\" is not assignable to \"Domain[MPZ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPQ\" is not the same as \"MPZ\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 51
+              },
+              "end": {
+                "line": 32,
+                "character": 57
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "No overloads for \"subs\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 4
+              },
+              "end": {
+                "line": 40,
+                "character": 38
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[Expr, int]\" cannot be assigned to parameter \"arg2\" of type \"Basic | complex\" in function \"subs\"\n  Type \"tuple[Expr, int]\" is not assignable to type \"Basic | complex\"\n    \"tuple[Expr, int]\" is not assignable to \"Basic\"\n    \"tuple[Expr, int]\" is not assignable to \"complex\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 33
+              },
+              "end": {
+                "line": 40,
+                "character": 37
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.266
+        }
+      }
+    }
+  },
+  "runtime_command": [
+    "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "import runpy;runpy.run_path('C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\sympy_root_poly_runtime.py',run_name='__main__')"
+  ],
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+    "tests": [
+      "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polytools.py::test_hurwitz_conditions",
+      "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py::test_roots_quartic"
+    ],
+    "pytest_exit_code": 0,
+    "root_calls": [
+      {
+        "polynomial": [
+          "22940208064232884916626812563071171553344266170768394",
+          "281613994196522890672511255889635845450687919172382494",
+          "40032681810396030949805084183771017566496557371457882",
+          "345892586575276895284235899446733489612454744429355188",
+          "4145432486016442825996999521165855282086633384456205"
+        ],
+        "polynomial_types": [
+          "builtins.int"
+        ],
+        "domain_type": "sympy.polys.domains.realfield.RealField",
+        "domain_element_type": "mpmath.ctx_mp_python.mpf"
+      },
+      {
+        "polynomial": [
+          "1164866425986526891514634230833229732574037808828333286723186198600",
+          "9825997763124150052930179026065381459895209197208368370365970807800",
+          "451464193823569465757446275843038596142296749191139921631691100975",
+          "1877909109604789469963335513277684510523818165851304035630655053608",
+          "-3991043606483133115646714165201719533445642974304160148182512525",
+          "-87651698719582658419935016500060596625520007927924650568621712000"
+        ],
+        "polynomial_types": [
+          "builtins.int"
+        ],
+        "domain_type": "sympy.polys.domains.realfield.RealField",
+        "domain_element_type": "mpmath.ctx_mp_python.mpf"
+      }
+    ],
+    "poly_values": [
+      {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "is_add": true,
+        "is_basic": true
+      },
+      {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "is_add": true,
+        "is_basic": true
+      },
+      {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "is_add": true,
+        "is_basic": true
+      },
+      {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "is_add": true,
+        "is_basic": true
+      }
+    ],
+    "strict_real_failure": {
+      "message": "not a real-field element: int",
+      "trace": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_runtime.py",
+          "line": 86,
+          "function": "<module>"
+        },
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+          "line": 25,
+          "function": "valid_strict_real"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+          "line": 50,
+          "function": "dup_routh_hurwitz"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+          "line": 99,
+          "function": "_dup_routh_hurwitz_fraction_free"
+        },
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+          "line": 18,
+          "function": "is_one"
+        }
+      ]
+    },
+    "ordinary_real_result": [
+      "6.00000000000000",
+      "60.0000000000000",
+      "6.00000000000000"
+    ],
+    "ordinary_integer_result": [
+      "6",
+      "60",
+      "6"
+    ],
+    "ordinary_rational_result": [
+      "6",
+      "60",
+      "6"
+    ],
+    "limits": [
+      "Only two original tests ran, with synthetic generated version metadata.",
+      "StrictRealField deliberately enforces its element type; its conversion alias is explicitly set.",
+      "Success on selected roots or ordinary RealField inputs does not prove all subclasses or roots safe."
+    ]
+  },
+  "runtime_source_sha256": "fca9287e3f0e92b0a363c724d864e5713234b2eaaaa1ea8fc81ccee5ddac8bd3",
+  "controls_source_sha256": "8ea53011b28dc02f01755152cda0325e96613241f6dff7b3167009415b45f190"
+}

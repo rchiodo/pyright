@@ -1,0 +1,62 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\multiclass.py": "033fad9e4ce4abe7a25e007df5608102ab048198c4cf8c87d1bc9158656e1ee7",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\tests\\test_multiclass.py": "e59e8e43b7e61bd79fd46a53a64661f4c8c21af105c16bf437c6238e1bfe6007",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\datasets\\_base.py": "3193760a8d4dd2eb1db7e4f82edc646396a26dbdad9306fb2f4127ab842f900f",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\datasets\\data\\iris.csv": "f13ffa8fdd56fd8e6c8d16d4081a3fbd3114bcd0aae4256c43205169cd9d1449",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\_testing.py": "cda8566e03f04a8d4f4871f61d6b90d507d3b09e063bffbe6e956e60069d2db3"
+  },
+  "assertion_site_events": [
+    {
+      "line": 130,
+      "pred_type": "numpy.ndarray",
+      "pred_dtype": "int64",
+      "pred_shape": [
+        150
+      ],
+      "unique": [
+        0,
+        1,
+        2
+      ],
+      "pred2_dtype": "int64",
+      "inputs_match": true
+    },
+    {
+      "line": 175,
+      "pred_type": "numpy.ndarray",
+      "pred_dtype": "int64",
+      "pred_shape": [
+        150
+      ],
+      "unique": [
+        0,
+        1,
+        2
+      ]
+    }
+  ],
+  "prediction_dtype_controls": {
+    "integer": {
+      "classes_dtype": "int32",
+      "prediction_dtype": "int32"
+    },
+    "string": {
+      "classes_dtype": "<U4",
+      "prediction_dtype": "<U4"
+    },
+    "float": {
+      "classes_dtype": "float64",
+      "prediction_dtype": "float64"
+    }
+  },
+  "limitations": [
+    "Only the original test prefixes through lines 130 and 175 were source-extracted, not the complete tests.",
+    "The original OneVsRestClassifier.predict, _predict_binary, Iris loading functions, Iris CSV, and NumPy assertion functions ran.",
+    "Estimator fit, partial_fit and scoring use a memorizing test double; shuffle, fitted-state checks, regressor identification and the dataset description are substituted.",
+    "No original scikit-learn estimator fit, full scikit-learn import, or pytest ran; the primer environment lacks runtime SciPy.",
+    "The string and float controls exercise the extracted prediction method with synthetic fitted state and do not exhaust supported estimator behavior."
+  ]
+}

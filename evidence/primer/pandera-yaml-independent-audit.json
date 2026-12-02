@@ -1,0 +1,1798 @@
+{
+  "identities": {
+    "320": {
+      "proj": "pandera",
+      "file": "tests/io/test_serdes_minimal.py",
+      "line": 106,
+      "col": 16,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+      "new": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\""
+    },
+    "321": {
+      "proj": "pandera",
+      "file": "tests/io/test_serdes_minimal.py",
+      "line": 107,
+      "col": 16,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"None\"",
+      "new": "Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"None\""
+    },
+    "322": {
+      "proj": "pandera",
+      "file": "tests/io/test_serdes_minimal.py",
+      "line": 223,
+      "col": 16,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+      "new": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\""
+    },
+    "317": {
+      "proj": "pandera",
+      "file": "tests/io/test_serdes_minimal.py",
+      "line": 66,
+      "col": 31,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"stream\" of type \"_ReadStream\" in function \"safe_load\"\n  Type \"str | Unknown | None\" is not assignable to type \"_ReadStream\"\n    Type \"None\" is not assignable to type \"_ReadStream\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"bytes\"\n      \"None\" is incompatible with protocol \"SupportsRead[str]\"\n        \"read\" is not present\n      \"None\" is incompatible with protocol \"SupportsRead[bytes]\"\n        \"read\" is not present",
+      "new": "Argument of type \"str | None\" cannot be assigned to parameter \"stream\" of type \"_ReadStream\" in function \"safe_load\"\n  Type \"str | None\" is not assignable to type \"_ReadStream\"\n    Type \"None\" is not assignable to type \"_ReadStream\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"bytes\"\n      \"None\" is incompatible with protocol \"SupportsRead[str]\"\n        \"read\" is not present\n      \"None\" is incompatible with protocol \"SupportsRead[bytes]\"\n        \"read\" is not present"
+    },
+    "318": {
+      "proj": "pandera",
+      "file": "tests/io/test_serdes_minimal.py",
+      "line": 82,
+      "col": 20,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | Unknown | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+      "new": "Argument of type \"str | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present"
+    },
+    "319": {
+      "proj": "pandera",
+      "file": "tests/io/test_serdes_minimal.py",
+      "line": 82,
+      "col": 33,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | Unknown | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+      "new": "Argument of type \"str | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present"
+    }
+  },
+  "expected_ids": [
+    317,
+    318,
+    319,
+    320,
+    321,
+    322
+  ],
+  "first_line_added": 6,
+  "first_line_removed": 6,
+  "fixture_revision": "fcfc82153be128300055996cde7db2c34990e357",
+  "source_sha256": {
+    "tests\\io\\test_serdes_minimal.py": "0cb11aa48834f006787f4b4a83da3dc58c8bd9e37eb2dcfa81a4a3116536167f",
+    "pandera\\io\\pandas_io.py": "bf7d07676619133e7b059a88b07ef69021d1b762834c119fffa99048a0ed771e",
+    "pandera\\io\\polars_io.py": "9fe2eaf6fbc1fa4b3d0a457cb8cebd5cfd77c787d4f4da54e73808f94b1fbf2a"
+  },
+  "comparisons": {
+    "320": {
+      "sweep:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 105,
+              "character": 15
+            },
+            "end": {
+              "line": 105,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "sweep:new:a28cce407": [],
+      "selected:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 105,
+              "character": 15
+            },
+            "end": {
+              "line": 105,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:new:a28cce407": [],
+      "sweep:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 105,
+              "character": 15
+            },
+            "end": {
+              "line": 105,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "sweep:new:bd343ad2a": [],
+      "selected:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 105,
+              "character": 15
+            },
+            "end": {
+              "line": 105,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:new:bd343ad2a": [],
+      "sweep:old:b57fefae2": [],
+      "sweep:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 105,
+              "character": 15
+            },
+            "end": {
+              "line": 105,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:old:b57fefae2": [],
+      "selected:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 105,
+              "character": 15
+            },
+            "end": {
+              "line": 105,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "sweep:old:2981f9f1c": [],
+      "sweep:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 105,
+              "character": 15
+            },
+            "end": {
+              "line": 105,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:old:2981f9f1c": [],
+      "selected:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 105,
+              "character": 15
+            },
+            "end": {
+              "line": 105,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ]
+    },
+    "321": {
+      "sweep:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 106,
+              "character": 15
+            },
+            "end": {
+              "line": 106,
+              "character": 39
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "sweep:new:a28cce407": [],
+      "selected:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 106,
+              "character": 15
+            },
+            "end": {
+              "line": 106,
+              "character": 39
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:new:a28cce407": [],
+      "sweep:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 106,
+              "character": 15
+            },
+            "end": {
+              "line": 106,
+              "character": 39
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "sweep:new:bd343ad2a": [],
+      "selected:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 106,
+              "character": 15
+            },
+            "end": {
+              "line": 106,
+              "character": 39
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:new:bd343ad2a": [],
+      "sweep:old:b57fefae2": [],
+      "sweep:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 106,
+              "character": 15
+            },
+            "end": {
+              "line": 106,
+              "character": 39
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:old:b57fefae2": [],
+      "selected:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 106,
+              "character": 15
+            },
+            "end": {
+              "line": 106,
+              "character": 39
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "sweep:old:2981f9f1c": [],
+      "sweep:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 106,
+              "character": 15
+            },
+            "end": {
+              "line": 106,
+              "character": 39
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:old:2981f9f1c": [],
+      "selected:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['raise_warning']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 106,
+              "character": 15
+            },
+            "end": {
+              "line": 106,
+              "character": 39
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ]
+    },
+    "322": {
+      "sweep:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 15
+            },
+            "end": {
+              "line": 222,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "sweep:new:a28cce407": [],
+      "selected:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 15
+            },
+            "end": {
+              "line": 222,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:new:a28cce407": [],
+      "sweep:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 15
+            },
+            "end": {
+              "line": 222,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "sweep:new:bd343ad2a": [],
+      "selected:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | Unknown | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 15
+            },
+            "end": {
+              "line": 222,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:new:bd343ad2a": [],
+      "sweep:old:b57fefae2": [],
+      "sweep:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 15
+            },
+            "end": {
+              "line": 222,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:old:b57fefae2": [],
+      "selected:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 15
+            },
+            "end": {
+              "line": 222,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "sweep:old:2981f9f1c": [],
+      "sweep:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 15
+            },
+            "end": {
+              "line": 222,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ],
+      "selected:old:2981f9f1c": [],
+      "selected:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"str | None\"\n  Operator \"not in\" not supported for types \"Literal['ignore_na']\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 15
+            },
+            "end": {
+              "line": 222,
+              "character": 35
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      ]
+    },
+    "317": {
+      "sweep:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"stream\" of type \"_ReadStream\" in function \"safe_load\"\n  Type \"str | Unknown | None\" is not assignable to type \"_ReadStream\"\n    Type \"None\" is not assignable to type \"_ReadStream\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"bytes\"\n      \"None\" is incompatible with protocol \"SupportsRead[str]\"\n        \"read\" is not present\n      \"None\" is incompatible with protocol \"SupportsRead[bytes]\"\n        \"read\" is not present",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 30
+            },
+            "end": {
+              "line": 65,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "sweep:new:a28cce407": [],
+      "selected:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"stream\" of type \"_ReadStream\" in function \"safe_load\"\n  Type \"str | Unknown | None\" is not assignable to type \"_ReadStream\"\n    Type \"None\" is not assignable to type \"_ReadStream\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"bytes\"\n      \"None\" is incompatible with protocol \"SupportsRead[str]\"\n        \"read\" is not present\n      \"None\" is incompatible with protocol \"SupportsRead[bytes]\"\n        \"read\" is not present",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 30
+            },
+            "end": {
+              "line": 65,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:new:a28cce407": [],
+      "sweep:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"stream\" of type \"_ReadStream\" in function \"safe_load\"\n  Type \"str | Unknown | None\" is not assignable to type \"_ReadStream\"\n    Type \"None\" is not assignable to type \"_ReadStream\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"bytes\"\n      \"None\" is incompatible with protocol \"SupportsRead[str]\"\n        \"read\" is not present\n      \"None\" is incompatible with protocol \"SupportsRead[bytes]\"\n        \"read\" is not present",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 30
+            },
+            "end": {
+              "line": 65,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "sweep:new:bd343ad2a": [],
+      "selected:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"stream\" of type \"_ReadStream\" in function \"safe_load\"\n  Type \"str | Unknown | None\" is not assignable to type \"_ReadStream\"\n    Type \"None\" is not assignable to type \"_ReadStream\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"bytes\"\n      \"None\" is incompatible with protocol \"SupportsRead[str]\"\n        \"read\" is not present\n      \"None\" is incompatible with protocol \"SupportsRead[bytes]\"\n        \"read\" is not present",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 30
+            },
+            "end": {
+              "line": 65,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:new:bd343ad2a": [],
+      "sweep:old:b57fefae2": [],
+      "sweep:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"stream\" of type \"_ReadStream\" in function \"safe_load\"\n  Type \"str | None\" is not assignable to type \"_ReadStream\"\n    Type \"None\" is not assignable to type \"_ReadStream\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"bytes\"\n      \"None\" is incompatible with protocol \"SupportsRead[str]\"\n        \"read\" is not present\n      \"None\" is incompatible with protocol \"SupportsRead[bytes]\"\n        \"read\" is not present",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 30
+            },
+            "end": {
+              "line": 65,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:old:b57fefae2": [],
+      "selected:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"stream\" of type \"_ReadStream\" in function \"safe_load\"\n  Type \"str | None\" is not assignable to type \"_ReadStream\"\n    Type \"None\" is not assignable to type \"_ReadStream\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"bytes\"\n      \"None\" is incompatible with protocol \"SupportsRead[str]\"\n        \"read\" is not present\n      \"None\" is incompatible with protocol \"SupportsRead[bytes]\"\n        \"read\" is not present",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 30
+            },
+            "end": {
+              "line": 65,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "sweep:old:2981f9f1c": [],
+      "sweep:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"stream\" of type \"_ReadStream\" in function \"safe_load\"\n  Type \"str | None\" is not assignable to type \"_ReadStream\"\n    Type \"None\" is not assignable to type \"_ReadStream\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"bytes\"\n      \"None\" is incompatible with protocol \"SupportsRead[str]\"\n        \"read\" is not present\n      \"None\" is incompatible with protocol \"SupportsRead[bytes]\"\n        \"read\" is not present",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 30
+            },
+            "end": {
+              "line": 65,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:old:2981f9f1c": [],
+      "selected:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"stream\" of type \"_ReadStream\" in function \"safe_load\"\n  Type \"str | None\" is not assignable to type \"_ReadStream\"\n    Type \"None\" is not assignable to type \"_ReadStream\"\n      \"None\" is not assignable to \"str\"\n      \"None\" is not assignable to \"bytes\"\n      \"None\" is incompatible with protocol \"SupportsRead[str]\"\n        \"read\" is not present\n      \"None\" is incompatible with protocol \"SupportsRead[bytes]\"\n        \"read\" is not present",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 30
+            },
+            "end": {
+              "line": 65,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "318": {
+      "sweep:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | Unknown | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 19
+            },
+            "end": {
+              "line": 81,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "sweep:new:a28cce407": [],
+      "selected:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | Unknown | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 19
+            },
+            "end": {
+              "line": 81,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:new:a28cce407": [],
+      "sweep:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | Unknown | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 19
+            },
+            "end": {
+              "line": 81,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "sweep:new:bd343ad2a": [],
+      "selected:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | Unknown | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 19
+            },
+            "end": {
+              "line": 81,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:new:bd343ad2a": [],
+      "sweep:old:b57fefae2": [],
+      "sweep:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 19
+            },
+            "end": {
+              "line": 81,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:old:b57fefae2": [],
+      "selected:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 19
+            },
+            "end": {
+              "line": 81,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "sweep:old:2981f9f1c": [],
+      "sweep:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 19
+            },
+            "end": {
+              "line": 81,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:old:2981f9f1c": [],
+      "selected:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 19
+            },
+            "end": {
+              "line": 81,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "319": {
+      "sweep:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | Unknown | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 32
+            },
+            "end": {
+              "line": 81,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "sweep:new:a28cce407": [],
+      "selected:old:a28cce407": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | Unknown | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 32
+            },
+            "end": {
+              "line": 81,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:new:a28cce407": [],
+      "sweep:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | Unknown | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 32
+            },
+            "end": {
+              "line": 81,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "sweep:new:bd343ad2a": [],
+      "selected:old:bd343ad2a": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | Unknown | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | Unknown | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 32
+            },
+            "end": {
+              "line": 81,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:new:bd343ad2a": [],
+      "sweep:old:b57fefae2": [],
+      "sweep:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 32
+            },
+            "end": {
+              "line": 81,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:old:b57fefae2": [],
+      "selected:new:b57fefae2": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 32
+            },
+            "end": {
+              "line": 81,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "sweep:old:2981f9f1c": [],
+      "sweep:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 32
+            },
+            "end": {
+              "line": 81,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected:old:2981f9f1c": [],
+      "selected:new:2981f9f1c": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\tests\\io\\test_serdes_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"str | None\" is not assignable to type \"Sized\"\n    \"None\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 81,
+              "character": 32
+            },
+            "end": {
+              "line": 81,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    }
+  },
+  "reveals": {
+    "a28cce407": [
+      "Type of \"y\" is \"str | Unknown | None\"",
+      "Type of \"short\" is \"str | Unknown | None\"",
+      "Type of \"long\" is \"str | Unknown | None\"",
+      "Type of \"y\" is \"str | Unknown | None\"",
+      "Type of \"y\" is \"str | Unknown | None\""
+    ],
+    "bd343ad2a": [
+      "Type of \"y\" is \"str | Unknown | None\"",
+      "Type of \"short\" is \"str | Unknown | None\"",
+      "Type of \"long\" is \"str | Unknown | None\"",
+      "Type of \"y\" is \"str | Unknown | None\"",
+      "Type of \"y\" is \"str | Unknown | None\""
+    ],
+    "b57fefae2": [
+      "Type of \"y\" is \"str | None\"",
+      "Type of \"short\" is \"str | None\"",
+      "Type of \"long\" is \"str | None\"",
+      "Type of \"y\" is \"str | None\"",
+      "Type of \"y\" is \"str | None\""
+    ],
+    "2981f9f1c": [
+      "Type of \"y\" is \"str | None\"",
+      "Type of \"short\" is \"str | None\"",
+      "Type of \"long\" is \"str | None\"",
+      "Type of \"y\" is \"str | None\"",
+      "Type of \"y\" is \"str | None\""
+    ]
+  },
+  "probe_diagnostics": {
+    "a28cce407": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"default\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 8,
+            "character": 16
+          },
+          "end": {
+            "line": 8,
+            "character": 23
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 12
+          },
+          "end": {
+            "line": 9,
+            "character": 17
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"stream_result\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 16
+          },
+          "end": {
+            "line": 11,
+            "character": 29
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 18
+          },
+          "end": {
+            "line": 12,
+            "character": 23
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"path_result\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 14,
+            "character": 16
+          },
+          "end": {
+            "line": 14,
+            "character": 27
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 16
+          },
+          "end": {
+            "line": 15,
+            "character": 21
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"default\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 16
+          },
+          "end": {
+            "line": 20,
+            "character": 23
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 12
+          },
+          "end": {
+            "line": 21,
+            "character": 17
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"stream_result\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 23,
+            "character": 16
+          },
+          "end": {
+            "line": 23,
+            "character": 29
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 24,
+            "character": 18
+          },
+          "end": {
+            "line": 24,
+            "character": 23
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"path_result\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 26,
+            "character": 16
+          },
+          "end": {
+            "line": 26,
+            "character": 27
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 27,
+            "character": 16
+          },
+          "end": {
+            "line": 27,
+            "character": 21
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      }
+    ],
+    "bd343ad2a": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"default\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 8,
+            "character": 16
+          },
+          "end": {
+            "line": 8,
+            "character": 23
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 12
+          },
+          "end": {
+            "line": 9,
+            "character": 17
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"stream_result\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 16
+          },
+          "end": {
+            "line": 11,
+            "character": 29
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 18
+          },
+          "end": {
+            "line": 12,
+            "character": 23
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"path_result\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 14,
+            "character": 16
+          },
+          "end": {
+            "line": 14,
+            "character": 27
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 16
+          },
+          "end": {
+            "line": 15,
+            "character": 21
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"default\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 16
+          },
+          "end": {
+            "line": 20,
+            "character": 23
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 12
+          },
+          "end": {
+            "line": 21,
+            "character": 17
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"stream_result\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 23,
+            "character": 16
+          },
+          "end": {
+            "line": 23,
+            "character": 29
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 24,
+            "character": 18
+          },
+          "end": {
+            "line": 24,
+            "character": 23
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"path_result\" is \"str | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 26,
+            "character": 16
+          },
+          "end": {
+            "line": 26,
+            "character": 27
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 27,
+            "character": 16
+          },
+          "end": {
+            "line": 27,
+            "character": 21
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      }
+    ],
+    "b57fefae2": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"default\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 8,
+            "character": 16
+          },
+          "end": {
+            "line": 8,
+            "character": 23
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 12
+          },
+          "end": {
+            "line": 9,
+            "character": 17
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"stream_result\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 16
+          },
+          "end": {
+            "line": 11,
+            "character": 29
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 18
+          },
+          "end": {
+            "line": 12,
+            "character": 23
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"path_result\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 14,
+            "character": 16
+          },
+          "end": {
+            "line": 14,
+            "character": 27
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 16
+          },
+          "end": {
+            "line": 15,
+            "character": 21
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"default\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 16
+          },
+          "end": {
+            "line": 20,
+            "character": 23
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 12
+          },
+          "end": {
+            "line": 21,
+            "character": 17
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"stream_result\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 23,
+            "character": 16
+          },
+          "end": {
+            "line": 23,
+            "character": 29
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 24,
+            "character": 18
+          },
+          "end": {
+            "line": 24,
+            "character": 23
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"path_result\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 26,
+            "character": 16
+          },
+          "end": {
+            "line": 26,
+            "character": 27
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 27,
+            "character": 16
+          },
+          "end": {
+            "line": 27,
+            "character": 21
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      }
+    ],
+    "2981f9f1c": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"default\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 8,
+            "character": 16
+          },
+          "end": {
+            "line": 8,
+            "character": 23
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 9,
+            "character": 12
+          },
+          "end": {
+            "line": 9,
+            "character": 17
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"stream_result\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 16
+          },
+          "end": {
+            "line": 11,
+            "character": 29
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 18
+          },
+          "end": {
+            "line": 12,
+            "character": 23
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"path_result\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 14,
+            "character": 16
+          },
+          "end": {
+            "line": 14,
+            "character": 27
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 16
+          },
+          "end": {
+            "line": 15,
+            "character": 21
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"default\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 16
+          },
+          "end": {
+            "line": 20,
+            "character": 23
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 12
+          },
+          "end": {
+            "line": 21,
+            "character": 17
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"stream_result\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 23,
+            "character": 16
+          },
+          "end": {
+            "line": 23,
+            "character": 29
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 24,
+            "character": 18
+          },
+          "end": {
+            "line": 24,
+            "character": 23
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "information",
+        "message": "Type of \"path_result\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 26,
+            "character": 16
+          },
+          "end": {
+            "line": 26,
+            "character": 27
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_yaml_probe.py",
+        "severity": "error",
+        "message": "\"lower\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 27,
+            "character": 16
+          },
+          "end": {
+            "line": 27,
+            "character": 21
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      }
+    ]
+  },
+  "runtime": "pandera-yaml-runtime.json",
+  "limitations": [
+    "Only each complete original to_yaml function is source-extracted; serialize_schema is a test double, and original Pandera tests and full imports did not run.",
+    "The primer venv lacks PyYAML; runtime uses the existing PyYAML 6.0.3 pure-Python package from the system Python installation with Python 3.11.15.",
+    "These controls check the return shape for default, file-like and path destinations; they do not prove all schema serializers succeed.",
+    "Only the removal of Unknown from the displayed union is judged; the existing optional warnings remain and are false for these default-stream tests.",
+    "Seven-file sweep and independent selected-file replays reproduce the exact transition; no full-project replay was run."
+  ]
+}

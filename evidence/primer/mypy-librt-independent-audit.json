@@ -1,0 +1,82 @@
+{
+  "expected_removal_ids": [
+    78,
+    79,
+    80,
+    81
+  ],
+  "first_line_added": 0,
+  "first_line_removed": 4,
+  "identities": {
+    "78": {
+      "id": 78,
+      "proj": "mypy",
+      "file": "mypy/typeshed/stubs/librt/librt/strings.pyi",
+      "line": 3,
+      "col": 29,
+      "attr": "3fa4803aa",
+      "kind": "removed",
+      "old": "\"i8\" is unknown import symbol",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    "79": {
+      "id": 79,
+      "proj": "mypy",
+      "file": "mypy/typeshed/stubs/librt/librt/strings.pyi",
+      "line": 3,
+      "col": 52,
+      "attr": "3fa4803aa",
+      "kind": "removed",
+      "old": "\"u16\" is unknown import symbol",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    "80": {
+      "id": 80,
+      "proj": "mypy",
+      "file": "mypy/typeshed/stubs/librt/librt/strings.pyi",
+      "line": 3,
+      "col": 57,
+      "attr": "3fa4803aa",
+      "kind": "removed",
+      "old": "\"u32\" is unknown import symbol",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    "81": {
+      "id": 81,
+      "proj": "mypy",
+      "file": "mypy/typeshed/stubs/librt/librt/strings.pyi",
+      "line": 3,
+      "col": 62,
+      "attr": "3fa4803aa",
+      "kind": "removed",
+      "old": "\"u64\" is unknown import symbol",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  },
+  "parent_eight_file_sweep": "mypy-librt-independent-parent-eight-b2df5a4fc.json",
+  "independent_replay": "mypy-librt-independent-replay.json",
+  "consumer_probe": "mypy_librt_type_probe.py",
+  "runtime": "mypy-librt-independent-runtime.json",
+  "provider_sha256": {
+    "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\typeshed\\stubs\\mypy-extensions\\mypy_extensions.pyi": "0721ab26ee834f9bfda0115de76fd30466cead22f0186d5d50d30254aa89fadb",
+    "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\typeshed\\stubs\\mypy-extensions\\mypy_extensions.pyi": "cd7284cf1e3780458154ede2f2773d52f731d418366c3dc72d6b10895adbbc2d"
+  },
+  "scope": "The exact parent eight-file sweep and four selected-file 2x2 provider swaps reproduce the full old diagnostic identities or their absence. Instrumentation records reads of the bundled mypy_extensions stub, not the fixture's distinct vendored stub.",
+  "limitations": [
+    "The bundled int aliases approximate mypyc native integer classes; they do not prove width or overflow behavior.",
+    "The installed runtime classes are distinct from int, but their uncompiled constructor calls return int.",
+    "librt is absent in the local environment, and its vendored stub metadata (0.2.*) differs from the fixture requirement (>=0.17.0); no librt runtime behavior was checked."
+  ]
+}

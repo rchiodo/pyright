@@ -1,0 +1,77 @@
+{
+  "records": [
+    {
+      "id": 1254,
+      "proj": "openlibrary",
+      "file": "openlibrary/catalog/add_book/load_book.py",
+      "line": 251,
+      "col": 20,
+      "attr": "e73e6c209",
+      "kind": "removed",
+      "old": "Could not access item in TypedDict\n  \"title\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"personal_name\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"birth_date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"death_date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"remote_ids\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"entity_type\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"alternate_names\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1255,
+      "proj": "openlibrary",
+      "file": "openlibrary/catalog/utils/__init__.py",
+      "line": 113,
+      "col": 26,
+      "attr": "e73e6c209",
+      "kind": "removed",
+      "old": "Could not access item in TypedDict\n  \"birth_date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"death_date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1256,
+      "proj": "openlibrary",
+      "file": "openlibrary/catalog/utils/__init__.py",
+      "line": 115,
+      "col": 12,
+      "attr": "e73e6c209",
+      "kind": "removed",
+      "old": "Could not access item in TypedDict\n  \"birth_date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"death_date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1257,
+      "proj": "openlibrary",
+      "file": "openlibrary/catalog/utils/__init__.py",
+      "line": 115,
+      "col": 28,
+      "attr": "e73e6c209",
+      "kind": "removed",
+      "old": "Could not access item in TypedDict\n  \"birth_date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"death_date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception\n  \"date\" is not a required key in \"AuthorImportDict\", so access may result in runtime exception",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "recommendations": {
+    "1254": "undetermined",
+    "1255": "undetermined",
+    "1256": "regression",
+    "1257": "regression"
+  },
+  "static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\openlibrary-typed-dict-static.json",
+  "static_runner": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\openlibrary_typed_dict_replay.py",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\openlibrary-typed-dict-runtime.json",
+  "runtime_runner": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\openlibrary_typed_dict_runtime.py",
+  "observations": [
+    "Both selected files' complete diagnostic multisets match cached sweeps on release, exact parent 1d83ed0d0, commit e73e6c209 and main. Original-source in-memory reveal overlays preserve all ordinary diagnostics. The exact-parent-to-commit file delta is exactly the four removed reportTypedDictNotRequiredAccess diagnostics; a separate warning at utils/__init__.py 115:69 remains.",
+    "Eighteen unchanged test bodies, including parametrized cases, run untraced and traced. All 256 combinations of the eight optional author keys convert successfully in a constructed ordinary-dict control. The original loop guards the indexed key and the candidate still diagnoses unguarded or wrongly guarded optional-key reads.",
+    "For 1256 and 1257, an ordinary, correctly typed author dict is passed to the actual author_dates_match with a correctly typed dict subclass as b. Its __contains__ or __getitem__ mutates the author after its membership guard; the newly unwarned original a[k] access raises KeyError at 115:12 or 115:28. All four builds accept those exact typed caller witnesses. The candidate warns after explicit b.__contains__(k) and b.__getitem__(k), but not after semantically equivalent k in b and b[k]; each paired constructed runtime control reaches the same KeyError. This demonstrates a bounded lost diagnostic across implicit operations, not a proven normal database scenario.",
+    "For 1254, a constructed self-mutating dict subclass passes the public dict-typed import converter, which validates then casts, and raises KeyError at the original 251:20 read. For 1255, a separately cast self-mutating dict subclass raises at 113:26. These counterexamples need an unusual membership method that deletes its own key; the ordinary-dict cases succeed, and whether such a method is within the intended TypedDict narrowing contract is unresolved. Retain both as undetermined.",
+    "The runtime uses Python 3.14.3, not the fixture's declared 3.14.5. The actual catalog utils module runs with its unrelated web import stubbed. Conversion code and original test bodies are compiled from the unchanged fixture source, with the external find_entity lookup replaced by None as in the fixture's new_import setup."
+  ]
+}

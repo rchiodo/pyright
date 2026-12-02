@@ -1,0 +1,4434 @@
+{
+  "description": "Only inserted recursive-alias arguments already uniquely present in the unchanged headline.",
+  "source_revision": "9b056230e0dba5ba4b2ce3dd4f8bea513a0963dc",
+  "source_sha256": {
+    "sympy\\core\\numbers.py": "53d59238eba1ab096e0af5a06c79fcf90343f5c967759944a1838b6d8dd7e926",
+    "sympy\\polys\\compatibility.py": "03344e41aa053b8465d1f2dbe042d04af3d00d8f0a36788b6f36fab3d33e6a3a",
+    "sympy\\polys\\domains\\polynomialring.py": "93bd8e59f773b478730cb0b0767509ecc84528d9dfe28be3a75422ed38319378",
+    "sympy\\polys\\euclidtools.py": "17257c78bff742bf87b4e35eff7e10f53434c96bd10fb04c321afaffcb661a45",
+    "sympy\\polys\\factortools.py": "92201261b00c4ff3e35a0958fd29efbb4dab45dde1fda947781b98a73d47909f",
+    "sympy\\polys\\numberfields\\subfield.py": "231d50d773dc3d636c7b6c76bd4d36f367269dfebbf720c8801ad1f9caa86052",
+    "sympy\\polys\\polyclasses.py": "eb50cadbcde4b84a5225ff3157da64b5ac878c6693d97f8b035a7fd0eee1dba3",
+    "sympy\\polys\\polytools.py": "4c10689a1668b346769039968ff84dec4ee81996712accb80154783e48f7da6b",
+    "sympy\\polys\\series\\tests\\test_ring.py": "2b959ebd430ddc1cd9ce6a01ab0573820a12f1d6ab02a50cec4d330d1e35424e",
+    "sympy\\polys\\tests\\test_densearith.py": "34b6fed9faac18cd785fb29f485e2fbbb202548b93c653e8635f886b8635efaa",
+    "sympy\\polys\\tests\\test_densebasic.py": "a2c42ed74f933b3a195a3e189bbeb1aa1661df5c68c4ea99343ef34f5154ff7e",
+    "sympy\\polys\\tests\\test_densetools.py": "f0fbde9790c9b0ae3e98714d4283fd52776474cdb43949acde785081188c3976",
+    "sympy\\polys\\tests\\test_ring_series.py": "e217305d112e10931b4d6ad64ba171b41fb70d2196a484dc73e1f73982535eb2"
+  },
+  "probe_sha256": "d99c1139dbc7c7321cc8fe7d64d52825571175b91eb4fe8e91ce726292bd7bdf",
+  "full_project_sha256": {
+    "a28cce407": "3b2a4497aac6a4161ab3ae18984a65555c680a5d1b372283fa113d646b4b8416",
+    "2981f9f1c": "561d02019d0c7e45ad93b3a572a4f3437570c0cb9a63d52888a001c2d9e983c1"
+  },
+  "probe_results": {
+    "a28cce407": {
+      "reveals": [
+        "Type of \"source\" is \"list[dmp]\"",
+        "Type of \"other\" is \"list[dmp]\"",
+        "Type of \"iterable\" is \"Iterable[idmp]\"",
+        "Type of \"tup\" is \"tuple[dmp_tup, ...]\"",
+        "Type of \"same_shape\" is \"list[_dmp2]\""
+      ],
+      "error_count": 3
+    },
+    "fbaf3ddc8": {
+      "reveals": [
+        "Type of \"source\" is \"list[dmp]\"",
+        "Type of \"other\" is \"list[dmp]\"",
+        "Type of \"iterable\" is \"Iterable[idmp]\"",
+        "Type of \"tup\" is \"tuple[dmp_tup, ...]\"",
+        "Type of \"same_shape\" is \"list[_dmp2]\""
+      ],
+      "error_count": 3
+    },
+    "02c7b9480": {
+      "reveals": [
+        "Type of \"source\" is \"list[dmp[int]]\"",
+        "Type of \"other\" is \"list[dmp[str]]\"",
+        "Type of \"iterable\" is \"Iterable[idmp[int | str]]\"",
+        "Type of \"tup\" is \"tuple[dmp_tup[int], ...]\"",
+        "Type of \"same_shape\" is \"list[_dmp2[int]]\""
+      ],
+      "error_count": 3
+    },
+    "2981f9f1c": {
+      "reveals": [
+        "Type of \"source\" is \"list[dmp[int]]\"",
+        "Type of \"other\" is \"list[dmp[str]]\"",
+        "Type of \"iterable\" is \"Iterable[idmp[int | str]]\"",
+        "Type of \"tup\" is \"tuple[dmp_tup[int], ...]\"",
+        "Type of \"same_shape\" is \"list[_dmp2[int]]\""
+      ],
+      "error_count": 3
+    }
+  },
+  "candidate_ids": [
+    1636,
+    1637,
+    1718,
+    1720,
+    1721,
+    1722,
+    1723,
+    1724,
+    1725,
+    1728,
+    1729,
+    1732,
+    1733,
+    1738,
+    1739,
+    1742,
+    1743,
+    1757,
+    1758,
+    1759,
+    1760,
+    1761,
+    1762,
+    1763,
+    1764,
+    1765,
+    1768,
+    1769,
+    1771,
+    1772,
+    1773,
+    1776,
+    1777,
+    1778,
+    1779,
+    1784,
+    1785,
+    1786,
+    1787,
+    1788,
+    1789,
+    1790,
+    1791,
+    1792,
+    1793,
+    1808,
+    1830,
+    1855,
+    1858,
+    1859,
+    1860,
+    1864,
+    1865,
+    1870,
+    1871,
+    1872,
+    1874,
+    1902,
+    1903,
+    1905,
+    1922,
+    1923,
+    1925,
+    1926,
+    1927,
+    1928,
+    1929,
+    1930,
+    1931,
+    1932,
+    2004,
+    2005,
+    2006,
+    2008,
+    2009,
+    2010,
+    2013,
+    2014,
+    2015,
+    2017,
+    2018,
+    2019,
+    2021,
+    2024,
+    2026,
+    2028,
+    2041,
+    2042,
+    2059,
+    2060,
+    2061,
+    2062,
+    2063,
+    2064,
+    2065,
+    2073,
+    2077,
+    2078,
+    2090,
+    2099,
+    2100,
+    2107,
+    2109,
+    2196,
+    2197,
+    2198,
+    2236,
+    2237,
+    2415
+  ],
+  "expected_ids": [
+    1636,
+    1637,
+    1718,
+    1720,
+    1721,
+    1722,
+    1723,
+    1724,
+    1725,
+    1728,
+    1729,
+    1732,
+    1733,
+    1738,
+    1739,
+    1742,
+    1743,
+    1757,
+    1758,
+    1759,
+    1760,
+    1761,
+    1762,
+    1763,
+    1764,
+    1765,
+    1768,
+    1769,
+    1771,
+    1772,
+    1773,
+    1776,
+    1777,
+    1778,
+    1779,
+    1784,
+    1785,
+    1786,
+    1787,
+    1788,
+    1789,
+    1790,
+    1791,
+    1792,
+    1793,
+    1808,
+    1830,
+    1855,
+    1858,
+    1859,
+    1860,
+    1864,
+    1865,
+    1870,
+    1871,
+    1872,
+    1902,
+    1903,
+    1905,
+    1922,
+    1923,
+    1925,
+    1926,
+    1927,
+    1928,
+    1929,
+    1930,
+    1931,
+    1932,
+    2004,
+    2005,
+    2006,
+    2008,
+    2009,
+    2010,
+    2013,
+    2014,
+    2015,
+    2017,
+    2018,
+    2019,
+    2021,
+    2024,
+    2026,
+    2028,
+    2041,
+    2042,
+    2059,
+    2060,
+    2061,
+    2062,
+    2063,
+    2064,
+    2065,
+    2073,
+    2077,
+    2078,
+    2090,
+    2099,
+    2100,
+    2107,
+    2109,
+    2196,
+    2197,
+    2198,
+    2236,
+    2237,
+    2415
+  ],
+  "records": [
+    {
+      "id": 1636,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Any"
+        ],
+        [
+          "dmp",
+          "Any"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 2583,
+          "character": 32
+        },
+        "end": {
+          "line": 2583,
+          "character": 38
+        }
+      }
+    },
+    {
+      "id": 1637,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Unknown"
+        ],
+        [
+          "dmp",
+          "Unknown"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 2588,
+          "character": 28
+        },
+        "end": {
+          "line": 2588,
+          "character": 41
+        }
+      }
+    },
+    {
+      "id": 1718,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 2,
+        "parent": 2,
+        "commit": 2,
+        "main": 2
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 900,
+          "character": 35
+        },
+        "end": {
+          "line": 900,
+          "character": 36
+        }
+      }
+    },
+    {
+      "id": 1720,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 913,
+          "character": 31
+        },
+        "end": {
+          "line": 913,
+          "character": 75
+        }
+      }
+    },
+    {
+      "id": 1721,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 913,
+          "character": 42
+        },
+        "end": {
+          "line": 913,
+          "character": 58
+        }
+      }
+    },
+    {
+      "id": 1722,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 916,
+          "character": 30
+        },
+        "end": {
+          "line": 916,
+          "character": 46
+        }
+      }
+    },
+    {
+      "id": 1723,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 916,
+          "character": 48
+        },
+        "end": {
+          "line": 916,
+          "character": 64
+        }
+      }
+    },
+    {
+      "id": 1724,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 926,
+          "character": 28
+        },
+        "end": {
+          "line": 926,
+          "character": 44
+        }
+      }
+    },
+    {
+      "id": 1725,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 926,
+          "character": 46
+        },
+        "end": {
+          "line": 926,
+          "character": 62
+        }
+      }
+    },
+    {
+      "id": 1728,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 937,
+          "character": 23
+        },
+        "end": {
+          "line": 937,
+          "character": 39
+        }
+      }
+    },
+    {
+      "id": 1729,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 937,
+          "character": 41
+        },
+        "end": {
+          "line": 937,
+          "character": 57
+        }
+      }
+    },
+    {
+      "id": 1732,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 946,
+          "character": 32
+        },
+        "end": {
+          "line": 946,
+          "character": 48
+        }
+      }
+    },
+    {
+      "id": 1733,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 946,
+          "character": 50
+        },
+        "end": {
+          "line": 946,
+          "character": 66
+        }
+      }
+    },
+    {
+      "id": 1738,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 967,
+          "character": 12
+        },
+        "end": {
+          "line": 967,
+          "character": 28
+        }
+      }
+    },
+    {
+      "id": 1739,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 967,
+          "character": 30
+        },
+        "end": {
+          "line": 967,
+          "character": 46
+        }
+      }
+    },
+    {
+      "id": 1742,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 2,
+        "parent": 2,
+        "commit": 2,
+        "main": 2
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 975,
+          "character": 42
+        },
+        "end": {
+          "line": 975,
+          "character": 45
+        }
+      }
+    },
+    {
+      "id": 1743,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 2,
+        "parent": 2,
+        "commit": 2,
+        "main": 2
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 975,
+          "character": 42
+        },
+        "end": {
+          "line": 975,
+          "character": 45
+        }
+      }
+    },
+    {
+      "id": 1757,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1103,
+          "character": 31
+        },
+        "end": {
+          "line": 1103,
+          "character": 32
+        }
+      }
+    },
+    {
+      "id": 1758,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1126,
+          "character": 27
+        },
+        "end": {
+          "line": 1126,
+          "character": 43
+        }
+      }
+    },
+    {
+      "id": 1759,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1130,
+          "character": 35
+        },
+        "end": {
+          "line": 1130,
+          "character": 51
+        }
+      }
+    },
+    {
+      "id": 1760,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1131,
+          "character": 37
+        },
+        "end": {
+          "line": 1131,
+          "character": 41
+        }
+      }
+    },
+    {
+      "id": 1761,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1157,
+          "character": 12
+        },
+        "end": {
+          "line": 1157,
+          "character": 28
+        }
+      }
+    },
+    {
+      "id": 1762,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1157,
+          "character": 30
+        },
+        "end": {
+          "line": 1157,
+          "character": 46
+        }
+      }
+    },
+    {
+      "id": 1763,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1179,
+          "character": 36
+        },
+        "end": {
+          "line": 1179,
+          "character": 37
+        }
+      }
+    },
+    {
+      "id": 1764,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1179,
+          "character": 56
+        },
+        "end": {
+          "line": 1179,
+          "character": 57
+        }
+      }
+    },
+    {
+      "id": 1765,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1229,
+          "character": 31
+        },
+        "end": {
+          "line": 1229,
+          "character": 32
+        }
+      }
+    },
+    {
+      "id": 1768,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1310,
+          "character": 41
+        },
+        "end": {
+          "line": 1310,
+          "character": 42
+        }
+      }
+    },
+    {
+      "id": 1769,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1334,
+          "character": 41
+        },
+        "end": {
+          "line": 1334,
+          "character": 42
+        }
+      }
+    },
+    {
+      "id": 1771,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1377,
+          "character": 31
+        },
+        "end": {
+          "line": 1377,
+          "character": 47
+        }
+      }
+    },
+    {
+      "id": 1772,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1378,
+          "character": 35
+        },
+        "end": {
+          "line": 1378,
+          "character": 36
+        }
+      }
+    },
+    {
+      "id": 1773,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Any"
+        ],
+        [
+          "dmp",
+          "Any"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1378,
+          "character": 67
+        },
+        "end": {
+          "line": 1378,
+          "character": 68
+        }
+      }
+    },
+    {
+      "id": 1776,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1385,
+          "character": 31
+        },
+        "end": {
+          "line": 1385,
+          "character": 77
+        }
+      }
+    },
+    {
+      "id": 1777,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1391,
+          "character": 31
+        },
+        "end": {
+          "line": 1391,
+          "character": 74
+        }
+      }
+    },
+    {
+      "id": 1778,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1400,
+          "character": 41
+        },
+        "end": {
+          "line": 1400,
+          "character": 42
+        }
+      }
+    },
+    {
+      "id": 1779,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@IPolys"
+        ],
+        [
+          "dmp",
+          "Er@IPolys"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1410,
+          "character": 41
+        },
+        "end": {
+          "line": 1410,
+          "character": 42
+        }
+      }
+    },
+    {
+      "id": 1784,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@PolynomialRing"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 2,
+        "parent": 2,
+        "commit": 2,
+        "main": 2
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 169,
+          "character": 38
+        },
+        "end": {
+          "line": 169,
+          "character": 39
+        }
+      }
+    },
+    {
+      "id": 1785,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Unknown"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 2,
+        "parent": 2,
+        "commit": 2,
+        "main": 2
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 169,
+          "character": 38
+        },
+        "end": {
+          "line": 169,
+          "character": 39
+        }
+      }
+    },
+    {
+      "id": 1786,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Ef@dmp_gcdex"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_gcdex"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportReturnType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 153,
+          "character": 15
+        },
+        "end": {
+          "line": 153,
+          "character": 33
+        }
+      }
+    },
+    {
+      "id": 1787,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Ef@dmp_gcdex"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_gcdex"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 153,
+          "character": 25
+        },
+        "end": {
+          "line": 153,
+          "character": 26
+        }
+      }
+    },
+    {
+      "id": 1788,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Ef@dmp_gcdex"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_gcdex"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 153,
+          "character": 28
+        },
+        "end": {
+          "line": 153,
+          "character": 29
+        }
+      }
+    },
+    {
+      "id": 1789,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Ef@dmp_invert"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_invert"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportReturnType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 201,
+          "character": 15
+        },
+        "end": {
+          "line": 201,
+          "character": 34
+        }
+      }
+    },
+    {
+      "id": 1790,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Ef@dmp_invert"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_invert"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 201,
+          "character": 26
+        },
+        "end": {
+          "line": 201,
+          "character": 27
+        }
+      }
+    },
+    {
+      "id": 1791,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Ef@dmp_invert"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_invert"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 201,
+          "character": 29
+        },
+        "end": {
+          "line": 201,
+          "character": 30
+        }
+      }
+    },
+    {
+      "id": 1792,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Ef@dmp_euclidean_prs"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_euclidean_prs"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 258,
+          "character": 33
+        },
+        "end": {
+          "line": 258,
+          "character": 34
+        }
+      }
+    },
+    {
+      "id": 1793,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Ef@dmp_euclidean_prs"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_euclidean_prs"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 258,
+          "character": 36
+        },
+        "end": {
+          "line": 258,
+          "character": 37
+        }
+      }
+    },
+    {
+      "id": 1808,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Unknown"
+        ],
+        [
+          "dmp",
+          "Unknown"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 763,
+          "character": 25
+        },
+        "end": {
+          "line": 763,
+          "character": 26
+        }
+      }
+    },
+    {
+      "id": 1830,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "MPQ"
+        ],
+        [
+          "dmp",
+          "MPQ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 395,
+          "character": 25
+        },
+        "end": {
+          "line": 395,
+          "character": 36
+        }
+      }
+    },
+    {
+      "id": 1855,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "_dmp2",
+          "Er@DMP_Python"
+        ],
+        [
+          "_dmp2",
+          "Er@DMP_Python"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1665,
+          "character": 37
+        },
+        "end": {
+          "line": 1665,
+          "character": 43
+        }
+      }
+    },
+    {
+      "id": 1858,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "_dmp2",
+          "Er@DMP_Python"
+        ],
+        [
+          "_dmp2",
+          "Er@DMP_Python"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1741,
+          "character": 45
+        },
+        "end": {
+          "line": 1741,
+          "character": 51
+        }
+      }
+    },
+    {
+      "id": 1859,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@DMP_Python"
+        ],
+        [
+          "dmp",
+          "Er@DMP_Python"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1745,
+          "character": 21
+        },
+        "end": {
+          "line": 1745,
+          "character": 48
+        }
+      }
+    },
+    {
+      "id": 1860,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "_dmp2",
+          "Er@DMP_Python"
+        ],
+        [
+          "_dmp2",
+          "Er@DMP_Python"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1745,
+          "character": 31
+        },
+        "end": {
+          "line": 1745,
+          "character": 37
+        }
+      }
+    },
+    {
+      "id": 1864,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "_dmp2",
+          "Er@DMP_Python"
+        ],
+        [
+          "_dmp2",
+          "Er@DMP_Python"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1856,
+          "character": 33
+        },
+        "end": {
+          "line": 1856,
+          "character": 39
+        }
+      }
+    },
+    {
+      "id": 1865,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "_dmp2",
+          "Er@DMP_Python"
+        ],
+        [
+          "_dmp2",
+          "Er@DMP_Python"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1863,
+          "character": 36
+        },
+        "end": {
+          "line": 1863,
+          "character": 42
+        }
+      }
+    },
+    {
+      "id": 1870,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Eg@ANP"
+        ],
+        [
+          "dmp",
+          "Eg@ANP"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 3167,
+          "character": 28
+        },
+        "end": {
+          "line": 3167,
+          "character": 33
+        }
+      }
+    },
+    {
+      "id": 1871,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Unknown"
+        ],
+        [
+          "dmp",
+          "Unknown"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 3168,
+          "character": 28
+        },
+        "end": {
+          "line": 3168,
+          "character": 33
+        }
+      }
+    },
+    {
+      "id": 1872,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Eg@ANP"
+        ],
+        [
+          "dmp",
+          "Eg@ANP"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 3171,
+          "character": 34
+        },
+        "end": {
+          "line": 3171,
+          "character": 39
+        }
+      }
+    },
+    {
+      "id": 1874,
+      "status": "unverified",
+      "matching_counts": {
+        "release": 1,
+        "parent": 0,
+        "commit": 0,
+        "main": 1
+      }
+    },
+    {
+      "id": 1902,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Unknown"
+        ],
+        [
+          "dmp",
+          "Unknown"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1140,
+          "character": 21
+        },
+        "end": {
+          "line": 1140,
+          "character": 31
+        }
+      }
+    },
+    {
+      "id": 1903,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Unknown"
+        ],
+        [
+          "dmp",
+          "Unknown"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1141,
+          "character": 23
+        },
+        "end": {
+          "line": 1141,
+          "character": 35
+        }
+      }
+    },
+    {
+      "id": 1905,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Unknown"
+        ],
+        [
+          "dmp",
+          "Unknown"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1160,
+          "character": 22
+        },
+        "end": {
+          "line": 1160,
+          "character": 32
+        }
+      }
+    },
+    {
+      "id": 1922,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 253,
+          "character": 19
+        },
+        "end": {
+          "line": 253,
+          "character": 34
+        }
+      }
+    },
+    {
+      "id": 1923,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 257,
+          "character": 39
+        },
+        "end": {
+          "line": 257,
+          "character": 54
+        }
+      }
+    },
+    {
+      "id": 1925,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 264,
+          "character": 19
+        },
+        "end": {
+          "line": 264,
+          "character": 34
+        }
+      }
+    },
+    {
+      "id": 1926,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 268,
+          "character": 39
+        },
+        "end": {
+          "line": 268,
+          "character": 54
+        }
+      }
+    },
+    {
+      "id": 1927,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Eabs@dmp_abs"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 295,
+          "character": 20
+        },
+        "end": {
+          "line": 295,
+          "character": 26
+        }
+      }
+    },
+    {
+      "id": 1928,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Eabs@dmp_abs"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 296,
+          "character": 20
+        },
+        "end": {
+          "line": 296,
+          "character": 29
+        }
+      }
+    },
+    {
+      "id": 1929,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Eabs@dmp_abs"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 299,
+          "character": 22
+        },
+        "end": {
+          "line": 299,
+          "character": 27
+        }
+      }
+    },
+    {
+      "id": 1930,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Eabs@dmp_abs"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 300,
+          "character": 22
+        },
+        "end": {
+          "line": 300,
+          "character": 28
+        }
+      }
+    },
+    {
+      "id": 1931,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Eabs@dmp_abs"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 303,
+          "character": 22
+        },
+        "end": {
+          "line": 303,
+          "character": 30
+        }
+      }
+    },
+    {
+      "id": 1932,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Eabs@dmp_abs"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 304,
+          "character": 22
+        },
+        "end": {
+          "line": 304,
+          "character": 31
+        }
+      }
+    },
+    {
+      "id": 2004,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 884,
+          "character": 19
+        },
+        "end": {
+          "line": 884,
+          "character": 33
+        }
+      }
+    },
+    {
+      "id": 2005,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 886,
+          "character": 19
+        },
+        "end": {
+          "line": 886,
+          "character": 32
+        }
+      }
+    },
+    {
+      "id": 2006,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 887,
+          "character": 19
+        },
+        "end": {
+          "line": 887,
+          "character": 30
+        }
+      }
+    },
+    {
+      "id": 2008,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 896,
+          "character": 19
+        },
+        "end": {
+          "line": 896,
+          "character": 33
+        }
+      }
+    },
+    {
+      "id": 2009,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 898,
+          "character": 19
+        },
+        "end": {
+          "line": 898,
+          "character": 32
+        }
+      }
+    },
+    {
+      "id": 2010,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 899,
+          "character": 19
+        },
+        "end": {
+          "line": 899,
+          "character": 30
+        }
+      }
+    },
+    {
+      "id": 2013,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 923,
+          "character": 19
+        },
+        "end": {
+          "line": 923,
+          "character": 33
+        }
+      }
+    },
+    {
+      "id": 2014,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 925,
+          "character": 19
+        },
+        "end": {
+          "line": 925,
+          "character": 32
+        }
+      }
+    },
+    {
+      "id": 2015,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 926,
+          "character": 19
+        },
+        "end": {
+          "line": 926,
+          "character": 30
+        }
+      }
+    },
+    {
+      "id": 2017,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 931,
+          "character": 19
+        },
+        "end": {
+          "line": 931,
+          "character": 33
+        }
+      }
+    },
+    {
+      "id": 2018,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 933,
+          "character": 19
+        },
+        "end": {
+          "line": 933,
+          "character": 34
+        }
+      }
+    },
+    {
+      "id": 2019,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 934,
+          "character": 19
+        },
+        "end": {
+          "line": 934,
+          "character": 30
+        }
+      }
+    },
+    {
+      "id": 2021,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 939,
+          "character": 19
+        },
+        "end": {
+          "line": 939,
+          "character": 33
+        }
+      }
+    },
+    {
+      "id": 2024,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 977,
+          "character": 19
+        },
+        "end": {
+          "line": 977,
+          "character": 33
+        }
+      }
+    },
+    {
+      "id": 2026,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 985,
+          "character": 19
+        },
+        "end": {
+          "line": 985,
+          "character": 33
+        }
+      }
+    },
+    {
+      "id": 2028,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 993,
+          "character": 19
+        },
+        "end": {
+          "line": 993,
+          "character": 33
+        }
+      }
+    },
+    {
+      "id": 2041,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Eordered@dmp_max_norm"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1046,
+          "character": 27
+        },
+        "end": {
+          "line": 1046,
+          "character": 28
+        }
+      }
+    },
+    {
+      "id": 2042,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Eabs@dmp_l1_norm"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1059,
+          "character": 26
+        },
+        "end": {
+          "line": 1059,
+          "character": 27
+        }
+      }
+    },
+    {
+      "id": 2059,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@dmp_degree"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 108,
+          "character": 24
+        },
+        "end": {
+          "line": 108,
+          "character": 25
+        }
+      }
+    },
+    {
+      "id": 2060,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@dmp_degree"
+        ],
+        [
+          "dmp",
+          "Er@dmp_degree"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 109,
+          "character": 22
+        },
+        "end": {
+          "line": 109,
+          "character": 32
+        }
+      }
+    },
+    {
+      "id": 2061,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@dmp_degree_in"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 117,
+          "character": 28
+        },
+        "end": {
+          "line": 117,
+          "character": 29
+        }
+      }
+    },
+    {
+      "id": 2062,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@dmp_degree_in"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 118,
+          "character": 28
+        },
+        "end": {
+          "line": 118,
+          "character": 29
+        }
+      }
+    },
+    {
+      "id": 2063,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@dmp_degree_in"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 119,
+          "character": 28
+        },
+        "end": {
+          "line": 119,
+          "character": 29
+        }
+      }
+    },
+    {
+      "id": 2064,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@dmp_degree_in"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 130,
+          "character": 47
+        },
+        "end": {
+          "line": 130,
+          "character": 48
+        }
+      }
+    },
+    {
+      "id": 2065,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@dmp_degree_list"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 135,
+          "character": 31
+        },
+        "end": {
+          "line": 135,
+          "character": 32
+        }
+      }
+    },
+    {
+      "id": 2073,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@dmp_copy"
+        ],
+        [
+          "dmp",
+          "Er@dmp_copy"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 202,
+          "character": 17
+        },
+        "end": {
+          "line": 202,
+          "character": 18
+        }
+      }
+    },
+    {
+      "id": 2077,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Expr"
+        ],
+        [
+          "dmp",
+          "Expr"
+        ],
+        [
+          "dmp",
+          "Expr"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 245,
+          "character": 26
+        },
+        "end": {
+          "line": 245,
+          "character": 51
+        }
+      }
+    },
+    {
+      "id": 2078,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Expr"
+        ],
+        [
+          "dmp",
+          "Expr"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 247,
+          "character": 26
+        },
+        "end": {
+          "line": 247,
+          "character": 42
+        }
+      }
+    },
+    {
+      "id": 2090,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@dmp_zero_p"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 288,
+          "character": 25
+        },
+        "end": {
+          "line": 288,
+          "character": 26
+        }
+      }
+    },
+    {
+      "id": 2099,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@dmp_ground_p"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 322,
+          "character": 25
+        },
+        "end": {
+          "line": 322,
+          "character": 30
+        }
+      }
+    },
+    {
+      "id": 2100,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Er@dmp_ground_p"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 323,
+          "character": 27
+        },
+        "end": {
+          "line": 323,
+          "character": 32
+        }
+      }
+    },
+    {
+      "id": 2107,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 413,
+          "character": 19
+        },
+        "end": {
+          "line": 413,
+          "character": 52
+        }
+      }
+    },
+    {
+      "id": 2109,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ],
+        [
+          "idmp",
+          "int | MPZ"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 425,
+          "character": 19
+        },
+        "end": {
+          "line": 425,
+          "character": 52
+        }
+      }
+    },
+    {
+      "id": 2196,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Ef@dmp_ground_monic"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_ground_monic"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_ground_monic"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 354,
+          "character": 28
+        },
+        "end": {
+          "line": 354,
+          "character": 37
+        }
+      }
+    },
+    {
+      "id": 2197,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Ef@dmp_ground_monic"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_ground_monic"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_ground_monic"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 356,
+          "character": 28
+        },
+        "end": {
+          "line": 356,
+          "character": 43
+        }
+      }
+    },
+    {
+      "id": 2198,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Ef@dmp_ground_monic"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_ground_monic"
+        ],
+        [
+          "dmp",
+          "Ef@dmp_ground_monic"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 359,
+          "character": 54
+        },
+        "end": {
+          "line": 359,
+          "character": 69
+        }
+      }
+    },
+    {
+      "id": 2236,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Alg"
+        ],
+        [
+          "dmp",
+          "Alg"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 677,
+          "character": 20
+        },
+        "end": {
+          "line": 677,
+          "character": 23
+        }
+      }
+    },
+    {
+      "id": 2237,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Alg"
+        ],
+        [
+          "dmp",
+          "Alg"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 681,
+          "character": 20
+        },
+        "end": {
+          "line": 681,
+          "character": 23
+        }
+      }
+    },
+    {
+      "id": 2415,
+      "status": "expected-detail",
+      "inserted": [
+        [
+          "dmp",
+          "Unknown"
+        ],
+        [
+          "dmp",
+          "Unknown"
+        ]
+      ],
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "parent": 0,
+        "commit": 0,
+        "main": 0
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 140,
+          "character": 21
+        },
+        "end": {
+          "line": 140,
+          "character": 38
+        }
+      }
+    }
+  ],
+  "limitations": [
+    "Only message-detail changes are judged; the existing diagnostics and inferred types are not generally validated.",
+    "The exact parent/commit analyses select the affected original files together, not a full-project analysis.",
+    "A same-range/rule alternative means the old/new primer pairing may not be unique.",
+    "The local probe reproduces the alias shapes with selected type arguments; it does not exercise every call site.",
+    "Other recursive-alias changes remain unverified, including those with no independently corroborating headline."
+  ]
+}

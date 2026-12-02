@@ -1,0 +1,838 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\assumptions\\ask.py": "58bd9ae265f2997063948f7885b789a6ef386e2a77c10228f26ef6a51fbcea21",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\assumptions\\satask.py": "6968f491684a5a3d1bdc0280af5b42cd5b927d3d6564cf682381636e5b0f51e2",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\assumptions\\lra_satask.py": "7c760ef5f9e98e9c7b6eba6770ecd790f2d2623f661f489e4d4920194f0a9a18",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\assumptions\\tests\\test_rel_queries.py": "6f7f708da7c9bd44e0508857ed57355befa0e34bf9c83a09c5b3fac4be2ae685",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\assumptions\\tests\\test_query.py": "cab72fd756e1297a7373e5e297a324df857c9171643f971ffb5e6d78833d4968"
+  },
+  "original_tests": [
+    "test_rel_queries",
+    "test_number_line_properties",
+    "test_functions_in_assumptions",
+    "test_composite_ask",
+    "test_tautology"
+  ],
+  "line_observations": {
+    "547": {
+      "count": 317,
+      "sample": [
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(3, x) & Q.lt(x, 2)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.BooleanTrue",
+            "value": "True",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.positive(x - z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_real(x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonpositive(x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonnegative(-x - y + 2)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_real(x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.even(x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonpositive(x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonnegative(-x - y + 2)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.relation.binrel.AppliedBinaryRelation",
+            "value": "Q.lt(2, x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_real(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_negative(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.nonpositive(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.positive(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.nonnegative(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.irrational(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonzero(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.composite(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.odd(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.negative(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.integer(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.prime(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.noninteger(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_positive(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.rational(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_real(x)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.positive(x)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.rational(x)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonpositive(x)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonnegative(x)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        }
+      ]
+    },
+    "552": {
+      "count": 311,
+      "sample": [
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(3, x) & Q.lt(x, 2)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.BooleanTrue",
+            "value": "True",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.positive(x - z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_real(x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonpositive(x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonnegative(-x - y + 2)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_real(x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.even(x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonpositive(x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonnegative(-x - y + 2)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.relation.binrel.AppliedBinaryRelation",
+            "value": "Q.lt(2, x + y)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(x, 0) & Q.lt(y, 0)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_real(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_negative(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.nonpositive(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.positive(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.nonnegative(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.irrational(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonzero(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.composite(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.odd(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.negative(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.integer(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.prime(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.noninteger(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_positive(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.rational(z)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_real(x)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.positive(x)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.rational(x)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonpositive(x)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        },
+        {
+          "scenario": "test_rel_queries",
+          "proposition": {
+            "type": "sympy.assumptions.assume.AppliedPredicate",
+            "value": "Q.extended_nonnegative(x)",
+            "python_bool": false
+          },
+          "assumptions": {
+            "type": "sympy.logic.boolalg.And",
+            "value": "Q.lt(y, x) & Q.lt(z, y)",
+            "python_bool": false
+          }
+        }
+      ]
+    }
+  },
+  "direct_controls": {
+    "satask_logical": {
+      "type": "builtins.bool",
+      "value": "True",
+      "python_bool": true
+    },
+    "satask_default": {
+      "type": "builtins.NoneType",
+      "value": "None",
+      "python_bool": false
+    },
+    "lra_logical": {
+      "type": "builtins.bool",
+      "value": "True",
+      "python_bool": true
+    },
+    "lra_default": {
+      "type": "builtins.NoneType",
+      "value": "None",
+      "python_bool": false
+    },
+    "non_boolean_basic": "TypeError: expecting bool or Boolean, not `Basic()`."
+  },
+  "limitations": [
+    "The pinned checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "Original tests are called directly, not through the whole pytest suite.",
+    "The Basic() input is an intentionally invalid control, not an accepted Boolean expression.",
+    "Samples are capped; counts cover every observed line event."
+  ]
+}

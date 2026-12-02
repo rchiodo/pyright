@@ -1,0 +1,156 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_vision_venv\\Scripts\\python.exe",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\vision\\torchvision\\transforms\\functional.py": "0b2fdf8e6764f4be0113acd95b58d3b14158c13fa2374ed93fbbe1f4b8730ded",
+    "Q:\\src\\primer-cmp\\base\\projects\\vision\\torchvision\\models\\detection\\transform.py": "8f53149cd93c3bc291cf081535686282137ae29b2362938e7329f2361325061f",
+    "Q:\\src\\primer-cmp\\base\\projects\\vision\\test\\test_transforms.py": "ffb2d103e839e50d83bc4d6b00b32f29d7f2211eaf6b75e4b64c581f0058b9d2",
+    "Q:\\src\\primer-cmp\\base\\projects\\vision\\test\\test_models_detection_utils.py": "e19e7019f3faeb76ebe90817a869ee8480c7b6ee0364b0b73140d762539deb4b"
+  },
+  "normal_helper_result": [
+    22,
+    26
+  ],
+  "normal_public_result": {
+    "size": [
+      22,
+      26
+    ],
+    "interpolation": "bilinear"
+  },
+  "normal_detection_calls": [
+    {
+      "size": "300",
+      "max_size": 500,
+      "fixed_size": "None"
+    }
+  ],
+  "spoof_list_types": {
+    "type": "__main__.SpoofList",
+    "value": "[22]",
+    "is_int": true,
+    "is_list": true,
+    "is_tuple": false
+  },
+  "spoof_int_types": {
+    "type": "__main__.SpoofInt",
+    "value": "300",
+    "is_int": true,
+    "is_list": true,
+    "is_tuple": false
+  },
+  "spoof_helper_error": "unsupported operand type(s) for /: 'list' and 'int'",
+  "spoof_public_error": "unsupported operand type(s) for /: 'list' and 'int'",
+  "spoof_detection_error": "object of type 'SpoofInt' has no len()",
+  "events": [
+    {
+      "case": "test-derived:normal_helper",
+      "site": "functional.py:370",
+      "size": {
+        "type": "builtins.list",
+        "value": "[22]",
+        "is_int": false,
+        "is_list": true,
+        "is_tuple": false
+      },
+      "requested_new_short": {
+        "type": "builtins.int",
+        "value": "22",
+        "is_int": true,
+        "is_list": false,
+        "is_tuple": false
+      },
+      "short": 28,
+      "long": 34
+    },
+    {
+      "case": "test-derived:public_resize",
+      "site": "functional.py:370",
+      "size": {
+        "type": "builtins.list",
+        "value": "[22]",
+        "is_int": false,
+        "is_list": true,
+        "is_tuple": false
+      },
+      "requested_new_short": {
+        "type": "builtins.int",
+        "value": "22",
+        "is_int": true,
+        "is_list": false,
+        "is_tuple": false
+      },
+      "short": 28,
+      "long": 34
+    },
+    {
+      "case": "constructed:spoof_helper",
+      "site": "functional.py:370",
+      "size": {
+        "type": "__main__.SpoofList",
+        "value": "[22]",
+        "is_int": true,
+        "is_list": true,
+        "is_tuple": false
+      },
+      "requested_new_short": {
+        "type": "__main__.SpoofList",
+        "value": "[22]",
+        "is_int": true,
+        "is_list": true,
+        "is_tuple": false
+      },
+      "short": 28,
+      "long": 34
+    },
+    {
+      "case": "constructed:spoof_public_resize",
+      "site": "functional.py:370",
+      "size": {
+        "type": "builtins.list",
+        "value": "[[22]]",
+        "is_int": false,
+        "is_list": true,
+        "is_tuple": false
+      },
+      "requested_new_short": {
+        "type": "__main__.SpoofList",
+        "value": "[22]",
+        "is_int": true,
+        "is_list": true,
+        "is_tuple": false
+      },
+      "short": 28,
+      "long": 34
+    },
+    {
+      "case": "test-derived:detection_transform",
+      "site": "transform.py:188",
+      "min_size": {
+        "type": "builtins.tuple",
+        "value": "(300,)",
+        "is_int": false,
+        "is_list": false,
+        "is_tuple": true
+      }
+    },
+    {
+      "case": "constructed:spoof_detection_transform",
+      "site": "transform.py:188",
+      "min_size": {
+        "type": "__main__.SpoofInt",
+        "value": "300",
+        "is_int": true,
+        "is_list": true,
+        "is_tuple": false
+      }
+    }
+  ],
+  "limitations": [
+    "PyTorch is absent from the primer virtual environment, so no complete torchvision import or original test ran.",
+    "The unchanged resize helper, public resize function, and three detection methods were extracted via AST.",
+    "Torch, image dimensions, PIL resize and detection image resizing were replaced with simple test doubles.",
+    "Normal inputs were chosen from original test parameters; spoofed subclasses are constructed controls.",
+    "The runtime evidence alone does not establish analyzer acceptance or exact-parent attribution."
+  ]
+}

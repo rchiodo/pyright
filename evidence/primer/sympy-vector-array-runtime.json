@@ -1,0 +1,47 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "sympy": "0+primer",
+  "original_vector_test_passed_twice": true,
+  "original_array_test_passed_twice": true,
+  "vector_line_hits": {
+    "86": 174,
+    "88": 72,
+    "91": 15
+  },
+  "array_line_hits": {
+    "76": 1,
+    "80": 12
+  },
+  "observed": {
+    "vector:86": {
+      "parts_type": "dict",
+      "expr_type": "BaseVector"
+    },
+    "vector:88": {
+      "parts_type": "dict",
+      "expr_type": "BaseVector"
+    },
+    "vector:91": {
+      "parts_type": "dict",
+      "expr_type": "BaseVector"
+    },
+    "array:76": {
+      "expr_type": "ArrayDiagonal",
+      "has_as_explicit": true
+    },
+    "array:80": {
+      "explicit_type": "ImmutableDenseNDimArray",
+      "has_getitem": true
+    }
+  },
+  "scalar_substitution_control": {
+    "error": "TypeError",
+    "message": "'Symbol' object is not iterable"
+  },
+  "empty_diagonal_returns_scalar_without_as_explicit": true,
+  "limitations": [
+    "A generated sympy._version module is injected in memory.",
+    "The scalar-substituting Vector subclass is constructed, not an original project fixture.",
+    "The original array test uses a fixed non-empty diagonal and does not establish a general constructor return."
+  ]
+}

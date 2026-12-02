@@ -1,0 +1,75 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "sympy": "0+primer",
+  "original_tests_passed_twice": [
+    "test_simplex",
+    "test_lpmin_lpmax"
+  ],
+  "line_hits": {
+    "test:137": 1,
+    "test:138": 2,
+    "simplex:545": 2,
+    "simplex:546": 2,
+    "simplex:547": 2
+  },
+  "observed": {
+    "test:137": {
+      "C": "MutableDenseMatrix",
+      "D": "MutableDenseMatrix"
+    },
+    "test:138": {
+      "C": "MutableDenseMatrix",
+      "D": "MutableDenseMatrix"
+    },
+    "simplex:545": {
+      "A": "MutableDenseMatrix",
+      "b": "MutableDenseMatrix",
+      "c": "MutableDenseMatrix"
+    },
+    "simplex:546": {
+      "A": "MutableDenseMatrix",
+      "b": "MutableDenseMatrix",
+      "c": "MutableDenseMatrix"
+    },
+    "simplex:547": {
+      "A": "MutableDenseMatrix",
+      "b": "MutableDenseMatrix",
+      "c": "MutableDenseMatrix"
+    }
+  },
+  "matrix_parts": [
+    "MutableDenseMatrix",
+    "MutableDenseMatrix",
+    "MutableDenseMatrix",
+    "MutableDenseMatrix"
+  ],
+  "list_parts": [
+    "[[1, 1], [-1, 1], [0, 1], [-1, 0]]",
+    "[5, 1, 2, -1]",
+    "[[1, 1]]",
+    "[-1]"
+  ],
+  "invalid_controls": {
+    "negate_list": "TypeError: bad operand type for unary -: 'list'",
+    "multiply_list_matrix": "TypeError: can't multiply sequence by non-int of type 'MutableDenseMatrix'",
+    "wrong_number_of_lists": "ValueError: expecting Matrix or 3 or 4 lists"
+  },
+  "vector_power_controls": {
+    "VectorAdd": {
+      "2": "NoneType",
+      "1/2": "NoneType",
+      "p": "NoneType"
+    },
+    "VectorMul": {
+      "2": "TypeError: Power operation is not supported for vectors",
+      "1/2": "TypeError: Power operation is not supported for vectors",
+      "p": "TypeError: Power operation is not supported for vectors"
+    }
+  },
+  "vector_separate_failure": "AttributeError: 'dict' object has no attribute 'evalf'",
+  "limitations": [
+    "A generated sympy._version module is injected in memory.",
+    "The vector _eval_power controls cover ordinary constructed vectors, not arbitrary subclasses.",
+    "The no-list _abcd claim is for matrix inputs and list=False; list=True deliberately differs."
+  ]
+}

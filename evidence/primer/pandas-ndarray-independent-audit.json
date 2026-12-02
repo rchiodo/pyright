@@ -1,0 +1,27 @@
+{
+  "ids": [
+    1285,
+    1413
+  ],
+  "parent": "e4967c79c",
+  "commit": "a07bbdeae",
+  "checks": {
+    "original_overlay_witness_complete_multisets_match_coordinator_all_builds": true,
+    "three_cached_sweeps_match_and_parent_has_no_cached_sweep": true,
+    "parent_commit_file_delta_two_targets_and_separate_1412": true,
+    "original_overlays_preserve_non_information_diagnostics": true,
+    "all_record_identity_fields_match_parent_removals": true,
+    "concrete_unique_and_to_numpy_dtype_controls_confirmed": true,
+    "both_original_tests_and_dtype_matrix_replayed": true,
+    "minimal_unique_runtime_failure_replayed": true
+  },
+  "static": "pandas-ndarray-independent-static.json",
+  "runtime": "pandas-ndarray-independent-runtime.json",
+  "minimal_unique": "pandas_unique_minimal.py",
+  "typing_spec": "https://typing.python.org/en/latest/spec/overload.html#overload-call-evaluation",
+  "classification": {
+    "1285": "verified-regression",
+    "1413": "verified-expected"
+  },
+  "qualification": "The original numeric unique and empty to_numpy results are both ndarrays. Old Any already accepted invalid unique consumers; only the exact-type assertion mismatch is newly lost. The concrete timestamp/timedelta Series overloads demonstrate the ambiguity; categorical and nullable-integer runtime observations do not establish accurate existing stub overloads for those types. Runtime pandas 3.1.1 differs from the project's 3.1.0 pin."
+}

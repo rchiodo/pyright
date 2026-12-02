@@ -1,0 +1,189 @@
+{
+  "groups": {
+    "formal": {
+      "ids": [
+        2443,
+        2444,
+        2445
+      ],
+      "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\series\\formal.py",
+      "source_sha256": "949b11717a78266d01ac2274b038e9c434d082011c9c15c658981a1a2241c9f5",
+      "scopes": {
+        "a28cce407": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 2,
+          "selected_extra_over_sweep": 3,
+          "selected_targets": {
+            "2443": 1,
+            "2444": 1,
+            "2445": 0
+          }
+        },
+        "bd343ad2a": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 2,
+          "selected_extra_over_sweep": 3,
+          "selected_targets": {
+            "2443": 1,
+            "2444": 1,
+            "2445": 0
+          }
+        },
+        "b57fefae2": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 2,
+          "selected_extra_over_sweep": 3,
+          "selected_targets": {
+            "2443": 1,
+            "2444": 1,
+            "2445": 0
+          }
+        },
+        "2981f9f1c": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 2,
+          "selected_extra_over_sweep": 3,
+          "selected_targets": {
+            "2443": 1,
+            "2444": 1,
+            "2445": 0
+          }
+        }
+      },
+      "exact_parent_commit_targets_confirmed": true
+    },
+    "assumptions": {
+      "ids": [
+        2925,
+        2926
+      ],
+      "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\assumptions\\ask.py",
+      "source_sha256": "58bd9ae265f2997063948f7885b789a6ef386e2a77c10228f26ef6a51fbcea21",
+      "scopes": {
+        "a28cce407": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 0,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "2925": 0,
+            "2926": 0
+          }
+        },
+        "bd343ad2a": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 0,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "2925": 0,
+            "2926": 0
+          }
+        },
+        "b57fefae2": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 0,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "2925": 1,
+            "2926": 1
+          }
+        },
+        "2981f9f1c": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 0,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "2925": 1,
+            "2926": 1
+          }
+        }
+      },
+      "exact_parent_commit_targets_confirmed": true
+    },
+    "sqrtdenest": {
+      "ids": [
+        2564,
+        2565,
+        2566,
+        3105
+      ],
+      "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\sqrtdenest.py",
+      "source_sha256": "29e7ecb349371b660b5d0cc20a42e71b02b2e69720f8d265365c26e80eb435e3",
+      "scopes": {
+        "a28cce407": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 2,
+          "selected_extra_over_sweep": 22,
+          "selected_targets": {
+            "2564": 1,
+            "2565": 1,
+            "2566": 1,
+            "3105": 0
+          }
+        },
+        "bd343ad2a": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 2,
+          "selected_extra_over_sweep": 22,
+          "selected_targets": {
+            "2564": 1,
+            "2565": 1,
+            "2566": 1,
+            "3105": 0
+          }
+        },
+        "b57fefae2": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 3,
+          "selected_extra_over_sweep": 22,
+          "selected_targets": {
+            "2564": 0,
+            "2565": 1,
+            "2566": 0,
+            "3105": 0
+          }
+        },
+        "2981f9f1c": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 3,
+          "selected_extra_over_sweep": 22,
+          "selected_targets": {
+            "2564": 0,
+            "2565": 1,
+            "2566": 0,
+            "3105": 0
+          }
+        }
+      },
+      "exact_parent_commit_targets_confirmed": true
+    }
+  },
+  "expected_ids": [
+    2564,
+    2565,
+    2566
+  ],
+  "regression_ids": [
+    2925,
+    2926,
+    3105
+  ],
+  "undetermined_ids": [
+    2443,
+    2444,
+    2445
+  ],
+  "exact_parent_commit_full_and_sweep_reconciled": true,
+  "all_runtime_source_hashes_match": true,
+  "assumption_overlay_and_minimal_reproduced": true,
+  "formal_sqrt_probes_match_coordinator": true,
+  "sqrt_independent_187_file_overlay_all_ordinary_match": true,
+  "limitations": [
+    "Formal selected-file runs have 59 diagnostics versus 58 in cached full/sweep, and omit target 2445.",
+    "The constructed finite-series integration reaches EmptySequence at 1209 then raises a pre-existing IndexError; reachability at 1164/1864 is not established.",
+    "Strict probes add Unknown even for an ordinary fixed nonempty sequence; the corresponding precision cost prevents calling formal details categorically expected.",
+    "Both assumptions functions already infer bool parameter types on all four builds; direct symbolic Boolean diagnostics also predate b57.",
+    "Single-file square-root runs omit target 3105 and infer den as Unknown; only the 187-file sweep proves the observed None alternative.",
+    "rad_rationalize cannot normally return literal None as its denominator, but this does not prove all denominator values valid.",
+    "Original tests were called directly on Python 3.11.15 with an in-memory SymPy version shim."
+  ]
+}

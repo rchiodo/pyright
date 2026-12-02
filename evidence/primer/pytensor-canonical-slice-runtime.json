@@ -1,0 +1,193 @@
+{
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pytensor_runtime_venv\\Scripts\\python.exe",
+  "numpy": "2.5.5",
+  "pytensor": "0+untagged.1.gd9cea29",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py": "07e4dd426b9dd48e82909184e1e050c2cee04ae0caacc7133d1df2c478f217c5",
+    "Q:\\src\\primer-cmp\\base\\projects\\pytensor\\tests\\tensor\\test_subtensor.py": "7a38014509503c0c95f4f5719fed0d8385b4fe9e909d4cb11ceaa876061a3dd4"
+  },
+  "untraced": {
+    "command": [
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pytensor_runtime_venv\\Scripts\\python.exe",
+      "-m",
+      "pytest",
+      "-q",
+      "-o",
+      "addopts=",
+      "-p",
+      "no:cacheprovider",
+      "tests\\tensor\\test_subtensor.py::TestGetCanonicalFormSlice::test_python_slice_support",
+      "tests\\tensor\\test_subtensor.py::TestGetCanonicalFormSlice::test_all_symbolic",
+      "tests\\tensor\\test_subtensor.py::TestGetCanonicalFormSlice::test_start_step_None",
+      "tests\\tensor\\test_subtensor.py::TestGetCanonicalFormSlice::test_stop_step_None"
+    ],
+    "returncode": 0,
+    "stdout": "......                                                                   [100%]\n6 passed in 16.73s\n",
+    "stderr": ""
+  },
+  "traced": {
+    "outcomes": {
+      "tests/tensor/test_subtensor.py::TestGetCanonicalFormSlice::test_python_slice_support[idx0-1]": "passed",
+      "tests/tensor/test_subtensor.py::TestGetCanonicalFormSlice::test_python_slice_support[idx1-1]": "passed",
+      "tests/tensor/test_subtensor.py::TestGetCanonicalFormSlice::test_python_slice_support[idx2--1]": "passed",
+      "tests/tensor/test_subtensor.py::TestGetCanonicalFormSlice::test_all_symbolic": "passed",
+      "tests/tensor/test_subtensor.py::TestGetCanonicalFormSlice::test_start_step_None": "passed",
+      "tests/tensor/test_subtensor.py::TestGetCanonicalFormSlice::test_stop_step_None": "passed"
+    },
+    "events": [
+      {
+        "line": 595,
+        "values": {
+          "step": {
+            "type": "builtins.int",
+            "repr": "-1"
+          },
+          "sgn_step": {
+            "type": "builtins.int",
+            "repr": "-1"
+          }
+        }
+      },
+      {
+        "line": 595,
+        "values": {
+          "step": {
+            "type": "pytensor.tensor.variable.TensorVariable",
+            "repr": "s"
+          },
+          "sgn_step": {
+            "type": "pytensor.tensor.variable.TensorVariable",
+            "repr": "Sign.0"
+          }
+        }
+      },
+      {
+        "line": 500,
+        "values": {
+          "stop": {
+            "type": "pytensor.tensor.variable.TensorVariable",
+            "repr": "e"
+          },
+          "length": {
+            "type": "pytensor.tensor.variable.TensorVariable",
+            "repr": "l"
+          }
+        }
+      },
+      {
+        "line": 519,
+        "values": {
+          "start": {
+            "type": "pytensor.tensor.variable.TensorVariable",
+            "repr": "b"
+          },
+          "length": {
+            "type": "pytensor.tensor.variable.TensorVariable",
+            "repr": "l"
+          }
+        }
+      }
+    ]
+  },
+  "constructed_controls": [
+    {
+      "input": "slice(3, 7, 2)",
+      "canonical_components": [
+        {
+          "type": "builtins.int",
+          "repr": "3"
+        },
+        {
+          "type": "builtins.int",
+          "repr": "7"
+        },
+        {
+          "type": "builtins.int",
+          "repr": "2"
+        }
+      ],
+      "direction": {
+        "type": "builtins.int",
+        "repr": "1"
+      },
+      "evaluated": "slice(3, 7, 2)",
+      "evaluated_direction": 1
+    },
+    {
+      "input": "slice(None, None, None)",
+      "canonical_components": [
+        {
+          "type": "builtins.int",
+          "repr": "0"
+        },
+        {
+          "type": "builtins.int",
+          "repr": "10"
+        },
+        {
+          "type": "builtins.int",
+          "repr": "1"
+        }
+      ],
+      "direction": {
+        "type": "builtins.int",
+        "repr": "1"
+      },
+      "evaluated": "slice(0, 10, 1)",
+      "evaluated_direction": 1
+    },
+    {
+      "input": "slice(None, None, -1)",
+      "canonical_components": [
+        {
+          "type": "pytensor.tensor.variable.TensorVariable",
+          "repr": "Switch.0"
+        },
+        {
+          "type": "pytensor.tensor.variable.TensorVariable",
+          "repr": "Switch.0"
+        },
+        {
+          "type": "builtins.int",
+          "repr": "1"
+        }
+      ],
+      "direction": {
+        "type": "builtins.int",
+        "repr": "-1"
+      },
+      "evaluated": "slice(0, 10, 1)",
+      "evaluated_direction": -1
+    },
+    {
+      "input": "slice(8, 2, -2)",
+      "canonical_components": [
+        {
+          "type": "pytensor.tensor.variable.TensorVariable",
+          "repr": "Switch.0"
+        },
+        {
+          "type": "pytensor.tensor.variable.TensorVariable",
+          "repr": "Switch.0"
+        },
+        {
+          "type": "builtins.int",
+          "repr": "2"
+        }
+      ],
+      "direction": {
+        "type": "builtins.int",
+        "repr": "-1"
+      },
+      "evaluated": "slice(4, 9, 2)",
+      "evaluated_direction": -1
+    }
+  ],
+  "zero_step_error": "slice step cannot be zero",
+  "limitations": [
+    "Python 3.12 and the prepared test environment differ from the primer's static-analysis interpreter.",
+    "C compilation is disabled; the tests exercise the Python implementation and PyTensor graph execution.",
+    "Observed operands and return values cover the selected tests and controls, not arbitrary custom symbolic variables."
+  ]
+}

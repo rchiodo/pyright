@@ -1,0 +1,550 @@
+{
+  "source": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+  "source_sha256": "528e854108e20695fa0ddb5ac5b62cff941ea538b7f55816894113485cbe8c23",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark-pandas-udf-minimal-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 1,
+        "informationCount": 1,
+        "timeInSec": 1.664
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "warning",
+          "message": "Import \"pandas\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 0,
+              "character": 7
+            },
+            "end": {
+              "line": 0,
+              "character": 13
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "No overloads for \"pandas_udf\" match the provided arguments\n\u00a0\u00a0Argument types: (IntegerType)",
+          "range": {
+            "start": {
+              "line": 6,
+              "character": 1
+            },
+            "end": {
+              "line": 6,
+              "character": 26
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "No overloads for \"transform\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 10
+            },
+            "end": {
+              "line": 12,
+              "character": 58
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"(x: Column) -> Series[int]\" cannot be assigned to parameter \"f\" of type \"(Column, Column) -> Column\" in function \"transform\"\n\u00a0\u00a0Type \"(x: Column) -> Series[int]\" is not assignable to type \"(Column, Column) -> Column\"\n\u00a0\u00a0\u00a0\u00a0Function accepts too few positional parameters; expected 2 but received 1\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Function return type \"Series[int]\" is incompatible with type \"Column\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"Series[int]\" is not assignable to \"Column\"",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 33
+            },
+            "end": {
+              "line": 12,
+              "character": 57
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"Column\" cannot be assigned to parameter \"s\" of type \"Series[Any]\" in function \"plus_one\"\n\u00a0\u00a0\"Column\" is not assignable to \"Series[Any]\"",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 52
+            },
+            "end": {
+              "line": 13,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "information",
+          "message": "Type of \"plus_one(pd.Series([1])) * 2\" is \"Any\"",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 12
+            },
+            "end": {
+              "line": 14,
+              "character": 40
+            }
+          }
+        }
+      ]
+    },
+    "7104312c0": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\7104312c0\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\7104312c0\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark-pandas-udf-minimal-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 1,
+        "informationCount": 1,
+        "timeInSec": 1.297
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "warning",
+          "message": "Import \"pandas\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 0,
+              "character": 7
+            },
+            "end": {
+              "line": 0,
+              "character": 13
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "No overloads for \"pandas_udf\" match the provided arguments\n\u00a0\u00a0Argument types: (IntegerType)",
+          "range": {
+            "start": {
+              "line": 6,
+              "character": 1
+            },
+            "end": {
+              "line": 6,
+              "character": 26
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "No overloads for \"transform\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 10
+            },
+            "end": {
+              "line": 12,
+              "character": 58
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"(x: Column) -> Series[int]\" cannot be assigned to parameter \"f\" of type \"(Column, Column) -> Column\" in function \"transform\"\n\u00a0\u00a0Type \"(x: Column) -> Series[int]\" is not assignable to type \"(Column, Column) -> Column\"\n\u00a0\u00a0\u00a0\u00a0Function accepts too few positional parameters; expected 2 but received 1\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Function return type \"Series[int]\" is incompatible with type \"Column\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"Series[int]\" is not assignable to \"Column\"",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 33
+            },
+            "end": {
+              "line": 12,
+              "character": 57
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"Column\" cannot be assigned to parameter \"s\" of type \"Series[Any]\" in function \"plus_one\"\n\u00a0\u00a0\"Column\" is not assignable to \"Series[Any]\"",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 52
+            },
+            "end": {
+              "line": 13,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "information",
+          "message": "Type of \"plus_one(pd.Series([1])) * 2\" is \"Any\"",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 12
+            },
+            "end": {
+              "line": 14,
+              "character": 40
+            }
+          }
+        }
+      ]
+    },
+    "361c8ffc3": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark-pandas-udf-minimal-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 6,
+        "warningCount": 1,
+        "informationCount": 1,
+        "timeInSec": 1.424
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "warning",
+          "message": "Import \"pandas\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 0,
+              "character": 7
+            },
+            "end": {
+              "line": 0,
+              "character": 13
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "No overloads for \"pandas_udf\" match the provided arguments\n\u00a0\u00a0Argument types: (IntegerType)",
+          "range": {
+            "start": {
+              "line": 6,
+              "character": 1
+            },
+            "end": {
+              "line": 6,
+              "character": 26
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "No overloads for \"transform\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 10
+            },
+            "end": {
+              "line": 12,
+              "character": 58
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"(x: Column) -> Series[int]\" cannot be assigned to parameter \"f\" of type \"(Column, Column) -> Column\" in function \"transform\"\n\u00a0\u00a0Type \"(x: Column) -> Series[int]\" is not assignable to type \"(Column, Column) -> Column\"\n\u00a0\u00a0\u00a0\u00a0Function accepts too few positional parameters; expected 2 but received 1\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Function return type \"Series[int]\" is incompatible with type \"Column\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"Series[int]\" is not assignable to \"Column\"",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 33
+            },
+            "end": {
+              "line": 12,
+              "character": 57
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "No overloads for \"transform\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 10
+            },
+            "end": {
+              "line": 13,
+              "character": 59
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"(x: Column) -> Series[Any]\" cannot be assigned to parameter \"f\" of type \"(Column, Column) -> Column\" in function \"transform\"\n\u00a0\u00a0Type \"(x: Column) -> Series[Any]\" is not assignable to type \"(Column, Column) -> Column\"\n\u00a0\u00a0\u00a0\u00a0Function accepts too few positional parameters; expected 2 but received 1\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Function return type \"Series[Any]\" is incompatible with type \"Column\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"Series[Any]\" is not assignable to \"Column\"",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 33
+            },
+            "end": {
+              "line": 13,
+              "character": 58
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"Column\" cannot be assigned to parameter \"s\" of type \"Series[Any]\" in function \"plus_one\"\n\u00a0\u00a0\"Column\" is not assignable to \"Series[Any]\"",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 52
+            },
+            "end": {
+              "line": 13,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "information",
+          "message": "Type of \"plus_one(pd.Series([1])) * 2\" is \"Series[Any]\"",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 12
+            },
+            "end": {
+              "line": 14,
+              "character": 40
+            }
+          }
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark-pandas-udf-minimal-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 6,
+        "warningCount": 1,
+        "informationCount": 1,
+        "timeInSec": 1.614
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "warning",
+          "message": "Import \"pandas\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 0,
+              "character": 7
+            },
+            "end": {
+              "line": 0,
+              "character": 13
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "No overloads for \"pandas_udf\" match the provided arguments\n\u00a0\u00a0Argument types: (IntegerType)",
+          "range": {
+            "start": {
+              "line": 6,
+              "character": 1
+            },
+            "end": {
+              "line": 6,
+              "character": 26
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "No overloads for \"transform\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 10
+            },
+            "end": {
+              "line": 12,
+              "character": 58
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"(x: Column) -> Series[int]\" cannot be assigned to parameter \"f\" of type \"(Column, Column) -> Column\" in function \"transform\"\n\u00a0\u00a0Type \"(x: Column) -> Series[int]\" is not assignable to type \"(Column, Column) -> Column\"\n\u00a0\u00a0\u00a0\u00a0Function accepts too few positional parameters; expected 2 but received 1\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Function return type \"Series[int]\" is incompatible with type \"Column\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"Series[int]\" is not assignable to \"Column\"",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 33
+            },
+            "end": {
+              "line": 12,
+              "character": 57
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "No overloads for \"transform\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 10
+            },
+            "end": {
+              "line": 13,
+              "character": 59
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"(x: Column) -> Series[Any]\" cannot be assigned to parameter \"f\" of type \"(Column, Column) -> Column\" in function \"transform\"\n\u00a0\u00a0Type \"(x: Column) -> Series[Any]\" is not assignable to type \"(Column, Column) -> Column\"\n\u00a0\u00a0\u00a0\u00a0Function accepts too few positional parameters; expected 2 but received 1\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0Function return type \"Series[Any]\" is incompatible with type \"Column\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"Series[Any]\" is not assignable to \"Column\"",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 33
+            },
+            "end": {
+              "line": 13,
+              "character": 58
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "error",
+          "message": "Argument of type \"Column\" cannot be assigned to parameter \"s\" of type \"Series[Any]\" in function \"plus_one\"\n\u00a0\u00a0\"Column\" is not assignable to \"Series[Any]\"",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 52
+            },
+            "end": {
+              "line": 13,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_pandas_udf_minimal.py",
+          "severity": "information",
+          "message": "Type of \"plus_one(pd.Series([1])) * 2\" is \"Series[Any]\"",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 12
+            },
+            "end": {
+              "line": 14,
+              "character": 40
+            }
+          }
+        }
+      ]
+    }
+  }
+}

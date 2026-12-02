@@ -1,0 +1,476 @@
+{
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+  "probe_sha256": "b06c7356a44855d9d0fbee5b4555a8ef289fa1fdf3f6d0f88487c46885208499",
+  "config": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+  "config_sha256": "6655ea65c7b6ce08a3b4307a9b8a5ff3403ffcda51dfdc9527aa1b355ce3e49d",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796182999232",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[int64]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 21
+              },
+              "end": {
+                "line": 11,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[bool_]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 21
+              },
+              "end": {
+                "line": 12,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[float64]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 21
+              },
+              "end": {
+                "line": 13,
+                "character": 42
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.043
+        }
+      }
+    },
+    "bcdd89225": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796183001548",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[int64]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 21
+              },
+              "end": {
+                "line": 11,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[bool_]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 21
+              },
+              "end": {
+                "line": 12,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[float64]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 21
+              },
+              "end": {
+                "line": 13,
+                "character": 42
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.003
+        }
+      }
+    },
+    "3c6d80ab9": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796183004540",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (slice[Any, Any, Any] | NDArray[int64]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[slice[Any, Any, Any] | NDArray[int64], ...]]\" is not assignable to type \"(index: int, /) -> (_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[int64]]\" is not assignable to type \"() -> Iterator[NDArray[int64] | _NestedSequence[NDArray[int64]]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 21
+              },
+              "end": {
+                "line": 11,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (slice[Any, Any, Any] | NDArray[bool_]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[slice[Any, Any, Any] | NDArray[bool_], ...]]\" is not assignable to type \"(index: int, /) -> (_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[bool_]]\" is not assignable to type \"() -> Iterator[NDArray[bool_] | _NestedSequence[NDArray[bool_]]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 21
+              },
+              "end": {
+                "line": 12,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (slice[Any, Any, Any] | NDArray[float64]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[slice[Any, Any, Any] | NDArray[float64], ...]]\" is not assignable to type \"(index: int, /) -> (_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[float64]]\" is not assignable to type \"() -> Iterator[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 21
+              },
+              "end": {
+                "line": 13,
+                "character": 42
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.121
+        }
+      }
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796183007039",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[int64]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 21
+              },
+              "end": {
+                "line": 11,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[bool_]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 21
+              },
+              "end": {
+                "line": 12,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[float64]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 21
+              },
+              "end": {
+                "line": 13,
+                "character": 42
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.182
+        }
+      }
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796183010241",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[int64]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 21
+              },
+              "end": {
+                "line": 11,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[bool_]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 21
+              },
+              "end": {
+                "line": 12,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[float64]]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 21
+              },
+              "end": {
+                "line": 13,
+                "character": 42
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.081
+        }
+      }
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.415",
+        "time": "1796183013389",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[int64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (slice[Any, Any, Any] | NDArray[int64]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[slice[Any, Any, Any] | NDArray[int64], ...]]\" is not assignable to type \"(index: int, /) -> (_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[int64]]\" is not assignable to type \"() -> Iterator[NDArray[int64] | _NestedSequence[NDArray[int64]]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 21
+              },
+              "end": {
+                "line": 11,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[bool_]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (slice[Any, Any, Any] | NDArray[bool_]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[slice[Any, Any, Any] | NDArray[bool_], ...]]\" is not assignable to type \"(index: int, /) -> (_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[bool_]]\" is not assignable to type \"() -> Iterator[NDArray[bool_] | _NestedSequence[NDArray[bool_]]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 21
+              },
+              "end": {
+                "line": 12,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_subtensor_static_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any], NDArray[float64]]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (slice[Any, Any, Any] | NDArray[float64]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[slice[Any, Any, Any] | NDArray[float64], ...]]\" is not assignable to type \"(index: int, /) -> (_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[slice[Any, Any, Any] | NDArray[float64]]\" is not assignable to type \"() -> Iterator[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 21
+              },
+              "end": {
+                "line": 13,
+                "character": 42
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.052
+        }
+      }
+    }
+  }
+}

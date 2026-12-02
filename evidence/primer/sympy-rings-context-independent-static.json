@@ -1,0 +1,904 @@
+{
+  "ids": [
+    1895,
+    1896
+  ],
+  "project": "sympy",
+  "revision": "9b056230e0dba5ba4b2ce3dd4f8bea513a0963dc",
+  "status": "",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+  "source_sha256": "79e686e920eb9347189e1f734aa7c4ce58e392a70c9a558e2cc9460e8ab5eebb",
+  "runs": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 11,
+        "warningCount": 1,
+        "informationCount": 0,
+        "timeInSec": 8.238
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "warning",
+          "message": "Import \"typing_extensions\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 120,
+              "character": 13
+            },
+            "end": {
+              "line": 120,
+              "character": 30
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"name\" for class \"Expr\"\n  Attribute \"name\" is unknown",
+          "range": {
+            "start": {
+              "line": 224,
+              "character": 17
+            },
+            "end": {
+              "line": 224,
+              "character": 21
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[PolyElement[Unknown], ...]\" cannot be assigned to parameter \"objects\" of type \"list[object]\" in function \"pollute\"\n  \"tuple[PolyElement[Unknown], ...]\" is not assignable to \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 224,
+              "character": 49
+            },
+            "end": {
+              "line": 224,
+              "character": 59
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"order\" for class \"Options\"\n  Attribute \"order\" is unknown",
+          "range": {
+            "start": {
+              "line": 273,
+              "character": 47
+            },
+            "end": {
+              "line": 273,
+              "character": 52
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"order\" for class \"PolyRing[Er@PolyRing]*\"\n  \"FunctionType\" is not assignable to \"MonomialOrder\"",
+          "range": {
+            "start": {
+              "line": 366,
+              "character": 20
+            },
+            "end": {
+              "line": 366,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"domain\" for class \"Domain[PolyElement[Es@to_ground]]\"\n  Attribute \"domain\" is unknown",
+          "range": {
+            "start": {
+              "line": 545,
+              "character": 49
+            },
+            "end": {
+              "line": 545,
+              "character": 55
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Argument of type \"PolyElement[Unknown]\" cannot be assigned to parameter \"coeff\" of type \"Er@PolyRing | int\" in function \"ground_new\"\n  Type \"PolyElement[Unknown]\" is not assignable to type \"Er@PolyRing | int\"\n    Type \"PolyElement[Unknown]\" is not assignable to type \"Er@PolyRing\"\n    \"PolyElement[Unknown]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 776,
+              "character": 39
+            },
+            "end": {
+              "line": 776,
+              "character": 46
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@PolyElement]\" cannot be assigned to type variable \"Er@PolyElement\"\n  Type \"PolyElement[Er@PolyElement]\" is not assignable to upper bound \"RingElement\" for type variable \"Er@PolyElement\"\n    \"PolyElement[Er@PolyElement]\" is incompatible with protocol \"RingElement\"\n      \"__add__\" is an incompatible type\n        Type \"(other: PolyElement[Er@PolyElement] | Er@PolyElement | int | PolyElement[PolyElement[Er@PolyElement]], /) -> (PolyElement[Er@PolyElement] | PolyElement[PolyElement[Er@PolyElement]])\" is not assignable to type \"(other: PolyElement[Er@PolyElement] | int, /) -> PolyElement[Er@PolyElement]\"\n          Function return type \"PolyElement[Er@PolyElement] | PolyElement[PolyElement[Er@PolyElement]]\" is incompatible with type \"PolyElement[Er@PolyElement]\"",
+          "range": {
+            "start": {
+              "line": 906,
+              "character": 33
+            },
+            "end": {
+              "line": 906,
+              "character": 48
+            }
+          },
+          "rule": "reportInvalidTypeArguments"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@PolyElement]\" cannot be assigned to type variable \"Er@PolyElement\"\n  Type \"PolyElement[Er@PolyElement]\" is not assignable to upper bound \"RingElement\" for type variable \"Er@PolyElement\"\n    \"PolyElement[Er@PolyElement]\" is incompatible with protocol \"RingElement\"\n      \"__add__\" is an incompatible type\n        Type \"(other: PolyElement[Er@PolyElement] | Er@PolyElement | int | PolyElement[PolyElement[Er@PolyElement]], /) -> (PolyElement[Er@PolyElement] | PolyElement[PolyElement[Er@PolyElement]])\" is not assignable to type \"(other: PolyElement[Er@PolyElement] | int, /) -> PolyElement[Er@PolyElement]\"\n          Function return type \"PolyElement[Er@PolyElement] | PolyElement[PolyElement[Er@PolyElement]]\" is incompatible with type \"PolyElement[Er@PolyElement]\"",
+          "range": {
+            "start": {
+              "line": 907,
+              "character": 21
+            },
+            "end": {
+              "line": 907,
+              "character": 36
+            }
+          },
+          "rule": "reportInvalidTypeArguments"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@PolyElement]\" cannot be assigned to type variable \"Er@PolyElement\"\n  Type \"PolyElement[Er@PolyElement]\" is not assignable to upper bound \"RingElement\" for type variable \"Er@PolyElement\"\n    \"PolyElement[Er@PolyElement]\" is incompatible with protocol \"RingElement\"\n      \"__add__\" is an incompatible type\n        Type \"() -> Unknown\" is not assignable to type \"(other: PolyElement[Er@PolyElement] | int, /) -> PolyElement[Er@PolyElement]\"\n          Function accepts too few positional parameters; expected 1 but received 0",
+          "range": {
+            "start": {
+              "line": 910,
+              "character": 62
+            },
+            "end": {
+              "line": 910,
+              "character": 77
+            }
+          },
+          "rule": "reportInvalidTypeArguments"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@IPolys] | Unknown | RingElement*\" is not assignable to return type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n  Type \"PolyElement[Er@IPolys] | Unknown | RingElement*\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n    Type \"RingElement*\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n      Type \"RingElement*\" is not assignable to type \"Er@PolyElement\"\n      \"RingElement*\" is not assignable to \"PolyElement[Er@PolyElement]\"",
+          "range": {
+            "start": {
+              "line": 3048,
+              "character": 15
+            },
+            "end": {
+              "line": 3048,
+              "character": 51
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@IPolys] | Unknown\" is not assignable to return type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n  Type \"PolyElement[Er@IPolys] | Unknown\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n    Type \"PolyElement[Er@IPolys]\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n      Type \"PolyElement[Er@IPolys]\" is not assignable to type \"Er@PolyElement\"\n      \"PolyElement[Er@IPolys]\" is not assignable to \"PolyElement[Er@PolyElement]\"\n        Type parameter \"Er@PolyElement\" is invariant, but \"Er@IPolys\" is not the same as \"Er@PolyElement\"",
+          "range": {
+            "start": {
+              "line": 3051,
+              "character": 15
+            },
+            "end": {
+              "line": 3051,
+              "character": 47
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "1895": 1,
+        "1896": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 9,
+        "warningCount": 1,
+        "informationCount": 0,
+        "timeInSec": 5.865
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "warning",
+          "message": "Import \"typing_extensions\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 120,
+              "character": 13
+            },
+            "end": {
+              "line": 120,
+              "character": 30
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"name\" for class \"Expr\"\n  Attribute \"name\" is unknown",
+          "range": {
+            "start": {
+              "line": 224,
+              "character": 17
+            },
+            "end": {
+              "line": 224,
+              "character": 21
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[PolyElement[Unknown], ...]\" cannot be assigned to parameter \"objects\" of type \"list[object]\" in function \"pollute\"\n  \"tuple[PolyElement[Unknown], ...]\" is not assignable to \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 224,
+              "character": 49
+            },
+            "end": {
+              "line": 224,
+              "character": 59
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"order\" for class \"Options\"\n  Attribute \"order\" is unknown",
+          "range": {
+            "start": {
+              "line": 273,
+              "character": 47
+            },
+            "end": {
+              "line": 273,
+              "character": 52
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"order\" for class \"PolyRing[Er@PolyRing]*\"\n  \"FunctionType\" is not assignable to \"MonomialOrder\"",
+          "range": {
+            "start": {
+              "line": 366,
+              "character": 20
+            },
+            "end": {
+              "line": 366,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"domain\" for class \"Domain[PolyElement[Es@to_ground]]\"\n  Attribute \"domain\" is unknown",
+          "range": {
+            "start": {
+              "line": 545,
+              "character": 49
+            },
+            "end": {
+              "line": 545,
+              "character": 55
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Argument of type \"PolyElement[Unknown]\" cannot be assigned to parameter \"coeff\" of type \"Er@PolyRing | int\" in function \"ground_new\"\n  Type \"PolyElement[Unknown]\" is not assignable to type \"Er@PolyRing | int\"\n    Type \"PolyElement[Unknown]\" is not assignable to type \"Er@PolyRing\"\n    \"PolyElement[Unknown]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 776,
+              "character": 39
+            },
+            "end": {
+              "line": 776,
+              "character": 46
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@PolyElement]\" cannot be assigned to type variable \"Er@PolyElement\"\n  Type \"PolyElement[Er@PolyElement]\" is not assignable to upper bound \"RingElement\" for type variable \"Er@PolyElement\"\n    \"PolyElement[Er@PolyElement]\" is incompatible with protocol \"RingElement\"\n      \"__add__\" is an incompatible type\n        Type \"() -> Unknown\" is not assignable to type \"(other: PolyElement[Er@PolyElement] | int, /) -> PolyElement[Er@PolyElement]\"\n          Function accepts too few positional parameters; expected 1 but received 0",
+          "range": {
+            "start": {
+              "line": 910,
+              "character": 62
+            },
+            "end": {
+              "line": 910,
+              "character": 77
+            }
+          },
+          "rule": "reportInvalidTypeArguments"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@IPolys] | Unknown | RingElement*\" is not assignable to return type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n  Type \"PolyElement[Er@IPolys] | Unknown | RingElement*\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n    Type \"RingElement*\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n      Type \"RingElement*\" is not assignable to type \"Er@PolyElement\"\n      \"RingElement*\" is not assignable to \"PolyElement[Er@PolyElement]\"",
+          "range": {
+            "start": {
+              "line": 3048,
+              "character": 15
+            },
+            "end": {
+              "line": 3048,
+              "character": 51
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@IPolys] | Unknown\" is not assignable to return type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n  Type \"PolyElement[Er@IPolys] | Unknown\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n    Type \"PolyElement[Er@IPolys]\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n      Type \"PolyElement[Er@IPolys]\" is not assignable to type \"Er@PolyElement\"\n      \"PolyElement[Er@IPolys]\" is not assignable to \"PolyElement[Er@PolyElement]\"\n        Type parameter \"Er@PolyElement\" is invariant, but \"Er@IPolys\" is not the same as \"Er@PolyElement\"",
+          "range": {
+            "start": {
+              "line": 3051,
+              "character": 15
+            },
+            "end": {
+              "line": 3051,
+              "character": 47
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "1895": 1,
+        "1896": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 1,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"order\" for class \"Options\"\n  Attribute \"order\" is unknown",
+          "range": {
+            "start": {
+              "line": 273,
+              "character": 47
+            },
+            "end": {
+              "line": 273,
+              "character": 52
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ]
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 9,
+        "warningCount": 1,
+        "informationCount": 0,
+        "timeInSec": 7.019
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "warning",
+          "message": "Import \"typing_extensions\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 120,
+              "character": 13
+            },
+            "end": {
+              "line": 120,
+              "character": 30
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"name\" for class \"Expr\"\n  Attribute \"name\" is unknown",
+          "range": {
+            "start": {
+              "line": 224,
+              "character": 17
+            },
+            "end": {
+              "line": 224,
+              "character": 21
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[PolyElement[Unknown], ...]\" cannot be assigned to parameter \"objects\" of type \"list[object]\" in function \"pollute\"\n  \"tuple[PolyElement[Unknown], ...]\" is not assignable to \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 224,
+              "character": 49
+            },
+            "end": {
+              "line": 224,
+              "character": 59
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"order\" for class \"Options\"\n  Attribute \"order\" is unknown",
+          "range": {
+            "start": {
+              "line": 273,
+              "character": 47
+            },
+            "end": {
+              "line": 273,
+              "character": 52
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"order\" for class \"PolyRing[Er@PolyRing]*\"\n  \"FunctionType\" is not assignable to \"MonomialOrder\"",
+          "range": {
+            "start": {
+              "line": 366,
+              "character": 20
+            },
+            "end": {
+              "line": 366,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"domain\" for class \"Domain[PolyElement[Es@to_ground]]\"\n  Attribute \"domain\" is unknown",
+          "range": {
+            "start": {
+              "line": 545,
+              "character": 49
+            },
+            "end": {
+              "line": 545,
+              "character": 55
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Argument of type \"PolyElement[Unknown]\" cannot be assigned to parameter \"coeff\" of type \"Er@PolyRing | int\" in function \"ground_new\"\n  Type \"PolyElement[Unknown]\" is not assignable to type \"Er@PolyRing | int\"\n    Type \"PolyElement[Unknown]\" is not assignable to type \"Er@PolyRing\"\n    \"PolyElement[Unknown]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 776,
+              "character": 39
+            },
+            "end": {
+              "line": 776,
+              "character": 46
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@PolyElement]\" cannot be assigned to type variable \"Er@PolyElement\"\n  Type \"PolyElement[Er@PolyElement]\" is not assignable to upper bound \"RingElement\" for type variable \"Er@PolyElement\"\n    \"PolyElement[Er@PolyElement]\" is incompatible with protocol \"RingElement\"\n      \"__add__\" is an incompatible type\n        Type \"() -> Unknown\" is not assignable to type \"(other: PolyElement[Er@PolyElement] | int, /) -> PolyElement[Er@PolyElement]\"\n          Function accepts too few positional parameters; expected 1 but received 0",
+          "range": {
+            "start": {
+              "line": 910,
+              "character": 62
+            },
+            "end": {
+              "line": 910,
+              "character": 77
+            }
+          },
+          "rule": "reportInvalidTypeArguments"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@PolyElement | Er@IPolys] | Unknown\" is not assignable to return type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n  Type \"PolyElement[Er@PolyElement | Er@IPolys] | Unknown\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n    Type \"PolyElement[Er@PolyElement | Er@IPolys]\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n      Type \"PolyElement[Er@PolyElement | Er@IPolys]\" is not assignable to type \"Er@PolyElement\"\n      \"PolyElement[Er@PolyElement | Er@IPolys]\" is not assignable to \"PolyElement[Er@PolyElement]\"\n        Type parameter \"Er@PolyElement\" is invariant, but \"Er@PolyElement | Er@IPolys\" is not the same as \"Er@PolyElement\"",
+          "range": {
+            "start": {
+              "line": 3051,
+              "character": 15
+            },
+            "end": {
+              "line": 3051,
+              "character": 47
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"tuple[Unknown, list[tuple[PolyElement[Er@IPolys], int | Any]]]\" is not assignable to return type \"tuple[Er@PolyElement, list[tuple[PolyElement[Er@PolyElement], int]]]\"\n  \"tuple[Unknown, list[tuple[PolyElement[Er@IPolys], int | Any]]]\" is not assignable to \"tuple[Er@PolyElement, list[tuple[PolyElement[Er@PolyElement], int]]]\"\n    Tuple entry 2 is incorrect type\n      \"list[tuple[PolyElement[Er@IPolys], int | Any]]\" is not assignable to \"list[tuple[PolyElement[Er@PolyElement], int]]\"\n        Type parameter \"_T@list\" is invariant, but \"tuple[PolyElement[Er@IPolys], int | Any]\" is not the same as \"tuple[PolyElement[Er@PolyElement], int]\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 3094,
+              "character": 15
+            },
+            "end": {
+              "line": 3094,
+              "character": 46
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "1895": 0,
+        "1896": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 2,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"order\" for class \"Options\"\n  Attribute \"order\" is unknown",
+          "range": {
+            "start": {
+              "line": 273,
+              "character": 47
+            },
+            "end": {
+              "line": 273,
+              "character": 52
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"tuple[Unknown, list[tuple[PolyElement[Er@IPolys], int | Any]]]\" is not assignable to return type \"tuple[Er@PolyElement, list[tuple[PolyElement[Er@PolyElement], int]]]\"\n  \"tuple[Unknown, list[tuple[PolyElement[Er@IPolys], int | Any]]]\" is not assignable to \"tuple[Er@PolyElement, list[tuple[PolyElement[Er@PolyElement], int]]]\"\n    Tuple entry 2 is incorrect type\n      \"list[tuple[PolyElement[Er@IPolys], int | Any]]\" is not assignable to \"list[tuple[PolyElement[Er@PolyElement], int]]\"\n        Type parameter \"_T@list\" is invariant, but \"tuple[PolyElement[Er@IPolys], int | Any]\" is not the same as \"tuple[PolyElement[Er@PolyElement], int]\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 3094,
+              "character": 15
+            },
+            "end": {
+              "line": 3094,
+              "character": 46
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 9,
+        "warningCount": 1,
+        "informationCount": 0,
+        "timeInSec": 8.855
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "warning",
+          "message": "Import \"typing_extensions\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 120,
+              "character": 13
+            },
+            "end": {
+              "line": 120,
+              "character": 30
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"name\" for class \"Expr\"\n  Attribute \"name\" is unknown",
+          "range": {
+            "start": {
+              "line": 224,
+              "character": 17
+            },
+            "end": {
+              "line": 224,
+              "character": 21
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[PolyElement[Unknown], ...]\" cannot be assigned to parameter \"objects\" of type \"list[object]\" in function \"pollute\"\n  \"tuple[PolyElement[Unknown], ...]\" is not assignable to \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 224,
+              "character": 49
+            },
+            "end": {
+              "line": 224,
+              "character": 59
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"order\" for class \"Options\"\n  Attribute \"order\" is unknown",
+          "range": {
+            "start": {
+              "line": 273,
+              "character": 47
+            },
+            "end": {
+              "line": 273,
+              "character": 52
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"order\" for class \"PolyRing[Er@PolyRing]*\"\n  \"FunctionType\" is not assignable to \"MonomialOrder\"",
+          "range": {
+            "start": {
+              "line": 366,
+              "character": 20
+            },
+            "end": {
+              "line": 366,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"domain\" for class \"Domain[PolyElement[Es@to_ground]]\"\n  Attribute \"domain\" is unknown",
+          "range": {
+            "start": {
+              "line": 545,
+              "character": 49
+            },
+            "end": {
+              "line": 545,
+              "character": 55
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Argument of type \"PolyElement[Unknown]\" cannot be assigned to parameter \"coeff\" of type \"Er@PolyRing | int\" in function \"ground_new\"\n  Type \"PolyElement[Unknown]\" is not assignable to type \"Er@PolyRing | int\"\n    Type \"PolyElement[Unknown]\" is not assignable to type \"Er@PolyRing\"\n    \"PolyElement[Unknown]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 776,
+              "character": 39
+            },
+            "end": {
+              "line": 776,
+              "character": 46
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@PolyElement]\" cannot be assigned to type variable \"Er@PolyElement\"\n  Type \"PolyElement[Er@PolyElement]\" is not assignable to upper bound \"RingElement\" for type variable \"Er@PolyElement\"\n    \"PolyElement[Er@PolyElement]\" is incompatible with protocol \"RingElement\"\n      \"__add__\" is an incompatible type\n        Type \"() -> Unknown\" is not assignable to type \"(other: PolyElement[Er@PolyElement] | int, /) -> PolyElement[Er@PolyElement]\"\n          Function accepts too few positional parameters; expected 1 but received 0",
+          "range": {
+            "start": {
+              "line": 910,
+              "character": 62
+            },
+            "end": {
+              "line": 910,
+              "character": 77
+            }
+          },
+          "rule": "reportInvalidTypeArguments"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"PolyElement[Er@PolyElement | Er@IPolys] | Unknown\" is not assignable to return type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n  Type \"PolyElement[Er@PolyElement | Er@IPolys] | Unknown\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n    Type \"PolyElement[Er@PolyElement | Er@IPolys]\" is not assignable to type \"PolyElement[Er@PolyElement] | Er@PolyElement\"\n      Type \"PolyElement[Er@PolyElement | Er@IPolys]\" is not assignable to type \"Er@PolyElement\"\n      \"PolyElement[Er@PolyElement | Er@IPolys]\" is not assignable to \"PolyElement[Er@PolyElement]\"\n        Type parameter \"Er@PolyElement\" is invariant, but \"Er@PolyElement | Er@IPolys\" is not the same as \"Er@PolyElement\"",
+          "range": {
+            "start": {
+              "line": 3051,
+              "character": 15
+            },
+            "end": {
+              "line": 3051,
+              "character": 47
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"tuple[Unknown, list[tuple[PolyElement[Er@IPolys], int | Any]]]\" is not assignable to return type \"tuple[Er@PolyElement, list[tuple[PolyElement[Er@PolyElement], int]]]\"\n  \"tuple[Unknown, list[tuple[PolyElement[Er@IPolys], int | Any]]]\" is not assignable to \"tuple[Er@PolyElement, list[tuple[PolyElement[Er@PolyElement], int]]]\"\n    Tuple entry 2 is incorrect type\n      \"list[tuple[PolyElement[Er@IPolys], int | Any]]\" is not assignable to \"list[tuple[PolyElement[Er@PolyElement], int]]\"\n        Type parameter \"_T@list\" is invariant, but \"tuple[PolyElement[Er@IPolys], int | Any]\" is not the same as \"tuple[PolyElement[Er@PolyElement], int]\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 3094,
+              "character": 15
+            },
+            "end": {
+              "line": 3094,
+              "character": 46
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "1895": 0,
+        "1896": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 2,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"order\" for class \"Options\"\n  Attribute \"order\" is unknown",
+          "range": {
+            "start": {
+              "line": 273,
+              "character": 47
+            },
+            "end": {
+              "line": 273,
+              "character": 52
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py",
+          "severity": "error",
+          "message": "Type \"tuple[Unknown, list[tuple[PolyElement[Er@IPolys], int | Any]]]\" is not assignable to return type \"tuple[Er@PolyElement, list[tuple[PolyElement[Er@PolyElement], int]]]\"\n  \"tuple[Unknown, list[tuple[PolyElement[Er@IPolys], int | Any]]]\" is not assignable to \"tuple[Er@PolyElement, list[tuple[PolyElement[Er@PolyElement], int]]]\"\n    Tuple entry 2 is incorrect type\n      \"list[tuple[PolyElement[Er@IPolys], int | Any]]\" is not assignable to \"list[tuple[PolyElement[Er@PolyElement], int]]\"\n        Type parameter \"_T@list\" is invariant, but \"tuple[PolyElement[Er@IPolys], int | Any]\" is not the same as \"tuple[PolyElement[Er@PolyElement], int]\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 3094,
+              "character": 15
+            },
+            "end": {
+              "line": 3094,
+              "character": 46
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ]
+    }
+  },
+  "parent_to_change": {
+    "removed": 2,
+    "added": 2
+  }
+}

@@ -1,0 +1,358 @@
+{
+  "project_revision": "9b056230e0dba5ba4b2ce3dd4f8bea513a0963dc",
+  "python_version": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "source": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_bessel_zero_symbol_repro.py",
+  "source_sha256": "112014d0e160e0840b6ec5d948452b456af37569e6daa2f19690d1d323c94edc",
+  "config": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+  "config_sha256": "14f08a6508dff9ee3b880bfaeb20375fe8894a93d5b5b2788c1677b64b0b459d",
+  "runtime": {
+    "custom_zero_symbol": {
+      "coefficient": "z",
+      "coefficient_class": "ZeroSymbol",
+      "is_zero": true,
+      "equals_zero": false,
+      "truth_value": false,
+      "direct_match": "None",
+      "exception": "TypeError: 'NoneType' object is not subscriptable"
+    },
+    "standard_zero_assumed_symbol": {
+      "coefficient": "z",
+      "coefficient_class": "Symbol",
+      "is_zero": true,
+      "equals_zero": false,
+      "truth_value": true,
+      "direct_match": "{d4_: sqrt(z)}",
+      "matches": true
+    },
+    "floating_zero": {
+      "coefficient": "0.0",
+      "coefficient_class": "Float",
+      "is_zero": true,
+      "equals_zero": false,
+      "truth_value": false,
+      "direct_match": "None",
+      "matches": true
+    },
+    "custom_zero_symbol_public": {
+      "exception": "TypeError: 'NoneType' object is not subscriptable",
+      "traceback_tail": [
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\ode.py",
+          "line": 1109,
+          "function": "classify_ode"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\single.py",
+          "line": 273,
+          "function": "matches"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\single.py",
+          "line": 2757,
+          "function": "_matches"
+        }
+      ]
+    },
+    "standard_zero_assumed_symbol_public": {
+      "success": true
+    },
+    "floating_zero_public": {
+      "success": true
+    }
+  },
+  "events": [
+    {
+      "case": "custom_zero_symbol",
+      "line": 2754,
+      "coefficient": "z",
+      "coefficient_class": "ZeroSymbol",
+      "equals_zero": false,
+      "is_zero": true,
+      "truth_value": false
+    },
+    {
+      "case": "custom_zero_symbol",
+      "line": 2757,
+      "coefficient": "z",
+      "coefficient_class": "ZeroSymbol",
+      "equals_zero": false,
+      "is_zero": true,
+      "truth_value": false,
+      "matched": false,
+      "match": "None"
+    },
+    {
+      "case": "custom_zero_symbol",
+      "exception": "TypeError: 'NoneType' object is not subscriptable"
+    },
+    {
+      "case": "standard_zero_assumed_symbol",
+      "line": 2754,
+      "coefficient": "z",
+      "coefficient_class": "Symbol",
+      "equals_zero": false,
+      "is_zero": true,
+      "truth_value": true
+    },
+    {
+      "case": "standard_zero_assumed_symbol",
+      "line": 2757,
+      "coefficient": "z",
+      "coefficient_class": "Symbol",
+      "equals_zero": false,
+      "is_zero": true,
+      "truth_value": true,
+      "matched": true,
+      "match": "{d4_: sqrt(z)}"
+    },
+    {
+      "case": "floating_zero",
+      "line": 2754,
+      "coefficient": "0",
+      "coefficient_class": "Zero",
+      "equals_zero": true,
+      "is_zero": true,
+      "truth_value": false
+    },
+    {
+      "case": "custom_zero_symbol_public",
+      "line": 2754,
+      "coefficient": "z",
+      "coefficient_class": "ZeroSymbol",
+      "equals_zero": false,
+      "is_zero": true,
+      "truth_value": false
+    },
+    {
+      "case": "custom_zero_symbol_public",
+      "line": 2757,
+      "coefficient": "z",
+      "coefficient_class": "ZeroSymbol",
+      "equals_zero": false,
+      "is_zero": true,
+      "truth_value": false,
+      "matched": false,
+      "match": "None"
+    },
+    {
+      "case": "custom_zero_symbol_public",
+      "exception": "TypeError: 'NoneType' object is not subscriptable"
+    },
+    {
+      "case": "standard_zero_assumed_symbol_public",
+      "line": 2754,
+      "coefficient": "z",
+      "coefficient_class": "Symbol",
+      "equals_zero": false,
+      "is_zero": true,
+      "truth_value": true
+    },
+    {
+      "case": "standard_zero_assumed_symbol_public",
+      "line": 2757,
+      "coefficient": "z",
+      "coefficient_class": "Symbol",
+      "equals_zero": false,
+      "is_zero": true,
+      "truth_value": true,
+      "matched": true,
+      "match": "{d4_: sqrt(z)}"
+    },
+    {
+      "case": "floating_zero_public",
+      "line": 2754,
+      "coefficient": "0",
+      "coefficient_class": "Zero",
+      "equals_zero": true,
+      "is_zero": true,
+      "truth_value": false
+    }
+  ],
+  "static": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_bessel_zero_symbol_repro.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 0,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 0,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.051
+      },
+      "diagnostics": []
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_bessel_zero_symbol_repro.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 0,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 0,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.139
+      },
+      "diagnostics": []
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_bessel_zero_symbol_repro.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 0,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 0,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.212
+      },
+      "diagnostics": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_bessel_zero_symbol_repro.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 0,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 0,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 0.837
+      },
+      "diagnostics": []
+    }
+  },
+  "original_warning_evidence": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-solver-handoffs-independent-audit.json",
+  "original_warning": {
+    "full:a28cce407": [],
+    "full:bd343ad2a": [],
+    "full:b57fefae2": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\single.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 2756,
+            "character": 29
+          },
+          "end": {
+            "line": 2756,
+            "character": 60
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      }
+    ],
+    "full:2981f9f1c": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\single.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 2756,
+            "character": 29
+          },
+          "end": {
+            "line": 2756,
+            "character": 60
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      }
+    ],
+    "selected:a28cce407": [],
+    "selected:bd343ad2a": [],
+    "selected:b57fefae2": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\single.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 2756,
+            "character": 29
+          },
+          "end": {
+            "line": 2756,
+            "character": 60
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      }
+    ],
+    "selected:2981f9f1c": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\single.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 2756,
+            "character": 29
+          },
+          "end": {
+            "line": 2756,
+            "character": 60
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      }
+    ]
+  },
+  "limitations": [
+    "The failing input is a custom Symbol subclass with zero-valued truthiness; no built-in failing ODE was found.",
+    "The subclass inherits the ordinary SymPy matcher and has is_zero=True but is not structurally equal to 0.",
+    "The scratch SymPy checkout needs an in-memory _version shim."
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\metrics\\pairwise.py": "be8c0e0368b6a9200af50817e781b9c8519d6e6c1bf0633b9d9debcfaf8eda90",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\metrics\\tests\\test_pairwise.py": "456a809923b49f4b0dfe00109af121f9624530933fd6569c83a2eb6615ae8490",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\validation.py": "212be9ea0c9b5bbf69ffa17b3832c828624b9821484ebcf4abcd5a14ce1553d8",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\_array_api.py": "0c81ff6e51f9231260e1591c1cd27f6f63455d86233f96f05bb5dcffed5620e7"
+  },
+  "tests": [
+    "test_check_dense_matrices",
+    "test_check_XB_returned",
+    "test_check_preserve_type",
+    "test_check_tuple_input"
+  ],
+  "observations": [
+    {
+      "scenario": "test_check_dense_matrices",
+      "caller_line": 171,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_XB_returned",
+      "caller_line": 181,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_XB_returned",
+      "caller_line": 190,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_XB_returned",
+      "caller_line": 181,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_XB_returned",
+      "caller_line": 190,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_preserve_type",
+      "caller_line": 171,
+      "dtype": "<class 'numpy.float32'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_preserve_type",
+      "caller_line": 181,
+      "dtype": "<class 'numpy.float32'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_preserve_type",
+      "caller_line": 190,
+      "dtype": "<class 'numpy.float32'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_preserve_type",
+      "caller_line": 181,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_preserve_type",
+      "caller_line": 190,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_preserve_type",
+      "caller_line": 181,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_preserve_type",
+      "caller_line": 190,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_tuple_input",
+      "caller_line": 181,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "test_check_tuple_input",
+      "caller_line": 190,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "explicit-dtype",
+      "caller_line": 181,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "explicit-dtype",
+      "caller_line": 190,
+      "dtype": "<class 'float'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "explicit-dtype",
+      "caller_line": 181,
+      "dtype": "<class 'numpy.float32'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "explicit-dtype",
+      "caller_line": 190,
+      "dtype": "<class 'numpy.float32'>",
+      "dtype_type": "builtins.type"
+    },
+    {
+      "scenario": "explicit-dtype",
+      "caller_line": 181,
+      "dtype": "'float32'",
+      "dtype_type": "builtins.str"
+    },
+    {
+      "scenario": "explicit-dtype",
+      "caller_line": 190,
+      "dtype": "'float32'",
+      "dtype_type": "builtins.str"
+    },
+    {
+      "scenario": "explicit-dtype",
+      "caller_line": 181,
+      "dtype": "None",
+      "dtype_type": "builtins.NoneType"
+    },
+    {
+      "scenario": "explicit-dtype",
+      "caller_line": 190,
+      "dtype": "None",
+      "dtype_type": "builtins.NoneType"
+    },
+    {
+      "scenario": "invalid-dtype",
+      "caller_line": 181,
+      "dtype": "<object object at 0x0000015A3FA76B60>",
+      "dtype_type": "builtins.object"
+    }
+  ],
+  "call_to_dtype_argument_lines": {
+    "171": 174,
+    "181": 184,
+    "190": 193
+  },
+  "invalid_dtype_error": "Cannot interpret '<object object at 0x0000015A3FA76B60>' as a data type",
+  "limitations": [
+    "Original pairwise, check_array, array-conversion and test functions are AST-extracted; no import of the full scikit-learn package or pytest ran.",
+    "The NumPy namespace and configuration are supplied directly; pandas and sparse detection are test doubles.",
+    "All inputs are dense finite arrays; sparse and other array namespaces are not exercised.",
+    "The primer interpreter contains NumPy but not SciPy or an installed scikit-learn package."
+  ]
+}

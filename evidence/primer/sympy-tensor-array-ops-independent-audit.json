@@ -1,0 +1,71 @@
+{
+  "expected_incremental_explanation_ids": [
+    2852,
+    2853,
+    2854
+  ],
+  "snapshot_paths_verified": 8,
+  "full_sweep_multisets_match": true,
+  "parent_commit": "bd343ad2a",
+  "commit": "b57fefae2",
+  "original_site_visits": {
+    "arrayop.py:203": 36,
+    "arrayop.py:450": 6012,
+    "dense_ndim_array.py:217": 7
+  },
+  "constructed_index_results": {
+    "ImmutableDenseNDimArray:complete": {
+      "type": "sympy.core.numbers.One",
+      "value": "1"
+    },
+    "ImmutableDenseNDimArray:partial": {
+      "type": "sympy.tensor.array.dense_ndim_array.ImmutableDenseNDimArray",
+      "value": "[1, 2]"
+    },
+    "ImmutableDenseNDimArray:symbolic": {
+      "type": "sympy.tensor.indexed.Indexed",
+      "value": "[[1, 2], [3, 4]][i, 0]"
+    },
+    "MutableDenseNDimArray:complete": {
+      "type": "builtins.int",
+      "value": "1"
+    },
+    "MutableDenseNDimArray:partial": {
+      "type": "sympy.tensor.array.dense_ndim_array.MutableDenseNDimArray",
+      "value": "[1, 2]"
+    },
+    "MutableDenseNDimArray:symbolic": {
+      "type": "sympy.tensor.indexed.Indexed",
+      "value": "[[1, 2], [3, 4]][i, 0]"
+    }
+  },
+  "constructed_addition_results": {
+    "zero_basic": {
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for +: 'Zero' and 'Basic'"
+    },
+    "expr_basic": {
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for +: 'Symbol' and 'Basic'"
+    },
+    "zero_array": {
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for +: 'Zero' and 'ImmutableDenseNDimArray'"
+    },
+    "expr_array": {
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for +: 'Symbol' and 'ImmutableDenseNDimArray'"
+    },
+    "zero_expr": {
+      "type": "sympy.core.symbol.Symbol",
+      "value": "x"
+    }
+  },
+  "limitations": [
+    "The original diagnostic remains at each site; the verdict concerns only the incremental explanation.",
+    "Original tests ran directly with an in-memory sympy._version shim and a deterministic permutation seed.",
+    "A Basic() contraction fails and a mismatched slice stores nested arrays; neither was an original test input.",
+    "The index witnesses use one constructed rank-two array; arbitrary input and custom subclasses were not exhausted.",
+    "The mutable complete-index runtime control returned a Python int, not a Basic; Unknown remains in the static union."
+  ]
+}

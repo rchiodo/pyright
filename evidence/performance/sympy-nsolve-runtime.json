@@ -1,0 +1,143 @@
+{
+  "passing_original_tests": [
+    "test_nsolve",
+    "test_increased_dps",
+    "test_nsolve_precision",
+    "test_issue_31039",
+    "test_nsolve_dict_kwarg"
+  ],
+  "original_xfail_body": {
+    "type": "ValueError",
+    "message": "Could not find root within given tolerance. (10000.0 > 2.16840434497100886801e-19)\nTry another starting point or tweak arguments.",
+    "frames": [
+      {
+        "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_nsolve_runtime.py",
+        "line": 72
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\tests\\test_numeric.py",
+        "line": 23
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\external\\mpmath.py",
+        "line": 228
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\solvers.py",
+        "line": 3139
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Lib\\site-packages\\mpmath\\calculus\\optimization.py",
+        "line": 986
+      }
+    ]
+  },
+  "line_hits": {
+    "24": 0,
+    "37": 1,
+    "94": 1,
+    "99": 1,
+    "147": 1
+  },
+  "line_observations": {
+    "24": [],
+    "37": [
+      {
+        "source": "nsolve return",
+        "result": {
+          "type": "Float",
+          "module": "sympy.core.numbers",
+          "value": "3.14159265358979"
+        }
+      }
+    ],
+    "94": [
+      {
+        "source": "local q",
+        "result": {
+          "type": "Float",
+          "module": "sympy.core.numbers",
+          "value": "1.7724538509055160272981674833411451827975494561223871282138077898529112845910321813749506567385446654162268236242825706662361529"
+        }
+      }
+    ],
+    "99": [
+      {
+        "source": "local sol",
+        "result": {
+          "type": "Float",
+          "module": "sympy.core.numbers",
+          "value": "1.7724538509055160272981674833411451827975494561223871282138077898529112845910321813749506567385446654162268236242825706662361529"
+        }
+      }
+    ],
+    "147": [
+      {
+        "source": "nsolve return",
+        "result": {
+          "type": "Float",
+          "module": "sympy.core.numbers",
+          "value": "3.14159265358979"
+        }
+      }
+    ]
+  },
+  "controls": {
+    "single_plain": {
+      "type": "Float",
+      "module": "sympy.core.numbers",
+      "value": "1.00000000000000"
+    },
+    "multiple_plain": {
+      "type": "MutableDenseMatrix",
+      "module": "sympy.matrices.dense",
+      "value": "Matrix([[1.00000000000000], [2.00000000000000]])"
+    },
+    "single_dict": [
+      {
+        "key": {
+          "type": "Symbol",
+          "module": "sympy.core.symbol",
+          "value": "x"
+        },
+        "value": {
+          "type": "Float",
+          "module": "sympy.core.numbers",
+          "value": "1.00000000000000"
+        }
+      }
+    ],
+    "multiple_dict": [
+      {
+        "key": {
+          "type": "Symbol",
+          "module": "sympy.core.symbol",
+          "value": "x"
+        },
+        "value": {
+          "type": "Float",
+          "module": "sympy.core.numbers",
+          "value": "1.00000000000000"
+        }
+      },
+      {
+        "key": {
+          "type": "Symbol",
+          "module": "sympy.core.symbol",
+          "value": "y"
+        },
+        "value": {
+          "type": "Float",
+          "module": "sympy.core.numbers",
+          "value": "2.00000000000000"
+        }
+      }
+    ]
+  },
+  "scope_and_limits": [
+    "The original test_nsolve_fail is marked XFAIL; its original body is called through __wrapped__, and its exception is recorded rather than described as a passing test.",
+    "The other five original test functions pass. Trace events capture nsolve's return or the actual previously assigned local used by each reached diagnostic line.",
+    "dict=True is documented to return a list of solution mappings; selected one- and two-variable controls contain Symbol keys and SymPy Float values, not bytes. No claim is made about every untyped or custom input.",
+    "A generated sympy._version module is injected in memory because the primer fixture checkout lacks it."
+  ]
+}

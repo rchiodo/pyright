@@ -1,0 +1,21 @@
+{
+  "ids": [
+    28
+  ],
+  "verdict": "expected under the declared Callable-only stub; runtime compatibility cost",
+  "parent": "611afe615",
+  "commit": "e55d93481",
+  "selected_file_equals_sweep_all_four_builds": true,
+  "raw_classmethod_is_not_callable": true,
+  "runtime_explicitly_binds_descriptor": true,
+  "runtime_selected_tests_passed": 4,
+  "static": "asynq-classmethod-independent-static.json",
+  "probe": "asynq-classmethod-probe-replay.json",
+  "runtime": "asynq-classmethod-independent-runtime.json",
+  "limitations": [
+    "The real descriptor-supporting implementation is broader than its Callable-only stub.",
+    "No full-project diagnostic JSON is available.",
+    "The static probe also reports a pre-existing partially unknown decorator import.",
+    "The selected tests do not establish behavior for all custom descriptors."
+  ]
+}

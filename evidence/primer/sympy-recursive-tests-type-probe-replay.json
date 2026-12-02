@@ -1,0 +1,786 @@
+{
+  "source": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+  "source_sha256": "546ce2b66b0ea5b6dbb0310426fc63ea9a56974e3b5be2dc70b1714fd0a087e6",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 0,
+        "informationCount": 6,
+        "timeInSec": 1.453
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"f\" is \"list[list[int]]\"",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 12
+            },
+            "end": {
+              "line": 9,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"g\" is \"list[list[int]]\"",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 12
+            },
+            "end": {
+              "line": 10,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"ZZ\" is \"IntegerRing\"",
+          "range": {
+            "start": {
+              "line": 11,
+              "character": 12
+            },
+            "end": {
+              "line": 11,
+              "character": 14
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"dmp_mul(f, g, 1, ZZ)\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 12
+            },
+            "end": {
+              "line": 12,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_mul]\" in function \"dmp_mul\"\n  \"list[list[int]]\" is not assignable to \"list[dmp]\"\n    Type parameter \"_T@list\" is invariant, but \"list[int]\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 20
+            },
+            "end": {
+              "line": 12,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_mul]\" in function \"dmp_mul\"\n  \"list[list[int]]\" is not assignable to \"list[dmp]\"\n    Type parameter \"_T@list\" is invariant, but \"list[int]\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 23
+            },
+            "end": {
+              "line": 12,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_coefficients\" is \"list[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 12
+            },
+            "end": {
+              "line": 15,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP(integer_coefficients, ZZ)\" is \"DMP[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 41
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPZ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPZ]\" is not assignable to \"list[dmp]\"\n    Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 16
+            },
+            "end": {
+              "line": 16,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPQ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPQ]\" is not assignable to \"list[dmp]\"\n    Type parameter \"_T@list\" is invariant, but \"MPQ\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 4
+            },
+            "end": {
+              "line": 19,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "fbaf3ddc8": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 0,
+        "informationCount": 6,
+        "timeInSec": 1.574
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"f\" is \"list[list[int]]\"",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 12
+            },
+            "end": {
+              "line": 9,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"g\" is \"list[list[int]]\"",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 12
+            },
+            "end": {
+              "line": 10,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"ZZ\" is \"IntegerRing\"",
+          "range": {
+            "start": {
+              "line": 11,
+              "character": 12
+            },
+            "end": {
+              "line": 11,
+              "character": 14
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"dmp_mul(f, g, 1, ZZ)\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 12
+            },
+            "end": {
+              "line": 12,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_mul]\" in function \"dmp_mul\"\n  \"list[list[int]]\" is not assignable to \"list[dmp]\"\n    Type parameter \"_T@list\" is invariant, but \"list[int]\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 20
+            },
+            "end": {
+              "line": 12,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_mul]\" in function \"dmp_mul\"\n  \"list[list[int]]\" is not assignable to \"list[dmp]\"\n    Type parameter \"_T@list\" is invariant, but \"list[int]\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 23
+            },
+            "end": {
+              "line": 12,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_coefficients\" is \"list[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 12
+            },
+            "end": {
+              "line": 15,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP(integer_coefficients, ZZ)\" is \"DMP[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 41
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPZ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPZ]\" is not assignable to \"list[dmp]\"\n    Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 16
+            },
+            "end": {
+              "line": 16,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPQ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPQ]\" is not assignable to \"list[dmp]\"\n    Type parameter \"_T@list\" is invariant, but \"MPQ\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 4
+            },
+            "end": {
+              "line": 19,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "02c7b9480": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\02c7b9480\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\02c7b9480\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 6,
+        "warningCount": 0,
+        "informationCount": 6,
+        "timeInSec": 1.379
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"f\" is \"list[list[int]]\"",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 12
+            },
+            "end": {
+              "line": 9,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"g\" is \"list[list[int]]\"",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 12
+            },
+            "end": {
+              "line": 10,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"ZZ\" is \"IntegerRing\"",
+          "range": {
+            "start": {
+              "line": 11,
+              "character": 12
+            },
+            "end": {
+              "line": 11,
+              "character": 14
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"dmp_mul(f, g, 1, ZZ)\" is \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 12
+            },
+            "end": {
+              "line": 12,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_mul]\" in function \"dmp_mul\"\n  \"list[list[int]]\" is not assignable to \"list[dmp[MPZ]]\"\n    Type parameter \"_T@list\" is invariant, but \"list[int]\" is not the same as \"dmp[MPZ]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 20
+            },
+            "end": {
+              "line": 12,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_mul]\" in function \"dmp_mul\"\n  \"list[list[int]]\" is not assignable to \"list[dmp[MPZ]]\"\n    Type parameter \"_T@list\" is invariant, but \"list[int]\" is not the same as \"dmp[MPZ]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 23
+            },
+            "end": {
+              "line": 12,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_coefficients\" is \"list[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 12
+            },
+            "end": {
+              "line": 15,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP(integer_coefficients, ZZ)\" is \"DMP[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 41
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPZ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPZ]\" is not assignable to \"list[dmp[MPZ]]\"\n    Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"dmp[MPZ]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 16
+            },
+            "end": {
+              "line": 16,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPZ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPZ]\" is not assignable to \"list[dmp[Er@DMP]]\"\n    Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"dmp[Er@DMP]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 16
+            },
+            "end": {
+              "line": 16,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPQ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPQ]\" is not assignable to \"list[dmp[MPZ]]\"\n    Type parameter \"_T@list\" is invariant, but \"MPQ\" is not the same as \"dmp[MPZ]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 4
+            },
+            "end": {
+              "line": 19,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPQ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPQ]\" is not assignable to \"list[dmp[Er@DMP]]\"\n    Type parameter \"_T@list\" is invariant, but \"MPQ\" is not the same as \"dmp[Er@DMP]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 4
+            },
+            "end": {
+              "line": 19,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 6,
+        "warningCount": 0,
+        "informationCount": 6,
+        "timeInSec": 2.363
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"f\" is \"list[list[int]]\"",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 12
+            },
+            "end": {
+              "line": 9,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"g\" is \"list[list[int]]\"",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 12
+            },
+            "end": {
+              "line": 10,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"ZZ\" is \"IntegerRing\"",
+          "range": {
+            "start": {
+              "line": 11,
+              "character": 12
+            },
+            "end": {
+              "line": 11,
+              "character": 14
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"dmp_mul(f, g, 1, ZZ)\" is \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 12
+            },
+            "end": {
+              "line": 12,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_mul]\" in function \"dmp_mul\"\n  \"list[list[int]]\" is not assignable to \"list[dmp[MPZ]]\"\n    Type parameter \"_T@list\" is invariant, but \"list[int]\" is not the same as \"dmp[MPZ]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 20
+            },
+            "end": {
+              "line": 12,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_mul]\" in function \"dmp_mul\"\n  \"list[list[int]]\" is not assignable to \"list[dmp[MPZ]]\"\n    Type parameter \"_T@list\" is invariant, but \"list[int]\" is not the same as \"dmp[MPZ]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 23
+            },
+            "end": {
+              "line": 12,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_coefficients\" is \"list[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 12
+            },
+            "end": {
+              "line": 15,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP(integer_coefficients, ZZ)\" is \"DMP[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 41
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPZ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPZ]\" is not assignable to \"list[dmp[MPZ]]\"\n    Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"dmp[MPZ]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 16
+            },
+            "end": {
+              "line": 16,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPZ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPZ]\" is not assignable to \"list[dmp[Er@DMP]]\"\n    Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"dmp[Er@DMP]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 16
+            },
+            "end": {
+              "line": 16,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPQ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPQ]\" is not assignable to \"list[dmp[MPZ]]\"\n    Type parameter \"_T@list\" is invariant, but \"MPQ\" is not the same as \"dmp[MPZ]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 4
+            },
+            "end": {
+              "line": 19,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_tests_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[MPQ]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"list[MPQ]\" is not assignable to \"list[dmp[Er@DMP]]\"\n    Type parameter \"_T@list\" is invariant, but \"MPQ\" is not the same as \"dmp[Er@DMP]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 4
+            },
+            "end": {
+              "line": 19,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    }
+  }
+}

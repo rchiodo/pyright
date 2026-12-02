@@ -1,0 +1,109 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "dependencies": {
+    "pika": "1.4.4",
+    "pika_path": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki-audit-deps\\pika\\__init__.py",
+    "tornado": "6.6.1",
+    "orjson": "3.13.0",
+    "django": "5.2.19"
+  },
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py": "f462d9fb810defe934e1fcfcaa2c545a57a33d60aa55f5a8ba25f311bac4396e",
+    "Q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\tests\\test_queue.py": "1fa872f08156f16ce9e4c004d62c0d834118afc12e0d254b2f9c34a0a3458079",
+    "Q:\\src\\primer-cmp\\base\\projects\\zulip\\uv.lock": "f5779946761fed0a04f203110be52e646827833771cd9715b93af5930c03b257"
+  },
+  "original_test_bodies": {
+    "tests": [
+      "test_publish_while_disconnected",
+      "test_register_consumer"
+    ],
+    "result": "test_publish_while_disconnected (builtins.TestTornadoQueueClient.test_publish_while_disconnected) ... ok\ntest_register_consumer (builtins.TestTornadoQueueClient.test_register_consumer) ... ok\n\n----------------------------------------------------------------------\nRan 2 tests in 0.151s\n\nOK\n",
+    "harness": "Original method bodies and decorators run under unittest.TestCase; Django's test base and settings are replaced, and connection parameters are mocked."
+  },
+  "consumer_registration": {
+    "tornado": {
+      "channel": "mock of pika.channel.Channel",
+      "callback_result": "None",
+      "received": [
+        {
+          "value": 7
+        }
+      ],
+      "ack_delivery_tag": 7
+    },
+    "blocking": {
+      "channel": "BlockingChannel",
+      "received": [
+        {
+          "channel": "BlockingChannel",
+          "delivery_tag": 9,
+          "body": "payload"
+        }
+      ],
+      "construction": "real Pika basic_consume and dispatcher; broker registration replaced by a test double"
+    }
+  },
+  "connection_dispatch": [
+    {
+      "callback": "on_open_error",
+      "trigger": "transport",
+      "input_reason": "RuntimeError",
+      "delivered_reason": "StreamLostError",
+      "delivered_is_exception": true,
+      "retry_seconds": 2,
+      "channel_cleared": true
+    },
+    {
+      "callback": "on_open_error",
+      "trigger": "transport",
+      "input_reason": "KeyboardInterrupt",
+      "delivered_reason": "StreamLostError",
+      "delivered_is_exception": true,
+      "retry_seconds": 2,
+      "channel_cleared": true
+    },
+    {
+      "callback": "on_open_error",
+      "trigger": "private",
+      "input_reason": "KeyboardInterrupt",
+      "delivered_reason": "KeyboardInterrupt",
+      "delivered_is_exception": false,
+      "retry_seconds": 2,
+      "channel_cleared": true
+    },
+    {
+      "callback": "on_close",
+      "trigger": "transport",
+      "input_reason": "RuntimeError",
+      "delivered_reason": "StreamLostError",
+      "delivered_is_exception": true,
+      "retry_seconds": 2,
+      "channel_cleared": true
+    },
+    {
+      "callback": "on_close",
+      "trigger": "transport",
+      "input_reason": "KeyboardInterrupt",
+      "delivered_reason": "StreamLostError",
+      "delivered_is_exception": true,
+      "retry_seconds": 2,
+      "channel_cleared": true
+    },
+    {
+      "callback": "on_close",
+      "trigger": "private",
+      "input_reason": "KeyboardInterrupt",
+      "delivered_reason": "KeyboardInterrupt",
+      "delivered_is_exception": false,
+      "retry_seconds": 2,
+      "channel_cleared": true
+    }
+  ],
+  "limitations": [
+    "No RabbitMQ broker or live network connection was used; Pika was driven through a constructed adapter state and mocked I/O loop.",
+    "Pika 1.4.4 and orjson 3.13.0 match Zulip's lock; Django 5.2.19 and Tornado 6.6.1 differ from locked 5.2.18 and 6.5.10.",
+    "The direct private _on_stream_terminated KeyboardInterrupt control bypasses Pika's transport wrapping and violates that method's narrower Exception annotation; it establishes handler behavior, not reachability from a real broker.",
+    "The blocking reconnect path is a constructed generic specialization; the original SimpleQueueClient uses channel.consume for normal JSON consumption.",
+    "The unchanged methods ignore the supplied reason, but their declared callback argument types remain narrower than the updated Pika stub contract."
+  ]
+}

@@ -1,0 +1,1782 @@
+{
+  "missing-a28cce407": {
+    "condition": "missing",
+    "sha": "a28cce407",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+    "entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect-cachetools-missing-config.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py"
+    ],
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.414",
+      "time": "1796088081151",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Import \"cachetools\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 5,
+              "character": 5
+            },
+            "end": {
+              "line": 5,
+              "character": 15
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[str, bool, float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, bool, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 7,
+              "character": 30
+            },
+            "end": {
+              "line": 7,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"MutableMapping[UUID, bool]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 8,
+              "character": 38
+            },
+            "end": {
+              "line": 8,
+              "character": 67
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to declared type \"Mapping[str, MutableMapping[UUID, bool]]\"\n  \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to \"Mapping[str, MutableMapping[UUID, bool]]\"\n    Type parameter \"_VT_co@Mapping\" is covariant, but \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not a subtype of \"MutableMapping[UUID, bool]\"\n      \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n        Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 51
+            },
+            "end": {
+              "line": 11,
+              "character": 1
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"Cache[str, dict[str, Any]]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"Cache[str, dict[str, Any]]\"\n    Type parameter \"_KT@Cache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@Cache\" is invariant, but \"_VT2@__init__\" is not the same as \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 51
+            },
+            "end": {
+              "line": 15,
+              "character": 80
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"seen\" for class \"Consumer*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 20
+            },
+            "end": {
+              "line": 19,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 7,
+        "warningCount": 2,
+        "informationCount": 1,
+        "timeInSec": 0.4
+      }
+    },
+    "by_marker": {
+      "IMPORT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Import \"cachetools\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 5,
+              "character": 5
+            },
+            "end": {
+              "line": 5,
+              "character": 15
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        }
+      ],
+      "DIRECT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[str, bool, float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, bool, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 7,
+              "character": 30
+            },
+            "end": {
+              "line": 7,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "MAPPING": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"MutableMapping[UUID, bool]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 8,
+              "character": 38
+            },
+            "end": {
+              "line": 8,
+              "character": 67
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "NESTED": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to declared type \"Mapping[str, MutableMapping[UUID, bool]]\"\n  \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to \"Mapping[str, MutableMapping[UUID, bool]]\"\n    Type parameter \"_VT_co@Mapping\" is covariant, but \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not a subtype of \"MutableMapping[UUID, bool]\"\n      \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n        Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 51
+            },
+            "end": {
+              "line": 11,
+              "character": 1
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "BASE_CLASS": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"Cache[str, dict[str, Any]]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"Cache[str, dict[str, Any]]\"\n    Type parameter \"_KT@Cache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@Cache\" is invariant, but \"_VT2@__init__\" is not the same as \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 51
+            },
+            "end": {
+              "line": 15,
+              "character": 80
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "ATTRIBUTE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"seen\" for class \"Consumer*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 20
+            },
+            "end": {
+              "line": 19,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ],
+      "CACHE_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        }
+      ],
+      "INVALID_VALUE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "INVALID_CONTROL": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    }
+  },
+  "missing-b2df5a4fc": {
+    "condition": "missing",
+    "sha": "b2df5a4fc",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+    "entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect-cachetools-missing-config.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py"
+    ],
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.414",
+      "time": "1796088082850",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Import \"cachetools\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 5,
+              "character": 5
+            },
+            "end": {
+              "line": 5,
+              "character": 15
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[str, bool, float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, bool, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 7,
+              "character": 30
+            },
+            "end": {
+              "line": 7,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"MutableMapping[UUID, bool]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 8,
+              "character": 38
+            },
+            "end": {
+              "line": 8,
+              "character": 67
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to declared type \"Mapping[str, MutableMapping[UUID, bool]]\"\n  \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to \"Mapping[str, MutableMapping[UUID, bool]]\"\n    Type parameter \"_VT_co@Mapping\" is covariant, but \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not a subtype of \"MutableMapping[UUID, bool]\"\n      \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n        Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 51
+            },
+            "end": {
+              "line": 11,
+              "character": 1
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"Cache[str, dict[str, Any]]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"Cache[str, dict[str, Any]]\"\n    Type parameter \"_KT@Cache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@Cache\" is invariant, but \"_VT2@__init__\" is not the same as \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 51
+            },
+            "end": {
+              "line": 15,
+              "character": 80
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"seen\" for class \"Consumer*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 20
+            },
+            "end": {
+              "line": 19,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 7,
+        "warningCount": 2,
+        "informationCount": 1,
+        "timeInSec": 0.384
+      }
+    },
+    "by_marker": {
+      "IMPORT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Import \"cachetools\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 5,
+              "character": 5
+            },
+            "end": {
+              "line": 5,
+              "character": 15
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        }
+      ],
+      "DIRECT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[str, bool, float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, bool, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 7,
+              "character": 30
+            },
+            "end": {
+              "line": 7,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "MAPPING": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"MutableMapping[UUID, bool]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 8,
+              "character": 38
+            },
+            "end": {
+              "line": 8,
+              "character": 67
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "NESTED": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to declared type \"Mapping[str, MutableMapping[UUID, bool]]\"\n  \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to \"Mapping[str, MutableMapping[UUID, bool]]\"\n    Type parameter \"_VT_co@Mapping\" is covariant, but \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not a subtype of \"MutableMapping[UUID, bool]\"\n      \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n        Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 51
+            },
+            "end": {
+              "line": 11,
+              "character": 1
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "BASE_CLASS": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"Cache[str, dict[str, Any]]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"Cache[str, dict[str, Any]]\"\n    Type parameter \"_KT@Cache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@Cache\" is invariant, but \"_VT2@__init__\" is not the same as \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 51
+            },
+            "end": {
+              "line": 15,
+              "character": 80
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "ATTRIBUTE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"seen\" for class \"Consumer*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 20
+            },
+            "end": {
+              "line": 19,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ],
+      "CACHE_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        }
+      ],
+      "INVALID_VALUE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "INVALID_CONTROL": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    }
+  },
+  "missing-3fa4803aa": {
+    "condition": "missing",
+    "sha": "3fa4803aa",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+    "entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect-cachetools-missing-config.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py"
+    ],
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.414",
+      "time": "1796088084231",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Import \"cachetools\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 5,
+              "character": 5
+            },
+            "end": {
+              "line": 5,
+              "character": 15
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"Unknown\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 2,
+        "warningCount": 1,
+        "informationCount": 1,
+        "timeInSec": 0.385
+      }
+    },
+    "by_marker": {
+      "IMPORT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Import \"cachetools\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 5,
+              "character": 5
+            },
+            "end": {
+              "line": 5,
+              "character": 15
+            }
+          },
+          "rule": "reportMissingImports"
+        }
+      ],
+      "DIRECT": [],
+      "MAPPING": [],
+      "NESTED": [],
+      "BASE_CLASS": [],
+      "ATTRIBUTE": [],
+      "CACHE_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"Unknown\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        }
+      ],
+      "INVALID_VALUE": [],
+      "INVALID_CONTROL": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    }
+  },
+  "missing-2981f9f1c": {
+    "condition": "missing",
+    "sha": "2981f9f1c",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+    "entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect-cachetools-missing-config.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py"
+    ],
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.415",
+      "time": "1796088085698",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Import \"cachetools\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 5,
+              "character": 5
+            },
+            "end": {
+              "line": 5,
+              "character": 15
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"Unknown\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 2,
+        "warningCount": 1,
+        "informationCount": 1,
+        "timeInSec": 0.501
+      }
+    },
+    "by_marker": {
+      "IMPORT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Import \"cachetools\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 5,
+              "character": 5
+            },
+            "end": {
+              "line": 5,
+              "character": 15
+            }
+          },
+          "rule": "reportMissingImports"
+        }
+      ],
+      "DIRECT": [],
+      "MAPPING": [],
+      "NESTED": [],
+      "BASE_CLASS": [],
+      "ATTRIBUTE": [],
+      "CACHE_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"Unknown\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        }
+      ],
+      "INVALID_VALUE": [],
+      "INVALID_CONTROL": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    }
+  },
+  "installed-a28cce407": {
+    "condition": "installed",
+    "sha": "a28cce407",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+    "entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect-cachetools-installed-config.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py"
+    ],
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.414",
+      "time": "1796088087138",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 2,
+        "warningCount": 1,
+        "informationCount": 1,
+        "timeInSec": 0.377
+      }
+    },
+    "by_marker": {
+      "IMPORT": [],
+      "DIRECT": [],
+      "MAPPING": [],
+      "NESTED": [],
+      "BASE_CLASS": [],
+      "ATTRIBUTE": [],
+      "CACHE_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        }
+      ],
+      "INVALID_VALUE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "INVALID_CONTROL": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    }
+  },
+  "installed-b2df5a4fc": {
+    "condition": "installed",
+    "sha": "b2df5a4fc",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+    "entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect-cachetools-installed-config.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py"
+    ],
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.414",
+      "time": "1796088088504",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 2,
+        "warningCount": 1,
+        "informationCount": 1,
+        "timeInSec": 0.394
+      }
+    },
+    "by_marker": {
+      "IMPORT": [],
+      "DIRECT": [],
+      "MAPPING": [],
+      "NESTED": [],
+      "BASE_CLASS": [],
+      "ATTRIBUTE": [],
+      "CACHE_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        }
+      ],
+      "INVALID_VALUE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "INVALID_CONTROL": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    }
+  },
+  "installed-3fa4803aa": {
+    "condition": "installed",
+    "sha": "3fa4803aa",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+    "entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect-cachetools-installed-config.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py"
+    ],
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.414",
+      "time": "1796088090057",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 2,
+        "warningCount": 1,
+        "informationCount": 1,
+        "timeInSec": 0.485
+      }
+    },
+    "by_marker": {
+      "IMPORT": [],
+      "DIRECT": [],
+      "MAPPING": [],
+      "NESTED": [],
+      "BASE_CLASS": [],
+      "ATTRIBUTE": [],
+      "CACHE_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        }
+      ],
+      "INVALID_VALUE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "INVALID_CONTROL": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    }
+  },
+  "installed-2981f9f1c": {
+    "condition": "installed",
+    "sha": "2981f9f1c",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+    "entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect-cachetools-installed-config.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py"
+    ],
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.415",
+      "time": "1796088091395",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 2,
+        "warningCount": 1,
+        "informationCount": 1,
+        "timeInSec": 0.395
+      }
+    },
+    "by_marker": {
+      "IMPORT": [],
+      "DIRECT": [],
+      "MAPPING": [],
+      "NESTED": [],
+      "BASE_CLASS": [],
+      "ATTRIBUTE": [],
+      "CACHE_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "information",
+          "message": "Type of \"typed_cache\" is \"TTLCache[str, bool, float]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 12
+            },
+            "end": {
+              "line": 23,
+              "character": 23
+            }
+          }
+        }
+      ],
+      "INVALID_VALUE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[123]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"__setitem__\"\n  \"Literal[123]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 0
+            },
+            "end": {
+              "line": 24,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "INVALID_CONTROL": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\prefect_cachetools_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 13
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    }
+  }
+}

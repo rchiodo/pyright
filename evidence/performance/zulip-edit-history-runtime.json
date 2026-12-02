@@ -1,0 +1,170 @@
+{
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\message.py",
+  "source_sha256": "d145474b25c4ff526a8f422e7ef8da1626c5abef865dcb9b6af3a3140e03f4bf",
+  "test": "Q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\tests\\test_message_edit.py",
+  "test_sha256": "78c53d043e2e4cf0d73015bc2a77afd44c797688493208cec6cff007b5610874",
+  "realm_enum_source": "Q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\models\\realms.py",
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "original_test": "test_visible_edit_history_with_raw_events",
+  "original_test_result": "passed",
+  "traced_guarded_accesses": [
+    {
+      "key": "timestamp",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_stream": 1,
+        "stream": 2
+      }
+    },
+    {
+      "key": "user_id",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_stream": 1,
+        "stream": 2
+      }
+    },
+    {
+      "key": "stream",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_stream": 1,
+        "stream": 2
+      }
+    },
+    {
+      "key": "prev_stream",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_stream": 1,
+        "stream": 2
+      }
+    },
+    {
+      "key": "timestamp",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_topic": "a",
+        "topic": "b"
+      }
+    },
+    {
+      "key": "user_id",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_topic": "a",
+        "topic": "b"
+      }
+    },
+    {
+      "key": "topic",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_topic": "a",
+        "topic": "b"
+      }
+    },
+    {
+      "key": "prev_topic",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_topic": "a",
+        "topic": "b"
+      }
+    },
+    {
+      "key": "timestamp",
+      "event": {
+        "timestamp": 1234,
+        "user_id": null,
+        "prev_topic": "a",
+        "topic": "b"
+      }
+    },
+    {
+      "key": "user_id",
+      "event": {
+        "timestamp": 1234,
+        "user_id": null,
+        "prev_topic": "a",
+        "topic": "b"
+      }
+    },
+    {
+      "key": "topic",
+      "event": {
+        "timestamp": 1234,
+        "user_id": null,
+        "prev_topic": "a",
+        "topic": "b"
+      }
+    },
+    {
+      "key": "prev_topic",
+      "event": {
+        "timestamp": 1234,
+        "user_id": null,
+        "prev_topic": "a",
+        "topic": "b"
+      }
+    },
+    {
+      "key": "timestamp",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_topic": "a",
+        "topic": "b",
+        "prev_content": "old",
+        "prev_rendered_content": "<p>old</p>"
+      }
+    },
+    {
+      "key": "user_id",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_topic": "a",
+        "topic": "b",
+        "prev_content": "old",
+        "prev_rendered_content": "<p>old</p>"
+      }
+    },
+    {
+      "key": "topic",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_topic": "a",
+        "topic": "b",
+        "prev_content": "old",
+        "prev_rendered_content": "<p>old</p>"
+      }
+    },
+    {
+      "key": "prev_topic",
+      "event": {
+        "timestamp": 1234,
+        "user_id": 5,
+        "prev_topic": "a",
+        "topic": "b",
+        "prev_content": "old",
+        "prev_rendered_content": "<p>old</p>"
+      }
+    }
+  ],
+  "all_policy_returns_original_list": true,
+  "inconsistent_dict_subclass_error": "KeyError('timestamp')",
+  "limitations": [
+    "The original function, enum, allowlist, and test method were extracted from the pinned source; the Django application, database, and HTTP endpoints were not run.",
+    "The extracted original test uses plain dict values. The deliberately inconsistent dict subclass violates the ordinary TypedDict runtime contract and is only a dynamic-caller control."
+  ]
+}

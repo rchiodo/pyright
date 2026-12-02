@@ -1,0 +1,1033 @@
+{
+  "id": 699,
+  "source_sha256": "d3916de2f43dd2df58cdd41b0d954819e4dcb3dbd8a3abd0530a0b9908b21326",
+  "fixture_sha256": "5480c3902fc197b63c30c982ef7373d34ae39cf20915d8e554b9433122d66340",
+  "config_sha256": "da19889f8e6758a7a13f390b7258fab15882bf0d7694efa2a82a6f9373314e1e",
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "full_project_endpoints": {
+    "a28cce407": {
+      "sha256": "c9ecd3aad01b2f920df4c9597ed8286e8fb00241cc0db90d276bc6ca4c8d184e",
+      "matching_old": 0
+    },
+    "2981f9f1c": {
+      "sha256": "fe8cd38e5256a86cd9fa9d422b34a50ac03c04e5adecb9e8bb143df958ba92fb",
+      "matching_old": 0
+    }
+  },
+  "cases": {
+    "dense": {
+      "full": [
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "batches": [
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    },
+    "sparse": {
+      "full": [
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ],
+      "batches": [
+        1.0,
+        2.0,
+        3.0,
+        4.0
+      ]
+    },
+    "mixed": {
+      "exception": "AttributeError",
+      "message": "'numpy.ndarray' object has no attribute 'toarray'"
+    }
+  },
+  "replays": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn-subset-narrowing-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 7,
+        "warningCount": 2,
+        "informationCount": 5,
+        "timeInSec": 0.792
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 4,
+              "character": 5
+            },
+            "end": {
+              "line": 4,
+              "character": 10
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 4,
+              "character": 18
+            },
+            "end": {
+              "line": 4,
+              "character": 24
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"SparseABC\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 34
+            },
+            "end": {
+              "line": 12,
+              "character": 41
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"result_by_batch\" is \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 20
+            },
+            "end": {
+              "line": 13,
+              "character": 35
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"item\" is \"object\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 24
+            },
+            "end": {
+              "line": 15,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 17
+            },
+            "end": {
+              "line": 16,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 28
+            },
+            "end": {
+              "line": 17,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"result_by_batch\" is \"list[ndarray[tuple[Any, ...], dtype[Any]] | csr_array[Any, tuple[int, int]]]\"",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 20
+            },
+            "end": {
+              "line": 29,
+              "character": 35
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"item\" is \"ndarray[tuple[Any, ...], dtype[Any]] | csr_array[Any, tuple[int, int]]\"",
+          "range": {
+            "start": {
+              "line": 31,
+              "character": 24
+            },
+            "end": {
+              "line": 31,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"NDArray[Any]\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 17
+            },
+            "end": {
+              "line": 32,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"NDArray[Any]\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 28
+            },
+            "end": {
+              "line": 33,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 24
+            },
+            "end": {
+              "line": 38,
+              "character": 31
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 39,
+              "character": 19
+            },
+            "end": {
+              "line": 39,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 40,
+              "character": 16
+            },
+            "end": {
+              "line": 40,
+              "character": 22
+            }
+          }
+        }
+      ]
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn-subset-narrowing-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 7,
+        "warningCount": 2,
+        "informationCount": 5,
+        "timeInSec": 0.81
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 4,
+              "character": 5
+            },
+            "end": {
+              "line": 4,
+              "character": 10
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 4,
+              "character": 18
+            },
+            "end": {
+              "line": 4,
+              "character": 24
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"SparseABC\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 34
+            },
+            "end": {
+              "line": 12,
+              "character": 41
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"result_by_batch\" is \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 20
+            },
+            "end": {
+              "line": 13,
+              "character": 35
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"item\" is \"object\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 24
+            },
+            "end": {
+              "line": 15,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 17
+            },
+            "end": {
+              "line": 16,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 28
+            },
+            "end": {
+              "line": 17,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"result_by_batch\" is \"list[ndarray[tuple[Any, ...], dtype[Any]] | csr_array[Any, tuple[int, int]]]\"",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 20
+            },
+            "end": {
+              "line": 29,
+              "character": 35
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"item\" is \"ndarray[tuple[Any, ...], dtype[Any]] | csr_array[Any, tuple[int, int]]\"",
+          "range": {
+            "start": {
+              "line": 31,
+              "character": 24
+            },
+            "end": {
+              "line": 31,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"NDArray[Any]\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 17
+            },
+            "end": {
+              "line": 32,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"NDArray[Any]\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 28
+            },
+            "end": {
+              "line": 33,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 24
+            },
+            "end": {
+              "line": 38,
+              "character": 31
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 39,
+              "character": 19
+            },
+            "end": {
+              "line": 39,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 40,
+              "character": 16
+            },
+            "end": {
+              "line": 40,
+              "character": 22
+            }
+          }
+        }
+      ]
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn-subset-narrowing-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 7,
+        "warningCount": 2,
+        "informationCount": 5,
+        "timeInSec": 0.757
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 4,
+              "character": 5
+            },
+            "end": {
+              "line": 4,
+              "character": 10
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 4,
+              "character": 18
+            },
+            "end": {
+              "line": 4,
+              "character": 24
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"SparseABC\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 34
+            },
+            "end": {
+              "line": 12,
+              "character": 41
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"result_by_batch\" is \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 20
+            },
+            "end": {
+              "line": 13,
+              "character": 35
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"item\" is \"object\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 24
+            },
+            "end": {
+              "line": 15,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 17
+            },
+            "end": {
+              "line": 16,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 28
+            },
+            "end": {
+              "line": 17,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"result_by_batch\" is \"list[ndarray[tuple[Any, ...], dtype[Any]] | csr_array[Any, tuple[int, int]]]\"",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 20
+            },
+            "end": {
+              "line": 29,
+              "character": 35
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"item\" is \"ndarray[tuple[Any, ...], dtype[Any]] | csr_array[Any, tuple[int, int]]\"",
+          "range": {
+            "start": {
+              "line": 31,
+              "character": 24
+            },
+            "end": {
+              "line": 31,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"NDArray[Any]\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 17
+            },
+            "end": {
+              "line": 32,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"NDArray[Any]\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 28
+            },
+            "end": {
+              "line": 33,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 24
+            },
+            "end": {
+              "line": 38,
+              "character": 31
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 39,
+              "character": 19
+            },
+            "end": {
+              "line": 39,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 40,
+              "character": 16
+            },
+            "end": {
+              "line": 40,
+              "character": 22
+            }
+          }
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn-subset-narrowing-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 7,
+        "warningCount": 2,
+        "informationCount": 5,
+        "timeInSec": 0.795
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 4,
+              "character": 5
+            },
+            "end": {
+              "line": 4,
+              "character": 10
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 4,
+              "character": 18
+            },
+            "end": {
+              "line": 4,
+              "character": 24
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"SparseABC\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 34
+            },
+            "end": {
+              "line": 12,
+              "character": 41
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"result_by_batch\" is \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 20
+            },
+            "end": {
+              "line": 13,
+              "character": 35
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"item\" is \"object\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 24
+            },
+            "end": {
+              "line": 15,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 17
+            },
+            "end": {
+              "line": 16,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 28
+            },
+            "end": {
+              "line": 17,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"result_by_batch\" is \"list[ndarray[tuple[Any, ...], dtype[Any]] | csr_array[Any, tuple[int, int]]]\"",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 20
+            },
+            "end": {
+              "line": 29,
+              "character": 35
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"item\" is \"ndarray[tuple[Any, ...], dtype[Any]] | csr_array[Any, tuple[int, int]]\"",
+          "range": {
+            "start": {
+              "line": 31,
+              "character": 24
+            },
+            "end": {
+              "line": 31,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"NDArray[Any]\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 17
+            },
+            "end": {
+              "line": 32,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"NDArray[Any]\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 28
+            },
+            "end": {
+              "line": 33,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 24
+            },
+            "end": {
+              "line": 38,
+              "character": 31
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"toarray\" for class \"object\"\n  Attribute \"toarray\" is unknown",
+          "range": {
+            "start": {
+              "line": 39,
+              "character": 19
+            },
+            "end": {
+              "line": 39,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sklearn_subset_narrowing_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"list[object]\"",
+          "range": {
+            "start": {
+              "line": 40,
+              "character": 16
+            },
+            "end": {
+              "line": 40,
+              "character": 22
+            }
+          }
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "The original helper runs with real NumPy/SciPy but is source-extracted, not a full scikit-learn import or pytest.",
+    "The mixed callback is deliberately inconsistent; the full-input result is sparse and one-row batch results are dense.",
+    "Static probes add callback annotations and use a stub-only environment, unlike the unannotated full-project function.",
+    "The suspected missed diagnostic is present in both baseline and candidate probes; the original primer record is absent from both independently saved full-project endpoints."
+  ]
+}

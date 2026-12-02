@@ -1,0 +1,77 @@
+{
+  "ids": [
+    1524
+  ],
+  "recommendations": {
+    "1524": "regression; ambiguous object-Series subtraction is inferred as always Timestamp"
+  },
+  "ledger_attribution": "361c8ffc3",
+  "corrected_disappearance_commit": "a07bbdeae",
+  "corrected_disappearance_parent": "e4967c79c",
+  "checks": {
+    "baseline_full_message_range_rule_and_severity_match": true,
+    "five_cached_sweeps_match_complete_selected_file_multisets": true,
+    "exact_disappearance_parent_has_no_cached_sweep": true,
+    "all_six_source_overlays_preserve_ordinary_diagnostics": true,
+    "first_transition_changes_message_but_retains_diagnostic": true,
+    "later_parent_commit_delta_contains_only_target_removal": true,
+    "original_test_passes_twice_with_actual_check_helper": true,
+    "typed_timestamp_and_timedelta_overloads_remain_distinct": true,
+    "constructed_timedelta_value_is_rejected_only_after_later_commit": true,
+    "wrong_timestamp_assertion_is_accepted_only_after_later_commit": true,
+    "constructed_timedelta_consumer_reproduces_runtime_attributeerror": true,
+    "typed_integer_control_remains_rejected": true
+  },
+  "analysis": "The original timestamp fixture produces a Timestamp Series, but its astype(object) receiver is statically Series[Any]. Subtraction has valid timestamp and timedelta overloads with incompatible element types. The original source reports received Any on release and 7104312c0, reports Series[Any] on 361c8ffc3 and e4967c79c, then accepts an exact Series[Timestamp] on a07bbdeae and main. A separately typed Timedelta Series undergoes the same object cast and subtraction, actually returns Timedelta values, and is newly rejected when assigned or returned as Series[Timedelta]; its wrong Series[Timestamp] assert_type is newly accepted. A timestamp-only year consumer fails at runtime for that constructed input, but all old builds also accepted that consumer through Any, so no newly lost member diagnostic is claimed.",
+  "limitations": "The original fixture itself is valid; the alternative inputs and consumer are constructed controls. Python date elements also produce date elements, while integer elements raise TypeError. The runtime has pandas 3.1.1 although pyproject pins 3.1.0; the test module's missing pytz was installed in a session-local target. The commit-history scan covers cached snapshots, not every intermediate commit; the exact parent and commit were separately executed.",
+  "cached_history": {
+    "observed_count": 24,
+    "ancestry_count": 140,
+    "observed": [
+      "7104312c0",
+      "361c8ffc3",
+      "81d8253e1",
+      "a07bbdeae",
+      "77c7cbee0",
+      "f9e8571db",
+      "f85f4b28c",
+      "3e6e26db5",
+      "74f48de21",
+      "fbaf3ddc8",
+      "eb175addd",
+      "cd578624f",
+      "cac166a54",
+      "e04be0312",
+      "2e965020b",
+      "373ab6471",
+      "4975f4534",
+      "74743ab17",
+      "500dd234a",
+      "c2b4c6d71",
+      "bcdd89225",
+      "3c6d80ab9",
+      "ef7d1bf0f",
+      "2981f9f1c"
+    ],
+    "transitions": [
+      {
+        "sha": "7104312c0",
+        "messages": [
+          "\"assert_type\" mismatch: expected \"Series[Timestamp]\" but received \"Any\""
+        ]
+      },
+      {
+        "sha": "361c8ffc3",
+        "messages": [
+          "\"assert_type\" mismatch: expected \"Series[Timestamp]\" but received \"Series[Any]\""
+        ]
+      },
+      {
+        "sha": "a07bbdeae",
+        "messages": []
+      }
+    ]
+  },
+  "static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-object-subtraction-static.json",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-object-subtraction-runtime.json"
+}

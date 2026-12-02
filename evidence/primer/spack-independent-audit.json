@@ -1,0 +1,26 @@
+{
+  "ids": [
+    252,
+    254,
+    255
+  ],
+  "verdict": "expected bounded diagnostic refinements",
+  "independent_static": [
+    "spack-colify-static.json",
+    "spack-windows-static.json",
+    "spack-probe-static.json"
+  ],
+  "independent_runtime": "spack-diagnostics-runtime.json",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\spack\\lib\\spack\\spack\\cmd\\__init__.py": "2ff23e651bc7254d957d53a9bd0b2c0db2ff1d4f3bd3e069819ffe9fcb0fa8dc",
+    "Q:\\src\\primer-cmp\\base\\projects\\spack\\lib\\spack\\spack\\util\\tty\\colify.py": "3310f56068a1e6af9888c2a6c39c74ae513bea7fd4c079184887a50880930bb6",
+    "Q:\\src\\primer-cmp\\base\\projects\\spack\\lib\\spack\\spack\\operating_systems\\windows_os.py": "e8accde5e7d3bdda1b08c008ff099f015e7b54e4a41da6f4ead774edaf9c28fb",
+    "Q:\\src\\primer-cmp\\base\\projects\\spack\\lib\\spack\\spack\\test\\cmd\\find.py": "5349d6d4d31c8df5d86f28179b6663814311ae04364fb4c5847419d4e298af93"
+  },
+  "limitations": [
+    "vswhere output and failure were simulated; no real Visual Studio installation was inspected.",
+    "The original test body was run outside the full Spack pytest suite.",
+    "No full-project diagnostic JSON is available; selected-file multisets match the cached sweeps.",
+    "The Any and Unknown types are not asserted generally equivalent."
+  ]
+}

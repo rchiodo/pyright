@@ -1,0 +1,116 @@
+{
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\array\\expressions\\from_array_to_matrix.py": "165412cc61b35f711ad3d1b4b2c127b9f0cf9887a85cd8e5d59a574d79fcb5f2",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\special\\hyper.py": "929f1df2b32fdd1cbfd41dc73328b2154edde19f52c2a27446024e3ff5f29d66",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\array\\expressions\\tests\\test_convert_array_to_matrix.py": "ff3801c9cc0a35a86d160203702b6b54ad2620005a0b167f1f270c6727d2bc0c",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\special\\tests\\test_hyper.py": "f9798efc4bd6c0ff8846c2c28f8f91315a8eb23cd776a45fe93d516785c37659",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\series\\tests\\test_limits.py": "70c2bad9fb3ee617f9e8ae36d3210049f128341dd288999446f9d81c7561791e"
+  },
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "pytest_arguments": [
+    "-m",
+    "not slow and not tooslow",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\array\\expressions\\tests\\test_convert_array_to_matrix.py::test_arrayexpr_convert_array_to_matrix_remove_trivial_dims",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\array\\expressions\\tests\\test_convert_array_to_matrix.py::test_combine_removed",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\special\\tests\\test_hyper.py::test_expand_func",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\special\\tests\\test_hyper.py::test_meijer",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\series\\tests\\test_limits.py::test_issue_6052"
+  ],
+  "pytest_exit_code": 0,
+  "events": [
+    {
+      "case": "sympy/tensor/array/expressions/tests/test_convert_array_to_matrix.py::test_arrayexpr_convert_array_to_matrix_remove_trivial_dims (call)",
+      "site": "combine_removed",
+      "removed1": "[]",
+      "removed1_type": "builtins.list",
+      "removed2": "()",
+      "removed2_type": "builtins.tuple",
+      "element_types": []
+    },
+    {
+      "case": "sympy/tensor/array/expressions/tests/test_convert_array_to_matrix.py::test_arrayexpr_convert_array_to_matrix_remove_trivial_dims (call)",
+      "site": "combine_removed",
+      "removed1": "[]",
+      "removed1_type": "builtins.list",
+      "removed2": "(0, 1, 4, 5)",
+      "removed2_type": "builtins.tuple",
+      "element_types": [
+        "builtins.int",
+        "builtins.int",
+        "builtins.int",
+        "builtins.int"
+      ]
+    },
+    {
+      "case": "sympy/tensor/array/expressions/tests/test_convert_array_to_matrix.py::test_arrayexpr_convert_array_to_matrix_remove_trivial_dims (call)",
+      "site": "combine_removed",
+      "removed1": "[]",
+      "removed1_type": "builtins.list",
+      "removed2": "()",
+      "removed2_type": "builtins.tuple",
+      "element_types": []
+    },
+    {
+      "case": "constructed documented meijerg expressions",
+      "site": "hyperexpand",
+      "argument": "meijerg(((), ()), ((0,), ()), x)",
+      "result": "exp(-x)",
+      "result_type": "sympy.functions.elementary.exponential.exp",
+      "has_as_leading_term": true
+    },
+    {
+      "case": "constructed documented meijerg expressions",
+      "site": "hyperexpand",
+      "argument": "meijerg(((1, 1), ()), ((1,), (0,)), x)",
+      "result": "log(x + 1)",
+      "result_type": "sympy.functions.elementary.exponential.log",
+      "has_as_leading_term": true
+    },
+    {
+      "case": "constructed documented meijerg expressions",
+      "site": "hyperexpand",
+      "argument": "meijerg(((), ()), ((0,), ()), x**2)",
+      "result": "exp(-x**2)",
+      "result_type": "sympy.functions.elementary.exponential.exp",
+      "has_as_leading_term": true
+    },
+    {
+      "case": "constructed meijerg subclass returning Basic from replace",
+      "site": "hyperexpand",
+      "argument": "BasicReplacingMeijer(((), ()), ((0,), ()), x)",
+      "result": "Basic()",
+      "result_type": "sympy.core.basic.Basic",
+      "has_as_leading_term": false
+    }
+  ],
+  "constructed_leading_terms": [
+    {
+      "expression": "meijerg(((), ()), ((0,), ()), x)",
+      "result": "1",
+      "type": "sympy.core.numbers.One"
+    },
+    {
+      "expression": "meijerg(((1, 1), ()), ((1,), (0,)), x)",
+      "result": "x",
+      "type": "sympy.core.symbol.Symbol"
+    },
+    {
+      "expression": "meijerg(((), ()), ((0,), ()), x**2)",
+      "result": "1",
+      "type": "sympy.core.numbers.One"
+    }
+  ],
+  "constructed_meijerg_subclass": {
+    "exception": "builtins.AttributeError",
+    "message": "'Basic' object has no attribute 'as_leading_term'"
+  },
+  "limitations": [
+    "Original tests and constructed controls used synthetic generated version metadata.",
+    "The meijerg subclass overrides replace to return Basic; compatibility with replace's semantic contract is not established.",
+    "Array arguments are traced at the original call line; hyperexpand return values are recorded by a delegating wrapper."
+  ]
+}

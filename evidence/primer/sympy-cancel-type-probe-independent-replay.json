@@ -1,0 +1,842 @@
+{
+  "source": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+  "source_sha256": "c1e57cfe6f3b19cf3792104cb65f869cf2197e6892d85b317a1745f79342bc22",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 0,
+        "informationCount": 8,
+        "timeInSec": 0.961
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared\" is \"tuple[Unknown, Unknown] | tuple[Unknown, list[Unknown]] | tuple[Unknown, list[dmp]]\"",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 16
+            },
+            "end": {
+              "line": 14,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared[1]\" is \"Unknown | list[Unknown] | list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 16
+            },
+            "end": {
+              "line": 15,
+              "character": 26
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared[1][0]\" is \"Unknown | dmp[_T@dmp]\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 16
+            },
+            "end": {
+              "line": 16,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Type \"Unknown | dmp\" is not assignable to declared type \"MPQ\"\n  Type \"Unknown | dmp[_T@dmp]\" is not assignable to type \"MPQ\"\n    \"list[dmp]\" is not assignable to \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 20
+            },
+            "end": {
+              "line": 17,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Type \"Unknown | dmp\" is not assignable to declared type \"MPZ\"\n  Type \"Unknown | dmp[_T@dmp]\" is not assignable to type \"MPZ\"\n    \"list[dmp]\" is not assignable to \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 19
+            },
+            "end": {
+              "line": 18,
+              "character": 32
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational\" is \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 16
+            },
+            "end": {
+              "line": 19,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 20,
+              "character": 16
+            },
+            "end": {
+              "line": 20,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"p\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 16
+            },
+            "end": {
+              "line": 25,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"q\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 26,
+              "character": 16
+            },
+            "end": {
+              "line": 26,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"domain\" is \"Domain[MPQ] | Ring[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 16
+            },
+            "end": {
+              "line": 32,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Domain[MPQ] | Ring[MPZ]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"Domain[MPQ] | Ring[MPZ]\" is not assignable to type \"Domain[MPQ]\"\n    \"Ring[MPZ]\" is not assignable to \"Domain[MPQ]\"\n      Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 28
+            },
+            "end": {
+              "line": 33,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  \"IntegerRing\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 28
+            },
+            "end": {
+              "line": 34,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 0,
+        "informationCount": 8,
+        "timeInSec": 1.105
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared\" is \"tuple[Unknown, Unknown] | tuple[Unknown, list[Unknown]] | tuple[Unknown, list[dmp[MPQ]]] | tuple[Unknown, list[dmp[MPZ]]]\"",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 16
+            },
+            "end": {
+              "line": 14,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared[1]\" is \"Unknown | list[Unknown] | list[dmp[MPQ]] | list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 16
+            },
+            "end": {
+              "line": 15,
+              "character": 26
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared[1][0]\" is \"Unknown | dmp[MPQ] | dmp[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 16
+            },
+            "end": {
+              "line": 16,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Type \"Unknown | dmp[MPQ] | dmp[MPZ]\" is not assignable to declared type \"MPQ\"\n  Type \"Unknown | dmp[MPQ] | dmp[MPZ]\" is not assignable to type \"MPQ\"\n    \"list[dmp[MPQ]]\" is not assignable to \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 20
+            },
+            "end": {
+              "line": 17,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Type \"Unknown | dmp[MPQ] | dmp[MPZ]\" is not assignable to declared type \"MPZ\"\n  Type \"Unknown | dmp[MPQ] | dmp[MPZ]\" is not assignable to type \"MPZ\"\n    \"list[dmp[MPQ]]\" is not assignable to \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 19
+            },
+            "end": {
+              "line": 18,
+              "character": 32
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational\" is \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 16
+            },
+            "end": {
+              "line": 19,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 20,
+              "character": 16
+            },
+            "end": {
+              "line": 20,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"p\" is \"list[dmp[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 16
+            },
+            "end": {
+              "line": 25,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"q\" is \"list[dmp[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 26,
+              "character": 16
+            },
+            "end": {
+              "line": 26,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"domain\" is \"Domain[MPQ] | Ring[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 16
+            },
+            "end": {
+              "line": 32,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Domain[MPQ] | Ring[MPZ]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"Domain[MPQ] | Ring[MPZ]\" is not assignable to type \"Domain[MPQ]\"\n    \"Ring[MPZ]\" is not assignable to \"Domain[MPQ]\"\n      Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 28
+            },
+            "end": {
+              "line": 33,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  \"IntegerRing\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 28
+            },
+            "end": {
+              "line": 34,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 0,
+        "informationCount": 8,
+        "timeInSec": 1.27
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared\" is \"tuple[MPZ | MPQ | Unknown, list[dmp[MPQ]]] | tuple[MPZ | MPQ | Unknown, list[MPZ]] | tuple[MPZ | MPQ | Unknown, list[MPQ]] | tuple[MPZ | MPQ | Unknown, list[Unknown]] | tuple[MPZ | MPQ | Unknown, list[dmp[MPZ | MPQ | Unknown]] | list[dmp[MPQ]]] | tuple[MPZ | MPQ | Unknown, list[dmp[MPZ]]]\"",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 16
+            },
+            "end": {
+              "line": 14,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared[1]\" is \"list[dmp[MPQ]] | list[MPZ] | list[MPQ] | list[Unknown] | list[dmp[MPZ | MPQ | Unknown]] | list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 16
+            },
+            "end": {
+              "line": 15,
+              "character": 26
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared[1][0]\" is \"dmp[MPQ] | MPZ | MPQ | Unknown | dmp[MPZ | MPQ | Unknown] | dmp[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 16
+            },
+            "end": {
+              "line": 16,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPQ] | MPZ | MPQ | Unknown | dmp[MPZ | MPQ | Unknown] | dmp[MPZ]\" is not assignable to declared type \"MPQ\"\n  Type \"dmp[MPQ] | MPZ | MPQ | Unknown | dmp[MPZ | MPQ | Unknown] | dmp[MPZ]\" is not assignable to type \"MPQ\"\n    \"MPZ\" is not assignable to \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 20
+            },
+            "end": {
+              "line": 17,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPQ] | MPZ | MPQ | Unknown | dmp[MPZ | MPQ | Unknown] | dmp[MPZ]\" is not assignable to declared type \"MPZ\"\n  Type \"dmp[MPQ] | MPZ | MPQ | Unknown | dmp[MPZ | MPQ | Unknown] | dmp[MPZ]\" is not assignable to type \"MPZ\"\n    \"MPQ\" is not assignable to \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 19
+            },
+            "end": {
+              "line": 18,
+              "character": 32
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational\" is \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 16
+            },
+            "end": {
+              "line": 19,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 20,
+              "character": 16
+            },
+            "end": {
+              "line": 20,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"p\" is \"list[dmp[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 16
+            },
+            "end": {
+              "line": 25,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"q\" is \"list[dmp[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 26,
+              "character": 16
+            },
+            "end": {
+              "line": 26,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"domain\" is \"Domain[MPQ] | Ring[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 16
+            },
+            "end": {
+              "line": 32,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Domain[MPQ] | Ring[MPZ]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"Domain[MPQ] | Ring[MPZ]\" is not assignable to type \"Domain[MPQ]\"\n    \"Ring[MPZ]\" is not assignable to \"Domain[MPQ]\"\n      Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 28
+            },
+            "end": {
+              "line": 33,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  \"IntegerRing\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 28
+            },
+            "end": {
+              "line": 34,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 0,
+        "informationCount": 8,
+        "timeInSec": 1.259
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared\" is \"tuple[MPZ | MPQ | Unknown, list[dmp[MPQ]]] | tuple[MPZ | MPQ | Unknown, list[MPZ]] | tuple[MPZ | MPQ | Unknown, list[MPQ]] | tuple[MPZ | MPQ | Unknown, list[Unknown]] | tuple[MPZ | MPQ | Unknown, list[dmp[MPZ | MPQ | Unknown]] | list[dmp[MPQ]]] | tuple[MPZ | MPQ | Unknown, list[dmp[MPZ]]]\"",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 16
+            },
+            "end": {
+              "line": 14,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared[1]\" is \"list[dmp[MPQ]] | list[MPZ] | list[MPQ] | list[Unknown] | list[dmp[MPZ | MPQ | Unknown]] | list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 15,
+              "character": 16
+            },
+            "end": {
+              "line": 15,
+              "character": 26
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"cleared[1][0]\" is \"dmp[MPQ] | MPZ | MPQ | Unknown | dmp[MPZ | MPQ | Unknown] | dmp[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 16
+            },
+            "end": {
+              "line": 16,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPQ] | MPZ | MPQ | Unknown | dmp[MPZ | MPQ | Unknown] | dmp[MPZ]\" is not assignable to declared type \"MPQ\"\n  Type \"dmp[MPQ] | MPZ | MPQ | Unknown | dmp[MPZ | MPQ | Unknown] | dmp[MPZ]\" is not assignable to type \"MPQ\"\n    \"MPZ\" is not assignable to \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 20
+            },
+            "end": {
+              "line": 17,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPQ] | MPZ | MPQ | Unknown | dmp[MPZ | MPQ | Unknown] | dmp[MPZ]\" is not assignable to declared type \"MPZ\"\n  Type \"dmp[MPQ] | MPZ | MPQ | Unknown | dmp[MPZ | MPQ | Unknown] | dmp[MPZ]\" is not assignable to type \"MPZ\"\n    \"MPQ\" is not assignable to \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 19
+            },
+            "end": {
+              "line": 18,
+              "character": 32
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational\" is \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 16
+            },
+            "end": {
+              "line": 19,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 20,
+              "character": 16
+            },
+            "end": {
+              "line": 20,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"p\" is \"list[dmp[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 16
+            },
+            "end": {
+              "line": 25,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"q\" is \"list[dmp[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 26,
+              "character": 16
+            },
+            "end": {
+              "line": 26,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"domain\" is \"Domain[MPQ] | Ring[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 16
+            },
+            "end": {
+              "line": 32,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Domain[MPQ] | Ring[MPZ]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"Domain[MPQ] | Ring[MPZ]\" is not assignable to type \"Domain[MPQ]\"\n    \"Ring[MPZ]\" is not assignable to \"Domain[MPQ]\"\n      Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 28
+            },
+            "end": {
+              "line": 33,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_cancel_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  \"IntegerRing\" is not assignable to \"Domain[MPQ]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPQ\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 28
+            },
+            "end": {
+              "line": 34,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,2102 @@
+{
+  "ids": [
+    340,
+    341,
+    342
+  ],
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+  "fixture_commit": "0ff57981f78f9bc57f395cd727d258d7288c5411",
+  "source_sha256": "ab05bc7dc0a7888411a2fb9fcca510a093e789ce20f62909507775f41c4fb997",
+  "venv": "Q:\\src\\primer-cmp\\base\\projects\\_jax_venv",
+  "versions": {
+    "a28cce407": {
+      "selected": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "jax\\_src\\scipy\\linalg.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "result": {
+          "version": "1.1.414",
+          "time": "1796155435985",
+          "generalDiagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to declared type \"ArrayLike\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"ArrayLike\"\n    Type \"tuple[Array, ...]\" is not assignable to type \"ArrayLike\"\n      \"tuple[Array, ...]\" is not assignable to \"Array\"\n      \"tuple[Array, ...]\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"tuple[Array, ...]\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"tuple[Array, ...]\" is not assignable to \"number[Any, int | float | complex]\"\n      \"tuple[Array, ...]\" is not assignable to \"bool\"\n      \"tuple[Array, ...]\" is not assignable to \"int\"\n  ...",
+              "range": {
+                "start": {
+                  "line": 177,
+                  "character": 6
+                },
+                "end": {
+                  "line": 180,
+                  "character": 32
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 181,
+                  "character": 9
+                },
+                "end": {
+                  "line": 184,
+                  "character": 32
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array | tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array | tuple[Array, Array]\"\n    Type \"tuple[Array, ...]\" is not assignable to type \"Array | tuple[Array, Array]\"\n      \"tuple[Array, ...]\" is not assignable to \"Array\"\n      \"tuple[Array, ...]\" is not assignable to \"tuple[Array, Array]\"\n        Tuple size mismatch; expected 2 but received indeterminate",
+              "range": {
+                "start": {
+                  "line": 440,
+                  "character": 11
+                },
+                "end": {
+                  "line": 443,
+                  "character": 34
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 816,
+                  "character": 9
+                },
+                "end": {
+                  "line": 818,
+                  "character": 39
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n    Type \"Array\" is not assignable to type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n      \"Array\" is not assignable to \"tuple[Array, Array]\"\n      \"Array\" is not assignable to \"tuple[Array, Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 927,
+                  "character": 9
+                },
+                "end": {
+                  "line": 928,
+                  "character": 64
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Overload 1 for \"qr\" overlaps overload 2 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 981,
+                  "character": 4
+                },
+                "end": {
+                  "line": 981,
+                  "character": 6
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Overload 4 for \"qr\" overlaps overload 5 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 997,
+                  "character": 4
+                },
+                "end": {
+                  "line": 997,
+                  "character": 6
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Overload 1 for \"qr_multiply\" overlaps overload 2 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 1102,
+                  "character": 4
+                },
+                "end": {
+                  "line": 1102,
+                  "character": 15
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 1355,
+                  "character": 9
+                },
+                "end": {
+                  "line": 1359,
+                  "character": 32
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 1486,
+                  "character": 11
+                },
+                "end": {
+                  "line": 1488,
+                  "character": 34
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array]\"\n    \"Array\" is not assignable to \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 2199,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2202,
+                  "character": 25
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array]\"\n    \"Array\" is not assignable to \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 2396,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2397,
+                  "character": 70
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2551,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2551,
+                  "character": 82
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2615,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2615,
+                  "character": 22
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2663,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2663,
+                  "character": 51
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2709,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2709,
+                  "character": 30
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2751,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2751,
+                  "character": 22
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2829,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2829,
+                  "character": 30
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 3422,
+                  "character": 9
+                },
+                "end": {
+                  "line": 3424,
+                  "character": 52
+                }
+              },
+              "rule": "reportReturnType"
+            }
+          ],
+          "summary": {
+            "filesAnalyzed": 1,
+            "errorCount": 19,
+            "warningCount": 0,
+            "informationCount": 0,
+            "timeInSec": 3.346
+          }
+        }
+      },
+      "probes": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_probe_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_overlap_controls.py"
+        ],
+        "cwd": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify",
+        "exit": 1,
+        "result": {
+          "version": "1.1.414",
+          "time": "1796155437385",
+          "generalDiagnostics": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_overlap_controls.py",
+              "severity": "error",
+              "message": "Overload 1 for \"safe\" overlaps overload 2 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 4,
+                  "character": 4
+                },
+                "end": {
+                  "line": 4,
+                  "character": 8
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_overlap_controls.py",
+              "severity": "error",
+              "message": "Overload 1 for \"unsafe\" overlaps overload 2 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 12,
+                  "character": 4
+                },
+                "end": {
+                  "line": 12,
+                  "character": 10
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "No overloads for \"qr\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 28,
+                  "character": 4
+                },
+                "end": {
+                  "line": 28,
+                  "character": 38
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"Literal['yes']\" cannot be assigned to parameter \"pivoting\" of type \"bool\" in function \"qr\"\n  \"Literal['yes']\" is not assignable to \"bool\"",
+              "range": {
+                "start": {
+                  "line": 28,
+                  "character": 32
+                },
+                "end": {
+                  "line": 28,
+                  "character": 37
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "No overloads for \"qr_multiply\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 29,
+                  "character": 4
+                },
+                "end": {
+                  "line": 29,
+                  "character": 37
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"Literal['yes']\" cannot be assigned to parameter \"pivoting\" of type \"bool\" in function \"qr_multiply\"\n  \"Literal['yes']\" is not assignable to \"bool\"",
+              "range": {
+                "start": {
+                  "line": 29,
+                  "character": 31
+                },
+                "end": {
+                  "line": 29,
+                  "character": 36
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Type \"tuple[Array, Array, Array]\" is not assignable to declared type \"tuple[Array]\"\n  \"tuple[Array, Array, Array]\" is not assignable to \"tuple[Array]\"\n    Tuple size mismatch; expected 1 but received 3",
+              "range": {
+                "start": {
+                  "line": 30,
+                  "character": 29
+                },
+                "end": {
+                  "line": 30,
+                  "character": 62
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Type \"tuple[Array, Array, Array]\" is not assignable to declared type \"tuple[Array, Array]\"\n  \"tuple[Array, Array, Array]\" is not assignable to \"tuple[Array, Array]\"\n    Tuple size mismatch; expected 2 but received 3",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 42
+                },
+                "end": {
+                  "line": 31,
+                  "character": 74
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "information",
+              "message": "Type of \"wrong_qr\" is \"tuple[Array]\"",
+              "range": {
+                "start": {
+                  "line": 32,
+                  "character": 16
+                },
+                "end": {
+                  "line": 32,
+                  "character": 24
+                }
+              }
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "information",
+              "message": "Type of \"wrong_multiply\" is \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 33,
+                  "character": 16
+                },
+                "end": {
+                  "line": 33,
+                  "character": 30
+                }
+              }
+            }
+          ],
+          "summary": {
+            "filesAnalyzed": 2,
+            "errorCount": 8,
+            "warningCount": 0,
+            "informationCount": 2,
+            "timeInSec": 0.615
+          }
+        }
+      },
+      "cached_full_multiset_equal": true,
+      "selected_only": [],
+      "cached_only": [],
+      "target_matches": {
+        "340": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+            982,
+            5,
+            982,
+            7,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"qr\" overlaps overload 2 and returns an incompatible type"
+          ]
+        ],
+        "341": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+            998,
+            5,
+            998,
+            7,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 4 for \"qr\" overlaps overload 5 and returns an incompatible type"
+          ]
+        ],
+        "342": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+            1103,
+            5,
+            1103,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"qr_multiply\" overlaps overload 2 and returns an incompatible type"
+          ]
+        ]
+      }
+    },
+    "74f48de21": {
+      "selected": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "jax\\_src\\scipy\\linalg.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "result": {
+          "version": "1.1.414",
+          "time": "1796155441936",
+          "generalDiagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to declared type \"ArrayLike\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"ArrayLike\"\n    Type \"tuple[Array, ...]\" is not assignable to type \"ArrayLike\"\n      \"tuple[Array, ...]\" is not assignable to \"Array\"\n      \"tuple[Array, ...]\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"tuple[Array, ...]\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"tuple[Array, ...]\" is not assignable to \"number[Any, int | float | complex]\"\n      \"tuple[Array, ...]\" is not assignable to \"bool\"\n      \"tuple[Array, ...]\" is not assignable to \"int\"\n  ...",
+              "range": {
+                "start": {
+                  "line": 177,
+                  "character": 6
+                },
+                "end": {
+                  "line": 180,
+                  "character": 32
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 181,
+                  "character": 9
+                },
+                "end": {
+                  "line": 184,
+                  "character": 32
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array | tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array | tuple[Array, Array]\"\n    Type \"tuple[Array, ...]\" is not assignable to type \"Array | tuple[Array, Array]\"\n      \"tuple[Array, ...]\" is not assignable to \"Array\"\n      \"tuple[Array, ...]\" is not assignable to \"tuple[Array, Array]\"\n        Tuple size mismatch; expected 2 but received indeterminate",
+              "range": {
+                "start": {
+                  "line": 440,
+                  "character": 11
+                },
+                "end": {
+                  "line": 443,
+                  "character": 34
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 816,
+                  "character": 9
+                },
+                "end": {
+                  "line": 818,
+                  "character": 39
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n    Type \"Array\" is not assignable to type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n      \"Array\" is not assignable to \"tuple[Array, Array]\"\n      \"Array\" is not assignable to \"tuple[Array, Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 927,
+                  "character": 9
+                },
+                "end": {
+                  "line": 928,
+                  "character": 64
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Overload 1 for \"qr\" overlaps overload 2 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 981,
+                  "character": 4
+                },
+                "end": {
+                  "line": 981,
+                  "character": 6
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Overload 4 for \"qr\" overlaps overload 5 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 997,
+                  "character": 4
+                },
+                "end": {
+                  "line": 997,
+                  "character": 6
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Overload 1 for \"qr_multiply\" overlaps overload 2 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 1102,
+                  "character": 4
+                },
+                "end": {
+                  "line": 1102,
+                  "character": 15
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 1355,
+                  "character": 9
+                },
+                "end": {
+                  "line": 1359,
+                  "character": 32
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 1486,
+                  "character": 11
+                },
+                "end": {
+                  "line": 1488,
+                  "character": 34
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array]\"\n    \"Array\" is not assignable to \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 2199,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2202,
+                  "character": 25
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array]\"\n    \"Array\" is not assignable to \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 2396,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2397,
+                  "character": 70
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2551,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2551,
+                  "character": 82
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2615,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2615,
+                  "character": 22
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2663,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2663,
+                  "character": 51
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2709,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2709,
+                  "character": 30
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2751,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2751,
+                  "character": 22
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2829,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2829,
+                  "character": 30
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 3422,
+                  "character": 9
+                },
+                "end": {
+                  "line": 3424,
+                  "character": 52
+                }
+              },
+              "rule": "reportReturnType"
+            }
+          ],
+          "summary": {
+            "filesAnalyzed": 1,
+            "errorCount": 19,
+            "warningCount": 0,
+            "informationCount": 0,
+            "timeInSec": 3.457
+          }
+        }
+      },
+      "probes": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_probe_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_overlap_controls.py"
+        ],
+        "cwd": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify",
+        "exit": 1,
+        "result": {
+          "version": "1.1.414",
+          "time": "1796155443439",
+          "generalDiagnostics": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_overlap_controls.py",
+              "severity": "error",
+              "message": "Overload 1 for \"safe\" overlaps overload 2 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 4,
+                  "character": 4
+                },
+                "end": {
+                  "line": 4,
+                  "character": 8
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_overlap_controls.py",
+              "severity": "error",
+              "message": "Overload 1 for \"unsafe\" overlaps overload 2 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 12,
+                  "character": 4
+                },
+                "end": {
+                  "line": 12,
+                  "character": 10
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "No overloads for \"qr\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 28,
+                  "character": 4
+                },
+                "end": {
+                  "line": 28,
+                  "character": 38
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"Literal['yes']\" cannot be assigned to parameter \"pivoting\" of type \"bool\" in function \"qr\"\n  \"Literal['yes']\" is not assignable to \"bool\"",
+              "range": {
+                "start": {
+                  "line": 28,
+                  "character": 32
+                },
+                "end": {
+                  "line": 28,
+                  "character": 37
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "No overloads for \"qr_multiply\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 29,
+                  "character": 4
+                },
+                "end": {
+                  "line": 29,
+                  "character": 37
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"Literal['yes']\" cannot be assigned to parameter \"pivoting\" of type \"bool\" in function \"qr_multiply\"\n  \"Literal['yes']\" is not assignable to \"bool\"",
+              "range": {
+                "start": {
+                  "line": 29,
+                  "character": 31
+                },
+                "end": {
+                  "line": 29,
+                  "character": 36
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Type \"tuple[Array, Array, Array]\" is not assignable to declared type \"tuple[Array]\"\n  \"tuple[Array, Array, Array]\" is not assignable to \"tuple[Array]\"\n    Tuple size mismatch; expected 1 but received 3",
+              "range": {
+                "start": {
+                  "line": 30,
+                  "character": 29
+                },
+                "end": {
+                  "line": 30,
+                  "character": 62
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Type \"tuple[Array, Array, Array]\" is not assignable to declared type \"tuple[Array, Array]\"\n  \"tuple[Array, Array, Array]\" is not assignable to \"tuple[Array, Array]\"\n    Tuple size mismatch; expected 2 but received 3",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 42
+                },
+                "end": {
+                  "line": 31,
+                  "character": 74
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "information",
+              "message": "Type of \"wrong_qr\" is \"tuple[Array]\"",
+              "range": {
+                "start": {
+                  "line": 32,
+                  "character": 16
+                },
+                "end": {
+                  "line": 32,
+                  "character": 24
+                }
+              }
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "information",
+              "message": "Type of \"wrong_multiply\" is \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 33,
+                  "character": 16
+                },
+                "end": {
+                  "line": 33,
+                  "character": 30
+                }
+              }
+            }
+          ],
+          "summary": {
+            "filesAnalyzed": 2,
+            "errorCount": 8,
+            "warningCount": 0,
+            "informationCount": 2,
+            "timeInSec": 0.726
+          }
+        }
+      },
+      "cached_full_multiset_equal": true,
+      "selected_only": [],
+      "cached_only": [],
+      "target_matches": {
+        "340": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+            982,
+            5,
+            982,
+            7,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"qr\" overlaps overload 2 and returns an incompatible type"
+          ]
+        ],
+        "341": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+            998,
+            5,
+            998,
+            7,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 4 for \"qr\" overlaps overload 5 and returns an incompatible type"
+          ]
+        ],
+        "342": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+            1103,
+            5,
+            1103,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"qr_multiply\" overlaps overload 2 and returns an incompatible type"
+          ]
+        ]
+      }
+    },
+    "fbaf3ddc8": {
+      "selected": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "jax\\_src\\scipy\\linalg.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "result": {
+          "version": "1.1.414",
+          "time": "1796155448150",
+          "generalDiagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to declared type \"ArrayLike\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"ArrayLike\"\n    Type \"tuple[Array, ...]\" is not assignable to type \"ArrayLike\"\n      \"tuple[Array, ...]\" is not assignable to \"Array\"\n      \"tuple[Array, ...]\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"tuple[Array, ...]\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"tuple[Array, ...]\" is not assignable to \"number[Any, int | float | complex]\"\n      \"tuple[Array, ...]\" is not assignable to \"bool\"\n      \"tuple[Array, ...]\" is not assignable to \"int\"\n  ...",
+              "range": {
+                "start": {
+                  "line": 177,
+                  "character": 6
+                },
+                "end": {
+                  "line": 180,
+                  "character": 32
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 181,
+                  "character": 9
+                },
+                "end": {
+                  "line": 184,
+                  "character": 32
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array | tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array | tuple[Array, Array]\"\n    Type \"tuple[Array, ...]\" is not assignable to type \"Array | tuple[Array, Array]\"\n      \"tuple[Array, ...]\" is not assignable to \"Array\"\n      \"tuple[Array, ...]\" is not assignable to \"tuple[Array, Array]\"\n        Tuple size mismatch; expected 2 but received indeterminate",
+              "range": {
+                "start": {
+                  "line": 440,
+                  "character": 11
+                },
+                "end": {
+                  "line": 443,
+                  "character": 34
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 816,
+                  "character": 9
+                },
+                "end": {
+                  "line": 818,
+                  "character": 39
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n    Type \"Array\" is not assignable to type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n      \"Array\" is not assignable to \"tuple[Array, Array]\"\n      \"Array\" is not assignable to \"tuple[Array, Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 927,
+                  "character": 9
+                },
+                "end": {
+                  "line": 928,
+                  "character": 64
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 1355,
+                  "character": 9
+                },
+                "end": {
+                  "line": 1359,
+                  "character": 32
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 1486,
+                  "character": 11
+                },
+                "end": {
+                  "line": 1488,
+                  "character": 34
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array]\"\n    \"Array\" is not assignable to \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 2199,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2202,
+                  "character": 25
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array]\"\n    \"Array\" is not assignable to \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 2396,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2397,
+                  "character": 70
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2551,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2551,
+                  "character": 82
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2615,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2615,
+                  "character": 22
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2663,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2663,
+                  "character": 51
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2709,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2709,
+                  "character": 30
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2751,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2751,
+                  "character": 22
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2829,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2829,
+                  "character": 30
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 3422,
+                  "character": 9
+                },
+                "end": {
+                  "line": 3424,
+                  "character": 52
+                }
+              },
+              "rule": "reportReturnType"
+            }
+          ],
+          "summary": {
+            "filesAnalyzed": 1,
+            "errorCount": 16,
+            "warningCount": 0,
+            "informationCount": 0,
+            "timeInSec": 3.607
+          }
+        }
+      },
+      "probes": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_probe_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_overlap_controls.py"
+        ],
+        "cwd": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify",
+        "exit": 1,
+        "result": {
+          "version": "1.1.414",
+          "time": "1796155449598",
+          "generalDiagnostics": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_overlap_controls.py",
+              "severity": "error",
+              "message": "Overload 1 for \"unsafe\" overlaps overload 2 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 12,
+                  "character": 4
+                },
+                "end": {
+                  "line": 12,
+                  "character": 10
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "No overloads for \"qr\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 28,
+                  "character": 4
+                },
+                "end": {
+                  "line": 28,
+                  "character": 38
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"Literal['yes']\" cannot be assigned to parameter \"pivoting\" of type \"bool\" in function \"qr\"\n  \"Literal['yes']\" is not assignable to \"bool\"",
+              "range": {
+                "start": {
+                  "line": 28,
+                  "character": 32
+                },
+                "end": {
+                  "line": 28,
+                  "character": 37
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "No overloads for \"qr_multiply\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 29,
+                  "character": 4
+                },
+                "end": {
+                  "line": 29,
+                  "character": 37
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"Literal['yes']\" cannot be assigned to parameter \"pivoting\" of type \"bool\" in function \"qr_multiply\"\n  \"Literal['yes']\" is not assignable to \"bool\"",
+              "range": {
+                "start": {
+                  "line": 29,
+                  "character": 31
+                },
+                "end": {
+                  "line": 29,
+                  "character": 36
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Type \"tuple[Array, Array, Array]\" is not assignable to declared type \"tuple[Array]\"\n  \"tuple[Array, Array, Array]\" is not assignable to \"tuple[Array]\"\n    Tuple size mismatch; expected 1 but received 3",
+              "range": {
+                "start": {
+                  "line": 30,
+                  "character": 29
+                },
+                "end": {
+                  "line": 30,
+                  "character": 62
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Type \"tuple[Array, Array, Array]\" is not assignable to declared type \"tuple[Array, Array]\"\n  \"tuple[Array, Array, Array]\" is not assignable to \"tuple[Array, Array]\"\n    Tuple size mismatch; expected 2 but received 3",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 42
+                },
+                "end": {
+                  "line": 31,
+                  "character": 74
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "information",
+              "message": "Type of \"wrong_qr\" is \"tuple[Array]\"",
+              "range": {
+                "start": {
+                  "line": 32,
+                  "character": 16
+                },
+                "end": {
+                  "line": 32,
+                  "character": 24
+                }
+              }
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "information",
+              "message": "Type of \"wrong_multiply\" is \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 33,
+                  "character": 16
+                },
+                "end": {
+                  "line": 33,
+                  "character": 30
+                }
+              }
+            }
+          ],
+          "summary": {
+            "filesAnalyzed": 2,
+            "errorCount": 7,
+            "warningCount": 0,
+            "informationCount": 2,
+            "timeInSec": 0.657
+          }
+        }
+      },
+      "cached_full_multiset_equal": true,
+      "selected_only": [],
+      "cached_only": [],
+      "target_matches": {
+        "340": [],
+        "341": [],
+        "342": []
+      }
+    },
+    "2981f9f1c": {
+      "selected": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "jax\\_src\\scipy\\linalg.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "result": {
+          "version": "1.1.415",
+          "time": "1796155454021",
+          "generalDiagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to declared type \"ArrayLike\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"ArrayLike\"\n    Type \"tuple[Array, ...]\" is not assignable to type \"ArrayLike\"\n      \"tuple[Array, ...]\" is not assignable to \"Array\"\n      \"tuple[Array, ...]\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"tuple[Array, ...]\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"tuple[Array, ...]\" is not assignable to \"number[Any, int | float | complex]\"\n      \"tuple[Array, ...]\" is not assignable to \"bool\"\n      \"tuple[Array, ...]\" is not assignable to \"int\"\n  ...",
+              "range": {
+                "start": {
+                  "line": 177,
+                  "character": 6
+                },
+                "end": {
+                  "line": 180,
+                  "character": 32
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 181,
+                  "character": 9
+                },
+                "end": {
+                  "line": 184,
+                  "character": 32
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array | tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array | tuple[Array, Array]\"\n    Type \"tuple[Array, ...]\" is not assignable to type \"Array | tuple[Array, Array]\"\n      \"tuple[Array, ...]\" is not assignable to \"Array\"\n      \"tuple[Array, ...]\" is not assignable to \"tuple[Array, Array]\"\n        Tuple size mismatch; expected 2 but received indeterminate",
+              "range": {
+                "start": {
+                  "line": 440,
+                  "character": 11
+                },
+                "end": {
+                  "line": 443,
+                  "character": 34
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 816,
+                  "character": 9
+                },
+                "end": {
+                  "line": 818,
+                  "character": 39
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n    Type \"Array\" is not assignable to type \"tuple[Array, Array] | tuple[Array, Array, Array]\"\n      \"Array\" is not assignable to \"tuple[Array, Array]\"\n      \"Array\" is not assignable to \"tuple[Array, Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 927,
+                  "character": 9
+                },
+                "end": {
+                  "line": 928,
+                  "character": 64
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 1355,
+                  "character": 9
+                },
+                "end": {
+                  "line": 1359,
+                  "character": 32
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 1486,
+                  "character": 11
+                },
+                "end": {
+                  "line": 1488,
+                  "character": 34
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array]\"\n    \"Array\" is not assignable to \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 2199,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2202,
+                  "character": 25
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"tuple[Array, Array]\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"tuple[Array, Array]\"\n    \"Array\" is not assignable to \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 2396,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2397,
+                  "character": 70
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2551,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2551,
+                  "character": 82
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2615,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2615,
+                  "character": 22
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2663,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2663,
+                  "character": 51
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2709,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2709,
+                  "character": 30
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2751,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2751,
+                  "character": 22
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 2829,
+                  "character": 9
+                },
+                "end": {
+                  "line": 2829,
+                  "character": 30
+                }
+              },
+              "rule": "reportReturnType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+              "severity": "error",
+              "message": "Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to return type \"Array\"\n  Type \"Any | Unknown | tuple[Array, ...] | Array\" is not assignable to type \"Array\"\n    \"tuple[Array, ...]\" is not assignable to \"Array\"",
+              "range": {
+                "start": {
+                  "line": 3422,
+                  "character": 9
+                },
+                "end": {
+                  "line": 3424,
+                  "character": 52
+                }
+              },
+              "rule": "reportReturnType"
+            }
+          ],
+          "summary": {
+            "filesAnalyzed": 1,
+            "errorCount": 16,
+            "warningCount": 0,
+            "informationCount": 0,
+            "timeInSec": 3.463
+          }
+        }
+      },
+      "probes": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_probe_config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_overlap_controls.py"
+        ],
+        "cwd": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify",
+        "exit": 1,
+        "result": {
+          "version": "1.1.415",
+          "time": "1796155455522",
+          "generalDiagnostics": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_overlap_controls.py",
+              "severity": "error",
+              "message": "Overload 1 for \"unsafe\" overlaps overload 2 and returns an incompatible type",
+              "range": {
+                "start": {
+                  "line": 12,
+                  "character": 4
+                },
+                "end": {
+                  "line": 12,
+                  "character": 10
+                }
+              },
+              "rule": "reportOverlappingOverload"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "No overloads for \"qr\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 28,
+                  "character": 4
+                },
+                "end": {
+                  "line": 28,
+                  "character": 38
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"Literal['yes']\" cannot be assigned to parameter \"pivoting\" of type \"bool\" in function \"qr\"\n  \"Literal['yes']\" is not assignable to \"bool\"",
+              "range": {
+                "start": {
+                  "line": 28,
+                  "character": 32
+                },
+                "end": {
+                  "line": 28,
+                  "character": 37
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "No overloads for \"qr_multiply\" match the provided arguments",
+              "range": {
+                "start": {
+                  "line": 29,
+                  "character": 4
+                },
+                "end": {
+                  "line": 29,
+                  "character": 37
+                }
+              },
+              "rule": "reportCallIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"Literal['yes']\" cannot be assigned to parameter \"pivoting\" of type \"bool\" in function \"qr_multiply\"\n  \"Literal['yes']\" is not assignable to \"bool\"",
+              "range": {
+                "start": {
+                  "line": 29,
+                  "character": 31
+                },
+                "end": {
+                  "line": 29,
+                  "character": 36
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Type \"tuple[Array, Array, Array]\" is not assignable to declared type \"tuple[Array]\"\n  \"tuple[Array, Array, Array]\" is not assignable to \"tuple[Array]\"\n    Tuple size mismatch; expected 1 but received 3",
+              "range": {
+                "start": {
+                  "line": 30,
+                  "character": 29
+                },
+                "end": {
+                  "line": 30,
+                  "character": 62
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "error",
+              "message": "Type \"tuple[Array, Array, Array]\" is not assignable to declared type \"tuple[Array, Array]\"\n  \"tuple[Array, Array, Array]\" is not assignable to \"tuple[Array, Array]\"\n    Tuple size mismatch; expected 2 but received 3",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 42
+                },
+                "end": {
+                  "line": 31,
+                  "character": 74
+                }
+              },
+              "rule": "reportAssignmentType"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "information",
+              "message": "Type of \"wrong_qr\" is \"tuple[Array]\"",
+              "range": {
+                "start": {
+                  "line": 32,
+                  "character": 16
+                },
+                "end": {
+                  "line": 32,
+                  "character": 24
+                }
+              }
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_qr_type_probe.py",
+              "severity": "information",
+              "message": "Type of \"wrong_multiply\" is \"tuple[Array, Array]\"",
+              "range": {
+                "start": {
+                  "line": 33,
+                  "character": 16
+                },
+                "end": {
+                  "line": 33,
+                  "character": 30
+                }
+              }
+            }
+          ],
+          "summary": {
+            "filesAnalyzed": 2,
+            "errorCount": 7,
+            "warningCount": 0,
+            "informationCount": 2,
+            "timeInSec": 0.637
+          }
+        }
+      },
+      "cached_full_multiset_equal": true,
+      "selected_only": [],
+      "cached_only": [],
+      "target_matches": {
+        "340": [],
+        "341": [],
+        "342": []
+      }
+    }
+  },
+  "parent_commit_delta": {
+    "removed": [
+      [
+        "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+        982,
+        5,
+        982,
+        7,
+        "error",
+        "reportOverlappingOverload",
+        "Overload 1 for \"qr\" overlaps overload 2 and returns an incompatible type"
+      ],
+      [
+        "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+        998,
+        5,
+        998,
+        7,
+        "error",
+        "reportOverlappingOverload",
+        "Overload 4 for \"qr\" overlaps overload 5 and returns an incompatible type"
+      ],
+      [
+        "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\scipy\\linalg.py",
+        1103,
+        5,
+        1103,
+        16,
+        "error",
+        "reportOverlappingOverload",
+        "Overload 1 for \"qr_multiply\" overlaps overload 2 and returns an incompatible type"
+      ]
+    ],
+    "added": []
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rings.py": "79e686e920eb9347189e1f734aa7c4ce58e392a70c9a558e2cc9460e8ab5eebb",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\compatibility.py": "03344e41aa053b8465d1f2dbe042d04af3d00d8f0a36788b6f36fab3d33e6a3a",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_rings.py": "930fea77c3a31ef7bafcbd870b8b01228fe57574b7b040e80a6360d02e26417c"
+  },
+  "original_tests": {
+    "test_PolyElement___add__": "passed traced and untraced",
+    "test_PolyElement___sub__": "passed traced and untraced",
+    "test_PolyElement___mul__": "passed traced and untraced",
+    "test_PolyElement___pow__": "passed traced and untraced",
+    "test_PolyElement_resultant": "passed traced and untraced",
+    "test_PolyElement_discriminant": "passed traced and untraced"
+  },
+  "returns": [
+    {
+      "case": "test_PolyElement_resultant",
+      "method": "resultant",
+      "line": 3049,
+      "polynomial": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "x**2 - 2*x + 1",
+        "ring": "Polynomial ring in x over ZZ with lex order"
+      },
+      "coefficient_domain": "ZZ",
+      "result": {
+        "type": "builtins.int",
+        "value": "0",
+        "ring": null
+      },
+      "result_in_coefficient_domain": true
+    },
+    {
+      "case": "test_PolyElement_discriminant",
+      "method": "discriminant",
+      "line": 3052,
+      "polynomial": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "x**3 + 3*x**2 + 9*x - 13",
+        "ring": "Polynomial ring in x over ZZ with lex order"
+      },
+      "coefficient_domain": "ZZ",
+      "result": {
+        "type": "builtins.int",
+        "value": "-11664",
+        "ring": null
+      },
+      "result_in_coefficient_domain": true
+    },
+    {
+      "case": "test_PolyElement_discriminant",
+      "method": "discriminant",
+      "line": 3052,
+      "polynomial": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "a*x**2 + b*x + c",
+        "ring": "Polynomial ring in x over ZZ[a,b,c] with lex order"
+      },
+      "coefficient_domain": "ZZ[a,b,c]",
+      "result": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "-4*a*c + b**2",
+        "ring": "Polynomial ring in a, b, c over ZZ with lex order"
+      },
+      "result_in_coefficient_domain": true
+    },
+    {
+      "case": "multivariate",
+      "method": "resultant",
+      "line": 3049,
+      "polynomial": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "x**2 + y",
+        "ring": "Polynomial ring in x, y over ZZ with lex order"
+      },
+      "coefficient_domain": "ZZ",
+      "result": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "y + 1",
+        "ring": "Polynomial ring in y over ZZ with lex order"
+      },
+      "result_in_coefficient_domain": false
+    },
+    {
+      "case": "multivariate",
+      "method": "discriminant",
+      "line": 3052,
+      "polynomial": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "x**2 + y",
+        "ring": "Polynomial ring in x, y over ZZ with lex order"
+      },
+      "coefficient_domain": "ZZ",
+      "result": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "-4*y",
+        "ring": "Polynomial ring in y over ZZ with lex order"
+      },
+      "result_in_coefficient_domain": false
+    },
+    {
+      "case": "nested_coefficient_ring",
+      "method": "resultant",
+      "line": 3049,
+      "polynomial": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "x**2 + u*x + 1",
+        "ring": "Polynomial ring in x over ZZ[u] with lex order"
+      },
+      "coefficient_domain": "ZZ[u]",
+      "result": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "-u + 2",
+        "ring": "Polynomial ring in u over ZZ with lex order"
+      },
+      "result_in_coefficient_domain": true
+    },
+    {
+      "case": "nested_coefficient_ring",
+      "method": "discriminant",
+      "line": 3052,
+      "polynomial": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "x**2 + u*x + 1",
+        "ring": "Polynomial ring in x over ZZ[u] with lex order"
+      },
+      "coefficient_domain": "ZZ[u]",
+      "result": {
+        "type": "sympy.polys.rings.PolyElement",
+        "value": "u**2 - 4",
+        "ring": "Polynomial ring in u over ZZ with lex order"
+      },
+      "result_in_coefficient_domain": true
+    }
+  ],
+  "limitations": [
+    "Pinned checkout lacks sympy._version; the harness supplies in-memory version metadata.",
+    "Original tests were called directly, not through the full pytest suite.",
+    "Runtime examples illustrate domain relationships, not static generic soundness for all domains."
+  ]
+}

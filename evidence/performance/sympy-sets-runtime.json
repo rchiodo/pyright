@@ -1,0 +1,114 @@
+{
+  "passing_original_tests": [
+    "test_ProductSet",
+    "test_product_basic",
+    "test_issue_18505",
+    "test_issue_24726"
+  ],
+  "line_hits": {
+    "673": 1,
+    "674": 1,
+    "675": 1,
+    "1623": 2,
+    "1624": 1,
+    "1914": 1,
+    "1183": 1
+  },
+  "membership_calls": {
+    "673": [
+      {
+        "receiver": {
+          "type": "ProductSet",
+          "value": "ProductSet(ProductSet(Reals, Reals), Reals)",
+          "is_set": true
+        },
+        "operand_repr": "((1, 2), 3)"
+      }
+    ],
+    "674": [
+      {
+        "receiver": {
+          "type": "ProductSet",
+          "value": "ProductSet(ProductSet(Reals, Reals), Reals)",
+          "is_set": true
+        },
+        "operand_repr": "(1, (2, 3))"
+      }
+    ],
+    "675": [
+      {
+        "receiver": {
+          "type": "ProductSet",
+          "value": "ProductSet(Reals, ProductSet(Reals, Reals))",
+          "is_set": true
+        },
+        "operand_repr": "(1, (2, 3))"
+      }
+    ],
+    "1183": [
+      {
+        "receiver": {
+          "type": "ProductSet",
+          "value": "ProductSet(ProductSet({H, T}, {1, 2, 3, 4, 5, 6}), {1, 2, 3, 4, 5, 6})",
+          "is_set": true
+        },
+        "operand_repr": "(('H', 3), 3)"
+      }
+    ]
+  },
+  "image_constructor_returns": {
+    "1623": [
+      {
+        "type": "ImageSet",
+        "value": "ImageSet(Lambda(n, sqrt(pi*n/2 + pi/2 - 1)), Integers)",
+        "is_set": true
+      }
+    ],
+    "1624": [
+      {
+        "type": "ImageSet",
+        "value": "ImageSet(Lambda(n, sqrt(pi*n/2 + pi/2 - 1)), Integers)",
+        "is_set": true
+      }
+    ]
+  },
+  "odd_integers": [
+    {
+      "type": "ImageSet",
+      "value": "ImageSet(Lambda(n, 2*n + 1), Integers)",
+      "is_set": true
+    }
+  ],
+  "imageset_controls": {
+    "identity": {
+      "type": "Integers",
+      "value": "Integers",
+      "is_set": true
+    },
+    "constant": {
+      "type": "FiniteSet",
+      "value": "{2}",
+      "is_set": true
+    },
+    "general": {
+      "type": "ImageSet",
+      "value": "ImageSet(Lambda(n, n + 1), Integers)",
+      "is_set": true
+    },
+    "invalid_inputs": {
+      "identity_non_set": "TypeError: Set arguments to ImageSet should of type Set",
+      "constant_non_set": "TypeError: Set arguments to ImageSet should of type Set",
+      "general_non_set": "TypeError: Set arguments to ImageSet should of type Set"
+    }
+  },
+  "finite_set_nested_tuple_controls": {
+    "nested_int_tuple_member": true,
+    "nested_string_tuple_member": true
+  },
+  "scope_and_limits": [
+    "The four original tests pass and trace every changed location. Recorded membership operands are the original Python values, and the ImageSet constructor returns and odd_integers receiver are observed in the test itself.",
+    "Set.__contains__ is annotated for Basic, complex, or a flat tuple of those; the nested Python tuples and string components in the literal tests are not covered by that declared signature even though these concrete operations work.",
+    "ImageSet explicitly rejects non-Set base arguments; selected identity, constant, and general cases return Set instances. These are selected controls, not a proof of every external custom subclass.",
+    "The generated sympy._version module is injected in memory because the primer fixture checkout lacks it."
+  ]
+}

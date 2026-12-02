@@ -1,0 +1,23 @@
+{
+  "random": {
+    "input_type": "MatMul",
+    "type": "ExpectationMatrix",
+    "shape": [
+      "2",
+      "1"
+    ]
+  },
+  "nonrandom": {
+    "input_type": "MutableDenseMatrix",
+    "type": "ImmutableDenseMatrix",
+    "shape": [
+      "2",
+      "1"
+    ]
+  },
+  "plain_basic_shape_error": "AttributeError: 'Basic' object has no attribute 'shape'",
+  "limitations": [
+    "The original random input is a fixed fixture; the nonrandom and Basic controls are separate arguments.",
+    "A generated sympy._version shim is inserted in memory for the primer checkout."
+  ]
+}

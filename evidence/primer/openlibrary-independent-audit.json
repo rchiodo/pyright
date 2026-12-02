@@ -1,0 +1,28 @@
+{
+  "bounded_compatibility_regression_ids": [
+    1259,
+    1260,
+    1261
+  ],
+  "checks": {
+    "original_selected_files_match_available_cached_sweeps": true,
+    "exact_parent_commit_deltas_contain_only_these_additions": true,
+    "noninterfering_query_overlay_preserves_all_original_diagnostics": true,
+    "interfering_query_assignment_overlay_not_used_as_evidence": true,
+    "dump_overlay_preserves_all_original_diagnostics": true,
+    "normal_query_pagination_and_dump_inputs_executed": true,
+    "malformed_query_and_bytes_stream_controls_executed": true,
+    "reduced_query_and_dump_reproduce_both_transitions_and_execute": true
+  },
+  "qualifications": [
+    "The candidate query's declared inferred union includes unsized alternatives; the new warning is false for the exercised documented key-only pagination path, not for arbitrary responses.",
+    "The static exact parent query sweep is absent, but direct original-file replay succeeded.",
+    "The commit-level mechanism for query inference changing remains unproven; reveal insertion at the assignment suppresses the warning and is not a valid unchanged diagnostic overlay.",
+    "For dump, ordinary binary streams fail earlier, but a constructed bytes subclass reaches and fails the reported join; it is not correct to say bytes are universally impossible.",
+    "Request, server and store boundaries were constructed; no production server, database, network or full dump ran. Unrelated imports were stubbed.",
+    "Independent runtime was Python 3.11.15 and matched the primer's static Python 3.11 target."
+  ],
+  "static": "openlibrary-independent-static.json",
+  "runtime": "openlibrary-query-dump-runtime.json",
+  "minimal": "openlibrary-query-dump-minimal-replay.json"
+}

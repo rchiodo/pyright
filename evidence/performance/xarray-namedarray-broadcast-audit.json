@@ -1,0 +1,332 @@
+{
+  "record": {
+    "id": 177,
+    "proj": "xarray",
+    "file": "xarray/namedarray/core.py",
+    "line": 1231,
+    "col": 16,
+    "attr": "b57fefae2",
+    "kind": "removed",
+    "old": "Type \"NamedArray[Unknown, dtype[Unknown], DimType_co@NamedArray]\" is not assignable to return type \"NamedArray[Any, DType_co@NamedArray, DimType_co@NamedArray]\"\n  \"NamedArray[Unknown, dtype[Unknown], DimType_co@NamedArray]\" is not assignable to \"NamedArray[Any, DType_co@NamedArray, DimType_co@NamedArray]\"\n    Type parameter \"DType_co@NamedArray\" is covariant, but \"dtype[Unknown]\" is not a subtype of \"DType_co@NamedArray\"\n      Type \"dtype[Unknown]\" is not assignable to type \"DType_co@NamedArray\"",
+    "new": null,
+    "category": "unverified",
+    "reason": "group sampled only",
+    "attribution": "exact"
+  },
+  "source_files": [
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\namedarray\\core.py",
+      "sha256": "5e689b14969953d635dccbb98da64f597c28b2b4c9463969dcbace5268940fe6"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+      "sha256": "83a9594cf7962039745cf91c62f79ef3527dcb793c036dc0854d1e10e02b09c2"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_namedarray.py",
+      "sha256": "26d0d453a9fa597659c03f982172d792fca5df0713c777b1f0dd8efca4ff30df"
+    }
+  ],
+  "cached_sweeps": {
+    "a28cce407": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\xarray.json",
+    "bd343ad2a": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\xarray.json",
+    "b57fefae2": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\xarray.json",
+    "2981f9f1c": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\xarray.json"
+  },
+  "same_position_diagnostics": {
+    "a28cce407": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\namedarray\\core.py",
+        "severity": "error",
+        "message": "Type \"NamedArray[Unknown, dtype[Unknown], DimType_co@NamedArray]\" is not assignable to return type \"NamedArray[Any, DType_co@NamedArray, DimType_co@NamedArray]\"\n  \"NamedArray[Unknown, dtype[Unknown], DimType_co@NamedArray]\" is not assignable to \"NamedArray[Any, DType_co@NamedArray, DimType_co@NamedArray]\"\n    Type parameter \"DType_co@NamedArray\" is covariant, but \"dtype[Unknown]\" is not a subtype of \"DType_co@NamedArray\"\n      Type \"dtype[Unknown]\" is not assignable to type \"DType_co@NamedArray\"",
+        "range": {
+          "start": {
+            "line": 1230,
+            "character": 15
+          },
+          "end": {
+            "line": 1230,
+            "character": 54
+          }
+        },
+        "rule": "reportReturnType"
+      }
+    ],
+    "bd343ad2a": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\namedarray\\core.py",
+        "severity": "error",
+        "message": "Type \"NamedArray[Unknown, dtype[Unknown], DimType_co@NamedArray]\" is not assignable to return type \"NamedArray[Any, DType_co@NamedArray, DimType_co@NamedArray]\"\n  \"NamedArray[Unknown, dtype[Unknown], DimType_co@NamedArray]\" is not assignable to \"NamedArray[Any, DType_co@NamedArray, DimType_co@NamedArray]\"\n    Type parameter \"DType_co@NamedArray\" is covariant, but \"dtype[Unknown]\" is not a subtype of \"DType_co@NamedArray\"\n      Type \"dtype[Unknown]\" is not assignable to type \"DType_co@NamedArray\"",
+        "range": {
+          "start": {
+            "line": 1230,
+            "character": 15
+          },
+          "end": {
+            "line": 1230,
+            "character": 54
+          }
+        },
+        "rule": "reportReturnType"
+      }
+    ],
+    "b57fefae2": [],
+    "2981f9f1c": []
+  },
+  "runtime": {
+    "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\rchiodo\\AppData\\Roaming\\uv\\python\\cpython-3.12.13-windows-x86_64-none\\python.exe",
+    "xarray_source": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\__init__.py",
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "dask": "2026.11.0"
+    },
+    "original_tests": {
+      "test_broadcast_to[3 variants]": "passed",
+      "test_broadcast_to_errors": "passed"
+    },
+    "calls_at_diagnostic_location": [
+      {
+        "scenario": "original_{'x': 2, 'y': 5}",
+        "line": 1230,
+        "input_type": "numpy.ndarray",
+        "input_dtype": "float64",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "float64",
+        "shape": [
+          2,
+          5
+        ]
+      },
+      {
+        "scenario": "original_{'x': 2, 'y': 5, 'z': 2}",
+        "line": 1230,
+        "input_type": "numpy.ndarray",
+        "input_dtype": "float64",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "float64",
+        "shape": [
+          2,
+          2,
+          5
+        ]
+      },
+      {
+        "scenario": "original_{'w': 1, 'x': 2, 'y': 5}",
+        "line": 1230,
+        "input_type": "numpy.ndarray",
+        "input_dtype": "float64",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "float64",
+        "shape": [
+          1,
+          2,
+          5
+        ]
+      },
+      {
+        "scenario": "numpy_int8",
+        "line": 1230,
+        "input_type": "numpy.ndarray",
+        "input_dtype": "int8",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "int8",
+        "shape": [
+          2,
+          5
+        ]
+      },
+      {
+        "scenario": "dask_int8",
+        "line": 1230,
+        "input_type": "dask.array.core.Array",
+        "input_dtype": "int8",
+        "output_type": "dask.array.core.Array",
+        "output_dtype": "int8",
+        "shape": [
+          2,
+          5
+        ]
+      },
+      {
+        "scenario": "numpy_int64",
+        "line": 1230,
+        "input_type": "numpy.ndarray",
+        "input_dtype": "int64",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "int64",
+        "shape": [
+          2,
+          5
+        ]
+      },
+      {
+        "scenario": "dask_int64",
+        "line": 1230,
+        "input_type": "dask.array.core.Array",
+        "input_dtype": "int64",
+        "output_type": "dask.array.core.Array",
+        "output_dtype": "int64",
+        "shape": [
+          2,
+          5
+        ]
+      },
+      {
+        "scenario": "numpy_float32",
+        "line": 1230,
+        "input_type": "numpy.ndarray",
+        "input_dtype": "float32",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "float32",
+        "shape": [
+          2,
+          5
+        ]
+      },
+      {
+        "scenario": "dask_float32",
+        "line": 1230,
+        "input_type": "dask.array.core.Array",
+        "input_dtype": "float32",
+        "output_type": "dask.array.core.Array",
+        "output_dtype": "float32",
+        "shape": [
+          2,
+          5
+        ]
+      },
+      {
+        "scenario": "numpy_float64",
+        "line": 1230,
+        "input_type": "numpy.ndarray",
+        "input_dtype": "float64",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "float64",
+        "shape": [
+          2,
+          5
+        ]
+      },
+      {
+        "scenario": "dask_float64",
+        "line": 1230,
+        "input_type": "dask.array.core.Array",
+        "input_dtype": "float64",
+        "output_type": "dask.array.core.Array",
+        "output_dtype": "float64",
+        "shape": [
+          2,
+          5
+        ]
+      },
+      {
+        "scenario": "custom_dtype_changing_namespace",
+        "line": 1230,
+        "input_type": "__main__.ArrayWithChangingNamespace",
+        "input_dtype": "int64",
+        "output_type": "numpy.ndarray",
+        "output_dtype": "float64",
+        "shape": [
+          2,
+          5
+        ]
+      }
+    ],
+    "numpy_and_dask_dtype_controls": {
+      "numpy_int8": {
+        "input_dtype": "int8",
+        "output_dtype": "int8"
+      },
+      "dask_int8": {
+        "input_dtype": "int8",
+        "output_dtype": "int8"
+      },
+      "numpy_int64": {
+        "input_dtype": "int64",
+        "output_dtype": "int64"
+      },
+      "dask_int64": {
+        "input_dtype": "int64",
+        "output_dtype": "int64"
+      },
+      "numpy_float32": {
+        "input_dtype": "float32",
+        "output_dtype": "float32"
+      },
+      "dask_float32": {
+        "input_dtype": "float32",
+        "output_dtype": "float32"
+      },
+      "numpy_float64": {
+        "input_dtype": "float64",
+        "output_dtype": "float64"
+      },
+      "dask_float64": {
+        "input_dtype": "float64",
+        "output_dtype": "float64"
+      }
+    },
+    "custom_dtype_changing_namespace": {
+      "input_dtype": "int64",
+      "output_dtype": "float64"
+    },
+    "scope": "Runs original test methods directly in an isolated Python 3.12 process, not pytest. The actual DaskManager is registered in memory because the source checkout lacks installed xarray entry-point metadata. Runtime dependencies differ from the primer's Python 3.11 and pandas-stubs-only environment. The deliberately dtype-changing custom namespace is a constructed control, not an observed normal backend."
+  },
+  "runtime_path": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray-namedarray-broadcast-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_namedarray_broadcast_runtime.py",
+  "static_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_namedarray_broadcast_type_probe.py",
+  "independent_static_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-namedarray-broadcast-probe-independent.json",
+  "independent_original_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-remaining-original-replay.json",
+  "independent_original_replay_summary": {
+    "a28cce407": {
+      "diagnostic_count": 71,
+      "cached_equal_file": true,
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "INPUT": "Type of \"self._data\" is \"arrayfunction[Any, DType_co@NamedArray] | arrayapi[Any, DType_co@NamedArray]\"",
+        "BROADCAST_DATA": "Type of \"data\" is \"ndarray[tuple[Any, ...], dtype[Unknown]] | Unknown\"",
+        "NEW_RESULT": "Type of \"self._new(data=data, dims=ordered_dims)\" is \"NamedArray[Unknown, dtype[Unknown], DimType_co@NamedArray]\""
+      }
+    },
+    "bd343ad2a": {
+      "diagnostic_count": 71,
+      "cached_equal_file": true,
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "INPUT": "Type of \"self._data\" is \"arrayfunction[Any, DType_co@NamedArray] | arrayapi[Any, DType_co@NamedArray]\"",
+        "BROADCAST_DATA": "Type of \"data\" is \"ndarray[tuple[Any, ...], dtype[Unknown]] | Unknown\"",
+        "NEW_RESULT": "Type of \"self._new(data=data, dims=ordered_dims)\" is \"NamedArray[Unknown, dtype[Unknown], DimType_co@NamedArray]\""
+      }
+    },
+    "b57fefae2": {
+      "diagnostic_count": 70,
+      "cached_equal_file": true,
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "INPUT": "Type of \"self._data\" is \"arrayfunction[Any, DType_co@NamedArray] | arrayapi[Any, DType_co@NamedArray]\"",
+        "BROADCAST_DATA": "Type of \"data\" is \"Unknown\"",
+        "NEW_RESULT": "Type of \"self._new(data=data, dims=ordered_dims)\" is \"NamedArray[ShapeType_co@NamedArray, DType_co@NamedArray, DimType_co@NamedArray]\""
+      }
+    },
+    "2981f9f1c": {
+      "diagnostic_count": 70,
+      "cached_equal_file": true,
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "INPUT": "Type of \"self._data\" is \"arrayfunction[Any, DType_co@NamedArray] | arrayapi[Any, DType_co@NamedArray]\"",
+        "BROADCAST_DATA": "Type of \"data\" is \"Unknown\"",
+        "NEW_RESULT": "Type of \"self._new(data=data, dims=ordered_dims)\" is \"NamedArray[ShapeType_co@NamedArray, DType_co@NamedArray, DimType_co@NamedArray]\""
+      }
+    }
+  },
+  "array_api_requirement": "https://data-apis.org/array-api/latest/API_specification/generated/array_api.broadcast_to.html",
+  "observations": [
+    "The original diagnostic is present in release and parent and absent in commit and main cached sweeps at its exact starting position.",
+    "Original numpy-backed NamedArray broadcast success and error tests pass. Eight NumPy and Dask controls preserve int8, int64, float32 and float64 dtypes and produce the expected broadcast values.",
+    "A deliberately dtype-changing custom array namespace produces float64 from int64 data; it violates the Array API requirement that broadcast_to return the same dtype. This demonstrates a dynamic limitation for a nonconforming backend, not an observed normal backend.",
+    "All four selected-file replays exactly match their cached full-file diagnostic multisets, and every overlay preserves ordinary diagnostics. At the helper boundary, the candidate infers data as Unknown and selects a dtype-preserving _new result; this is not direct evidence that broadcast dtype was tracked through the helper.",
+    "The separate typed-caller probe gives identical int64 and float32 results and incompatible-assignment errors on all builds. This tests the public annotation, not internal helper inference. Runtime libraries differ from the primer environment."
+  ]
+}

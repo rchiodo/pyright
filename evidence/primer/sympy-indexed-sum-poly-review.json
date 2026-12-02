@@ -1,0 +1,51 @@
+{
+  "indexed_expected_ids": [
+    1580,
+    1581,
+    1582,
+    1583,
+    2949,
+    2950
+  ],
+  "polynomial_undetermined_ids": [
+    1889,
+    1890,
+    3022,
+    3023,
+    3024
+  ],
+  "indexed_runtime_counts": {
+    "1049": 4,
+    "1050": 4,
+    "1053": 3,
+    "1054": 3
+  },
+  "indexed_pairing": {
+    "old_sum_record": 1580,
+    "same_sum_new_record": 2949,
+    "new_header_record": 1580,
+    "different_end_range_and_rule": true
+  },
+  "polynomial_exponent_types": {
+    "sympy.core.numbers.Half": 14,
+    "sympy.core.numbers.One": 27,
+    "sympy.core.numbers.Rational": 2,
+    "sympy.core.numbers.NegativeOne": 1
+  },
+  "first_line_deltas": {
+    "indexed": {
+      "added": 6,
+      "removed": 4
+    },
+    "polynomial": {
+      "added": 5,
+      "removed": 2
+    }
+  },
+  "limitations": [
+    "Indexed native-int replacements work at the selected runtime call sites but violate the declared xreplace overloads; the mapping diagnostics already existed.",
+    "The indexed message pairing changed because records were normalized by start position; no sum diagnostic disappeared.",
+    "The two observed polynomial ratios are Expr; a non-atomic generator fails before a Poly ratio can reach either operation.",
+    "Synthetic custom Expr exponents fail at the line-6982 filters, not at the line-6981 q expression; these overrides may violate SymPy's implicit factor invariants."
+  ]
+}

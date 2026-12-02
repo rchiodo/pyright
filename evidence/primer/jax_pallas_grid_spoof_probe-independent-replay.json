@@ -1,0 +1,350 @@
+{
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+  "probe_sha256": "d68a210afe3341d8f7dae3df9353cc5879b512f64458caf857af56277387144e",
+  "config": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_linear_solve_pyrightconfig.json",
+  "config_sha256": "386044b2fe19e57834f68f067819a77e81bc53c931d337be1e355fb8a7dbac83",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_linear_solve_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796217084221",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "information",
+            "message": "Type of \"grid\" is \"<subclass of tuple[tuple[GridName, int], ...] and int> | <subclass of tuple[GridElement, ...] and int>\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 20
+              },
+              "end": {
+                "line": 18,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Type of \"missing_grid_probe\" is unknown",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 8
+              },
+              "end": {
+                "line": 19,
+                "character": 31
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"missing_grid_probe\" for class \"<subclass of tuple[tuple[GridName, int], ...] and int>\"\n  Attribute \"missing_grid_probe\" is unknown",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 13
+              },
+              "end": {
+                "line": 19,
+                "character": 31
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"missing_grid_probe\" for class \"<subclass of tuple[GridElement, ...] and int>\"\n  Attribute \"missing_grid_probe\" is unknown",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 13
+              },
+              "end": {
+                "line": 19,
+                "character": 31
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[Literal['invalid']]\" cannot be assigned to parameter \"grid\" of type \"Grid\" in function \"__init__\"\n  Type \"tuple[Literal['invalid']]\" is not assignable to type \"Grid\"\n    \"tuple[Literal['invalid']]\" is not assignable to \"tuple[tuple[GridName, int], ...]\"\n      Tuple entry 1 is incorrect type\n        \"Literal['invalid']\" is not assignable to \"tuple[GridName, int]\"\n    \"tuple[Literal['invalid']]\" is not assignable to \"tuple[GridElement, ...]\"\n      Tuple entry 1 is incorrect type\n        Type \"Literal['invalid']\" is not assignable to type \"GridElement\"\n          \"Literal['invalid']\" is not assignable to \"int\"\n  ...",
+            "range": {
+              "start": {
+                "line": 28,
+                "character": 13
+              },
+              "end": {
+                "line": 28,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 4,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 1.847
+        }
+      }
+    },
+    "ff00b031c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\exact-parent-ff00\\packages\\pyright-internal\\typeshed-fallback",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_linear_solve_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796217087273",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "information",
+            "message": "Type of \"grid\" is \"<subclass of tuple[tuple[GridName, int], ...] and int> | <subclass of tuple[GridElement, ...] and int>\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 20
+              },
+              "end": {
+                "line": 18,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Type of \"missing_grid_probe\" is unknown",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 8
+              },
+              "end": {
+                "line": 19,
+                "character": 31
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"missing_grid_probe\" for class \"<subclass of tuple[tuple[GridName, int], ...] and int>\"\n  Attribute \"missing_grid_probe\" is unknown",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 13
+              },
+              "end": {
+                "line": 19,
+                "character": 31
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Cannot access attribute \"missing_grid_probe\" for class \"<subclass of tuple[GridElement, ...] and int>\"\n  Attribute \"missing_grid_probe\" is unknown",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 13
+              },
+              "end": {
+                "line": 19,
+                "character": 31
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[Literal['invalid']]\" cannot be assigned to parameter \"grid\" of type \"Grid\" in function \"__init__\"\n  Type \"tuple[Literal['invalid']]\" is not assignable to type \"Grid\"\n    \"tuple[Literal['invalid']]\" is not assignable to \"tuple[tuple[GridName, int], ...]\"\n      Tuple entry 1 is incorrect type\n        \"Literal['invalid']\" is not assignable to \"tuple[GridName, int]\"\n    \"tuple[Literal['invalid']]\" is not assignable to \"tuple[GridElement, ...]\"\n      Tuple entry 1 is incorrect type\n        Type \"Literal['invalid']\" is not assignable to type \"GridElement\"\n          \"Literal['invalid']\" is not assignable to \"int\"\n  ...",
+            "range": {
+              "start": {
+                "line": 28,
+                "character": 13
+              },
+              "end": {
+                "line": 28,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 4,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 1.938
+        }
+      }
+    },
+    "d95fe63b7": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\d95fe63b7\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_linear_solve_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796217089944",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Unnecessary isinstance call; \"Grid\" is never an instance of \"int\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 7
+              },
+              "end": {
+                "line": 17,
+                "character": 28
+              }
+            },
+            "rule": "reportUnnecessaryIsInstance"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[Literal['invalid']]\" cannot be assigned to parameter \"grid\" of type \"Grid\" in function \"__init__\"\n  Type \"tuple[Literal['invalid']]\" is not assignable to type \"Grid\"\n    \"tuple[Literal['invalid']]\" is not assignable to \"tuple[tuple[GridName, int], ...]\"\n      Tuple entry 1 is incorrect type\n        \"Literal['invalid']\" is not assignable to \"tuple[GridName, int]\"\n    \"tuple[Literal['invalid']]\" is not assignable to \"tuple[GridElement, ...]\"\n      Tuple entry 1 is incorrect type\n        Type \"Literal['invalid']\" is not assignable to type \"GridElement\"\n          \"Literal['invalid']\" is not assignable to \"int\"\n  ...",
+            "range": {
+              "start": {
+                "line": 28,
+                "character": 13
+              },
+              "end": {
+                "line": 28,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.617
+        }
+      }
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_linear_solve_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.415",
+        "time": "1796217092541",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Unnecessary isinstance call; \"Grid\" is never an instance of \"int\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 7
+              },
+              "end": {
+                "line": 17,
+                "character": 28
+              }
+            },
+            "rule": "reportUnnecessaryIsInstance"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\jax_pallas_grid_spoof_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"tuple[Literal['invalid']]\" cannot be assigned to parameter \"grid\" of type \"Grid\" in function \"__init__\"\n  Type \"tuple[Literal['invalid']]\" is not assignable to type \"Grid\"\n    \"tuple[Literal['invalid']]\" is not assignable to \"tuple[tuple[GridName, int], ...]\"\n      Tuple entry 1 is incorrect type\n        \"Literal['invalid']\" is not assignable to \"tuple[GridName, int]\"\n    \"tuple[Literal['invalid']]\" is not assignable to \"tuple[GridElement, ...]\"\n      Tuple entry 1 is incorrect type\n        Type \"Literal['invalid']\" is not assignable to type \"GridElement\"\n          \"Literal['invalid']\" is not assignable to \"int\"\n  ...",
+            "range": {
+              "start": {
+                "line": 28,
+                "character": 13
+              },
+              "end": {
+                "line": 28,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 1.594
+        }
+      }
+    }
+  }
+}

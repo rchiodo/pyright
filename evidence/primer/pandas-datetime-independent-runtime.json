@@ -1,0 +1,62 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "Q:\\src\\primer-cmp\\base\\projects\\_pandas-stubs_venv\\Scripts\\python.exe",
+  "pandas": "3.1.1",
+  "numpy": "2.4.6",
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+  "original_test_passed_traced_and_untraced": true,
+  "target_observations": [
+    {
+      "line": 61,
+      "column_dtype": "datetime64[us]",
+      "accessor_type": "DatetimeProperties",
+      "is_combined_instance": false
+    },
+    {
+      "line": 65,
+      "column_dtype": "timedelta64[us]",
+      "accessor_type": "TimedeltaProperties",
+      "is_combined_instance": false
+    },
+    {
+      "line": 70,
+      "column_dtype": "datetime64[us]",
+      "accessor_type": "DatetimeProperties",
+      "is_combined_instance": false,
+      "value": 2025,
+      "dtype": "int32",
+      "value_type": "int32"
+    },
+    {
+      "line": 75,
+      "column_dtype": "timedelta64[us]",
+      "accessor_type": "TimedeltaProperties",
+      "is_combined_instance": false,
+      "value": 1.0,
+      "dtype": "float64",
+      "value_type": "float64"
+    }
+  ],
+  "target_observations_match_coordinator": true,
+  "witness_returns": {
+    "timestamp_branch": 42,
+    "timedelta_branch": 42,
+    "consumers": [
+      2025,
+      1.0
+    ]
+  },
+  "invalid_witness_failures": {
+    "invalid_year_assertion": {
+      "type": "AttributeError",
+      "message": "'TimedeltaProperties' object has no attribute 'year'"
+    },
+    "invalid_seconds_assertion": {
+      "type": "AttributeError",
+      "message": "'DatetimeProperties' object has no attribute 'total_seconds'"
+    }
+  },
+  "minimal_stdout": "valid 2025\nAttributeError 'TimedeltaProperties' object has no attribute 'year'\n",
+  "minimal_stderr": "Runtime type is 'DatetimeProperties'\n",
+  "fixture_dependency_note": "pyproject.toml specifies pandas==3.1.0; the primer venv has 3.1.1."
+}

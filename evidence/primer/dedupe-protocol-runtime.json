@@ -1,0 +1,130 @@
+{
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\dedupe\\dedupe\\api.py",
+  "source_sha256": "15d527f0762820388df94ee710735b10772b6986724782853d2f18effa7dde06",
+  "witnesses": {
+    "int": {
+      "singletons": [
+        [
+          [
+            1,
+            2
+          ],
+          [
+            0.7,
+            0.8
+          ]
+        ],
+        [
+          [
+            3
+          ],
+          [
+            1.0
+          ]
+        ]
+      ],
+      "lookup": [
+        [
+          1,
+          [
+            [
+              2,
+              0.9
+            ]
+          ]
+        ],
+        [
+          2,
+          []
+        ],
+        [
+          3,
+          []
+        ]
+      ],
+      "blocks": [
+        [
+          [
+            [
+              1,
+              {
+                "name": "search"
+              }
+            ],
+            [
+              2,
+              {
+                "name": "indexed"
+              }
+            ]
+          ]
+        ]
+      ]
+    },
+    "str": {
+      "singletons": [
+        [
+          [
+            "a",
+            "b"
+          ],
+          [
+            0.7,
+            0.8
+          ]
+        ],
+        [
+          [
+            "c"
+          ],
+          [
+            1.0
+          ]
+        ]
+      ],
+      "lookup": [
+        [
+          "a",
+          [
+            [
+              "b",
+              0.9
+            ]
+          ]
+        ],
+        [
+          "c",
+          []
+        ],
+        [
+          "b",
+          []
+        ]
+      ],
+      "blocks": [
+        [
+          [
+            [
+              "a",
+              {
+                "name": "search"
+              }
+            ],
+            [
+              "b",
+              {
+                "name": "indexed"
+              }
+            ]
+          ]
+        ]
+      ]
+    }
+  },
+  "ordinary_iterator_type": "list_iterator",
+  "limitations": [
+    "Original method bodies were AST-extracted; the full dedupe package is not imported because scikit-learn is absent.",
+    "The blocks witness uses SQLite and original method logic with a synthetic fingerprinter and sqlite_id_type helper.",
+    "Both integer and string controls exercise selected data only and do not establish all project behavior."
+  ]
+}

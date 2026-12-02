@@ -1,0 +1,250 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\tests\\test_function.py": "155773c5d7775a7d16bad8e3ffab0016a82d142d46f64ca70b23eb98612d17af",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_rings.py": "930fea77c3a31ef7bafcbd870b8b01228fe57574b7b040e80a6360d02e26417c",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_simplify.py": "eba2afde550d1420d75fe209b3f9768ccd2c354c1bf53e966a6351cfc2e9a52d"
+  },
+  "original_tests": {
+    "function": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.132,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.05
+    },
+    "rings": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.015,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.014
+    },
+    "simplify": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.037,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.008
+    }
+  },
+  "events": {
+    "variables": [
+      {
+        "receiver": {
+          "type": "sympy.core.function.Subs",
+          "value": "Subs(f(x, y), (x, y), (0, 1))"
+        },
+        "result": {
+          "type": "sympy.core.containers.Tuple",
+          "value": "(x, y)"
+        }
+      }
+    ],
+    "sturm": [
+      {
+        "receiver": {
+          "type": "sympy.polys.rings.PolyElement",
+          "value": "1024/(15625*t**8)*x**5 - 4096/(625*t**8)*x**4 + 32/(15625*t**4)*x**3 - 128/(625*t**4)*x**2 + 1/62500*x - 1/625"
+        },
+        "result_type": {
+          "type": "builtins.list",
+          "value": "[x**3 - 100*x**2 + t**4/64*x - 25*t**4/16, 3*x**2 - 200*x + t**4/64, -(3*t**4 - 640000)/288*x + 25*t**4/18, -(-9*t**12 - 11520000*t**8 - 3686400000000*t**4)/(576*t**8 - 245760000*t**4 + 26214400000000)]"
+        },
+        "result_count": 4
+      }
+    ],
+    "logcombine_result": [
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "1/3"
+        },
+        "other": {
+          "type": "builtins.int",
+          "value": "1"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "value": "log(2**(2/3)*3**(1/3)) + 1/3"
+        },
+        "has_expand": true
+      },
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "1/3"
+        },
+        "other": {
+          "type": "sympy.core.symbol.Symbol",
+          "value": "x"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "value": "x*(log(2**(2/3)*3**(1/3)) + 1/3)"
+        },
+        "has_expand": true
+      },
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "1/3"
+        },
+        "other": {
+          "type": "sympy.core.symbol.Symbol",
+          "value": "A"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "value": "(log(2**(2/3)*3**(1/3)) + 1/3)*A"
+        },
+        "has_expand": true
+      },
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "-2/3"
+        },
+        "other": {
+          "type": "builtins.int",
+          "value": "1"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "value": "-log(2*2**(1/3)*3**(2/3)) - 2/3"
+        },
+        "has_expand": true
+      },
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "-2/3"
+        },
+        "other": {
+          "type": "sympy.core.symbol.Symbol",
+          "value": "x"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "value": "x*(-log(2*2**(1/3)*3**(2/3)) - 2/3)"
+        },
+        "has_expand": true
+      },
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "-2/3"
+        },
+        "other": {
+          "type": "sympy.core.symbol.Symbol",
+          "value": "A"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "value": "(-log(2*2**(1/3)*3**(2/3)) - 2/3)*A"
+        },
+        "has_expand": true
+      }
+    ],
+    "logcombine_operand": [
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "1/3"
+        },
+        "other": {
+          "type": "builtins.int",
+          "value": "1"
+        },
+        "result": {
+          "type": "sympy.functions.elementary.exponential.log",
+          "value": "log(2**(2/3)*3**(1/3))"
+        }
+      },
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "1/3"
+        },
+        "other": {
+          "type": "sympy.core.symbol.Symbol",
+          "value": "x"
+        },
+        "result": {
+          "type": "sympy.functions.elementary.exponential.log",
+          "value": "log(2**(2/3)*3**(1/3))"
+        }
+      },
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "1/3"
+        },
+        "other": {
+          "type": "sympy.core.symbol.Symbol",
+          "value": "A"
+        },
+        "result": {
+          "type": "sympy.functions.elementary.exponential.log",
+          "value": "log(2**(2/3)*3**(1/3))"
+        }
+      },
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "-2/3"
+        },
+        "other": {
+          "type": "builtins.int",
+          "value": "1"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "value": "-log(2*2**(1/3)*3**(2/3))"
+        }
+      },
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "-2/3"
+        },
+        "other": {
+          "type": "sympy.core.symbol.Symbol",
+          "value": "x"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "value": "-log(2*2**(1/3)*3**(2/3))"
+        }
+      },
+      {
+        "coefficient": {
+          "type": "sympy.core.numbers.Rational",
+          "value": "-2/3"
+        },
+        "other": {
+          "type": "sympy.core.symbol.Symbol",
+          "value": "A"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "value": "-log(2*2**(1/3)*3**(2/3))"
+        }
+      }
+    ]
+  },
+  "constructed_controls": {
+    "empty_substitution": {
+      "type": "sympy.core.symbol.Symbol",
+      "value": "x"
+    },
+    "empty_substitution_variables": "'Symbol' object has no attribute 'variables'",
+    "len_basic": "object of type 'Basic' has no len()",
+    "fraction_sturm": "'FracElement' object has no attribute 'sturm'",
+    "plain_assoc_has_expand": false,
+    "complex_infinity_plus_plain_assoc": "unsupported operand type(s) for +: 'ComplexInfinity' and 'AssocOp'"
+  },
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test functions are called directly, not through the whole pytest suite.",
+    "Subs.variables, PolyElement.sturm and the test module's logcombine are wrapped only in memory for the instrumented run; each wrapper calls the original implementation once.",
+    "The empty substitution, Basic, fraction, and plain AssocOp controls are constructed, not the exact fixed fixtures."
+  ]
+}

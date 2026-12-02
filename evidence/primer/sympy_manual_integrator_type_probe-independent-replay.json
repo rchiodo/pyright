@@ -1,0 +1,560 @@
+{
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+  "probe_sha256": "64b7e66c6f17ea2530b19c4295ece934f81d6a1017a34c9c4fb4b6d8c6305418",
+  "config": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+  "config_sha256": "14f08a6508dff9ee3b880bfaeb20375fe8894a93d5b5b2788c1677b64b0b459d",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796179522023",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Rule | Basic\" cannot be assigned to parameter \"value\" of type \"Rule\" in function \"takes_rule\"\n  Type \"Rule | Basic\" is not assignable to type \"Rule\"\n    \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 15
+              },
+              "end": {
+                "line": 17,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Rule | Basic | list[Basic]\" cannot be assigned to parameter \"value\" of type \"Rule\" in function \"takes_rule\"\n  Type \"Rule | Basic | list[Basic]\" is not assignable to type \"Rule\"\n    \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 15
+              },
+              "end": {
+                "line": 18,
+                "character": 41
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Rule\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"replacement\" is \"Rule\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Type \"Generator[IntegralInfo, None, Basic]\" is not assignable to declared type \"Generator[IntegralInfo, None, Rule]\"\n  \"Generator[IntegralInfo, None, Basic]\" is not assignable to \"Generator[IntegralInfo, None, Rule]\"\n    Type parameter \"_ReturnT_co@Generator\" is covariant, but \"Basic\" is not a subtype of \"Rule\"\n      \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 51
+              },
+              "end": {
+                "line": 38,
+                "character": 54
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"broad\" is \"Generator[IntegralInfo, None, Rule]\"",
+            "range": {
+              "start": {
+                "line": 39,
+                "character": 16
+              },
+              "end": {
+                "line": 39,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"invalid\" is \"Generator[IntegralInfo, None, Rule]\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 16
+              },
+              "end": {
+                "line": 40,
+                "character": 23
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 4,
+          "timeInSec": 0.989
+        }
+      }
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796179524733",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Rule | Basic\" cannot be assigned to parameter \"value\" of type \"Rule\" in function \"takes_rule\"\n  Type \"Rule | Basic\" is not assignable to type \"Rule\"\n    \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 15
+              },
+              "end": {
+                "line": 17,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Rule | Basic | list[Basic]\" cannot be assigned to parameter \"value\" of type \"Rule\" in function \"takes_rule\"\n  Type \"Rule | Basic | list[Basic]\" is not assignable to type \"Rule\"\n    \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 15
+              },
+              "end": {
+                "line": 18,
+                "character": 41
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Rule\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"replacement\" is \"Rule\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Type \"Generator[IntegralInfo, None, Basic]\" is not assignable to declared type \"Generator[IntegralInfo, None, Rule]\"\n  \"Generator[IntegralInfo, None, Basic]\" is not assignable to \"Generator[IntegralInfo, None, Rule]\"\n    Type parameter \"_ReturnT_co@Generator\" is covariant, but \"Basic\" is not a subtype of \"Rule\"\n      \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 51
+              },
+              "end": {
+                "line": 38,
+                "character": 54
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"broad\" is \"Generator[IntegralInfo, None, Rule]\"",
+            "range": {
+              "start": {
+                "line": 39,
+                "character": 16
+              },
+              "end": {
+                "line": 39,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"invalid\" is \"Generator[IntegralInfo, None, Rule]\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 16
+              },
+              "end": {
+                "line": 40,
+                "character": 23
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 4,
+          "timeInSec": 1.269
+        }
+      }
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796179527310",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"<subclass of Basic and Rule> | Basic\" cannot be assigned to parameter \"value\" of type \"Rule\" in function \"takes_rule\"\n  Type \"<subclass of Basic and Rule> | Basic\" is not assignable to type \"Rule\"\n    \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 15
+              },
+              "end": {
+                "line": 17,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"<subclass of list[Basic] and Rule> | Basic | list[Basic]\" cannot be assigned to parameter \"value\" of type \"Rule\" in function \"takes_rule\"\n  Type \"<subclass of list[Basic] and Rule> | Basic | list[Basic]\" is not assignable to type \"Rule\"\n    \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 15
+              },
+              "end": {
+                "line": 18,
+                "character": 41
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Rule\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"replacement\" is \"Rule\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Type \"Generator[IntegralInfo, None, Basic]\" is not assignable to declared type \"Generator[IntegralInfo, None, Rule]\"\n  \"Generator[IntegralInfo, None, Basic]\" is not assignable to \"Generator[IntegralInfo, None, Rule]\"\n    Type parameter \"_ReturnT_co@Generator\" is covariant, but \"Basic\" is not a subtype of \"Rule\"\n      \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 51
+              },
+              "end": {
+                "line": 38,
+                "character": 54
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"broad\" is \"Generator[IntegralInfo, None, Rule]\"",
+            "range": {
+              "start": {
+                "line": 39,
+                "character": 16
+              },
+              "end": {
+                "line": 39,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"invalid\" is \"Generator[IntegralInfo, None, Rule]\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 16
+              },
+              "end": {
+                "line": 40,
+                "character": 23
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 4,
+          "timeInSec": 1.134
+        }
+      }
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.415",
+        "time": "1796179529754",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"<subclass of Basic and Rule> | Basic\" cannot be assigned to parameter \"value\" of type \"Rule\" in function \"takes_rule\"\n  Type \"<subclass of Basic and Rule> | Basic\" is not assignable to type \"Rule\"\n    \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 15
+              },
+              "end": {
+                "line": 17,
+                "character": 40
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"<subclass of list[Basic] and Rule> | Basic | list[Basic]\" cannot be assigned to parameter \"value\" of type \"Rule\" in function \"takes_rule\"\n  Type \"<subclass of list[Basic] and Rule> | Basic | list[Basic]\" is not assignable to type \"Rule\"\n    \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 15
+              },
+              "end": {
+                "line": 18,
+                "character": 41
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Rule\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"replacement\" is \"Rule\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "error",
+            "message": "Type \"Generator[IntegralInfo, None, Basic]\" is not assignable to declared type \"Generator[IntegralInfo, None, Rule]\"\n  \"Generator[IntegralInfo, None, Basic]\" is not assignable to \"Generator[IntegralInfo, None, Rule]\"\n    Type parameter \"_ReturnT_co@Generator\" is covariant, but \"Basic\" is not a subtype of \"Rule\"\n      \"Basic\" is not assignable to \"Rule\"",
+            "range": {
+              "start": {
+                "line": 38,
+                "character": 51
+              },
+              "end": {
+                "line": 38,
+                "character": 54
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"broad\" is \"Generator[IntegralInfo, None, Rule]\"",
+            "range": {
+              "start": {
+                "line": 39,
+                "character": 16
+              },
+              "end": {
+                "line": 39,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_manual_integrator_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"invalid\" is \"Generator[IntegralInfo, None, Rule]\"",
+            "range": {
+              "start": {
+                "line": 40,
+                "character": 16
+              },
+              "end": {
+                "line": 40,
+                "character": 23
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 4,
+          "timeInSec": 0.947
+        }
+      }
+    }
+  }
+}

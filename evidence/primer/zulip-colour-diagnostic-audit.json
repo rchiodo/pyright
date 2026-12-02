@@ -1,0 +1,239 @@
+{
+  "zulip_3475": {
+    "recommendation": "Expected removal for normal TypedDict/plain-dict inputs; dynamic mappings can violate the membership contract.",
+    "original_project_sweeps": {
+      "a28cce407": {
+        "snapshot": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\zulip.json",
+        "sha256": "61d55a67494946a8bc1116c13afcee67299411fb31bb5a8b64a151670426861d",
+        "files_analyzed": 3,
+        "target_diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\message.py",
+            "severity": "error",
+            "message": "Could not access item in TypedDict\n  \"timestamp\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception\n  \"user_id\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception\n  \"topic\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception\n  \"prev_topic\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception\n  \"stream\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception\n  \"prev_stream\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception",
+            "range": {
+              "start": {
+                "line": 272,
+                "character": 29
+              },
+              "end": {
+                "line": 272,
+                "character": 52
+              }
+            },
+            "rule": "reportTypedDictNotRequiredAccess"
+          }
+        ]
+      },
+      "1d83ed0d0": {
+        "snapshot": "Q:\\src\\primer-cmp\\sweep\\1d83ed0d0\\zulip.json",
+        "sha256": "6ebf001ca1c66ea011c038c560ecb07ee9245a5ea6e33d84381bfdaa85b78754",
+        "files_analyzed": 3,
+        "target_diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\message.py",
+            "severity": "error",
+            "message": "Could not access item in TypedDict\n  \"timestamp\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception\n  \"user_id\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception\n  \"topic\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception\n  \"prev_topic\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception\n  \"stream\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception\n  \"prev_stream\" is not a required key in \"FormattedEditHistoryEvent\", so access may result in runtime exception",
+            "range": {
+              "start": {
+                "line": 272,
+                "character": 29
+              },
+              "end": {
+                "line": 272,
+                "character": 52
+              }
+            },
+            "rule": "reportTypedDictNotRequiredAccess"
+          }
+        ]
+      },
+      "e73e6c209": {
+        "snapshot": "Q:\\src\\primer-cmp\\sweep\\e73e6c209\\zulip.json",
+        "sha256": "916da1ea073786f077327218df4cd6bdcef8ce6f6ddecf52bd68e3f9e2295998",
+        "files_analyzed": 3,
+        "target_diagnostics": []
+      },
+      "2981f9f1c": {
+        "snapshot": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\zulip.json",
+        "sha256": "064b813daa46094ebadf208e8b2e349c2cfad31d95e7791c6ce60b0957163728",
+        "files_analyzed": 3,
+        "target_diagnostics": []
+      }
+    },
+    "static_negative_controls": {
+      "a28cce407": {
+        "diagnostic_lines": [
+          23,
+          28,
+          33
+        ],
+        "markers": {
+          "guarded_original": 23,
+          "unguarded_control": 28,
+          "unrelated_guard_control": 33
+        }
+      },
+      "1d83ed0d0": {
+        "diagnostic_lines": [
+          23,
+          28,
+          33
+        ],
+        "markers": {
+          "guarded_original": 23,
+          "unguarded_control": 28,
+          "unrelated_guard_control": 33
+        }
+      },
+      "e73e6c209": {
+        "diagnostic_lines": [
+          28,
+          33
+        ],
+        "markers": {
+          "guarded_original": 23,
+          "unguarded_control": 28,
+          "unrelated_guard_control": 33
+        }
+      },
+      "2981f9f1c": {
+        "diagnostic_lines": [
+          28,
+          33
+        ],
+        "markers": {
+          "guarded_original": 23,
+          "unguarded_control": 28,
+          "unrelated_guard_control": 33
+        }
+      }
+    },
+    "original_extracted_test_and_runtime_trace": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\zulip-edit-history-runtime.json",
+    "runtime_guarded_access_count": 16,
+    "runtime_keys": [
+      "prev_stream",
+      "prev_topic",
+      "stream",
+      "timestamp",
+      "topic",
+      "user_id"
+    ],
+    "remaining_same_line_warning": "The original sweep retains a separate reportGeneralTypeIssues assignment diagnostic across all four builds.",
+    "limits": [
+      "The original function, enum, allowlist, and test method were extracted from the pinned source; the Django application, database, and HTTP endpoints were not run.",
+      "The extracted original test uses plain dict values. The deliberately inconsistent dict subclass violates the ordinary TypedDict runtime contract and is only a dynamic-caller control."
+    ]
+  },
+  "colour_3480": {
+    "recommendation": "Expected unnecessary-ignore warning for the ordinary base-class getter, qualified by an accepted changing-getter subclass that exposes a narrowing limitation.",
+    "original_project_sweeps": {
+      "a28cce407": {
+        "snapshot": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\colour.json",
+        "sha256": "d44449e81e57fad1c53c078abbaf656003cd4457e90535a15b8a0c4ad9f08248",
+        "files_analyzed": 1,
+        "target_diagnostics": []
+      },
+      "02c7b9480": {
+        "snapshot": "Q:\\src\\primer-cmp\\sweep\\02c7b9480\\colour.json",
+        "sha256": "02c1dc34fdf00c4475bd58be98709d7ab24d02dbfa6a3be1d4ea83c3e914f3fd",
+        "files_analyzed": 1,
+        "target_diagnostics": []
+      },
+      "eb175addd": {
+        "snapshot": "Q:\\src\\primer-cmp\\sweep\\eb175addd\\colour.json",
+        "sha256": "8cbf20a43c7bccd41ce9cec1fc0737f642624982e85ba232106b061e65aef905",
+        "files_analyzed": 1,
+        "target_diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\colour\\colour\\io\\tm2714.py",
+            "severity": "error",
+            "message": "Unnecessary \"# type: ignore\" comment",
+            "range": {
+              "start": {
+                "line": 1013,
+                "character": 25
+              },
+              "end": {
+                "line": 1013,
+                "character": 40
+              }
+            },
+            "rule": "reportUnnecessaryTypeIgnoreComment"
+          }
+        ]
+      },
+      "2981f9f1c": {
+        "snapshot": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\colour.json",
+        "sha256": "a5df1f8480ed6e8f997eb24047227d71e53eaa4c311c92fc3e804897ed53353b",
+        "files_analyzed": 1,
+        "target_diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\colour\\colour\\io\\tm2714.py",
+            "severity": "error",
+            "message": "Unnecessary \"# type: ignore\" comment",
+            "range": {
+              "start": {
+                "line": 1013,
+                "character": 25
+              },
+              "end": {
+                "line": 1013,
+                "character": 40
+              }
+            },
+            "rule": "reportUnnecessaryTypeIgnoreComment"
+          }
+        ]
+      }
+    },
+    "original_and_unsuppressed_controls": {
+      "a28cce407": {
+        "original_rules": [],
+        "unsuppressed_rules": [
+          "reportArgumentType"
+        ],
+        "changing_subclass_diagnostics": []
+      },
+      "02c7b9480": {
+        "original_rules": [],
+        "unsuppressed_rules": [
+          "reportArgumentType"
+        ],
+        "changing_subclass_diagnostics": []
+      },
+      "eb175addd": {
+        "original_rules": [
+          "reportUnnecessaryTypeIgnoreComment"
+        ],
+        "unsuppressed_rules": [],
+        "changing_subclass_diagnostics": []
+      },
+      "2981f9f1c": {
+        "original_rules": [
+          "reportUnnecessaryTypeIgnoreComment"
+        ],
+        "unsuppressed_rules": [],
+        "changing_subclass_diagnostics": []
+      }
+    },
+    "runtime_trace": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\colour-path-dynamic-runtime.json",
+    "original_pytest": {
+      "independent_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\colour-original-tests-independent.json",
+      "tests": [
+        "colour/io/tests/test_tm2714.py::TestIES_TM2714_Sd::test_read",
+        "colour/io/tests/test_tm2714.py::TestIES_TM2714_Sd::test_raise_exception_read"
+      ],
+      "result": "2 passed, 1 SciPy-missing warning"
+    },
+    "limits": [
+      "The original class and its path getter/setter run from the pinned Colour checkout; the deliberately changing property is an additional synthetic subclass.",
+      "The Colour environment lacks SciPy. These constructor cases and two original read tests ran; the full project suite did not.",
+      "The dynamic subclass illustrates a property-stability limit, not a claim that the ordinary base implementation fails or that narrowing violates the typing specification."
+    ],
+    "separate_minimal_narrowing_tradeoff": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\colour-asymmetric-property-minimal-replay.json"
+  },
+  "static_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\zulip-colour-static-zulip-colour_original-colour_unsuppressed-colour_changing_property.json",
+  "subclass_static_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\zulip-colour-static-zulip-colour_original-colour_unsuppressed-colour_changing_property.json",
+  "fresh_static_signatures_match_coordinator": true
+}

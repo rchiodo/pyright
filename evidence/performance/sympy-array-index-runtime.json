@@ -1,0 +1,190 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\diffgeom\\tests\\test_hyperbolic_space.py": "c0728d96ecd72a39099981a9ab3c98787c0f31feb0a29eb485ba889cca53fb4c",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\array\\expressions\\tests\\test_convert_indexed_to_array.py": "e7c04e8576d6a111a200cd484b4048c99c1b2d8d3bd5ae4a5e534ef93bf1cde9"
+  },
+  "original_tests": {
+    "metric": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.342,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.36
+    },
+    "indexed": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.028,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.027
+    }
+  },
+  "index_counts": {
+    "88": 2,
+    "246": 2,
+    "251": 2
+  },
+  "sum_counts": {
+    "246": 2,
+    "251": 2
+  },
+  "events": {
+    "indexes": [
+      {
+        "fixture": "metric",
+        "line": 88,
+        "index": "(0, 0)",
+        "array": {
+          "type": "sympy.tensor.array.dense_ndim_array.ImmutableDenseNDimArray",
+          "value": "[[-1/y**2, 0], [0, -1/y**2]]"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "value": "-1/y**2"
+        }
+      },
+      {
+        "fixture": "metric",
+        "line": 88,
+        "index": "(1, 1)",
+        "array": {
+          "type": "sympy.tensor.array.dense_ndim_array.ImmutableDenseNDimArray",
+          "value": "[[-1/y**2, 0], [0, -1/y**2]]"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "value": "-1/y**2"
+        }
+      },
+      {
+        "fixture": "indexed",
+        "line": 246,
+        "index": "0",
+        "array": {
+          "type": "sympy.tensor.array.dense_ndim_array.ImmutableDenseNDimArray",
+          "value": "[M2[0, 0]**2 + M2[0, 1]**2, M2[1, 0]**2 + M2[1, 1]**2]"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "value": "M2[0, 0]**2 + M2[0, 1]**2"
+        }
+      },
+      {
+        "fixture": "indexed",
+        "line": 246,
+        "index": "1",
+        "array": {
+          "type": "sympy.tensor.array.dense_ndim_array.ImmutableDenseNDimArray",
+          "value": "[M2[0, 0]**2 + M2[0, 1]**2, M2[1, 0]**2 + M2[1, 1]**2]"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "value": "M2[1, 0]**2 + M2[1, 1]**2"
+        }
+      },
+      {
+        "fixture": "indexed",
+        "line": 251,
+        "index": "0",
+        "array": {
+          "type": "sympy.tensor.array.dense_ndim_array.ImmutableDenseNDimArray",
+          "value": "[M2[0, 0]**2*N2[0, 0] + M2[1, 0]*M2[1, 1]*N2[0, 0], M2[0, 0]*M2[0, 1]*N2[1, 1] + M2[1, 1]**2*N2[1, 1]]"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "value": "M2[0, 0]**2*N2[0, 0] + M2[1, 0]*M2[1, 1]*N2[0, 0]"
+        }
+      },
+      {
+        "fixture": "indexed",
+        "line": 251,
+        "index": "1",
+        "array": {
+          "type": "sympy.tensor.array.dense_ndim_array.ImmutableDenseNDimArray",
+          "value": "[M2[0, 0]**2*N2[0, 0] + M2[1, 0]*M2[1, 1]*N2[0, 0], M2[0, 0]*M2[0, 1]*N2[1, 1] + M2[1, 1]**2*N2[1, 1]]"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "value": "M2[0, 0]*M2[0, 1]*N2[1, 1] + M2[1, 1]**2*N2[1, 1]"
+        }
+      }
+    ],
+    "sums": [
+      {
+        "line": 246,
+        "result": {
+          "type": "sympy.core.add.Add",
+          "value": "M2[0, 0]**2 + M2[0, 1]**2"
+        }
+      },
+      {
+        "line": 246,
+        "result": {
+          "type": "sympy.core.add.Add",
+          "value": "M2[1, 0]**2 + M2[1, 1]**2"
+        }
+      },
+      {
+        "line": 251,
+        "result": {
+          "type": "sympy.core.add.Add",
+          "value": "M2[0, 0]**2*N2[0, 0] + M2[1, 0]*M2[1, 1]*N2[0, 0]"
+        }
+      },
+      {
+        "line": 251,
+        "result": {
+          "type": "sympy.core.add.Add",
+          "value": "M2[0, 0]*M2[0, 1]*N2[1, 1] + M2[1, 1]**2*N2[1, 1]"
+        }
+      }
+    ]
+  },
+  "constructed_controls": {
+    "symbolic_index": {
+      "type": "sympy.tensor.indexed.Indexed",
+      "value": "[[1, 2], [3, 4]][i, 0]"
+    },
+    "slice_index": {
+      "type": "sympy.tensor.array.dense_ndim_array.ImmutableDenseNDimArray",
+      "value": "[1, 3]"
+    },
+    "operations": {
+      "symbolic_plus_array": {
+        "error_type": "TypeError",
+        "error": "unsupported operand type(s) for +: 'Indexed' and 'ImmutableDenseNDimArray'"
+      },
+      "symbolic_plus_basic": {
+        "error_type": "TypeError",
+        "error": "unsupported operand type(s) for +: 'Indexed' and 'Basic'"
+      },
+      "basic_plus_symbolic": {
+        "error_type": "TypeError",
+        "error": "unsupported operand type(s) for +: 'Basic' and 'Indexed'"
+      },
+      "basic_plus_array": {
+        "error_type": "TypeError",
+        "error": "unsupported operand type(s) for +: 'Basic' and 'ImmutableDenseNDimArray'"
+      },
+      "basic_plus_basic": {
+        "error_type": "TypeError",
+        "error": "unsupported operand type(s) for +: 'Basic' and 'Basic'"
+      },
+      "symbolic_plus_symbolic": {
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "value": "2*[[1, 2], [3, 4]][i, 0]"
+        }
+      },
+      "tuple_minus_symbol": {
+        "error_type": "TypeError",
+        "error": "unsupported operand type(s) for -: 'Tuple' and 'Symbol'"
+      }
+    }
+  },
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test functions are called directly, not through the whole pytest suite.",
+    "DenseNDimArray.__getitem__ and the indexed test module's sum are wrapped only in memory for the instrumented run; each wrapper calls the original operation once.",
+    "The symbolic index, slice and operation controls are constructed, not the exact fixed fixtures."
+  ]
+}

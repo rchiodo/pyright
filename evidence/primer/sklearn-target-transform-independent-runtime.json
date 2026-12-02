@@ -1,0 +1,621 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "typed_control_sha256": "6a92fa8e902ae2c1858989cb9a130fabe3665f4412999ff602b6565d3d767cfd",
+  "source_sha256": {
+    "sklearn\\compose\\_target.py": "24bf06fded55c58fa8c8f09b718b62e39bdcaaa589bccd76e8d6cb8ba83b5715",
+    "sklearn\\preprocessing\\_function_transformer.py": "3c112fd48ea78f6214e96d6fb0bfd0ffda8e730e07992584e3d33908c602bafc",
+    "sklearn\\compose\\tests\\test_target.py": "d753772ec9bfac2f58d8bad20e9a59271657c169ac4206f247bf3040e5d63de3"
+  },
+  "validation_sha256": "212be9ea0c9b5bbf69ffa17b3832c828624b9821484ebcf4abcd5a14ce1553d8",
+  "outcomes": {
+    "default": {
+      "passed": true
+    },
+    "identity": {
+      "passed": true
+    },
+    "sqrt": {
+      "passed": true
+    },
+    "string": {
+      "exception": "AttributeError",
+      "message": "'str' object has no attribute 'ndim'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "string_tuple": {
+      "exception": "AttributeError",
+      "message": "'tuple' object has no attribute 'ndim'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "array_tuple": {
+      "exception": "AttributeError",
+      "message": "'tuple' object has no attribute 'ndim'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "ndim_string": {
+      "exception": "AttributeError",
+      "message": "'NdimString' object has no attribute 'shape'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "ndim_string_tuple": {
+      "exception": "AttributeError",
+      "message": "'NdimTuple' object has no attribute 'shape'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "ndim_array_tuple": {
+      "exception": "AttributeError",
+      "message": "'NdimArrayTuple' object has no attribute 'shape'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "shaped_string": {
+      "exception": "AttributeError",
+      "message": "'ShapedString' object has no attribute 'squeeze'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 283
+    },
+    "shaped_string_tuple": {
+      "exception": "AttributeError",
+      "message": "'ShapedTuple' object has no attribute 'squeeze'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 283
+    },
+    "shaped_array_tuple": {
+      "exception": "AttributeError",
+      "message": "'ShapedArrayTuple' object has no attribute 'squeeze'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 283
+    }
+  },
+  "events": [
+    {
+      "case": "default",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "default",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "default",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "default",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "default",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "default",
+      "kind": "target",
+      "line": 282,
+      "type": "ndarray"
+    },
+    {
+      "case": "default",
+      "kind": "target",
+      "line": 283,
+      "type": "ndarray"
+    },
+    {
+      "case": "identity",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "identity",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "identity",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "identity",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "identity",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "identity",
+      "kind": "target",
+      "line": 282,
+      "type": "ndarray"
+    },
+    {
+      "case": "identity",
+      "kind": "target",
+      "line": 283,
+      "type": "ndarray"
+    },
+    {
+      "case": "sqrt",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "sqrt",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "sqrt",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "sqrt",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "sqrt",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "sqrt",
+      "kind": "target",
+      "line": 282,
+      "type": "ndarray"
+    },
+    {
+      "case": "sqrt",
+      "kind": "target",
+      "line": 283,
+      "type": "ndarray"
+    },
+    {
+      "case": "string",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "string",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "string",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "string",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "string",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "string",
+      "kind": "target",
+      "line": 282,
+      "type": "str"
+    },
+    {
+      "case": "string_tuple",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "string_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "string_tuple",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "string_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "string_tuple",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "string_tuple",
+      "kind": "target",
+      "line": 282,
+      "type": "tuple"
+    },
+    {
+      "case": "array_tuple",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "array_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "array_tuple",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "array_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "array_tuple",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "array_tuple",
+      "kind": "target",
+      "line": 282,
+      "type": "tuple"
+    },
+    {
+      "case": "ndim_string",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "ndim_string",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "ndim_string",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "ndim_string",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "ndim_string",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "ndim_string",
+      "kind": "target",
+      "line": 282,
+      "type": "NdimString"
+    },
+    {
+      "case": "ndim_string_tuple",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "ndim_string_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "ndim_string_tuple",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "ndim_string_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "ndim_string_tuple",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "ndim_string_tuple",
+      "kind": "target",
+      "line": 282,
+      "type": "NdimTuple"
+    },
+    {
+      "case": "ndim_array_tuple",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "ndim_array_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "ndim_array_tuple",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "ndim_array_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "ndim_array_tuple",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "ndim_array_tuple",
+      "kind": "target",
+      "line": 282,
+      "type": "NdimArrayTuple"
+    },
+    {
+      "case": "shaped_string",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "shaped_string",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "shaped_string",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "shaped_string",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "shaped_string",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "shaped_string",
+      "kind": "target",
+      "line": 282,
+      "type": "ShapedString"
+    },
+    {
+      "case": "shaped_string",
+      "kind": "target",
+      "line": 283,
+      "type": "ShapedString"
+    },
+    {
+      "case": "shaped_string_tuple",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "shaped_string_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "shaped_string_tuple",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "shaped_string_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "shaped_string_tuple",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "shaped_string_tuple",
+      "kind": "target",
+      "line": 282,
+      "type": "ShapedTuple"
+    },
+    {
+      "case": "shaped_string_tuple",
+      "kind": "target",
+      "line": 283,
+      "type": "ShapedTuple"
+    },
+    {
+      "case": "shaped_array_tuple",
+      "kind": "validation_branch",
+      "caller": "fit",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "shaped_array_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "shaped_array_tuple",
+      "kind": "validation_branch",
+      "caller": "transform",
+      "X_type": "ndarray",
+      "y": "no_validation",
+      "no_val_X": false,
+      "no_val_y": true,
+      "skip_check_array": false
+    },
+    {
+      "case": "shaped_array_tuple",
+      "kind": "validation_return",
+      "type": "ndarray"
+    },
+    {
+      "case": "shaped_array_tuple",
+      "kind": "transform_input",
+      "type": "ndarray"
+    },
+    {
+      "case": "shaped_array_tuple",
+      "kind": "target",
+      "line": 282,
+      "type": "ShapedArrayTuple"
+    },
+    {
+      "case": "shaped_array_tuple",
+      "kind": "target",
+      "line": 283,
+      "type": "ShapedArrayTuple"
+    }
+  ],
+  "minimal_probe_sha256": "0ed3ca4812261fdc2173f47c56be5bc7b4c1faa59e84d5b1014f30a42d08d693",
+  "minimal_outcomes": {
+    "valid": "passed",
+    "invalid": {
+      "exception": "AttributeError",
+      "line": 30
+    }
+  },
+  "limitations": [
+    "Original validation, transformer and target methods were source-extracted, with class bases and decorators altered.",
+    "check_array uses np.asarray; feature-name checks, tags, routing, fitted-state and regression use substitutes.",
+    "The nine bad callbacks deliberately violate the documented two-dimensional-array return contract.",
+    "No full scikit-learn import or pytest ran; only selected valid and deliberately invalid callers were exercised."
+  ]
+}

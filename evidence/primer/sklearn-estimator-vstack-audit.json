@@ -1,0 +1,574 @@
+{
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+  "runtime_limits": "Original check_regressors_train, _regression_dataset cached-return path, _enforce_estimator_tags_y, scale, check_array and _handle_zeros_in_scale; cache input, regressor, tags, cloning, namespace and X-tag transformation are synthetic; decorators removed; real NumPy, no full sklearn import or pytest. The second tag set is a constructed edge case, not a claim about a real PLSRegression.",
+  "runtime": {
+    "cross_decomposition_names": [
+      "PLSCanonical",
+      "PLSRegression",
+      "CCA",
+      "PLSSVD"
+    ],
+    "line_3672_events": [
+      {
+        "case": "normal",
+        "type": "ndarray",
+        "dtype": "float64",
+        "shape": [
+          20
+        ],
+        "len": 20
+      },
+      {
+        "case": "positive_multioutput",
+        "type": "ndarray",
+        "dtype": "float64",
+        "shape": [
+          20,
+          1
+        ],
+        "len": 20
+      }
+    ],
+    "outcomes": {
+      "normal": {
+        "status": "passed"
+      },
+      "positive_multioutput": {
+        "status": "ValueError",
+        "message": "all the input array dimensions except for the concatenation axis must match exactly, but along dimension 1, the array at index 0 has size 1 and the array at index 1 has size 20"
+      }
+    }
+  },
+  "replays": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn",
+      "returncode": 1,
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "No overloads for \"vstack\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 13
+            },
+            "end": {
+              "line": 3671,
+              "character": 64
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Argument of type \"list[Unknown | SparseABC | NDArray[Unknown] | NDArray[long]]\" cannot be assigned to parameter \"tup\" of type \"Sequence[ArrayLike]\" in function \"vstack\"\n\u00a0\u00a0Type \"Unknown | SparseABC | NDArray[Unknown]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0Type \"SparseABC\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 24
+            },
+            "end": {
+              "line": 3671,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Unknown | SparseABC | NDArray[Unknown]\"\n\u00a0\u00a0Operator \"*\" not supported for types \"Literal[2]\" and \"SparseABC\"",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 27
+            },
+            "end": {
+              "line": 3671,
+              "character": 32
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | SparseABC | NDArray[Unknown]\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n\u00a0\u00a0Type \"Unknown | SparseABC | NDArray[Unknown]\" is not assignable to type \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 59
+            },
+            "end": {
+              "line": 3671,
+              "character": 60
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn",
+      "returncode": 1,
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "No overloads for \"vstack\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 13
+            },
+            "end": {
+              "line": 3671,
+              "character": 64
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Argument of type \"list[Unknown | SparseABC | NDArray[Unknown] | NDArray[long]]\" cannot be assigned to parameter \"tup\" of type \"Sequence[ArrayLike]\" in function \"vstack\"\n\u00a0\u00a0Type \"Unknown | SparseABC | NDArray[Unknown]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0Type \"SparseABC\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 24
+            },
+            "end": {
+              "line": 3671,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Unknown | SparseABC | NDArray[Unknown]\"\n\u00a0\u00a0Operator \"*\" not supported for types \"Literal[2]\" and \"SparseABC\"",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 27
+            },
+            "end": {
+              "line": 3671,
+              "character": 32
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | SparseABC | NDArray[Unknown]\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n\u00a0\u00a0Type \"Unknown | SparseABC | NDArray[Unknown]\" is not assignable to type \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 59
+            },
+            "end": {
+              "line": 3671,
+              "character": 60
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn",
+      "returncode": 1,
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "No overloads for \"vstack\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 13
+            },
+            "end": {
+              "line": 3671,
+              "character": 64
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Argument of type \"list[Unknown | Any | SparseABC | NDArray[Unknown] | NDArray[long]]\" cannot be assigned to parameter \"tup\" of type \"Sequence[ArrayLike]\" in function \"vstack\"\n\u00a0\u00a0Type \"Unknown | Any | SparseABC | NDArray[Unknown]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0Type \"SparseABC\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 24
+            },
+            "end": {
+              "line": 3671,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Unknown | Any | SparseABC | NDArray[Unknown]\"\n\u00a0\u00a0Operator \"*\" not supported for types \"Literal[2]\" and \"SparseABC\"",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 27
+            },
+            "end": {
+              "line": 3671,
+              "character": 32
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | SparseABC | NDArray[Unknown]\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n\u00a0\u00a0Type \"Unknown | Any | SparseABC | NDArray[Unknown]\" is not assignable to type \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 59
+            },
+            "end": {
+              "line": 3671,
+              "character": 60
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn",
+      "returncode": 1,
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "No overloads for \"vstack\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 13
+            },
+            "end": {
+              "line": 3671,
+              "character": 64
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Argument of type \"list[Unknown | Any | SparseABC | NDArray[Unknown] | NDArray[long]]\" cannot be assigned to parameter \"tup\" of type \"Sequence[ArrayLike]\" in function \"vstack\"\n\u00a0\u00a0Type \"Unknown | Any | SparseABC | NDArray[Unknown]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0Type \"SparseABC\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 24
+            },
+            "end": {
+              "line": 3671,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Unknown | Any | SparseABC | NDArray[Unknown]\"\n\u00a0\u00a0Operator \"*\" not supported for types \"Literal[2]\" and \"SparseABC\"",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 27
+            },
+            "end": {
+              "line": 3671,
+              "character": 32
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Any | SparseABC | NDArray[Unknown]\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n\u00a0\u00a0Type \"Unknown | Any | SparseABC | NDArray[Unknown]\" is not assignable to type \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 3671,
+              "character": 59
+            },
+            "end": {
+              "line": 3671,
+              "character": 60
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    }
+  },
+  "full_project_matches": {
+    "a28cce407": {
+      "700": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Unknown | SparseABC | NDArray[Unknown] | NDArray[long]]\" cannot be assigned to parameter \"tup\" of type \"Sequence[ArrayLike]\" in function \"vstack\"\n\u00a0\u00a0Type \"Unknown | SparseABC | NDArray[Unknown]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0Type \"SparseABC\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 24
+          },
+          "end": {
+            "line": 3671,
+            "character": 25
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "701": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Unknown | SparseABC | NDArray[Unknown]\"\n\u00a0\u00a0Operator \"*\" not supported for types \"Literal[2]\" and \"SparseABC\"",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 27
+          },
+          "end": {
+            "line": 3671,
+            "character": 32
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      "702": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | SparseABC | NDArray[Unknown]\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n\u00a0\u00a0Type \"Unknown | SparseABC | NDArray[Unknown]\" is not assignable to type \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 59
+          },
+          "end": {
+            "line": 3671,
+            "character": 60
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    },
+    "bd343ad2a": {
+      "700": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Unknown | SparseABC | NDArray[Unknown] | NDArray[long]]\" cannot be assigned to parameter \"tup\" of type \"Sequence[ArrayLike]\" in function \"vstack\"\n\u00a0\u00a0Type \"Unknown | SparseABC | NDArray[Unknown]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0Type \"SparseABC\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 24
+          },
+          "end": {
+            "line": 3671,
+            "character": 25
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "701": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Unknown | SparseABC | NDArray[Unknown]\"\n\u00a0\u00a0Operator \"*\" not supported for types \"Literal[2]\" and \"SparseABC\"",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 27
+          },
+          "end": {
+            "line": 3671,
+            "character": 32
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      "702": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | SparseABC | NDArray[Unknown]\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n\u00a0\u00a0Type \"Unknown | SparseABC | NDArray[Unknown]\" is not assignable to type \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 59
+          },
+          "end": {
+            "line": 3671,
+            "character": 60
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    },
+    "b57fefae2": {
+      "700": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Unknown | Any | SparseABC | NDArray[Unknown] | NDArray[long]]\" cannot be assigned to parameter \"tup\" of type \"Sequence[ArrayLike]\" in function \"vstack\"\n\u00a0\u00a0Type \"Unknown | Any | SparseABC | NDArray[Unknown]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0Type \"SparseABC\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 24
+          },
+          "end": {
+            "line": 3671,
+            "character": 25
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "701": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Unknown | Any | SparseABC | NDArray[Unknown]\"\n\u00a0\u00a0Operator \"*\" not supported for types \"Literal[2]\" and \"SparseABC\"",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 27
+          },
+          "end": {
+            "line": 3671,
+            "character": 32
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      "702": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | Any | SparseABC | NDArray[Unknown]\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n\u00a0\u00a0Type \"Unknown | Any | SparseABC | NDArray[Unknown]\" is not assignable to type \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 59
+          },
+          "end": {
+            "line": 3671,
+            "character": 60
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    },
+    "2981f9f1c": {
+      "700": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Unknown | Any | SparseABC | NDArray[Unknown] | NDArray[long]]\" cannot be assigned to parameter \"tup\" of type \"Sequence[ArrayLike]\" in function \"vstack\"\n\u00a0\u00a0Type \"Unknown | Any | SparseABC | NDArray[Unknown]\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0Type \"SparseABC\" is not assignable to type \"ArrayLike\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_Buffer\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__buffer__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__array__\" is not present\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 24
+          },
+          "end": {
+            "line": 3671,
+            "character": 25
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "701": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Unknown | Any | SparseABC | NDArray[Unknown]\"\n\u00a0\u00a0Operator \"*\" not supported for types \"Literal[2]\" and \"SparseABC\"",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 27
+          },
+          "end": {
+            "line": 3671,
+            "character": 32
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      "702": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\estimator_checks.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | Any | SparseABC | NDArray[Unknown]\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n\u00a0\u00a0Type \"Unknown | Any | SparseABC | NDArray[Unknown]\" is not assignable to type \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\"SparseABC\" is incompatible with protocol \"Sized\"\n\u00a0\u00a0\u00a0\u00a0\u00a0\u00a0\"__len__\" is not present",
+        "range": {
+          "start": {
+            "line": 3671,
+            "character": 59
+          },
+          "end": {
+            "line": 3671,
+            "character": 60
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    }
+  }
+}

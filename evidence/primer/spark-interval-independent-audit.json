@@ -1,0 +1,104 @@
+{
+ "verdict": "expected removals (8) under the annotated int | None constructor contract and unmodified private _fields dictionaries",
+ "commit": "cbab1ed86b0c7a305a12586bace59bec68ec989f (#11671, in-operator narrowing with collection views)",
+ "records": {
+  "3495": {
+   "file": "pyspark/sql/connect/types.py",
+   "line": 175,
+   "col": 45,
+   "rule": "reportAttributeAccessIssue"
+  },
+  "3496": {
+   "file": "pyspark/sql/connect/types.py",
+   "line": 176,
+   "col": 43,
+   "rule": "reportAttributeAccessIssue"
+  },
+  "3497": {
+   "file": "pyspark/sql/connect/types.py",
+   "line": 178,
+   "col": 47,
+   "rule": "reportAttributeAccessIssue"
+  },
+  "3498": {
+   "file": "pyspark/sql/connect/types.py",
+   "line": 179,
+   "col": 45,
+   "rule": "reportAttributeAccessIssue"
+  },
+  "3517": {
+   "file": "pyspark/sql/types.py",
+   "line": 1008,
+   "col": 28,
+   "rule": "reportArgumentType"
+  },
+  "3518": {
+   "file": "pyspark/sql/types.py",
+   "line": 1009,
+   "col": 26,
+   "rule": "reportArgumentType"
+  },
+  "3519": {
+   "file": "pyspark/sql/types.py",
+   "line": 1071,
+   "col": 28,
+   "rule": "reportArgumentType"
+  },
+  "3520": {
+   "file": "pyspark/sql/types.py",
+   "line": 1072,
+   "col": 26,
+   "rule": "reportArgumentType"
+  }
+ },
+ "selected_replay": "python/pyspark/sql/types.py + connect/types.py with Spark venv, four snapshots; all 8 exact present on release/parent, absent on commit/main; no other selected-file diagnostic changes parent->commit",
+ "probe_types_new": {
+  "spark_interval_type_probe.py:12": "int",
+  "spark_interval_type_probe.py:13": "int",
+  "spark_interval_type_probe.py:23": "int | None",
+  "spark_interval_neighbors.py:9": "int",
+  "spark_interval_neighbors.py:10": "int",
+  "spark_interval_neighbors.py:18": "int",
+  "spark_interval_neighbors.py:25": "int",
+  "spark_interval_neighbors.py:27": "int | None",
+  "spark_interval_neighbors.py:33": "str",
+  "spark_interval_neighbors.py:45": "object",
+  "spark_interval_neighbors.py:51": "float",
+  "spark_interval_neighbors.py:57": "int",
+  "spark_interval_neighbors.py:63": "int | None"
+ },
+ "probe_types_old": {
+  "spark_interval_type_probe.py:12": "Type of \"start\" is \"int | None\"",
+  "spark_interval_type_probe.py:13": "Type of \"end\" is \"int | None\"",
+  "spark_interval_type_probe.py:23": "Type of \"key\" is \"int | None\"",
+  "spark_interval_neighbors.py:9": "Type of \"start\" is \"int | None\"",
+  "spark_interval_neighbors.py:10": "Type of \"end\" is \"int | None\"",
+  "spark_interval_neighbors.py:18": "Type of \"start\" is \"int\"",
+  "spark_interval_neighbors.py:25": "Type of \"start\" is \"int | None\"",
+  "spark_interval_neighbors.py:27": "Type of \"start\" is \"int | None\"",
+  "spark_interval_neighbors.py:33": "Type of \"name\" is \"str | None\"",
+  "spark_interval_neighbors.py:45": "Type of \"key\" is \"object\"",
+  "spark_interval_neighbors.py:51": "Type of \"key\" is \"float | None\"",
+  "spark_interval_neighbors.py:57": "Type of \"key\" is \"int | str\"",
+  "spark_interval_neighbors.py:63": "Type of \"key\" is \"int | None\""
+ },
+ "controls": [
+  "None-key dict keeps int | None and the return error on all builds",
+  "typed float args still rejected (2 errors) on all builds; Any float accepted on all builds (unchanged)",
+  "values() view mismatched assignment still errors (now str vs int)",
+  "negative branch of positive `in` keeps int | None",
+  "object stays object"
+ ],
+ "precision_notes": [
+  "float | None narrows to float and int | str narrows to int at commit/main; removal of None/str relies on equality with int keys, consistent with existing `in` narrowing rules, not a typing-spec mandate"
+ ],
+ "runtime": {
+  "None_in_int_keys": false,
+  "str_in_int_keys": false,
+  "float_equal_in_keys": true,
+  "bool_in_keys": true,
+  "none_key_dict": true,
+  "python": "3.14.3"
+ },
+ "replay_script": "spark_interval_independent_replay.py"
+}

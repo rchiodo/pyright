@@ -1,0 +1,1102 @@
+{
+  "ids": [
+    324,
+    325,
+    326
+  ],
+  "project_revision": "2f0193285ad00e62eb1f3e0bb01b7c1eef070133",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\operator\\ops\\_private\\harness.py",
+  "source_sha256": "4340a9acd5c3ae1b3fd891e9fc69b154caef4a875f74212d05b3ceb0bdf591e5",
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+  "minimal": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py",
+  "builds": {
+    "a28cce407": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\operator",
+          "Q:\\src\\primer-cmp\\base\\projects\\operator\\ops\\_private\\harness.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+        "returncode": 0,
+        "output": {
+          "version": "1.1.414",
+          "time": "1796175236450",
+          "generalDiagnostics": [],
+          "summary": {
+            "filesAnalyzed": 1,
+            "errorCount": 0,
+            "warningCount": 0,
+            "informationCount": 0,
+            "timeInSec": 3.904
+          }
+        }
+      },
+      "controls": {
+        "310": {
+          "probe": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py310.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 1,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175238460",
+              "generalDiagnostics": [
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"NoSizeReader\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"NoSizeReader\" is incompatible with protocol \"SupportsRead[AnyStr@copyfileobj]\"\n    \"read\" is an incompatible type\n      Type \"() -> bytes\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 22
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"BytesIO\" cannot be assigned to parameter \"fdst\" of type \"SupportsWrite[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"BytesIO\" is incompatible with protocol \"SupportsWrite[AnyStr@copyfileobj]\"\n    Type parameter \"_T_contra@SupportsWrite\" is contravariant, but \"ReadableBuffer\" is not a supertype of \"AnyStr@copyfileobj\"\n      Type \"ReadableBuffer\" is not assignable to constrained type variable \"AnyStr\"",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 24
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 30
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                }
+              ],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 2,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.453
+              }
+            }
+          },
+          "minimal": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py310.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 0,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175240169",
+              "generalDiagnostics": [],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 0,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.563
+              }
+            }
+          }
+        },
+        "312": {
+          "probe": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py312.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 1,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175242009",
+              "generalDiagnostics": [
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"NoSizeReader\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"NoSizeReader\" is incompatible with protocol \"SupportsRead[AnyStr@copyfileobj]\"\n    \"read\" is an incompatible type\n      Type \"() -> bytes\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 22
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"BytesIO\" cannot be assigned to parameter \"fdst\" of type \"SupportsWrite[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"BytesIO\" is incompatible with protocol \"SupportsWrite[AnyStr@copyfileobj]\"\n    Type parameter \"_T_contra@SupportsWrite\" is contravariant, but \"ReadableBuffer\" is not a supertype of \"AnyStr@copyfileobj\"\n      Type \"ReadableBuffer\" is not assignable to constrained type variable \"AnyStr\"",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 24
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 30
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                }
+              ],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 2,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.545
+              }
+            }
+          },
+          "minimal": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py312.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 0,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175244105",
+              "generalDiagnostics": [],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 0,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.872
+              }
+            }
+          }
+        }
+      },
+      "selected_equals_sweep": true
+    },
+    "b2df5a4fc": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b2df5a4fc\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\operator",
+          "Q:\\src\\primer-cmp\\base\\projects\\operator\\ops\\_private\\harness.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+        "returncode": 0,
+        "output": {
+          "version": "1.1.414",
+          "time": "1796175249100",
+          "generalDiagnostics": [],
+          "summary": {
+            "filesAnalyzed": 1,
+            "errorCount": 0,
+            "warningCount": 0,
+            "informationCount": 0,
+            "timeInSec": 3.771
+          }
+        }
+      },
+      "controls": {
+        "310": {
+          "probe": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b2df5a4fc\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py310.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 1,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175250483",
+              "generalDiagnostics": [
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"NoSizeReader\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"NoSizeReader\" is incompatible with protocol \"SupportsRead[AnyStr@copyfileobj]\"\n    \"read\" is an incompatible type\n      Type \"() -> bytes\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 22
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"BytesIO\" cannot be assigned to parameter \"fdst\" of type \"SupportsWrite[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"BytesIO\" is incompatible with protocol \"SupportsWrite[AnyStr@copyfileobj]\"\n    Type parameter \"_T_contra@SupportsWrite\" is contravariant, but \"ReadableBuffer\" is not a supertype of \"AnyStr@copyfileobj\"\n      Type \"ReadableBuffer\" is not assignable to constrained type variable \"AnyStr\"",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 24
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 30
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                }
+              ],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 2,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.456
+              }
+            }
+          },
+          "minimal": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b2df5a4fc\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py310.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 0,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175253043",
+              "generalDiagnostics": [],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 0,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.587
+              }
+            }
+          }
+        },
+        "312": {
+          "probe": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b2df5a4fc\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py312.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 1,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175255382",
+              "generalDiagnostics": [
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"NoSizeReader\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"NoSizeReader\" is incompatible with protocol \"SupportsRead[AnyStr@copyfileobj]\"\n    \"read\" is an incompatible type\n      Type \"() -> bytes\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 22
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"BytesIO\" cannot be assigned to parameter \"fdst\" of type \"SupportsWrite[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"BytesIO\" is incompatible with protocol \"SupportsWrite[AnyStr@copyfileobj]\"\n    Type parameter \"_T_contra@SupportsWrite\" is contravariant, but \"ReadableBuffer\" is not a supertype of \"AnyStr@copyfileobj\"\n      Type \"ReadableBuffer\" is not assignable to constrained type variable \"AnyStr\"",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 24
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 30
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                }
+              ],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 2,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.762
+              }
+            }
+          },
+          "minimal": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b2df5a4fc\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b2df5a4fc\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py312.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 0,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175256906",
+              "generalDiagnostics": [],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 0,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.478
+              }
+            }
+          }
+        }
+      },
+      "selected_equals_sweep": null
+    },
+    "3fa4803aa": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3fa4803aa\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\operator",
+          "Q:\\src\\primer-cmp\\base\\projects\\operator\\ops\\_private\\harness.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+        "returncode": 1,
+        "output": {
+          "version": "1.1.414",
+          "time": "1796175261198",
+          "generalDiagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\operator\\ops\\_private\\harness.py",
+              "severity": "error",
+              "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+              "range": {
+                "start": {
+                  "line": 3638,
+                  "character": 39
+                },
+                "end": {
+                  "line": 3638,
+                  "character": 61
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\operator\\ops\\_private\\harness.py",
+              "severity": "error",
+              "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+              "range": {
+                "start": {
+                  "line": 3861,
+                  "character": 31
+                },
+                "end": {
+                  "line": 3861,
+                  "character": 61
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\operator\\ops\\_private\\harness.py",
+              "severity": "error",
+              "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+              "range": {
+                "start": {
+                  "line": 3864,
+                  "character": 31
+                },
+                "end": {
+                  "line": 3864,
+                  "character": 61
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "summary": {
+            "filesAnalyzed": 1,
+            "errorCount": 3,
+            "warningCount": 0,
+            "informationCount": 0,
+            "timeInSec": 2.706
+          }
+        }
+      },
+      "controls": {
+        "310": {
+          "probe": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3fa4803aa\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py310.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 1,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175262607",
+              "generalDiagnostics": [
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 8,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 8,
+                      "character": 36
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 13,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 13,
+                      "character": 36
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"NoSizeReader\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"NoSizeReader\" is incompatible with protocol \"SupportsRead[AnyStr@copyfileobj]\"\n    \"read\" is an incompatible type\n      Type \"() -> bytes\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 22
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"BytesIO\" cannot be assigned to parameter \"fdst\" of type \"SupportsWrite[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"BytesIO\" is incompatible with protocol \"SupportsWrite[AnyStr@copyfileobj]\"\n    Type parameter \"_T_contra@SupportsWrite\" is contravariant, but \"ReadableBuffer\" is not a supertype of \"AnyStr@copyfileobj\"\n      Type \"ReadableBuffer\" is not assignable to constrained type variable \"AnyStr\"",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 24
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 30
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 23,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 23,
+                      "character": 36
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                }
+              ],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 5,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.443
+              }
+            }
+          },
+          "minimal": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3fa4803aa\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py310.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 1,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175264216",
+              "generalDiagnostics": [
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py",
+                  "severity": "error",
+                  "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 7,
+                      "character": 12
+                    },
+                    "end": {
+                      "line": 7,
+                      "character": 32
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                }
+              ],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 1,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.49
+              }
+            }
+          }
+        },
+        "312": {
+          "probe": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3fa4803aa\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py312.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 1,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175266146",
+              "generalDiagnostics": [
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"NoSizeReader\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"NoSizeReader\" is incompatible with protocol \"SupportsRead[AnyStr@copyfileobj]\"\n    \"read\" is an incompatible type\n      Type \"() -> bytes\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 22
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"BytesIO\" cannot be assigned to parameter \"fdst\" of type \"SupportsWrite[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"BytesIO\" is incompatible with protocol \"SupportsWrite[AnyStr@copyfileobj]\"\n    Type parameter \"_T_contra@SupportsWrite\" is contravariant, but \"ReadableBuffer\" is not a supertype of \"AnyStr@copyfileobj\"\n      Type \"ReadableBuffer\" is not assignable to constrained type variable \"AnyStr\"",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 24
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 30
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                }
+              ],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 2,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.723
+              }
+            }
+          },
+          "minimal": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3fa4803aa\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3fa4803aa\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py312.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 0,
+            "output": {
+              "version": "1.1.414",
+              "time": "1796175268245",
+              "generalDiagnostics": [],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 0,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.508
+              }
+            }
+          }
+        }
+      },
+      "selected_equals_sweep": true
+    },
+    "2981f9f1c": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\operator",
+          "Q:\\src\\primer-cmp\\base\\projects\\operator\\ops\\_private\\harness.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+        "returncode": 1,
+        "output": {
+          "version": "1.1.415",
+          "time": "1796175272809",
+          "generalDiagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\operator\\ops\\_private\\harness.py",
+              "severity": "error",
+              "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+              "range": {
+                "start": {
+                  "line": 3638,
+                  "character": 39
+                },
+                "end": {
+                  "line": 3638,
+                  "character": 61
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\operator\\ops\\_private\\harness.py",
+              "severity": "error",
+              "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+              "range": {
+                "start": {
+                  "line": 3861,
+                  "character": 31
+                },
+                "end": {
+                  "line": 3861,
+                  "character": 61
+                }
+              },
+              "rule": "reportArgumentType"
+            },
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\operator\\ops\\_private\\harness.py",
+              "severity": "error",
+              "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+              "range": {
+                "start": {
+                  "line": 3864,
+                  "character": 31
+                },
+                "end": {
+                  "line": 3864,
+                  "character": 61
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "summary": {
+            "filesAnalyzed": 1,
+            "errorCount": 3,
+            "warningCount": 0,
+            "informationCount": 0,
+            "timeInSec": 2.608
+          }
+        }
+      },
+      "controls": {
+        "310": {
+          "probe": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py310.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 1,
+            "output": {
+              "version": "1.1.415",
+              "time": "1796175274248",
+              "generalDiagnostics": [
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 8,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 8,
+                      "character": 36
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 13,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 13,
+                      "character": 36
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"NoSizeReader\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"NoSizeReader\" is incompatible with protocol \"SupportsRead[AnyStr@copyfileobj]\"\n    \"read\" is an incompatible type\n      Type \"() -> bytes\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 22
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"BytesIO\" cannot be assigned to parameter \"fdst\" of type \"SupportsWrite[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"BytesIO\" is incompatible with protocol \"SupportsWrite[AnyStr@copyfileobj]\"\n    Type parameter \"_T_contra@SupportsWrite\" is contravariant, but \"ReadableBuffer\" is not a supertype of \"AnyStr@copyfileobj\"\n      Type \"ReadableBuffer\" is not assignable to constrained type variable \"AnyStr\"",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 24
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 30
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 23,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 23,
+                      "character": 36
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                }
+              ],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 5,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.486
+              }
+            }
+          },
+          "minimal": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py310.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 1,
+            "output": {
+              "version": "1.1.415",
+              "time": "1796175275900",
+              "generalDiagnostics": [
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py",
+                  "severity": "error",
+                  "message": "Argument of type \"IOBase\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"IOBase\" is incompatible with protocol \"SupportsRead[Any]\"\n    \"read\" is an incompatible type\n      Type \"() -> Any\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 7,
+                      "character": 12
+                    },
+                    "end": {
+                      "line": 7,
+                      "character": 32
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                }
+              ],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 1,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.416
+              }
+            }
+          }
+        },
+        "312": {
+          "probe": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py312.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 1,
+            "output": {
+              "version": "1.1.415",
+              "time": "1796175277426",
+              "generalDiagnostics": [
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"NoSizeReader\" cannot be assigned to parameter \"fsrc\" of type \"SupportsRead[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"NoSizeReader\" is incompatible with protocol \"SupportsRead[AnyStr@copyfileobj]\"\n    \"read\" is an incompatible type\n      Type \"() -> bytes\" is not assignable to type \"(length: int = ..., /) -> _T_co@SupportsRead\"\n        Function accepts too few positional parameters; expected 1 but received 0",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 16
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 22
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                },
+                {
+                  "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\operator_iobase_type_probe.py",
+                  "severity": "error",
+                  "message": "Argument of type \"BytesIO\" cannot be assigned to parameter \"fdst\" of type \"SupportsWrite[AnyStr@copyfileobj]\" in function \"copyfileobj\"\n  \"BytesIO\" is incompatible with protocol \"SupportsWrite[AnyStr@copyfileobj]\"\n    Type parameter \"_T_contra@SupportsWrite\" is contravariant, but \"ReadableBuffer\" is not a supertype of \"AnyStr@copyfileobj\"\n      Type \"ReadableBuffer\" is not assignable to constrained type variable \"AnyStr\"",
+                  "range": {
+                    "start": {
+                      "line": 22,
+                      "character": 24
+                    },
+                    "end": {
+                      "line": 22,
+                      "character": 30
+                    }
+                  },
+                  "rule": "reportArgumentType"
+                }
+              ],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 2,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.486
+              }
+            }
+          },
+          "minimal": {
+            "command": [
+              "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+              "-e",
+              "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+              "--",
+              "--outputjson",
+              "--typeshedpath",
+              "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+              "--project",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_py312.json",
+              "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py"
+            ],
+            "cwd": "Q:\\src\\primer-cmp\\base\\projects\\operator",
+            "returncode": 0,
+            "output": {
+              "version": "1.1.415",
+              "time": "1796175279007",
+              "generalDiagnostics": [],
+              "summary": {
+                "filesAnalyzed": 1,
+                "errorCount": 0,
+                "warningCount": 0,
+                "informationCount": 0,
+                "timeInSec": 0.428
+              }
+            }
+          }
+        }
+      },
+      "selected_equals_sweep": true
+    }
+  }
+}

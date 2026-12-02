@@ -1,0 +1,1454 @@
+{
+  "passing_original_tests": [
+    "test_logcombine_1",
+    "test_logcombine_complex_coeff",
+    "test_logcombine_affine_rational_log",
+    "test_logcombine_preserves_grouping",
+    "test_logcombine_rational_log_factors",
+    "test_logcombine_numeric_log_factors"
+  ],
+  "simplify_values": [
+    {
+      "type": "Add",
+      "value": "x + 1",
+      "is_expr": true
+    },
+    {
+      "type": "log",
+      "value": "log(x*y)",
+      "is_expr": true
+    },
+    {
+      "type": "Add",
+      "value": "2*x + 2",
+      "is_expr": true
+    }
+  ],
+  "line_hits": {
+    "778": 3,
+    "780": 3,
+    "1130": 754,
+    "1154": 48,
+    "1155": 48
+  },
+  "replacement_inputs": [
+    {
+      "short": {
+        "type": "Add",
+        "value": "x + 1",
+        "is_expr": true
+      },
+      "rule_type": "Transform",
+      "rule_is_mapping": false
+    },
+    {
+      "short": {
+        "type": "log",
+        "value": "log(x*y)",
+        "is_expr": true
+      },
+      "rule_type": "Transform",
+      "rule_is_mapping": false
+    },
+    {
+      "short": {
+        "type": "Add",
+        "value": "2*x + 2",
+        "is_expr": true
+      },
+      "rule_type": "Transform",
+      "rule_is_mapping": false
+    }
+  ],
+  "replacement_outputs": [
+    {
+      "type": "Add",
+      "value": "x + 1",
+      "is_expr": true
+    },
+    {
+      "type": "log",
+      "value": "log(x*y)",
+      "is_expr": true
+    },
+    {
+      "type": "Add",
+      "value": "2*x + 2",
+      "is_expr": true
+    }
+  ],
+  "log_arguments": [
+    {
+      "type": "Pow",
+      "value": "y**2",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "x*y**2",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "w",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "w",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "z",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "z**b",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "z**b",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "w",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "z**b",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "w",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "z**b",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "z",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "w",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "z**2",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "w**b",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "z**2",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "w**b",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "z",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "y",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "y",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "x",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "z",
+      "is_expr": true
+    },
+    {
+      "type": "log",
+      "value": "log(x/y)",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "x",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "y",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "y",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "x",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "y**log(x**2)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "y**log(x**2)*z",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "y",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "y",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "x",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "x/y",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "x/y",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "z**log(w**2)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "z**log(w**2)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "w*z",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "w**3",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "z**3",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "w**3*z**3",
+      "is_expr": true
+    },
+    {
+      "type": "Integer",
+      "value": "6",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "w",
+      "is_expr": true
+    },
+    {
+      "type": "Integer",
+      "value": "3",
+      "is_expr": true
+    },
+    {
+      "type": "Symbol",
+      "value": "w",
+      "is_expr": true
+    },
+    {
+      "type": "Integer",
+      "value": "3",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*x",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "x**2",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "x**2",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Add",
+      "value": "tan(x/2) + 7",
+      "is_expr": true
+    },
+    {
+      "type": "Add",
+      "value": "tan(x/2) + 7",
+      "is_expr": true
+    },
+    {
+      "type": "Add",
+      "value": "tan(x/2) + 1",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "((tan(x/2) + 1)/(tan(x/2) + 7))**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Float",
+      "value": "1.31607401295249",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "1.31607401295249*2**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "2**(1/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "pi**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Pow",
+      "value": "pi**(2/3)",
+      "is_expr": true
+    },
+    {
+      "type": "Mul",
+      "value": "x*y",
+      "is_expr": true
+    }
+  ],
+  "unevaluated_results": [
+    {
+      "type": "Mul",
+      "value": "x*y**2",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "log(x)*log(z)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "log(w)*log(x)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(2 + I)*log(x)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(x**2 + log(x) - log(y))/(x*y)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "y**log(x**2)*z",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(x*y + sqrt(x**4 + y**4) + log(x) - log(y))/(pi*x**(2/3)*y**(3/2))",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "acos(-log(x/y))*gamma(-log(x/y))",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "x/y",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "x/y",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "w*z",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "w**3*z**3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*x",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(2*log(2) + 1)/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "-(2*log(2) + 1)/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(1 - 2*log(2))/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(log(tan(x/2) + 1) - log(tan(x/2) + 7))/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(log(x) + A*(B + C))/2",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(2*log(2) + log(3) + 1)/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "x*(2*log(2) + log(3) + 1)/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(2*log(2) + log(3) + 1)*A/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2**(2/3)*3**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "-2*(2*log(2) + log(3) + 1)/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "-2*x*(2*log(2) + log(3) + 1)/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "-2*(2*log(2) + log(3) + 1)*A/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "2*2**(1/3)*3**(2/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(2*log(2) + 0.75*log(3) + 0.5)/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "1.31607401295249*2**(2/3)",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(2*log(sqrt(2)) + 1)/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "(2*log(pi) + 1)/3",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Mul",
+      "value": "x*y",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    },
+    {
+      "type": "Symbol",
+      "value": "x",
+      "is_expr": true,
+      "has_as_coeff_Mul": true
+    }
+  ],
+  "coefficients": [
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "1/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "-1/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "1/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "1/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "Half",
+        "value": "1/2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "2"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "1/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "1/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "1/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "-2/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "-2/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "-2/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Integer",
+        "value": "2",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "1/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "Float",
+        "value": "1.31607401295249",
+        "is_expr": true
+      },
+      "is_Rational": false,
+      "is_Rational_class": false,
+      "q": null
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "1/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "Rational",
+        "value": "1/3",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "3"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    },
+    {
+      "value": {
+        "type": "One",
+        "value": "1",
+        "is_expr": true
+      },
+      "is_Rational": true,
+      "is_Rational_class": true,
+      "q": "1"
+    }
+  ],
+  "transform_control": {
+    "is_mapping": false,
+    "result": "2*y"
+  },
+  "valid_symbol_return_control": {
+    "result": {
+      "type": "Symbol",
+      "value": "x",
+      "is_expr": true
+    },
+    "logcombine_result": {
+      "type": "Mul",
+      "value": "1*x",
+      "is_expr": true
+    },
+    "has_as_two_terms": false,
+    "failure": {
+      "type": "AttributeError",
+      "message": "'Symbol' object has no attribute 'as_two_terms'",
+      "frames": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_simplify_runtime.py",
+          "line": 146
+        },
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_simplify_runtime.py",
+          "line": 161
+        }
+      ]
+    }
+  },
+  "deprecated_non_expr_control": {
+    "product_type": "Mul",
+    "reduced_type": "NonExpr",
+    "has_as_coeff_Mul": false,
+    "warnings": [
+      "SymPyDeprecationWarning"
+    ],
+    "failure": {
+      "type": "AttributeError",
+      "message": "'NonExpr' object has no attribute 'as_coeff_Mul'",
+      "frames": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_simplify_runtime.py",
+          "line": 146
+        },
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_simplify_runtime.py",
+          "line": 168
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\simplify.py",
+          "line": 1154
+        }
+      ]
+    }
+  },
+  "inconsistent_rational_flag_control": {
+    "type": "BadRational",
+    "is_Rational": true,
+    "is_Rational_class": false,
+    "has_q": false,
+    "failure": {
+      "type": "AttributeError",
+      "message": "'BadRational' object has no attribute 'q'",
+      "frames": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_simplify_runtime.py",
+          "line": 146
+        },
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_simplify_runtime.py",
+          "line": 182
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\simplify.py",
+          "line": 1155
+        }
+      ]
+    }
+  },
+  "scope_and_limits": [
+    "Six original logcombine tests and three selected simplify calls pass; tracing records the values at each changed source location.",
+    "_unevaluated_Mul(x) returns the valid Symbol x, not a Mul; x.as_two_terms() raises. The original logcombine call also reaches line 1154 with such a Symbol and succeeds because Expr supplies as_coeff_Mul. The separate type probe checks whether this missed error changed between snapshots.",
+    "Transform does not implement collections.abc.Mapping, but Basic.xreplace uses its membership and indexing operations and the tested replacement succeeds. The public annotation requires Mapping, so the new diagnostics follow the stated annotation even though this internal runtime pattern works.",
+    "The non-Expr custom Basic control is placed in Mul with evaluate=False. SymPy emits a deprecation warning; the actual resulting Mul reaches line 1154 and raises after _unevaluated_Mul returns the non-Expr. Mul's type-checking constructor explicitly accepts Expr or complex, so this is not a statically conforming constructor call.",
+    "The custom Number sets is_Rational=True without inheriting Rational or providing q; line 1155 raises. It deliberately violates the normal SymPy rational representation convention, so it is not evidence that an ordinary built-in Rational fails.",
+    "The original-test witnesses do not establish behavior for every custom expression or subclass.",
+    "The generated sympy._version module is injected in memory because the primer fixture checkout lacks it."
+  ]
+}

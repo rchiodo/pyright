@@ -1,0 +1,119 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py": "17257c78bff742bf87b4e35eff7e10f53434c96bd10fb04c321afaffcb661a45",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_euclidtools.py": "2c747b56ad195bfad5bee54cf03f4d6b11294552ca0b56b436c345baea2e6520"
+  },
+  "original_test": {
+    "name": "test_dmp_subresultants",
+    "result": "passed",
+    "seconds": 0.087
+  },
+  "branch_events": [
+    {
+      "case": "univariate_prs",
+      "line": 819,
+      "u": 0,
+      "includePRS": true,
+      "domain": {
+        "type": "sympy.polys.domains.integerring.IntegerRing",
+        "value": "ZZ"
+      },
+      "f": {
+        "type": "builtins.list",
+        "value": "[1, 0, 1]"
+      },
+      "g": {
+        "type": "builtins.list",
+        "value": "[1, 0, -1]"
+      },
+      "return": {
+        "type": "builtins.tuple",
+        "value": "(4, [[1, 0, 1], [1, 0, -1], [-2]])"
+      }
+    },
+    {
+      "case": "multivariate_prs",
+      "line": 822,
+      "u": 1,
+      "includePRS": true,
+      "domain": {
+        "type": "sympy.polys.domains.integerring.IntegerRing",
+        "value": "ZZ"
+      },
+      "f": {
+        "type": "builtins.list",
+        "value": "[[3, 0], [], [-1, 0, 0, -4]]"
+      },
+      "g": {
+        "type": "builtins.list",
+        "value": "[[1], [1, 0, 0, 0], [-9]]"
+      },
+      "return": {
+        "type": "builtins.tuple",
+        "value": "([-3, 0, 0, -12, 1, 0, -54, 8, 729, -216, 16], [[[3, 0], [], [-1, 0, 0, -4]], [[1], [1, 0, 0, 0], [-9]], [[3, 0, 0, 0, 0], [1, 0, -27, 4]], [[-3, 0, 0, -12, 1, 0, -54, 8, 729, -216, 16]]])"
+      }
+    },
+    {
+      "case": "rational_resultant_collins",
+      "line": 826,
+      "u": 1,
+      "includePRS": false,
+      "domain": {
+        "type": "sympy.polys.domains.rationalfield.RationalField",
+        "value": "QQ"
+      },
+      "f": {
+        "type": "builtins.list",
+        "value": "[[MPQ(1,1)], [], [MPQ(1,1), MPQ(0,1)]]"
+      },
+      "g": {
+        "type": "builtins.list",
+        "value": "[[MPQ(1,1)], [MPQ(1,1), MPQ(1,1)]]"
+      },
+      "return": {
+        "type": "builtins.list",
+        "value": "[MPQ(1,1), MPQ(3,1), MPQ(1,1)]"
+      }
+    }
+  ],
+  "constructed_controls": {
+    "univariate_prs": {
+      "result": {
+        "type": "builtins.int",
+        "value": "4"
+      },
+      "prs": {
+        "type": "builtins.list",
+        "value": "[[1, 0, 1], [1, 0, -1], [-2]]"
+      }
+    },
+    "multivariate_prs": {
+      "result": {
+        "type": "builtins.list",
+        "value": "[-3, 0, 0, -12, 1, 0, -54, 8, 729, -216, 16]"
+      },
+      "prs": {
+        "type": "builtins.list",
+        "value": "[[[3, 0], [], [-1, 0, 0, -4]], [[1], [1, 0, 0, 0], [-9]], [[3, 0, 0, 0, 0], [1, 0, -27, 4]], [[-3, 0, 0, -12, 1, 0, -54, 8, 729, -216, 16]]]"
+      }
+    },
+    "rational_resultant_collins": {
+      "default": {
+        "type": "builtins.list",
+        "value": "[MPQ(1,1), MPQ(3,1), MPQ(1,1)]"
+      },
+      "collins": {
+        "type": "builtins.list",
+        "value": "[MPQ(1,1), MPQ(3,1), MPQ(1,1)]"
+      }
+    }
+  },
+  "limitations": [
+    "The pinned checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test function is called directly, not through the whole pytest suite.",
+    "Python tracing observes the original resultant function; constructed controls exercise the exact return sites.",
+    "The literal recursive dmp alias omits finite leaves; SymPy documents helper casts between dup and dmp.",
+    "Successful controls do not establish that every annotated input or every specialization is valid."
+  ]
+}

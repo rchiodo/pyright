@@ -1,0 +1,36 @@
+{
+  "ids": [
+    3552,
+    3553,
+    3554,
+    3555
+  ],
+  "parent": "e4967c79c",
+  "commit": "a07bbdeae",
+  "checks": {
+    "target_full_messages_ranges_rules_and_severities_match_all_four_25_file_sweeps": true,
+    "original_overlays_preserve_all_ordinary_diagnostics": true,
+    "parent_commit_file_delta_has_six_additions_including_four_targets": true,
+    "gradual_series_assignable_to_typed_series_and_protocol_in_all_builds": true,
+    "gradual_operator_and_explicit_method_rejected_except_exact_parent": true,
+    "typed_timedelta_operator_and_gradual_protocol_method_accepted_all_builds": true,
+    "date_series_operations_rejected_under_stubs_all_builds": true,
+    "minimal_endpoint_reproductions_checked": true,
+    "four_original_pandas_expressions_and_two_invalid_controls_executed": true
+  },
+  "recommendations": {
+    "3552": "verified-regression, false positive on the original reachable pandas operand",
+    "3553": "verified-regression, bounded real-project false positive caused by incomplete pandas stubs",
+    "3554": "verified-regression, bounded real-project false positive caused by incomplete pandas stubs",
+    "3555": "verified-regression, bounded real-project false positive caused by incomplete pandas stubs"
+  },
+  "qualifications": [
+    "The direct gradual Series floor-division witness also fails on release; the original release source does not warn because its intermediate is Any. Exact parent e4967c79c accepts it, and the intentional revert restores the direct false positive.",
+    "The date-Series subtraction diagnostics follow the installed pandas-stubs declarations and are not asserted to be Pyright errors relative to those incomplete declarations.",
+    "The original timestamp test is skipped by unittest. The extracted pandas expressions and pdf1 fixture were executed, not the full Spark test or a JVM.",
+    "Runtime used Python 3.10.20, pandas 2.2.3 and NumPy 1.26.4. The Python 3.11 primer venv has pandas-stubs and NumPy 2.4.6 but no pandas runtime."
+  ],
+  "static": "spark-datetime-arithmetic-static.json",
+  "minimal": "spark-datetime-arithmetic-minimal-replay.json",
+  "runtime": "spark-datetime-arithmetic-runtime.json"
+}

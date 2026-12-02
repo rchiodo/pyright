@@ -1,0 +1,87 @@
+{
+  "expected_ids": [
+    27,
+    44,
+    96,
+    1133,
+    1251
+  ],
+  "identities": {
+    "27": {
+      "proj": "asynq",
+      "file": "asynq/tools.py",
+      "line": 352,
+      "col": 9,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Method \"asyncio\" overrides class \"PureAsyncDecorator\" in an incompatible manner\n  Return type mismatch: base method returns type \"Coroutine[Any, Any, Unknown]\", override returns type \"Awaitable[Any]\"\n    \"Awaitable[Any]\" is not assignable to \"Coroutine[Any, Any, Unknown]\"",
+      "new": "Method \"asyncio\" overrides class \"PureAsyncDecorator\" in an incompatible manner\n  Return type mismatch: base method returns type \"Coroutine[Any, Any, Unknown]\", override returns type \"Awaitable[Any]\"\n    \"Awaitable[Any]\" is incompatible with protocol \"Coroutine[Any, Any, Unknown]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present"
+    },
+    "44": {
+      "proj": "anyio",
+      "file": "src/anyio/_backends/_asyncio.py",
+      "line": 171,
+      "col": 30,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Argument of type \"_TaskCompatibleCoro[Unknown]\" cannot be assigned to parameter \"coroutine\" of type \"Coroutine[Any, Any, Any]\" in function \"getcoroutinestate\"\n  Type \"_TaskCompatibleCoro[Unknown]\" is not assignable to type \"Coroutine[Any, Any, Any]\"\n    \"Generator[_TaskYieldType, None, Unknown]\" is not assignable to \"Coroutine[Any, Any, Any]\"",
+      "new": "Argument of type \"_TaskCompatibleCoro[Unknown]\" cannot be assigned to parameter \"coroutine\" of type \"Coroutine[Any, Any, Any]\" in function \"getcoroutinestate\"\n  Type \"_TaskCompatibleCoro[Unknown]\" is not assignable to type \"Coroutine[Any, Any, Any]\"\n    \"Generator[_TaskYieldType, None, Unknown]\" is incompatible with protocol \"Coroutine[Any, Any, Any]\"\n      \"__await__\" is not present"
+    },
+    "96": {
+      "proj": "scrapy",
+      "file": "scrapy/extensions/feedexport.py",
+      "line": 180,
+      "col": 39,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Function with declared return type \"IO[bytes] | Coroutine[Any, Any, IO[bytes]]\" must return value on all code paths\n  Type \"None\" is not assignable to type \"IO[bytes] | Coroutine[Any, Any, IO[bytes]]\"\n    \"None\" is not assignable to \"IO[bytes]\"\n    \"None\" is not assignable to \"Coroutine[Any, Any, IO[bytes]]\"",
+      "new": "Function with declared return type \"IO[bytes] | Coroutine[Any, Any, IO[bytes]]\" must return value on all code paths\n  Type \"None\" is not assignable to type \"IO[bytes] | Coroutine[Any, Any, IO[bytes]]\"\n    \"None\" is not assignable to \"IO[bytes]\"\n    \"None\" is incompatible with protocol \"Coroutine[Any, Any, IO[bytes]]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n      \"__await__\" is not present"
+    },
+    "1133": {
+      "proj": "dd-trace-py",
+      "file": "tests/contrib/asyncio/test_context_switch.py",
+      "line": 199,
+      "col": 30,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Argument of type \"Literal[1]\" cannot be assigned to parameter \"coro\" of type \"_CoroutineLike[_T@create_task]\" in function \"create_task\"\n  Type \"Literal[1]\" is not assignable to type \"_CoroutineLike[_T@create_task]\"\n    \"Literal[1]\" is not assignable to \"Coroutine[Any, Any, _T@create_task]\"\n    \"Literal[1]\" is incompatible with protocol \"Generator[Any, None, _T@create_task]\"\n      \"__next__\" is not present\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n      \"__iter__\" is not present",
+      "new": "Argument of type \"Literal[1]\" cannot be assigned to parameter \"coro\" of type \"_CoroutineLike[_T@create_task]\" in function \"create_task\"\n  Type \"Literal[1]\" is not assignable to type \"_CoroutineLike[_T@create_task]\"\n    \"Literal[1]\" is incompatible with protocol \"Coroutine[Any, Any, _T@create_task]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n      \"__await__\" is not present\n    \"Literal[1]\" is incompatible with protocol \"Generator[Any, None, _T@create_task]\"\n      \"__next__\" is not present\n  ..."
+    },
+    "1251": {
+      "proj": "pyodide",
+      "file": "src/py/pyodide/webloop.py",
+      "line": 574,
+      "col": 9,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Method \"create_task\" overrides class \"AbstractEventLoop\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"_CoroutineLike[_T@create_task]\", override parameter is type \"Coroutine[Any, Any, T@create_task]\"\n    Type \"_CoroutineLike[_T@create_task]\" is not assignable to type \"Coroutine[Any, Any, T@create_task]\"\n      \"Generator[Any, None, _T@create_task]\" is not assignable to \"Coroutine[Any, Any, T@create_task]\"",
+      "new": "Method \"create_task\" overrides class \"AbstractEventLoop\" in an incompatible manner\n  Parameter 2 type mismatch: base parameter is type \"_CoroutineLike[_T@create_task]\", override parameter is type \"Coroutine[Any, Any, T@create_task]\"\n    Type \"_CoroutineLike[_T@create_task]\" is not assignable to type \"Coroutine[Any, Any, T@create_task]\"\n      \"Generator[Any, None, _T@create_task]\" is incompatible with protocol \"Coroutine[Any, Any, T@create_task]\"\n        \"__await__\" is not present"
+    }
+  },
+  "first_line_added": 0,
+  "first_line_removed": 0,
+  "fixture_revisions": {
+    "asynq": "2983cde1b48903757122d21ad1cfd7b82e89cd32",
+    "anyio": "12909bda9721a866d0e15fc29c964f251b1733e1",
+    "scrapy": "531bc329984701fcfa02993720382072f3a390d5",
+    "dd-trace-py": "801d754449da50dba8a592c56d984a85b4255572",
+    "pyodide": "fc727f5671f8951e14490dd572d6c4737acdc58c"
+  },
+  "versions": [
+    "a28cce407",
+    "fe14a8e05",
+    "1d83ed0d0",
+    "2981f9f1c"
+  ],
+  "replay": "coroutine-protocol-remaining-replay.json",
+  "probe": "coroutine_protocol_remaining_probe.py",
+  "runtime_script": "coroutine_protocol_remaining_runtime.py",
+  "limitations": [
+    "Each verdict covers only the newly displayed protocol-member detail, not every underlying project warning.",
+    "The dd-trace-py integer test is marked for Python 3.12+, but the runtime control uses Python 3.11.15.",
+    "Generator-based coroutines can be awaitable without an __await__ attribute and can be scheduled as tasks.",
+    "The AnyIO example executes inspect.getcoroutinestate directly, not the original _task_started call.",
+    "Each original-file replay analyzes one file, not its full project.",
+    "The dd-trace-py message loses some earlier Generator member details, but signals the truncation with an ellipsis."
+  ]
+}

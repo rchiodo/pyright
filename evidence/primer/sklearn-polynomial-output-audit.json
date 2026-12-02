@@ -1,0 +1,90 @@
+{
+  "ids": [
+    638,
+    639,
+    640
+  ],
+  "verdict": "undetermined",
+  "attribution": "e4967c79c -> a07bbdeae (#11739)",
+  "parent_and_change_target_messages_match": true,
+  "original_68_file_multisets_preserved_by_both_overlays": true,
+  "integer_consumer_errors": {
+    "e4967c79c": {
+      "679": [
+        "csc",
+        "csr",
+        "dense"
+      ],
+      "750": [
+        "csc",
+        "csr",
+        "dense"
+      ],
+      "1400": [
+        "csc",
+        "csr"
+      ]
+    },
+    "a07bbdeae": {
+      "679": [
+        "csc",
+        "csr",
+        "dense"
+      ],
+      "750": [
+        "csc",
+        "csr",
+        "dense"
+      ],
+      "1400": [
+        "csc",
+        "csr"
+      ]
+    }
+  },
+  "original_runtime_output_dtypes": {
+    "679": [
+      "float64"
+    ],
+    "750": [
+      "float64"
+    ],
+    "1400": [
+      "float32",
+      "float64"
+    ]
+  },
+  "extra_float32_fixture_transform_return_types": [
+    [
+      "csc_array",
+      "float32"
+    ],
+    [
+      "csr_array",
+      "float32"
+    ],
+    [
+      "ndarray",
+      "float32"
+    ]
+  ],
+  "reason": "The existing SparseABC argument error is unchanged apart from additional gradual dtype alternatives. Original extracted array-API tests witness float32 and float64 ndarray outputs; six non-original float32 fixture controls also exercise dense, CSR and CSC transform returns. Narrowed integer consumers have identical error locations on both builds, and gradual ndarray/CSR types were already present in the parent after isinstance narrowing. These controls do not establish that all new sparse alternatives are justified at the original assertion sites or that no other consumer loses useful precision.",
+  "limitations": [
+    "Original PolynomialFeatures methods and three original test bodies were source-extracted.",
+    "Validation, fitted-state checking, NumPy namespace/device handling, array-API dispatch and sparse alignment were substituted.",
+    "The compiled sparse polynomial expansion was replaced by a small dense-combination implementation.",
+    "Six additional controls replace the original integer fixture values with float32 arrays; they are not original test parameters.",
+    "No full scikit-learn import, original pytest collection, non-NumPy array namespace or real configuration context was used.",
+    "No specific #11739 hunk or cache mechanism was identified.",
+    "The tested consumer controls are not exhaustive and the original array-API test also supports non-NumPy namespaces.",
+    "The 68-file sweep is not the 675-file original primer scope."
+  ],
+  "evidence": [
+    "sklearn_polynomial_output_static.py",
+    "sklearn_polynomial_output_overlay.js",
+    "sklearn-polynomial-output-static.json",
+    "sklearn_polynomial_output_runtime.py",
+    "sklearn-polynomial-output-runtime.json",
+    "sklearn-polynomial-output-runtime-expanded.json"
+  ]
+}

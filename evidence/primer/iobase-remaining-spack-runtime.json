@@ -1,0 +1,50 @@
+{
+  "mode": "spack",
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_spack_venv\\Scripts\\python.exe",
+  "command": [
+    "Q:\\src\\primer-cmp\\base\\projects\\_spack_venv\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "import runpy;runpy.run_path('C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\iobase_remaining_runtime.py',run_name='__main__')",
+    "spack"
+  ],
+  "project_revision": "c1b51c772d719371815e641dc827a5fe338857a7",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\spack\\lib\\spack\\spack\\util\\s3.py",
+  "source_sha256": "303c8609498404450b9af51da02fddaea9f4f8e43baa2a3378a5329399c36eba",
+  "iobase_has_read": false,
+  "detail": {
+    "bytesio_result": "hel",
+    "no_size_error": {
+      "type": "TypeError",
+      "message": "NoSizedRead.read() takes 1 positional argument but 2 were given"
+    },
+    "no_read_error": {
+      "type": "AttributeError",
+      "message": "'NoRead' object has no attribute 'read'"
+    }
+  },
+  "events": [
+    {
+      "case": "BytesIO raw stream",
+      "line": 153,
+      "type": "_io.BytesIO",
+      "is_IOBase": true
+    },
+    {
+      "case": "IOBase subclass with no sized read",
+      "line": 153,
+      "type": "__main__.NoSizedRead",
+      "is_IOBase": true
+    },
+    {
+      "case": "IOBase subclass without read",
+      "line": 153,
+      "type": "__main__.NoRead",
+      "is_IOBase": true
+    }
+  ],
+  "limitations": [
+    "The original WrapStream class ran with constructed raw streams, not a live S3 service or a botocore StreamingBody."
+  ]
+}

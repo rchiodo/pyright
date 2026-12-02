@@ -1,0 +1,171 @@
+{
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+  "version_injected_in_memory": true,
+  "tests": {
+    "test_user_infinitesimals": {
+      "untraced": "passed",
+      "traced": "passed"
+    }
+  },
+  "controls": {
+    "constant": {
+      "solution": "Eq(f(x), C1)",
+      "checkodesol": "(True, 0)"
+    },
+    "linear": {
+      "solution": "Eq(f(x), C1*exp(x))",
+      "checkodesol": "(True, 0)"
+    },
+    "quadratic": {
+      "solution": "Eq(f(x), C1*exp(x**3)**(1/3))",
+      "checkodesol": "(True, 0)"
+    }
+  },
+  "events": [
+    {
+      "case": "test_user_infinitesimals",
+      "line": 88,
+      "rcoord": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_y",
+        "is_expr": true,
+        "is_basic": true
+      },
+      "scoord": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "x*sqrt(_y + 1)/sqrt(_y - 1)",
+        "is_expr": true,
+        "is_basic": true
+      }
+    },
+    {
+      "case": "test_user_infinitesimals",
+      "line": 116,
+      "rcoord": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_y",
+        "is_expr": true,
+        "is_basic": true
+      },
+      "scoord": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "x*sqrt(_y + 1)/sqrt(_y - 1)",
+        "is_expr": true,
+        "is_basic": true
+      }
+    },
+    {
+      "case": "constant",
+      "line": 88,
+      "rcoord": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_expr": true,
+        "is_basic": true
+      },
+      "scoord": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_y",
+        "is_expr": true,
+        "is_basic": true
+      }
+    },
+    {
+      "case": "constant",
+      "line": 116,
+      "rcoord": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_expr": true,
+        "is_basic": true
+      },
+      "scoord": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_y",
+        "is_expr": true,
+        "is_basic": true
+      }
+    },
+    {
+      "case": "linear",
+      "line": 88,
+      "rcoord": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_expr": true,
+        "is_basic": true
+      },
+      "scoord": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "_y*exp(-x)",
+        "is_expr": true,
+        "is_basic": true
+      }
+    },
+    {
+      "case": "linear",
+      "line": 116,
+      "rcoord": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_expr": true,
+        "is_basic": true
+      },
+      "scoord": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "_y*exp(-x)",
+        "is_expr": true,
+        "is_basic": true
+      }
+    },
+    {
+      "case": "quadratic",
+      "line": 88,
+      "rcoord": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_expr": true,
+        "is_basic": true
+      },
+      "scoord": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "_y/exp(x**3)**(1/3)",
+        "is_expr": true,
+        "is_basic": true
+      }
+    },
+    {
+      "case": "quadratic",
+      "line": 116,
+      "rcoord": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_expr": true,
+        "is_basic": true
+      },
+      "scoord": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "_y/exp(x**3)**(1/3)",
+        "is_expr": true,
+        "is_basic": true
+      }
+    }
+  ],
+  "generic_basic_control": {
+    "value": {
+      "type": "sympy.core.basic.Basic",
+      "repr": "Basic()",
+      "is_expr": false,
+      "is_basic": true
+    },
+    "failures": {
+      "dummy_minus_basic": "TypeError: unsupported operand type(s) for -: 'Dummy' and 'Basic'",
+      "basic_minus_symbol": "TypeError: unsupported operand type(s) for -: 'Basic' and 'Symbol'"
+    }
+  },
+  "limitations": [
+    "The original test and constructed equations do not establish all possible pdsolve RHS values or custom symbolic expressions.",
+    "Basic() fails the subtractions in a direct _lie_group_remove control, but it has not been shown reaching these locations through a valid ODE.",
+    "Any absent branch sites in the trace remain unwitnessed; no conclusion is drawn from source code alone."
+  ]
+}

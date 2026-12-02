@@ -1,0 +1,476 @@
+{
+  "original_match_results": {
+    "2nd_lin_bessel_01": {
+      "matched": true
+    },
+    "2nd_lin_bessel_02": {
+      "matched": true
+    },
+    "2nd_lin_bessel_03": {
+      "matched": true
+    },
+    "2nd_lin_bessel_04": {
+      "matched": true
+    },
+    "2nd_lin_bessel_05": {
+      "matched": true
+    },
+    "2nd_lin_bessel_06": {
+      "matched": true
+    },
+    "2nd_lin_bessel_07": {
+      "matched": true
+    },
+    "2nd_lin_bessel_08": {
+      "matched": true
+    },
+    "2nd_lin_bessel_09": {
+      "matched": true
+    },
+    "2nd_lin_bessel_10": {
+      "matched": true
+    },
+    "2nd_lin_bessel_11": {
+      "matched": true
+    },
+    "2nd_lin_bessel_12": {
+      "matched": true
+    }
+  },
+  "constructed_zero_cases": {
+    "float_zero": {
+      "value": {
+        "type": "Float",
+        "repr": "0.0"
+      },
+      "equals_zero": false,
+      "is_zero": true,
+      "factor": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "direct_match": null,
+      "equation": "x**2*Derivative(f(x), (x, 2)) + x*Derivative(f(x), x) + (x**2 + 0.0)*f(x)",
+      "matched": true
+    },
+    "unevaluated_sine": {
+      "value": {
+        "type": "sin",
+        "repr": "sin(pi)"
+      },
+      "equals_zero": false,
+      "is_zero": true,
+      "factor": {
+        "type": "sin",
+        "repr": "sin(pi)"
+      },
+      "direct_match": "{d4_: sqrt(sin(pi))}",
+      "equation": "x**2*Derivative(f(x), (x, 2)) + x*Derivative(f(x), x) + (x**2 - sin(pi))*f(x)",
+      "matched": true
+    },
+    "unevaluated_cosine": {
+      "value": {
+        "type": "cos",
+        "repr": "cos(pi/2)"
+      },
+      "equals_zero": false,
+      "is_zero": true,
+      "factor": {
+        "type": "cos",
+        "repr": "cos(pi/2)"
+      },
+      "direct_match": "{d4_: sqrt(cos(pi/2))}",
+      "equation": "x**2*Derivative(f(x), (x, 2)) + x*Derivative(f(x), x) + (x**2 - cos(pi/2))*f(x)",
+      "matched": true
+    },
+    "unevaluated_hyperbolic_sine": {
+      "value": {
+        "type": "sinh",
+        "repr": "sinh(0)"
+      },
+      "equals_zero": false,
+      "is_zero": true,
+      "factor": {
+        "type": "sinh",
+        "repr": "sinh(0)"
+      },
+      "direct_match": "{d4_: sqrt(sinh(0))}",
+      "equation": "x**2*Derivative(f(x), (x, 2)) + x*Derivative(f(x), x) + (x**2 - sinh(0))*f(x)",
+      "matched": true
+    },
+    "unevaluated_sum": {
+      "value": {
+        "type": "Add",
+        "repr": "primer_bessel_k - primer_bessel_k"
+      },
+      "equals_zero": false,
+      "is_zero": null,
+      "factor": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "direct_match": null,
+      "equation": "x**2*Derivative(f(x), (x, 2)) + x*Derivative(f(x), x) + (x**2 + 0)*f(x)",
+      "matched": true
+    },
+    "unevaluated_product": {
+      "value": {
+        "type": "Mul",
+        "repr": "0*primer_bessel_k"
+      },
+      "equals_zero": false,
+      "is_zero": null,
+      "factor": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "direct_match": null,
+      "equation": "x**2*Derivative(f(x), (x, 2)) + x*Derivative(f(x), x) + (0*primer_bessel_k + x**2)*f(x)",
+      "matched": true
+    },
+    "unevaluated_power": {
+      "value": {
+        "type": "Pow",
+        "repr": "0.0**1"
+      },
+      "equals_zero": false,
+      "is_zero": true,
+      "factor": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "direct_match": null,
+      "equation": "x**2*Derivative(f(x), (x, 2)) + x*Derivative(f(x), x) + (x**2 - 0.0**1)*f(x)",
+      "matched": true
+    },
+    "zero_integral": {
+      "value": {
+        "type": "Integral",
+        "repr": "Integral(0, (primer_bessel_k, 0, 1))"
+      },
+      "equals_zero": false,
+      "is_zero": true,
+      "factor": {
+        "type": "Integral",
+        "repr": "Integral(0, (primer_bessel_k, 0, 1))"
+      },
+      "direct_match": "{d4_: sqrt(Integral(0, (primer_bessel_k, 0, 1)))}",
+      "equation": "x**2*Derivative(f(x), (x, 2)) + x*Derivative(f(x), x) + (x**2 - Integral(0, (primer_bessel_k, 0, 1)))*f(x)",
+      "matched": true
+    }
+  },
+  "events": [
+    {
+      "case": "2nd_lin_bessel_01",
+      "line": 2754,
+      "coefficient": {
+        "type": "Integer",
+        "repr": "4"
+      },
+      "equals_zero": false
+    },
+    {
+      "case": "2nd_lin_bessel_01",
+      "line": 2757,
+      "coefficient": {
+        "type": "Integer",
+        "repr": "4"
+      },
+      "equals_zero": false,
+      "matched": true,
+      "contains_wildcard": true,
+      "match": "{d4_: 2}"
+    },
+    {
+      "case": "2nd_lin_bessel_02",
+      "line": 2754,
+      "coefficient": {
+        "type": "Integer",
+        "repr": "-25"
+      },
+      "equals_zero": false
+    },
+    {
+      "case": "2nd_lin_bessel_02",
+      "line": 2757,
+      "coefficient": {
+        "type": "Integer",
+        "repr": "-25"
+      },
+      "equals_zero": false,
+      "matched": true,
+      "contains_wildcard": true,
+      "match": "{d4_: 5*I}"
+    },
+    {
+      "case": "2nd_lin_bessel_03",
+      "line": 2754,
+      "coefficient": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "equals_zero": true
+    },
+    {
+      "case": "2nd_lin_bessel_04",
+      "line": 2754,
+      "coefficient": {
+        "type": "Rational",
+        "repr": "1/9"
+      },
+      "equals_zero": false
+    },
+    {
+      "case": "2nd_lin_bessel_04",
+      "line": 2757,
+      "coefficient": {
+        "type": "Rational",
+        "repr": "1/9"
+      },
+      "equals_zero": false,
+      "matched": true,
+      "contains_wildcard": true,
+      "match": "{d4_: 1/3}"
+    },
+    {
+      "case": "2nd_lin_bessel_05",
+      "line": 2754,
+      "coefficient": {
+        "type": "Integer",
+        "repr": "4"
+      },
+      "equals_zero": false
+    },
+    {
+      "case": "2nd_lin_bessel_05",
+      "line": 2757,
+      "coefficient": {
+        "type": "Integer",
+        "repr": "4"
+      },
+      "equals_zero": false,
+      "matched": true,
+      "contains_wildcard": true,
+      "match": "{d4_: 2}"
+    },
+    {
+      "case": "2nd_lin_bessel_06",
+      "line": 2754,
+      "coefficient": {
+        "type": "Integer",
+        "repr": "4"
+      },
+      "equals_zero": false
+    },
+    {
+      "case": "2nd_lin_bessel_06",
+      "line": 2757,
+      "coefficient": {
+        "type": "Integer",
+        "repr": "4"
+      },
+      "equals_zero": false,
+      "matched": true,
+      "contains_wildcard": true,
+      "match": "{d4_: 2}"
+    },
+    {
+      "case": "2nd_lin_bessel_07",
+      "line": 2754,
+      "coefficient": {
+        "type": "Rational",
+        "repr": "1/4"
+      },
+      "equals_zero": false
+    },
+    {
+      "case": "2nd_lin_bessel_07",
+      "line": 2757,
+      "coefficient": {
+        "type": "Rational",
+        "repr": "1/4"
+      },
+      "equals_zero": false,
+      "matched": true,
+      "contains_wildcard": true,
+      "match": "{d4_: 1/2}"
+    },
+    {
+      "case": "2nd_lin_bessel_08",
+      "line": 2754,
+      "coefficient": {
+        "type": "Integer",
+        "repr": "-4"
+      },
+      "equals_zero": false
+    },
+    {
+      "case": "2nd_lin_bessel_08",
+      "line": 2757,
+      "coefficient": {
+        "type": "Integer",
+        "repr": "-4"
+      },
+      "equals_zero": false,
+      "matched": true,
+      "contains_wildcard": true,
+      "match": "{d4_: 2*I}"
+    },
+    {
+      "case": "2nd_lin_bessel_09",
+      "line": 2754,
+      "coefficient": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "equals_zero": true
+    },
+    {
+      "case": "2nd_lin_bessel_10",
+      "line": 2754,
+      "coefficient": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "equals_zero": true
+    },
+    {
+      "case": "2nd_lin_bessel_11",
+      "line": 2754,
+      "coefficient": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "equals_zero": true
+    },
+    {
+      "case": "2nd_lin_bessel_12",
+      "line": 2754,
+      "coefficient": {
+        "type": "Pow",
+        "repr": "b**2"
+      },
+      "equals_zero": false
+    },
+    {
+      "case": "2nd_lin_bessel_12",
+      "line": 2757,
+      "coefficient": {
+        "type": "Pow",
+        "repr": "b**2"
+      },
+      "equals_zero": false,
+      "matched": true,
+      "contains_wildcard": true,
+      "match": "{d4_: b}"
+    },
+    {
+      "case": "zero_float_zero",
+      "line": 2754,
+      "coefficient": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "equals_zero": true
+    },
+    {
+      "case": "zero_unevaluated_sine",
+      "line": 2754,
+      "coefficient": {
+        "type": "sin",
+        "repr": "sin(pi)"
+      },
+      "equals_zero": false
+    },
+    {
+      "case": "zero_unevaluated_sine",
+      "line": 2757,
+      "coefficient": {
+        "type": "sin",
+        "repr": "sin(pi)"
+      },
+      "equals_zero": false,
+      "matched": true,
+      "contains_wildcard": true,
+      "match": "{d4_: sqrt(sin(pi))}"
+    },
+    {
+      "case": "zero_unevaluated_cosine",
+      "line": 2754,
+      "coefficient": {
+        "type": "cos",
+        "repr": "cos(pi/2)"
+      },
+      "equals_zero": false
+    },
+    {
+      "case": "zero_unevaluated_cosine",
+      "line": 2757,
+      "coefficient": {
+        "type": "cos",
+        "repr": "cos(pi/2)"
+      },
+      "equals_zero": false,
+      "matched": true,
+      "contains_wildcard": true,
+      "match": "{d4_: sqrt(cos(pi/2))}"
+    },
+    {
+      "case": "zero_unevaluated_hyperbolic_sine",
+      "line": 2754,
+      "coefficient": {
+        "type": "sinh",
+        "repr": "sinh(0)"
+      },
+      "equals_zero": false
+    },
+    {
+      "case": "zero_unevaluated_hyperbolic_sine",
+      "line": 2757,
+      "coefficient": {
+        "type": "sinh",
+        "repr": "sinh(0)"
+      },
+      "equals_zero": false,
+      "matched": true,
+      "contains_wildcard": true,
+      "match": "{d4_: sqrt(sinh(0))}"
+    },
+    {
+      "case": "zero_unevaluated_sum",
+      "line": 2754,
+      "coefficient": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "equals_zero": true
+    },
+    {
+      "case": "zero_unevaluated_product",
+      "line": 2754,
+      "coefficient": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "equals_zero": true
+    },
+    {
+      "case": "zero_unevaluated_power",
+      "line": 2754,
+      "coefficient": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "equals_zero": true
+    },
+    {
+      "case": "zero_zero_integral",
+      "line": 2754,
+      "coefficient": {
+        "type": "Zero",
+        "repr": "0"
+      },
+      "equals_zero": true
+    }
+  ]
+}

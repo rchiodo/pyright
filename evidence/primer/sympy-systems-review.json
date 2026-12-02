@@ -1,0 +1,9 @@
+{
+  "regression_ids": [3183, 3184],
+  "unverified_ids": [2722, 2723, 2724, 2725],
+  "limitations": [
+    "The update receives a Mul argument; the helper's Mul branch either returns a dictionary or raises before dict.update is invoked. Both new warnings are false for this path, which was exercised by a complete Euler-system solve and direct reductions.",
+    "The four removed None warnings are false for the recorded generated expressions in the original solver and reductions through order eight, but unsupported manufactured expressions trigger the underlying operations; no general proof of solver reachability for every order was established.",
+    "The generated-main text of ID 3184 differs from its immediate cd578624f text. The new warning is present from cd578624f, while the original sweep labels the final message b57fefae2."
+  ]
+}

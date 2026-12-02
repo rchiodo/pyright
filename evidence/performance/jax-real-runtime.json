@@ -1,0 +1,424 @@
+{
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "versions": {
+    "jax": "0.12.2.dev20261124+0ff5798",
+    "jaxlib": "0.12.1",
+    "numpy": "2.4.6",
+    "opt_einsum": "3.4.0"
+  },
+  "devices": [
+    "cpu:0"
+  ],
+  "sources": {
+    "convolution": {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+      "sha256": "c8856ab8c3a9a1a9b7d977554b5fe33c9e3f52f3570a6befa5130a831002c314"
+    },
+    "loops": {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\control_flow\\loops.py",
+      "sha256": "ee37481d6b5f3aca70bb40faa69e7fc233cbb788cb5c84c0a19420d0537bc09a"
+    },
+    "linear_util": {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\linear_util.py",
+      "sha256": "526fdd7b047bc86c271814dacc022a288de13f87abbe689c227bf8d82f8965ba"
+    },
+    "hijax": {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+      "sha256": "b033c18db10be8e61b9f7ce2ffc21c201a452b4a3fee86da92e4d4ac9505651c"
+    }
+  },
+  "convolution": {
+    "eager": {
+      "type": "jaxlib._jax.ArrayImpl",
+      "shape": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "values": [
+        [
+          [
+            [
+              0.0
+            ],
+            [
+              0.0
+            ],
+            [
+              1.0
+            ]
+          ],
+          [
+            [
+              0.0
+            ],
+            [
+              4.0
+            ],
+            [
+              6.0
+            ]
+          ],
+          [
+            [
+              4.0
+            ],
+            [
+              12.0
+            ],
+            [
+              9.0
+            ]
+          ]
+        ]
+      ]
+    },
+    "compiled": {
+      "type": "jaxlib._jax.ArrayImpl",
+      "shape": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "values": [
+        [
+          [
+            [
+              0.0
+            ],
+            [
+              0.0
+            ],
+            [
+              1.0
+            ]
+          ],
+          [
+            [
+              0.0
+            ],
+            [
+              4.0
+            ],
+            [
+              6.0
+            ]
+          ],
+          [
+            [
+              4.0
+            ],
+            [
+              12.0
+            ],
+            [
+              9.0
+            ]
+          ]
+        ]
+      ]
+    },
+    "numpy_rhs": {
+      "type": "jaxlib._jax.ArrayImpl",
+      "shape": [
+        1,
+        3,
+        3,
+        1
+      ],
+      "values": [
+        [
+          [
+            [
+              0.0
+            ],
+            [
+              0.0
+            ],
+            [
+              1.0
+            ]
+          ],
+          [
+            [
+              0.0
+            ],
+            [
+              4.0
+            ],
+            [
+              6.0
+            ]
+          ],
+          [
+            [
+              4.0
+            ],
+            [
+              12.0
+            ],
+            [
+              9.0
+            ]
+          ]
+        ]
+      ]
+    },
+    "flip_events": [
+      {
+        "input_type": "jaxlib._jax.ArrayImpl",
+        "input_is_jax_array": true,
+        "input_is_tracer": false,
+        "output_type": "jaxlib._jax.ArrayImpl",
+        "output_is_jax_array": true,
+        "output_is_tracer": false,
+        "axes": [
+          0,
+          1
+        ]
+      },
+      {
+        "input_type": "jax._src.interpreters.partial_eval.DynamicJaxprTracer",
+        "input_is_jax_array": true,
+        "input_is_tracer": true,
+        "output_type": "jax._src.interpreters.partial_eval.DynamicJaxprTracer",
+        "output_is_jax_array": true,
+        "output_is_tracer": true,
+        "axes": [
+          0,
+          1
+        ]
+      },
+      {
+        "input_type": "numpy.ndarray",
+        "input_is_jax_array": false,
+        "input_is_tracer": false,
+        "output_type": "numpy.ndarray",
+        "output_is_jax_array": false,
+        "output_is_tracer": false,
+        "axes": [
+          0,
+          1
+        ]
+      }
+    ],
+    "limitations": [
+      "jaxlib 0.12.1 was installed into an isolated Python 3.13 environment; the primer fixture uses Python 3.11.",
+      "Only the concrete CPU inputs above and one compiled trace were exercised."
+    ]
+  },
+  "einsum": {
+    "jax_einsum_path": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "jax_einsum_path_type": "builtins.list",
+    "expected": {
+      "type": "jaxlib._jax.ArrayImpl",
+      "shape": [
+        2,
+        5
+      ],
+      "values": [
+        [
+          810.0,
+          908.0,
+          1006.0,
+          1104.0,
+          1202.0
+        ],
+        [
+          2520.0,
+          2816.0,
+          3112.0,
+          3408.0,
+          3704.0
+        ]
+      ]
+    },
+    "results": {
+      "path_list": {
+        "type": "jaxlib._jax.ArrayImpl",
+        "shape": [
+          2,
+          5
+        ],
+        "values": [
+          [
+            810.0,
+            908.0,
+            1006.0,
+            1104.0,
+            1202.0
+          ],
+          [
+            2520.0,
+            2816.0,
+            3112.0,
+            3408.0,
+            3704.0
+          ]
+        ]
+      },
+      "path_tuple": {
+        "type": "jaxlib._jax.ArrayImpl",
+        "shape": [
+          2,
+          5
+        ],
+        "values": [
+          [
+            810.0,
+            908.0,
+            1006.0,
+            1104.0,
+            1202.0
+          ],
+          [
+            2520.0,
+            2816.0,
+            3112.0,
+            3408.0,
+            3704.0
+          ]
+        ]
+      },
+      "auto": {
+        "type": "jaxlib._jax.ArrayImpl",
+        "shape": [
+          2,
+          5
+        ],
+        "values": [
+          [
+            810.0,
+            908.0,
+            1006.0,
+            1104.0,
+            1202.0
+          ],
+          [
+            2520.0,
+            2816.0,
+            3112.0,
+            3408.0,
+            3704.0
+          ]
+        ]
+      },
+      "false": {
+        "type": "jaxlib._jax.ArrayImpl",
+        "shape": [
+          2,
+          5
+        ],
+        "values": [
+          [
+            810.0,
+            908.0,
+            1006.0,
+            1104.0,
+            1202.0
+          ],
+          [
+            2520.0,
+            2816.0,
+            3112.0,
+            3408.0,
+            3704.0
+          ]
+        ]
+      }
+    },
+    "invalid_path": {
+      "error_type": "builtins.TypeError",
+      "message": "'str' object cannot be interpreted as an integer"
+    },
+    "spoofed_str_is_str": true,
+    "spoofed_str_is_list": true,
+    "spoofed_str_path": {
+      "error_type": "builtins.TypeError",
+      "message": "'str' object cannot be interpreted as an integer"
+    },
+    "limitations": [
+      "The public einsum_path returns a list; hijax.einsum is an internal API and its annotation excludes lists.",
+      "Only the displayed CPU operands and optimization paths were exercised.",
+      "The spoofed string is an adversarial dynamic-attribute case, not an ordinary optimization string."
+    ]
+  },
+  "scan": {
+    "original_arg_names": [
+      "carry",
+      "x"
+    ],
+    "original_arg_names_type": "builtins.tuple",
+    "rearranged_arg_names": [
+      "carry",
+      "x"
+    ],
+    "rearranged_arg_names_type": "builtins.list",
+    "safe_arg_names_type": "builtins.list",
+    "pxla_expression_on_direct_result": {
+      "error_type": "builtins.TypeError",
+      "message": "can only concatenate tuple (not \"list\") to tuple"
+    },
+    "eager_gradient": {
+      "type": "jaxlib._jax.ArrayImpl",
+      "shape": [
+        3
+      ],
+      "values": [
+        4.5,
+        3.5,
+        3.0
+      ]
+    },
+    "compiled_gradient": {
+      "type": "jaxlib._jax.ArrayImpl",
+      "shape": [
+        3
+      ],
+      "values": [
+        4.5,
+        3.5,
+        3.0
+      ]
+    },
+    "scan_events": [
+      {
+        "operation": "rearrange",
+        "input_names_type": "builtins.NoneType",
+        "output_names_type": "builtins.NoneType",
+        "input_count": 4
+      },
+      {
+        "operation": "transpose",
+        "input_names_type": "builtins.NoneType",
+        "output_names_type": "builtins.NoneType"
+      },
+      {
+        "operation": "rearrange",
+        "input_names_type": "builtins.NoneType",
+        "output_names_type": "builtins.NoneType",
+        "input_count": 4
+      },
+      {
+        "operation": "transpose",
+        "input_names_type": "builtins.NoneType",
+        "output_names_type": "builtins.NoneType"
+      }
+    ],
+    "limitations": [
+      "The tuple-concatenation expression was evaluated on a directly rearranged Jaxpr; the pxla lowering consumer was not invoked with that Jaxpr.",
+      "Recorded grad and jit calls exercise only the given scan and inputs."
+    ]
+  }
+}

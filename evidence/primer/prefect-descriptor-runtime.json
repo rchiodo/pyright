@@ -1,0 +1,366 @@
+{
+  "python_version": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "src/prefect/_internal/compatibility/async_dispatch.py": "7455e365988fdb7e84591e914637bc31222183b01ae2e174abcc6576642ff5d2",
+    "src/prefect/artifacts.py": "0360373b89f36f61eb6411b28f5bd43bac071695dbe7c90d45077029574f9149",
+    "src/prefect/automations.py": "3b17ce7b32ee1c7381fd2fa8872441a1383ac8bf4cb5bae503242af331a417d0",
+    "src/prefect/blocks/core.py": "3577e9534b5161e4f954d3b2642365a0d80d7e51bbf99d5fb34e1a8821c85599",
+    "src/prefect/client/utilities.py": "504243ea7c18836983f3e1929abbbe136a1f5da065992159dbef13ff9ac82ba7",
+    "src/prefect/deployments/runner.py": "b6d8da91b6e27eb156df57091e8fe8fb6e601a10ac18100b7672f185409e45f6",
+    "src/prefect/flows.py": "a71575a115423b890b2fe2da2fa70b5d30c927d37c1380ecc1e6ca9da7a76c83",
+    "src/prefect/input/run_input.py": "463c83f1c8f27958fcfa5b7d354edea27318ccbdf9435072ac19a55117b8b1a1",
+    "src/prefect/variables.py": "2f55abcf2185e3b18c00223c2638bc9e509c000975c2d2e126685fe2a574f824"
+  },
+  "limitations": [
+    "Prefect is not imported; original dispatch/inject_client functions and original method declarations are AST-extracted.",
+    "All 15 implementation pairs have their bodies replaced with sentinels in the wiring test; sample arguments are not runtime domain witnesses.",
+    "The original Variable.get/aget bodies run for present/missing values using fake service clients and a stripped-down class.",
+    "Context detection uses the real-event-loop fallback but does not model Prefect task/flow contexts."
+  ],
+  "records": [
+    {
+      "id": 1103,
+      "path": "src/prefect/artifacts.py",
+      "owner": "Artifact",
+      "sync": "get",
+      "async": "aget",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": false,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": []
+    },
+    {
+      "id": 1104,
+      "path": "src/prefect/artifacts.py",
+      "owner": "Artifact",
+      "sync": "get_or_create",
+      "async": "aget_or_create",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": false,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": []
+    },
+    {
+      "id": 1105,
+      "path": "src/prefect/automations.py",
+      "owner": "Automation",
+      "sync": "read",
+      "async": "aread",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 4,
+      "inject_client": false,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": []
+    },
+    {
+      "id": 1106,
+      "path": "src/prefect/blocks/core.py",
+      "owner": "Block",
+      "sync": "load",
+      "async": "aload",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": true,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": [
+        "sample-name"
+      ]
+    },
+    {
+      "id": 1107,
+      "path": "src/prefect/blocks/core.py",
+      "owner": "Block",
+      "sync": "load_from_ref",
+      "async": "aload_from_ref",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": true,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": [
+        "sample-ref"
+      ]
+    },
+    {
+      "id": 1108,
+      "path": "src/prefect/blocks/core.py",
+      "owner": "Block",
+      "sync": "register_type_and_schema",
+      "async": "aregister_type_and_schema",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": true,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": []
+    },
+    {
+      "id": 1109,
+      "path": "src/prefect/blocks/core.py",
+      "owner": "Block",
+      "sync": "delete",
+      "async": "adelete",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": true,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": [
+        "sample-name"
+      ]
+    },
+    {
+      "id": 1110,
+      "path": "src/prefect/deployments/runner.py",
+      "owner": "RunnerDeployment",
+      "sync": "from_storage",
+      "async": "afrom_storage",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": false,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": [
+        "sample-storage",
+        "sample-entrypoint",
+        "sample-name"
+      ]
+    },
+    {
+      "id": 1111,
+      "path": "src/prefect/flows.py",
+      "owner": "Flow",
+      "sync": "from_source",
+      "async": "afrom_source",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": false,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": [
+        "sample-source",
+        "sample-entrypoint"
+      ]
+    },
+    {
+      "id": 1112,
+      "path": "src/prefect/input/run_input.py",
+      "owner": "BaseRunInput",
+      "sync": "save",
+      "async": "asave",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": false,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": [
+        "sample-keyset"
+      ]
+    },
+    {
+      "id": 1113,
+      "path": "src/prefect/input/run_input.py",
+      "owner": "BaseRunInput",
+      "sync": "load",
+      "async": "aload",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": false,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": [
+        "sample-keyset"
+      ]
+    },
+    {
+      "id": 1114,
+      "path": "src/prefect/input/run_input.py",
+      "owner": "AutomaticRunInput",
+      "sync": "load",
+      "async": "aload",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": false,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": [
+        "sample-keyset"
+      ]
+    },
+    {
+      "id": 1115,
+      "path": "src/prefect/variables.py",
+      "owner": "Variable",
+      "sync": "set",
+      "async": "aset",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": false,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": [
+        "sample-name",
+        "sample-value"
+      ]
+    },
+    {
+      "id": 1116,
+      "path": "src/prefect/variables.py",
+      "owner": "Variable",
+      "sync": "get",
+      "async": "aget",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 4,
+      "inject_client": false,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": [
+        "sample-name"
+      ]
+    },
+    {
+      "id": 1117,
+      "path": "src/prefect/variables.py",
+      "owner": "Variable",
+      "sync": "unset",
+      "async": "aunset",
+      "paired_implementation_signatures_identical": true,
+      "overload_count": 0,
+      "inject_client": false,
+      "raw_descriptor_callable": false,
+      "raw_descriptor_async_function": true,
+      "subclass_receives_correct_cls": true,
+      "branches": [
+        "sync",
+        "async",
+        "sync",
+        "async"
+      ],
+      "sample_required_args": [
+        "sample-name"
+      ]
+    }
+  ],
+  "original_variable_body_requests": [
+    [
+      "sync",
+      "present"
+    ],
+    [
+      "sync",
+      "missing"
+    ],
+    [
+      "async",
+      "present"
+    ],
+    [
+      "async",
+      "missing"
+    ]
+  ]
+}

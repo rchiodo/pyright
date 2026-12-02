@@ -1,0 +1,112 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "ground_integer": {
+    "type": "builtins.int",
+    "value": "1"
+  },
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\matrices\\tests\\test_domainmatrix.py": "fb118ba502665bb2aa410f7a208cadb4e51f2e44969fe586256e398ebed4b574",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\matrices\\tests\\test_domainscalar.py": "ef3cdcf5cf53ae3d2501e47f96cb86a86131c5e59175599ebc6b3781fc07d950"
+  },
+  "original_tests": {
+    "matrix": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.001,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.001
+    },
+    "scalar": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.0,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.0
+    }
+  },
+  "events": {
+    "addition": [
+      {
+        "line": 867,
+        "left": {
+          "type": "sympy.polys.matrices.domainmatrix.DomainMatrix",
+          "value": "DomainMatrix([[7, 10], [15, 22]], (2, 2), ZZ)"
+        },
+        "right": {
+          "type": "sympy.polys.matrices.domainmatrix.DomainMatrix",
+          "value": "DomainMatrix([[2, 4], [6, 8]], (2, 2), ZZ)"
+        },
+        "result": {
+          "type": "sympy.polys.matrices.domainmatrix.DomainMatrix",
+          "value": "DomainMatrix([[9, 14], [21, 30]], (2, 2), ZZ)"
+        }
+      },
+      {
+        "line": 867,
+        "left": {
+          "type": "sympy.polys.matrices.domainmatrix.DomainMatrix",
+          "value": "DomainMatrix([[9, 14], [21, 30]], (2, 2), ZZ)"
+        },
+        "right": {
+          "type": "sympy.polys.matrices.domainmatrix.DomainMatrix",
+          "value": "DomainMatrix({0: {0: 3}, 1: {1: 3}}, (2, 2), ZZ)"
+        },
+        "result": {
+          "type": "sympy.polys.matrices.domainmatrix.DomainMatrix",
+          "value": "DomainMatrix([[12, 14], [21, 33]], (2, 2), ZZ)"
+        }
+      }
+    ],
+    "unify": [
+      {
+        "line": 53,
+        "results": [
+          {
+            "type": "sympy.polys.matrices.domainscalar.DomainScalar",
+            "value": "MPQ(1,1)"
+          },
+          {
+            "type": "sympy.polys.matrices.domainscalar.DomainScalar",
+            "value": "MPQ(2,1)"
+          }
+        ],
+        "domains": [
+          {
+            "type": "sympy.polys.domains.rationalfield.RationalField",
+            "value": "QQ"
+          },
+          {
+            "type": "sympy.polys.domains.rationalfield.RationalField",
+            "value": "QQ"
+          }
+        ]
+      }
+    ]
+  },
+  "constructed_controls": {
+    "domain_integer_plus_matrix": "unsupported operand type(s) for +: 'int' and 'MarkedMatrix'",
+    "unified_scalar_types": [
+      {
+        "type": "__main__.MarkedScalar",
+        "value": "MPQ(1,1)"
+      },
+      {
+        "type": "__main__.MarkedScalar",
+        "value": "MPQ(2,1)"
+      }
+    ],
+    "matrix_sum": {
+      "type": "__main__.MarkedMatrix",
+      "value": "DomainMatrix([[2]], (1, 1), ZZ)"
+    },
+    "matrix_scaled": {
+      "type": "__main__.MarkedMatrix",
+      "value": "DomainMatrix([[2]], (1, 1), ZZ)"
+    }
+  },
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test functions are called directly, not through the whole pytest suite.",
+    "DomainMatrix.__add__ and DomainScalar.unify are wrapped only in memory for the instrumented run; the wrappers call original implementations once.",
+    "This environment uses Python int for ZZ elements, not the optional gmpy MPZ implementation.",
+    "Subclass and invalid integer-plus-matrix controls are constructed, not the exact fixed fixtures."
+  ]
+}

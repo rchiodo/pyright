@@ -1,0 +1,116 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "tests": [
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polytools.py::test_hurwitz_conditions",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyroots.py::test_roots_quartic"
+  ],
+  "pytest_exit_code": 0,
+  "root_calls": [
+    {
+      "polynomial": [
+        "22940208064232884916626812563071171553344266170768394",
+        "281613994196522890672511255889635845450687919172382494",
+        "40032681810396030949805084183771017566496557371457882",
+        "345892586575276895284235899446733489612454744429355188",
+        "4145432486016442825996999521165855282086633384456205"
+      ],
+      "polynomial_types": [
+        "builtins.int"
+      ],
+      "domain_type": "sympy.polys.domains.realfield.RealField",
+      "domain_element_type": "mpmath.ctx_mp_python.mpf"
+    },
+    {
+      "polynomial": [
+        "1164866425986526891514634230833229732574037808828333286723186198600",
+        "9825997763124150052930179026065381459895209197208368370365970807800",
+        "451464193823569465757446275843038596142296749191139921631691100975",
+        "1877909109604789469963335513277684510523818165851304035630655053608",
+        "-3991043606483133115646714165201719533445642974304160148182512525",
+        "-87651698719582658419935016500060596625520007927924650568621712000"
+      ],
+      "polynomial_types": [
+        "builtins.int"
+      ],
+      "domain_type": "sympy.polys.domains.realfield.RealField",
+      "domain_element_type": "mpmath.ctx_mp_python.mpf"
+    }
+  ],
+  "poly_values": [
+    {
+      "type": "sympy.core.add.Add",
+      "is_expr": true,
+      "is_add": true,
+      "is_basic": true
+    },
+    {
+      "type": "sympy.core.add.Add",
+      "is_expr": true,
+      "is_add": true,
+      "is_basic": true
+    },
+    {
+      "type": "sympy.core.add.Add",
+      "is_expr": true,
+      "is_add": true,
+      "is_basic": true
+    },
+    {
+      "type": "sympy.core.add.Add",
+      "is_expr": true,
+      "is_add": true,
+      "is_basic": true
+    }
+  ],
+  "strict_real_failure": {
+    "message": "not a real-field element: int",
+    "trace": [
+      {
+        "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_runtime.py",
+        "line": 86,
+        "function": "<module>"
+      },
+      {
+        "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+        "line": 25,
+        "function": "valid_strict_real"
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+        "line": 50,
+        "function": "dup_routh_hurwitz"
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootconditions.py",
+        "line": 99,
+        "function": "_dup_routh_hurwitz_fraction_free"
+      },
+      {
+        "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_root_poly_controls.py",
+        "line": 18,
+        "function": "is_one"
+      }
+    ]
+  },
+  "ordinary_real_result": [
+    "6.00000000000000",
+    "60.0000000000000",
+    "6.00000000000000"
+  ],
+  "ordinary_integer_result": [
+    "6",
+    "60",
+    "6"
+  ],
+  "ordinary_rational_result": [
+    "6",
+    "60",
+    "6"
+  ],
+  "limits": [
+    "Only two original tests ran, with synthetic generated version metadata.",
+    "StrictRealField deliberately enforces its element type; its conversion alias is explicitly set.",
+    "Success on selected roots or ordinary RealField inputs does not prove all subclasses or roots safe."
+  ]
+}

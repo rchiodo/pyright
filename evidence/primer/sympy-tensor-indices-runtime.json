@@ -1,0 +1,58 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\array\\dense_ndim_array.py": "f3ad5956e2a7fa3fae758c37449d7dc925039046e2895d9c1c8cee09d160a5bf"
+  },
+  "results": {
+    "ImmutableDenseNDimArray:complete": {
+      "type": "sympy.core.numbers.One",
+      "value": "1"
+    },
+    "ImmutableDenseNDimArray:partial": {
+      "type": "sympy.tensor.array.dense_ndim_array.ImmutableDenseNDimArray",
+      "value": "[1, 2]"
+    },
+    "ImmutableDenseNDimArray:symbolic": {
+      "type": "sympy.tensor.indexed.Indexed",
+      "value": "[[1, 2], [3, 4]][i, 0]"
+    },
+    "MutableDenseNDimArray:complete": {
+      "type": "builtins.int",
+      "value": "1"
+    },
+    "MutableDenseNDimArray:partial": {
+      "type": "sympy.tensor.array.dense_ndim_array.MutableDenseNDimArray",
+      "value": "[1, 2]"
+    },
+    "MutableDenseNDimArray:symbolic": {
+      "type": "sympy.tensor.indexed.Indexed",
+      "value": "[[1, 2], [3, 4]][i, 0]"
+    }
+  },
+  "addition": {
+    "zero_basic": {
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for +: 'Zero' and 'Basic'"
+    },
+    "expr_basic": {
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for +: 'Symbol' and 'Basic'"
+    },
+    "zero_array": {
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for +: 'Zero' and 'ImmutableDenseNDimArray'"
+    },
+    "expr_array": {
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for +: 'Symbol' and 'ImmutableDenseNDimArray'"
+    },
+    "zero_expr": {
+      "type": "sympy.core.symbol.Symbol",
+      "value": "x"
+    }
+  },
+  "limitations": [
+    "The cases use one constructed rank-two array of integer elements."
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\solvers.py",
+  "source_sha256": "1c1201dc4803cc918f6e13eb5ac0ee237049b387993b488d9fdf3c0095fa9cc9",
+  "full_project_snapshots": {
+    "a28cce407": {
+      "snapshot": "Q:\\src\\primer-cmp\\full\\a28cce407\\sympy.json",
+      "sha256": "3b2a4497aac6a4161ab3ae18984a65555c680a5d1b372283fa113d646b4b8416",
+      "files_analyzed": 1568,
+      "target_diagnostics": {
+        "2735": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\solvers.py",
+            "severity": "error",
+            "message": "Operator \"-\" not supported for types \"Basic | Unknown\" and \"Basic\"\n  Operator \"-\" not supported for types \"Basic\" and \"Basic\"",
+            "range": {
+              "start": {
+                "line": 2179,
+                "character": 9
+              },
+              "end": {
+                "line": 2179,
+                "character": 18
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ],
+        "2736": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\solvers.py",
+            "severity": "error",
+            "message": "Operator \"-\" not supported for types \"Unknown | Expr | AssocOp* | Mul\" and \"Expr | Unknown\"\n  Operator \"-\" not supported for types \"AssocOp*\" and \"Expr\"",
+            "range": {
+              "start": {
+                "line": 2741,
+                "character": 35
+              },
+              "end": {
+                "line": 2741,
+                "character": 42
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ]
+      }
+    },
+    "bd343ad2a": {
+      "snapshot": "Q:\\src\\primer-cmp\\full\\bd343ad2a\\sympy.json",
+      "sha256": "07783128adea5bdd5022c1f0b9ad517d6f9328bbe29d035def2dba04634b136f",
+      "files_analyzed": 1568,
+      "target_diagnostics": {
+        "2735": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\solvers.py",
+            "severity": "error",
+            "message": "Operator \"-\" not supported for types \"Basic | Unknown\" and \"Basic\"\n  Operator \"-\" not supported for types \"Basic\" and \"Basic\"",
+            "range": {
+              "start": {
+                "line": 2179,
+                "character": 9
+              },
+              "end": {
+                "line": 2179,
+                "character": 18
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ],
+        "2736": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\solvers.py",
+            "severity": "error",
+            "message": "Operator \"-\" not supported for types \"Unknown | Expr | AssocOp* | Mul\" and \"Expr | Unknown\"\n  Operator \"-\" not supported for types \"AssocOp*\" and \"Expr\"",
+            "range": {
+              "start": {
+                "line": 2741,
+                "character": 35
+              },
+              "end": {
+                "line": 2741,
+                "character": 42
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ]
+      }
+    },
+    "b57fefae2": {
+      "snapshot": "Q:\\src\\primer-cmp\\full\\b57fefae2\\sympy.json",
+      "sha256": "78628054f7448a739796f99560a69f1fd27c96d023d68403bd2fd091f48e7f6c",
+      "files_analyzed": 1568,
+      "target_diagnostics": {
+        "2735": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\solvers.py",
+            "severity": "error",
+            "message": "Operator \"-\" not supported for types \"Basic | Unknown\" and \"Basic | Integer\"\n  Operator \"-\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"-\" not supported for types \"Basic\" and \"Integer\"",
+            "range": {
+              "start": {
+                "line": 2179,
+                "character": 9
+              },
+              "end": {
+                "line": 2179,
+                "character": 18
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ],
+        "2736": []
+      }
+    },
+    "2981f9f1c": {
+      "snapshot": "Q:\\src\\primer-cmp\\full\\2981f9f1c\\sympy.json",
+      "sha256": "561d02019d0c7e45ad93b3a572a4f3437570c0cb9a63d52888a001c2d9e983c1",
+      "files_analyzed": 1568,
+      "target_diagnostics": {
+        "2735": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\solvers.py",
+            "severity": "error",
+            "message": "Operator \"-\" not supported for types \"Basic | Unknown\" and \"Basic | Integer\"\n  Operator \"-\" not supported for types \"Basic\" and \"Basic\"\n  Operator \"-\" not supported for types \"Basic\" and \"Integer\"",
+            "range": {
+              "start": {
+                "line": 2179,
+                "character": 9
+              },
+              "end": {
+                "line": 2179,
+                "character": 18
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ],
+        "2736": []
+      }
+    }
+  },
+  "record_2735": {
+    "finding": "The existing subtraction warning remains; its full-project message adds an Integer RHS alternative.",
+    "recommendation": "Expected message refinement within the witnessed values, not a new diagnostic; retain uncertainty about the full inferred union.",
+    "evidence": "The original test reaches Symbol - Integer successfully; the constructed non-Expr Basic - Integer reaches the same operation and raises TypeError.",
+    "single_file_limitation": "Both old single-file builds already report the new full-project wording; their results do not reproduce the old full-project message."
+  },
+  "record_2736": {
+    "finding": "The old AssocOp-only subtraction warning disappears; the selected-file reveal changes Unknown | Expr | AssocOp* | Mul to Unknown | Expr | Mul.",
+    "recommendation": "The removed warning is false on the witnessed public Expr path; the general unannotated logcombine return and arbitrary custom symbolic classes are not established.",
+    "witness": {
+      "call": "solve(x + log(x) + log(2*x) - 3, x), x positive",
+      "result": [
+        "2*LambertW(sqrt(2)*exp(3/2)/4)"
+      ]
+    },
+    "target_operands": {
+      "line": 2742,
+      "phase": "constructed_public_solve",
+      "test": null,
+      "lhs_type": "sympy.core.add.Add",
+      "rhs_type": "sympy.core.numbers.Integer",
+      "lhs": "positive_x + log(2*positive_x**2)",
+      "rhs": "3",
+      "lhs_is_add": true,
+      "original_additive_lhs": "positive_x + log(positive_x) + log(2*positive_x)",
+      "result_type": "sympy.core.add.Add"
+    },
+    "negative_control_limit": "A real non-Expr AssocOp fails subtraction, but its is_Add is false and it was not shown reaching this exact site."
+  },
+  "single_file_reveals": {
+    "a28cce407": [
+      {
+        "line": 2179,
+        "message": "Type of \"lhs\" is \"Basic | Unknown\""
+      },
+      {
+        "line": 2179,
+        "message": "Type of \"rhs\" is \"Basic | Integer\""
+      },
+      {
+        "line": 2742,
+        "message": "Type of \"f\" is \"Unknown | Expr | AssocOp* | Mul\""
+      },
+      {
+        "line": 2742,
+        "message": "Type of \"rhs\" is \"Expr | Unknown\""
+      }
+    ],
+    "bd343ad2a": [
+      {
+        "line": 2179,
+        "message": "Type of \"lhs\" is \"Basic | Unknown\""
+      },
+      {
+        "line": 2179,
+        "message": "Type of \"rhs\" is \"Basic | Integer\""
+      },
+      {
+        "line": 2742,
+        "message": "Type of \"f\" is \"Unknown | Expr | AssocOp* | Mul\""
+      },
+      {
+        "line": 2742,
+        "message": "Type of \"rhs\" is \"Expr | Unknown\""
+      }
+    ],
+    "b57fefae2": [
+      {
+        "line": 2179,
+        "message": "Type of \"lhs\" is \"Basic | Unknown\""
+      },
+      {
+        "line": 2179,
+        "message": "Type of \"rhs\" is \"Basic | Integer\""
+      },
+      {
+        "line": 2742,
+        "message": "Type of \"f\" is \"Unknown | Expr | Mul\""
+      },
+      {
+        "line": 2742,
+        "message": "Type of \"rhs\" is \"Expr | Unknown\""
+      }
+    ],
+    "2981f9f1c": [
+      {
+        "line": 2179,
+        "message": "Type of \"lhs\" is \"Basic | Unknown\""
+      },
+      {
+        "line": 2179,
+        "message": "Type of \"rhs\" is \"Basic | Integer\""
+      },
+      {
+        "line": 2742,
+        "message": "Type of \"f\" is \"Unknown | Expr | Mul\""
+      },
+      {
+        "line": 2742,
+        "message": "Type of \"rhs\" is \"Expr | Unknown\""
+      }
+    ]
+  },
+  "single_file_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-solver-static-replay.json",
+  "static_operand_controls": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-solver-type-control-replay.json",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-solver-runtime-probe.json",
+  "assocop_runtime_control": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-solver-assocop-control.json",
+  "full_overlay_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-solver-full-overlay-replay.json",
+  "full_overlay_diagnostics_match": {
+    "bd343ad2a": true,
+    "b57fefae2": true
+  }
+}

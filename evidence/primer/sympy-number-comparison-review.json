@@ -1,0 +1,87 @@
+{
+  "source_sha256": "003af5ba13dc39d9066d1087706768ea8abb91f351847846fa9006d2cf3fd1f4",
+  "probe_sha256": "7c6cee304b7d3ef44e43d198e7bfccae59e94f607ac5637a43bbea2878fb80e3",
+  "public_overloads": [
+    [
+      "int",
+      "Integer"
+    ],
+    [
+      "float",
+      "Float"
+    ],
+    [
+      "Expr | complex",
+      "Expr"
+    ],
+    [
+      "Tbasic",
+      "Tbasic"
+    ],
+    [
+      "Any",
+      "Basic"
+    ]
+  ],
+  "private_wrapper": "return sympify(a, strict=True)",
+  "changed_message_ids": [
+    1629,
+    1631,
+    1633,
+    1635
+  ],
+  "removed_assignment_ids": [
+    1628,
+    1630,
+    1632,
+    1634
+  ],
+  "runtime": {
+    "actual_and_corrected_true_comparisons": "BooleanTrue",
+    "corrected_boolean_integer_attribute": "AttributeError",
+    "boolean_comparison_type_errors": [
+      {
+        "operator": "__gt__",
+        "input": true,
+        "error": "TypeError: '>' not supported between instances of 'Integer' and 'bool'"
+      },
+      {
+        "operator": "__gt__",
+        "input": false,
+        "error": "TypeError: '>' not supported between instances of 'Integer' and 'bool'"
+      },
+      {
+        "operator": "__lt__",
+        "input": true,
+        "error": "TypeError: '<' not supported between instances of 'Integer' and 'bool'"
+      },
+      {
+        "operator": "__lt__",
+        "input": false,
+        "error": "TypeError: '<' not supported between instances of 'Integer' and 'bool'"
+      },
+      {
+        "operator": "__ge__",
+        "input": true,
+        "error": "TypeError: '>=' not supported between instances of 'Integer' and 'bool'"
+      },
+      {
+        "operator": "__ge__",
+        "input": false,
+        "error": "TypeError: '>=' not supported between instances of 'Integer' and 'bool'"
+      },
+      {
+        "operator": "__le__",
+        "input": true,
+        "error": "TypeError: '<=' not supported between instances of 'Integer' and 'bool'"
+      },
+      {
+        "operator": "__le__",
+        "input": false,
+        "error": "TypeError: '<=' not supported between instances of 'Integer' and 'bool'"
+      }
+    ]
+  },
+  "qualification": "The new Integer detail is wrong for the actual runtime Boolean, but follows the pre-existing sympify(int) -> Integer overload. Adding a bool -> Boolean overload to a wrapper makes the new build infer Boolean, remove the return warning and flag Boolean.p. Thus this is a runtime-message quality change exposed by inaccurate project typing, not evidence that Pyright should ignore an annotation.",
+  "removed_warning_qualification": "bool is accepted by the declared input union and converts to Boolean, so the old assignment warning describes a possible runtime mismatch. However, the existing sympify overload statically promises an Integer for that input, so it is unresolved whether counting its disappearance as a checker regression rather than expected propagation of the inaccurate project annotation is appropriate."
+}

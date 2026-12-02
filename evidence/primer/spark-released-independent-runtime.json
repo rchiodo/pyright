@@ -1,0 +1,176 @@
+{
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\rchiodo\\AppData\\Roaming\\uv\\python\\cpython-3.12.13-windows-x86_64-none\\python.exe",
+  "pyspark": "5.0.0.dev0",
+  "pandas": "2.3.3",
+  "numpy": "2.5.5",
+  "pyarrow": "18.1.0",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\tests\\indexes\\test_indexing.py": "0c214c9b3fdae81c975aa88591e51ee1072db6cc89cfcf4fa256d47412a520d4",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\helper\\helper_pandas_transform_with_state.py": "770e0399801b28870b0510119baed5ee2a97d25769443e38ca1312150433b496",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py": "1b7c1504248928d98ffe2fd5bd0807099b36a403df9eb5c2180ca4c78c7f06e3",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\tests\\indexes\\test_intersection.py": "abad7be2c70647e1b30a2f5df023368b53cd89078b0752920f60583dad845e3c",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\tests\\series\\test_missing_data.py": "f111c6a68241314dba43a40067a8ed535e4ee4b7317553fb92c6bc33a0e22564"
+  },
+  "where_result": {
+    "a": [
+      11,
+      12,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "b": [
+      4,
+      5,
+      6,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "where_expected": {
+    "a": [
+      11,
+      12,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "b": [
+      4,
+      5,
+      6,
+      3,
+      15,
+      16,
+      17,
+      18,
+      19
+    ]
+  },
+  "invalid_where": "ValueError",
+  "timer_original_test": "passed",
+  "timer_original_events": [
+    {
+      "pandas": false,
+      "row": "Row",
+      "event": "int",
+      "expiry": "int"
+    },
+    {
+      "pandas": false,
+      "row": "Row",
+      "event": "int",
+      "expiry": "int"
+    }
+  ],
+  "timer_mismatched_event": [
+    {
+      "pandas": false,
+      "row": "DataFrame",
+      "event": "Series",
+      "expiry": "Series"
+    }
+  ],
+  "timer_mismatched_error": "The truth value of a Series is ambiguous. Use a.empty, a.bool(), a.item(), a.any() or a.all().",
+  "timer_mismatched_frames": [
+    {
+      "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_released_independent_runtime.py",
+      "line": 89,
+      "name": "<module>"
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\streaming\\tws_tester.py",
+      "line": 520,
+      "name": "testInPandas"
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\helper\\helper_pandas_transform_with_state.py",
+      "line": 2562,
+      "name": "handleInputRows"
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\streaming\\tws_tester.py",
+      "line": 257,
+      "name": "registerTimer"
+    },
+    {
+      "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray-runtime\\pandas\\core\\generic.py",
+      "line": 1580,
+      "name": "__nonzero__"
+    }
+  ],
+  "pandas_intersection": [
+    [
+      "c",
+      "z"
+    ]
+  ],
+  "spark_intersection_conversion": [
+    [
+      [
+        "c",
+        "z"
+      ],
+      [
+        "d",
+        "w"
+      ]
+    ]
+  ],
+  "pandas_regex": {
+    "163": [
+      "bat",
+      "new",
+      "bait",
+      "abc",
+      "bar",
+      "new"
+    ],
+    "167": [
+      "bato",
+      "new",
+      "baito",
+      "abco",
+      "baro",
+      "new"
+    ]
+  },
+  "spark_regex_validation": {
+    "163": {
+      "status": "boundary",
+      "to_replace": "^.oo$",
+      "value": "new",
+      "regex": true
+    },
+    "166": {
+      "status": "boundary",
+      "to_replace": "^.ooo$",
+      "value": "new",
+      "regex": true
+    },
+    "178": {
+      "status": "ValueError",
+      "message": "'to_replace' must be 'None' if 'regex' is not a bool"
+    }
+  },
+  "limitations": [
+    "Pandas where, tuple and regex expressions were source-extracted, not full Spark tests.",
+    "The original timer test body used the actual in-memory TwsTester with a unittest.TestCase receiver, not its enclosing Spark test setup or distributed execution.",
+    "The row-processor/pandas-input mismatch is constructed and violates the documented mode contract.",
+    "Spark MultiIndex and Series operations were stopped before their Spark boundaries; no JVM ran.",
+    "Runtime Python and library versions are recorded above; primer static target was Python 3.11."
+  ]
+}

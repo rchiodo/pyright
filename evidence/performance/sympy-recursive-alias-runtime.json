@@ -1,0 +1,229 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "ground_integer": {
+    "type": "builtins.int",
+    "value": "1"
+  },
+  "source_sha256": "9e738dcc904ccd1ad84d3409ef7564fa750143e6b42e4b590c9e4d4a86560158",
+  "original_tests": {
+    "test_poly_from_domain_element": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.014,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.006
+    },
+    "test_Poly__unify": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.115,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.128
+    }
+  },
+  "target_call_counts": {
+    "578": 2,
+    "581": 2,
+    "345": 1,
+    "365": 1,
+    "350": 1
+  },
+  "target_calls": [
+    {
+      "line": 345,
+      "input_list": {
+        "type": "builtins.list",
+        "value": "[x + 1]"
+      },
+      "elements": [
+        {
+          "type": "sympy.polys.rings.PolyElement",
+          "value": "x + 1"
+        }
+      ],
+      "domain": {
+        "type": "sympy.polys.domains.polynomialring.PolynomialRing",
+        "value": "ZZ[x]"
+      },
+      "result": {
+        "type": "sympy.polys.polyclasses.DMP_Python",
+        "value": "DMP_Python([x + 1], ZZ[x])"
+      },
+      "result_level": 0,
+      "result_list": "[x + 1]"
+    },
+    {
+      "line": 350,
+      "input_list": {
+        "type": "builtins.list",
+        "value": "[x + 1]"
+      },
+      "elements": [
+        {
+          "type": "sympy.polys.rings.PolyElement",
+          "value": "x + 1"
+        }
+      ],
+      "domain": {
+        "type": "sympy.polys.domains.polynomialring.PolynomialRing",
+        "value": "QQ[x]"
+      },
+      "result": {
+        "type": "sympy.polys.polyclasses.DMP_Python",
+        "value": "DMP_Python([x + 1], QQ[x])"
+      },
+      "result_level": 0,
+      "result_list": "[x + 1]"
+    },
+    {
+      "line": 365,
+      "input_list": {
+        "type": "builtins.list",
+        "value": "[ANP([MPQ(1,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ)]"
+      },
+      "elements": [
+        {
+          "type": "sympy.polys.polyclasses.ANP",
+          "value": "ANP([MPQ(1,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ)"
+        }
+      ],
+      "domain": {
+        "type": "sympy.polys.domains.algebraicfield.AlgebraicField",
+        "value": "QQ<I>"
+      },
+      "result": {
+        "type": "sympy.polys.polyclasses.DMP_Python",
+        "value": "DMP_Python([ANP([MPQ(1,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ)], QQ<I>)"
+      },
+      "result_level": 0,
+      "result_list": "[ANP([MPQ(1,1), MPQ(1,1)], [MPQ(1,1), MPQ(0,1), MPQ(1,1)], QQ)]"
+    },
+    {
+      "line": 578,
+      "input_list": {
+        "type": "builtins.list",
+        "value": "[a, 0]"
+      },
+      "elements": [
+        {
+          "type": "sympy.polys.fields.FracElement",
+          "value": "a"
+        },
+        {
+          "type": "sympy.polys.fields.FracElement",
+          "value": "0"
+        }
+      ],
+      "domain": {
+        "type": "sympy.polys.domains.fractionfield.FractionField",
+        "value": "ZZ(a,b)"
+      },
+      "result": {
+        "type": "sympy.polys.polyclasses.DMP_Python",
+        "value": "DMP_Python([a, 0], ZZ(a,b))"
+      },
+      "result_level": 0,
+      "result_list": "[a, 0]"
+    },
+    {
+      "line": 578,
+      "input_list": {
+        "type": "builtins.list",
+        "value": "[a*b, 0]"
+      },
+      "elements": [
+        {
+          "type": "sympy.polys.fields.FracElement",
+          "value": "a*b"
+        },
+        {
+          "type": "sympy.polys.fields.FracElement",
+          "value": "0"
+        }
+      ],
+      "domain": {
+        "type": "sympy.polys.domains.fractionfield.FractionField",
+        "value": "ZZ(a,b)"
+      },
+      "result": {
+        "type": "sympy.polys.polyclasses.DMP_Python",
+        "value": "DMP_Python([a*b, 0], ZZ(a,b))"
+      },
+      "result_level": 0,
+      "result_list": "[a*b, 0]"
+    },
+    {
+      "line": 581,
+      "input_list": {
+        "type": "builtins.list",
+        "value": "[a, 0]"
+      },
+      "elements": [
+        {
+          "type": "sympy.polys.fields.FracElement",
+          "value": "a"
+        },
+        {
+          "type": "sympy.polys.fields.FracElement",
+          "value": "0"
+        }
+      ],
+      "domain": {
+        "type": "sympy.polys.domains.fractionfield.FractionField",
+        "value": "ZZ(a,b)"
+      },
+      "result": {
+        "type": "sympy.polys.polyclasses.DMP_Python",
+        "value": "DMP_Python([a, 0], ZZ(a,b))"
+      },
+      "result_level": 0,
+      "result_list": "[a, 0]"
+    },
+    {
+      "line": 581,
+      "input_list": {
+        "type": "builtins.list",
+        "value": "[a*b, 0]"
+      },
+      "elements": [
+        {
+          "type": "sympy.polys.fields.FracElement",
+          "value": "a*b"
+        },
+        {
+          "type": "sympy.polys.fields.FracElement",
+          "value": "0"
+        }
+      ],
+      "domain": {
+        "type": "sympy.polys.domains.fractionfield.FractionField",
+        "value": "ZZ(a,b)"
+      },
+      "result": {
+        "type": "sympy.polys.polyclasses.DMP_Python",
+        "value": "DMP_Python([a*b, 0], ZZ(a,b))"
+      },
+      "result_level": 0,
+      "result_list": "[a*b, 0]"
+    }
+  ],
+  "constructed_controls": {
+    "valid_flat": {
+      "type": "sympy.polys.polyclasses.DMP_Python",
+      "value": "DMP_Python([1, 2], ZZ)"
+    },
+    "valid_flat_level": 0,
+    "valid_nested": {
+      "type": "sympy.polys.polyclasses.DMP_Python",
+      "value": "DMP_Python([[1], [2]], ZZ)"
+    },
+    "valid_nested_level": 1,
+    "inconsistent_nesting": "invalid data structure for a multivariate polynomial"
+  },
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test functions are called directly, not through the whole pytest suite.",
+    "DMP.__new__ is wrapped only in memory for the instrumented run; the wrapper calls the original implementation once.",
+    "This environment uses Python int for ZZ elements, not the optional gmpy MPZ implementation.",
+    "The recursive dmp alias intentionally uses helper casts to represent finite leaf levels; its literal annotation omits a finite leaf union.",
+    "The positive nesting controls and invalid inconsistent nesting are constructed, not the exact fixed fixtures."
+  ]
+}

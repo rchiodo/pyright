@@ -1,0 +1,10 @@
+{
+  "lost_argument_diagnostic_ids": [1266, 1267, 1268, 1269, 1270, 1271, 1272],
+  "expected_import_error_id": 1277,
+  "limitations": [
+    "The removed keyword-value diagnostics are sound for the declared dict[str, object], even though the extracted original tests use safe values.",
+    "Each original call retains three or four independent named-parameter diagnostics.",
+    "The new missing import is a correct report of a pre-existing bad TYPE_CHECKING-only Streamlit import; the lost downstream checks follow its resulting Unknown and are not by themselves a Pyright typing-spec violation.",
+    "Runtime scenarios use original extracted source bodies with context, registry, form and DeltaGenerator doubles; the full test module did not import."
+  ]
+}

@@ -1,0 +1,1924 @@
+{
+  "ids": [
+    1800
+  ],
+  "project": "sympy",
+  "revision": "9b056230e0dba5ba4b2ce3dd4f8bea513a0963dc",
+  "status": "",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+  "source_sha256": "17257c78bff742bf87b4e35eff7e10f53434c96bd10fb04c321afaffcb661a45",
+  "runs": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 25,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 4.66
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex]]\" is not assignable to return type \"tuple[dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex]]\"\n  \"tuple[dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex]]\" is not assignable to \"tuple[dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex]]\"\n    Tuple entry 1 is incorrect type\n      \"list[Ef@dmp_gcdex]\" is not assignable to \"list[dmp]\"\n        Type parameter \"_T@list\" is invariant, but \"Ef@dmp_gcdex\" is not the same as \"dmp\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 15
+            },
+            "end": {
+              "line": 153,
+              "character": 33
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_gcdex]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_gcdex]\" in function \"dup_gcdex\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_gcdex]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_gcdex\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 25
+            },
+            "end": {
+              "line": 153,
+              "character": 26
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_gcdex]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_gcdex]\" in function \"dup_gcdex\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_gcdex]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_gcdex\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 28
+            },
+            "end": {
+              "line": 153,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dup[Ef@dmp_invert]\" is not assignable to return type \"dmp[Ef@dmp_invert]\"\n  \"list[Ef@dmp_invert]\" is not assignable to \"list[dmp]\"\n    Type parameter \"_T@list\" is invariant, but \"Ef@dmp_invert\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 15
+            },
+            "end": {
+              "line": 201,
+              "character": 34
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_invert]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_invert]\" in function \"dup_invert\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_invert]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_invert\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 26
+            },
+            "end": {
+              "line": 201,
+              "character": 27
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_invert]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_invert]\" in function \"dup_invert\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_invert]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_invert\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 29
+            },
+            "end": {
+              "line": 201,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"list[dup[Ef@dmp_euclidean_prs]]\" is not assignable to return type \"list[dmp[Ef@dmp_euclidean_prs]]\"\n  \"list[dup[Ef@dmp_euclidean_prs]]\" is not assignable to \"list[dmp[Ef@dmp_euclidean_prs]]\"\n    Type parameter \"_T@list\" is invariant, but \"dup[Ef@dmp_euclidean_prs]\" is not the same as \"dmp[Ef@dmp_euclidean_prs]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 15
+            },
+            "end": {
+              "line": 258,
+              "character": 41
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_euclidean_prs]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_euclidean_prs]\" in function \"dup_euclidean_prs\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_euclidean_prs]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_euclidean_prs\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 33
+            },
+            "end": {
+              "line": 258,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_euclidean_prs]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_euclidean_prs]\" in function \"dup_euclidean_prs\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_euclidean_prs]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_euclidean_prs\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 36
+            },
+            "end": {
+              "line": 258,
+              "character": 37
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_sub]\" in function \"dmp_sub\"\n  Type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" is not assignable to type \"dmp[Unknown]\"\n    \"list[MPZ | dmp[Unknown]]\" is not assignable to \"list[dmp]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ | dmp[Unknown]\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 666,
+              "character": 31
+            },
+            "end": {
+              "line": 666,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_sub]\" in function \"dmp_sub\"\n  Type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" is not assignable to type \"dmp[Er@dmp_sub]\"\n    \"list[MPZ | dmp[Unknown]]\" is not assignable to \"list[dmp]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ | dmp[Unknown]\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 666,
+              "character": 31
+            },
+            "end": {
+              "line": 666,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Unknown] | MPZ | dmp[MPZ]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"dmp[Unknown] | MPZ | dmp[MPZ]\" is not assignable to type \"dmp[MPZ]\"\n    \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 32
+            },
+            "end": {
+              "line": 736,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ | dmp[Unknown]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"MPZ | dmp[Unknown]\" is not assignable to type \"dmp[MPZ]\"\n    \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 35
+            },
+            "end": {
+              "line": 736,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ | dmp[Unknown]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"MPZ | dmp[Unknown]\" is not assignable to type \"dmp[Er@dmp_apply_pairs]\"\n    \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 35
+            },
+            "end": {
+              "line": 736,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Unknown] | MPZ | dmp[MPZ]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_convert]\" in function \"dmp_convert\"\n  Type \"dmp[Unknown] | MPZ | dmp[MPZ]\" is not assignable to type \"dmp[Unknown]\"\n    \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 775,
+              "character": 20
+            },
+            "end": {
+              "line": 775,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dmp[Er@dmp_resultant] | MPZ | dmp[Unknown] | dmp[MPZ]\" is not assignable to return type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n  Type \"dmp[Er@dmp_resultant] | MPZ | dmp[Unknown] | dmp[MPZ]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n    Type \"MPZ\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n      Type \"MPZ\" is not assignable to type \"Er@dmp_resultant\"\n      \"MPZ\" is not assignable to \"list[dmp]\"\n      \"MPZ\" is not assignable to \"tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"",
+          "range": {
+            "start": {
+              "line": 828,
+              "character": 19
+            },
+            "end": {
+              "line": 828,
+              "character": 55
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1630,
+              "character": 27
+            },
+            "end": {
+              "line": 1630,
+              "character": 28
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1631,
+              "character": 29
+            },
+            "end": {
+              "line": 1631,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1632,
+              "character": 29
+            },
+            "end": {
+              "line": 1632,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to return type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n  Type \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n    \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to \"tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple entry 1 is incorrect type\n        Type \"Er@dmp_cancel | Unknown | RingElement*\" is not assignable to type \"Er@dmp_cancel\"\n    \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple size mismatch; expected 2 but received 4",
+          "range": {
+            "start": {
+              "line": 1979,
+              "character": 15
+            },
+            "end": {
+              "line": 1979,
+              "character": 27
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" is not assignable to type \"dmp[Er@dmp_mul_ground]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1981,
+              "character": 23
+            },
+            "end": {
+              "line": 1981,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" is not assignable to type \"Domain[Er@dmp_mul_ground]\"\n    \"Domain[Er@dmp_cancel]\" is not assignable to \"Domain[Er@dmp_mul_ground]\"\n      Type parameter \"Er@Domain\" is invariant, but \"Er@dmp_cancel\" is not the same as \"Er@dmp_mul_ground\"",
+          "range": {
+            "start": {
+              "line": 1981,
+              "character": 33
+            },
+            "end": {
+              "line": 1981,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" is not assignable to type \"dmp[Er@dmp_mul_ground]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1982,
+              "character": 23
+            },
+            "end": {
+              "line": 1982,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" is not assignable to type \"Domain[Er@dmp_mul_ground]\"\n    \"Domain[Er@dmp_cancel]\" is not assignable to \"Domain[Er@dmp_mul_ground]\"\n      Type parameter \"Er@Domain\" is invariant, but \"Er@dmp_cancel\" is not the same as \"Er@dmp_mul_ground\"",
+          "range": {
+            "start": {
+              "line": 1982,
+              "character": 33
+            },
+            "end": {
+              "line": 1982,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to return type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n  Type \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n    \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to \"tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple size mismatch; expected 4 but received 2\n    \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple entry 1 is incorrect type\n        \"builtins.list\" is not assignable to \"builtins.list\"\n          Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n          Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1984,
+              "character": 11
+            },
+            "end": {
+              "line": 1984,
+              "character": 15
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "1800": 0
+      },
+      "cached_missing": 3,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dmp[Er@dmp_resultant] | dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to return type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n  Type \"dmp[Er@dmp_resultant] | dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n    Type \"dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n      Type \"dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to type \"Er@dmp_resultant\"\n      \"builtins.list\" is not assignable to \"builtins.list\"\n        Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant\n      \"list[dmp]\" is not assignable to \"tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"",
+          "range": {
+            "start": {
+              "line": 825,
+              "character": 19
+            },
+            "end": {
+              "line": 825,
+              "character": 55
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to declared type \"dmp[Er@dmp_cancel]\"\n  Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to type \"dmp[Er@dmp_cancel]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1953,
+              "character": 16
+            },
+            "end": {
+              "line": 1953,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to declared type \"dmp[Er@dmp_cancel]\"\n  Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to type \"dmp[Er@dmp_cancel]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1954,
+              "character": 16
+            },
+            "end": {
+              "line": 1954,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "cached_extra_diagnostics": []
+    },
+    "fbaf3ddc8": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 25,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 4.105
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex]]\" is not assignable to return type \"tuple[dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex]]\"\n  \"tuple[dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex]]\" is not assignable to \"tuple[dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex]]\"\n    Tuple entry 1 is incorrect type\n      \"list[Ef@dmp_gcdex]\" is not assignable to \"list[dmp]\"\n        Type parameter \"_T@list\" is invariant, but \"Ef@dmp_gcdex\" is not the same as \"dmp\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 15
+            },
+            "end": {
+              "line": 153,
+              "character": 33
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_gcdex]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_gcdex]\" in function \"dup_gcdex\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_gcdex]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_gcdex\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 25
+            },
+            "end": {
+              "line": 153,
+              "character": 26
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_gcdex]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_gcdex]\" in function \"dup_gcdex\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_gcdex]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_gcdex\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 28
+            },
+            "end": {
+              "line": 153,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dup[Ef@dmp_invert]\" is not assignable to return type \"dmp[Ef@dmp_invert]\"\n  \"list[Ef@dmp_invert]\" is not assignable to \"list[dmp]\"\n    Type parameter \"_T@list\" is invariant, but \"Ef@dmp_invert\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 15
+            },
+            "end": {
+              "line": 201,
+              "character": 34
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_invert]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_invert]\" in function \"dup_invert\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_invert]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_invert\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 26
+            },
+            "end": {
+              "line": 201,
+              "character": 27
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_invert]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_invert]\" in function \"dup_invert\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_invert]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_invert\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 29
+            },
+            "end": {
+              "line": 201,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"list[dup[Ef@dmp_euclidean_prs]]\" is not assignable to return type \"list[dmp[Ef@dmp_euclidean_prs]]\"\n  \"list[dup[Ef@dmp_euclidean_prs]]\" is not assignable to \"list[dmp[Ef@dmp_euclidean_prs]]\"\n    Type parameter \"_T@list\" is invariant, but \"dup[Ef@dmp_euclidean_prs]\" is not the same as \"dmp[Ef@dmp_euclidean_prs]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 15
+            },
+            "end": {
+              "line": 258,
+              "character": 41
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_euclidean_prs]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_euclidean_prs]\" in function \"dup_euclidean_prs\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_euclidean_prs]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_euclidean_prs\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 33
+            },
+            "end": {
+              "line": 258,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_euclidean_prs]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_euclidean_prs]\" in function \"dup_euclidean_prs\"\n  \"list[dmp]\" is not assignable to \"list[Ef@dmp_euclidean_prs]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"Ef@dmp_euclidean_prs\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 36
+            },
+            "end": {
+              "line": 258,
+              "character": 37
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_sub]\" in function \"dmp_sub\"\n  Type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" is not assignable to type \"dmp[Unknown]\"\n    \"list[MPZ | dmp[Unknown]]\" is not assignable to \"list[dmp]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ | dmp[Unknown]\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 666,
+              "character": 31
+            },
+            "end": {
+              "line": 666,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_sub]\" in function \"dmp_sub\"\n  Type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" is not assignable to type \"dmp[Er@dmp_sub]\"\n    \"list[MPZ | dmp[Unknown]]\" is not assignable to \"list[dmp]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ | dmp[Unknown]\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 666,
+              "character": 31
+            },
+            "end": {
+              "line": 666,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Unknown] | MPZ | dmp[MPZ]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"dmp[Unknown] | MPZ | dmp[MPZ]\" is not assignable to type \"dmp[MPZ]\"\n    \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 32
+            },
+            "end": {
+              "line": 736,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ | dmp[Unknown]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"MPZ | dmp[Unknown]\" is not assignable to type \"dmp[MPZ]\"\n    \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 35
+            },
+            "end": {
+              "line": 736,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ | dmp[Unknown]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"MPZ | dmp[Unknown]\" is not assignable to type \"dmp[Er@dmp_apply_pairs]\"\n    \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 35
+            },
+            "end": {
+              "line": 736,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Unknown] | MPZ | dmp[MPZ]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_convert]\" in function \"dmp_convert\"\n  Type \"dmp[Unknown] | MPZ | dmp[MPZ]\" is not assignable to type \"dmp[Unknown]\"\n    \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 775,
+              "character": 20
+            },
+            "end": {
+              "line": 775,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dmp[Er@dmp_resultant] | MPZ | dmp[Unknown] | dmp[MPZ]\" is not assignable to return type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n  Type \"dmp[Er@dmp_resultant] | MPZ | dmp[Unknown] | dmp[MPZ]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n    Type \"MPZ\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n      Type \"MPZ\" is not assignable to type \"Er@dmp_resultant\"\n      \"MPZ\" is not assignable to \"list[dmp]\"\n      \"MPZ\" is not assignable to \"tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"",
+          "range": {
+            "start": {
+              "line": 828,
+              "character": 19
+            },
+            "end": {
+              "line": 828,
+              "character": 55
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1630,
+              "character": 27
+            },
+            "end": {
+              "line": 1630,
+              "character": 28
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1631,
+              "character": 29
+            },
+            "end": {
+              "line": 1631,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1632,
+              "character": 29
+            },
+            "end": {
+              "line": 1632,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to return type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n  Type \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n    \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to \"tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple entry 1 is incorrect type\n        Type \"Er@dmp_cancel | Unknown | RingElement*\" is not assignable to type \"Er@dmp_cancel\"\n    \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple size mismatch; expected 2 but received 4",
+          "range": {
+            "start": {
+              "line": 1979,
+              "character": 15
+            },
+            "end": {
+              "line": 1979,
+              "character": 27
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" is not assignable to type \"dmp[Er@dmp_mul_ground]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1981,
+              "character": 23
+            },
+            "end": {
+              "line": 1981,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" is not assignable to type \"Domain[Er@dmp_mul_ground]\"\n    \"Domain[Er@dmp_cancel]\" is not assignable to \"Domain[Er@dmp_mul_ground]\"\n      Type parameter \"Er@Domain\" is invariant, but \"Er@dmp_cancel\" is not the same as \"Er@dmp_mul_ground\"",
+          "range": {
+            "start": {
+              "line": 1981,
+              "character": 33
+            },
+            "end": {
+              "line": 1981,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" is not assignable to type \"dmp[Er@dmp_mul_ground]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1982,
+              "character": 23
+            },
+            "end": {
+              "line": 1982,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" is not assignable to type \"Domain[Er@dmp_mul_ground]\"\n    \"Domain[Er@dmp_cancel]\" is not assignable to \"Domain[Er@dmp_mul_ground]\"\n      Type parameter \"Er@Domain\" is invariant, but \"Er@dmp_cancel\" is not the same as \"Er@dmp_mul_ground\"",
+          "range": {
+            "start": {
+              "line": 1982,
+              "character": 33
+            },
+            "end": {
+              "line": 1982,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to return type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n  Type \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n    \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to \"tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple size mismatch; expected 4 but received 2\n    \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple entry 1 is incorrect type\n        \"builtins.list\" is not assignable to \"builtins.list\"\n          Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n          Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1984,
+              "character": 11
+            },
+            "end": {
+              "line": 1984,
+              "character": 15
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "1800": 0
+      },
+      "cached_missing": 3,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dmp[Er@dmp_resultant] | dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to return type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n  Type \"dmp[Er@dmp_resultant] | dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n    Type \"dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n      Type \"dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to type \"Er@dmp_resultant\"\n      \"builtins.list\" is not assignable to \"builtins.list\"\n        Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant\n      \"list[dmp]\" is not assignable to \"tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"",
+          "range": {
+            "start": {
+              "line": 825,
+              "character": 19
+            },
+            "end": {
+              "line": 825,
+              "character": 55
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to declared type \"dmp[Er@dmp_cancel]\"\n  Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to type \"dmp[Er@dmp_cancel]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1953,
+              "character": 16
+            },
+            "end": {
+              "line": 1953,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to declared type \"dmp[Er@dmp_cancel]\"\n  Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to type \"dmp[Er@dmp_cancel]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1954,
+              "character": 16
+            },
+            "end": {
+              "line": 1954,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "cached_extra_diagnostics": []
+    },
+    "02c7b9480": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\02c7b9480\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\02c7b9480\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 25,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.415
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex]]\" is not assignable to return type \"tuple[dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex]]\"\n  \"tuple[dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex]]\" is not assignable to \"tuple[dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex]]\"\n    Tuple entry 1 is incorrect type\n      \"list[Ef@dmp_gcdex]\" is not assignable to \"list[dmp[Ef@dmp_gcdex]]\"\n        Type parameter \"_T@list\" is invariant, but \"Ef@dmp_gcdex\" is not the same as \"dmp[Ef@dmp_gcdex]\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 15
+            },
+            "end": {
+              "line": 153,
+              "character": 33
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_gcdex]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_gcdex]\" in function \"dup_gcdex\"\n  \"list[dmp[Ef@dmp_gcdex]]\" is not assignable to \"list[Ef@dmp_gcdex]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_gcdex]\" is not the same as \"Ef@dmp_gcdex\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 25
+            },
+            "end": {
+              "line": 153,
+              "character": 26
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_gcdex]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_gcdex]\" in function \"dup_gcdex\"\n  \"list[dmp[Ef@dmp_gcdex]]\" is not assignable to \"list[Ef@dmp_gcdex]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_gcdex]\" is not the same as \"Ef@dmp_gcdex\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 28
+            },
+            "end": {
+              "line": 153,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dup[Ef@dmp_invert]\" is not assignable to return type \"dmp[Ef@dmp_invert]\"\n  \"list[Ef@dmp_invert]\" is not assignable to \"list[dmp[Ef@dmp_invert]]\"\n    Type parameter \"_T@list\" is invariant, but \"Ef@dmp_invert\" is not the same as \"dmp[Ef@dmp_invert]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 15
+            },
+            "end": {
+              "line": 201,
+              "character": 34
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_invert]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_invert]\" in function \"dup_invert\"\n  \"list[dmp[Ef@dmp_invert]]\" is not assignable to \"list[Ef@dmp_invert]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_invert]\" is not the same as \"Ef@dmp_invert\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 26
+            },
+            "end": {
+              "line": 201,
+              "character": 27
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_invert]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_invert]\" in function \"dup_invert\"\n  \"list[dmp[Ef@dmp_invert]]\" is not assignable to \"list[Ef@dmp_invert]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_invert]\" is not the same as \"Ef@dmp_invert\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 29
+            },
+            "end": {
+              "line": 201,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"list[dup[Ef@dmp_euclidean_prs]]\" is not assignable to return type \"list[dmp[Ef@dmp_euclidean_prs]]\"\n  \"list[dup[Ef@dmp_euclidean_prs]]\" is not assignable to \"list[dmp[Ef@dmp_euclidean_prs]]\"\n    Type parameter \"_T@list\" is invariant, but \"dup[Ef@dmp_euclidean_prs]\" is not the same as \"dmp[Ef@dmp_euclidean_prs]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 15
+            },
+            "end": {
+              "line": 258,
+              "character": 41
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_euclidean_prs]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_euclidean_prs]\" in function \"dup_euclidean_prs\"\n  \"list[dmp[Ef@dmp_euclidean_prs]]\" is not assignable to \"list[Ef@dmp_euclidean_prs]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_euclidean_prs]\" is not the same as \"Ef@dmp_euclidean_prs\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 33
+            },
+            "end": {
+              "line": 258,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_euclidean_prs]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_euclidean_prs]\" in function \"dup_euclidean_prs\"\n  \"list[dmp[Ef@dmp_euclidean_prs]]\" is not assignable to \"list[Ef@dmp_euclidean_prs]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_euclidean_prs]\" is not the same as \"Ef@dmp_euclidean_prs\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 36
+            },
+            "end": {
+              "line": 258,
+              "character": 37
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_sub]\" in function \"dmp_sub\"\n  Type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" is not assignable to type \"dmp[Unknown]\"\n    \"list[MPZ | dmp[Unknown]]\" is not assignable to \"list[dmp[Unknown]]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ | dmp[Unknown]\" is not the same as \"dmp[Unknown]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 666,
+              "character": 31
+            },
+            "end": {
+              "line": 666,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_sub]\" in function \"dmp_sub\"\n  Type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" is not assignable to type \"dmp[Er@dmp_sub]\"\n    \"list[MPZ | dmp[Unknown]]\" is not assignable to \"list[dmp[Er@dmp_sub]]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ | dmp[Unknown]\" is not the same as \"dmp[Er@dmp_sub]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 666,
+              "character": 31
+            },
+            "end": {
+              "line": 666,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Unknown] | MPZ | dmp[MPZ]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"dmp[Unknown] | MPZ | dmp[MPZ]\" is not assignable to type \"dmp[MPZ]\"\n    \"MPZ\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 32
+            },
+            "end": {
+              "line": 736,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ | dmp[Unknown]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"MPZ | dmp[Unknown]\" is not assignable to type \"dmp[MPZ]\"\n    \"MPZ\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 35
+            },
+            "end": {
+              "line": 736,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ | dmp[Unknown]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"MPZ | dmp[Unknown]\" is not assignable to type \"dmp[Er@dmp_apply_pairs]\"\n    \"MPZ\" is not assignable to \"list[dmp[Er@dmp_apply_pairs]]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 35
+            },
+            "end": {
+              "line": 736,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Unknown] | MPZ | dmp[MPZ]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_convert]\" in function \"dmp_convert\"\n  Type \"dmp[Unknown] | MPZ | dmp[MPZ]\" is not assignable to type \"dmp[Unknown]\"\n    \"MPZ\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 775,
+              "character": 20
+            },
+            "end": {
+              "line": 775,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dmp[Er@dmp_resultant] | MPZ | dmp[Unknown] | dmp[MPZ]\" is not assignable to return type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n  Type \"dmp[Er@dmp_resultant] | MPZ | dmp[Unknown] | dmp[MPZ]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n    Type \"MPZ\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n      Type \"MPZ\" is not assignable to type \"Er@dmp_resultant\"\n      \"MPZ\" is not assignable to \"list[dmp[Er@dmp_resultant]]\"\n      \"MPZ\" is not assignable to \"tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"",
+          "range": {
+            "start": {
+              "line": 828,
+              "character": 19
+            },
+            "end": {
+              "line": 828,
+              "character": 55
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1630,
+              "character": 27
+            },
+            "end": {
+              "line": 1630,
+              "character": 28
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1631,
+              "character": 29
+            },
+            "end": {
+              "line": 1631,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1632,
+              "character": 29
+            },
+            "end": {
+              "line": 1632,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to return type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n  Type \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n    \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to \"tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple entry 1 is incorrect type\n        Type \"Er@dmp_cancel | Unknown | RingElement*\" is not assignable to type \"Er@dmp_cancel\"\n    \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple size mismatch; expected 2 but received 4",
+          "range": {
+            "start": {
+              "line": 1979,
+              "character": 15
+            },
+            "end": {
+              "line": 1979,
+              "character": 27
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" is not assignable to type \"dmp[Er@dmp_mul_ground]\"\n    \"list[dmp[Er@dmp_cancel]]\" is not assignable to \"list[dmp[Er@dmp_mul_ground]]\"\n      Type parameter \"_T@list\" is invariant, but \"dmp[Er@dmp_cancel]\" is not the same as \"dmp[Er@dmp_mul_ground]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1981,
+              "character": 23
+            },
+            "end": {
+              "line": 1981,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" is not assignable to type \"Domain[Er@dmp_mul_ground]\"\n    \"Domain[Er@dmp_cancel]\" is not assignable to \"Domain[Er@dmp_mul_ground]\"\n      Type parameter \"Er@Domain\" is invariant, but \"Er@dmp_cancel\" is not the same as \"Er@dmp_mul_ground\"",
+          "range": {
+            "start": {
+              "line": 1981,
+              "character": 33
+            },
+            "end": {
+              "line": 1981,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" is not assignable to type \"dmp[Er@dmp_mul_ground]\"\n    \"list[dmp[Er@dmp_cancel]]\" is not assignable to \"list[dmp[Er@dmp_mul_ground]]\"\n      Type parameter \"_T@list\" is invariant, but \"dmp[Er@dmp_cancel]\" is not the same as \"dmp[Er@dmp_mul_ground]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1982,
+              "character": 23
+            },
+            "end": {
+              "line": 1982,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" is not assignable to type \"Domain[Er@dmp_mul_ground]\"\n    \"Domain[Er@dmp_cancel]\" is not assignable to \"Domain[Er@dmp_mul_ground]\"\n      Type parameter \"Er@Domain\" is invariant, but \"Er@dmp_cancel\" is not the same as \"Er@dmp_mul_ground\"",
+          "range": {
+            "start": {
+              "line": 1982,
+              "character": 33
+            },
+            "end": {
+              "line": 1982,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to return type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n  Type \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n    \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to \"tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple size mismatch; expected 4 but received 2\n    \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel | Unknown]]\" is not assignable to \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple entry 1 is incorrect type\n        \"list[dmp[Er@dmp_cancel | Unknown | RingElement*]]\" is not assignable to \"list[dmp[Er@dmp_cancel]]\"\n          Type parameter \"_T@list\" is invariant, but \"dmp[Er@dmp_cancel | Unknown | RingElement*]\" is not the same as \"dmp[Er@dmp_cancel]\"\n          Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1984,
+              "character": 11
+            },
+            "end": {
+              "line": 1984,
+              "character": 15
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "1800": 0
+      },
+      "cached_missing": 3,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dmp[Er@dmp_resultant] | dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to return type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n  Type \"dmp[Er@dmp_resultant] | dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n    Type \"dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n      Type \"dmp[Er@IPolys | Er@dmp_resultant]\" is not assignable to type \"Er@dmp_resultant\"\n      \"list[dmp[Er@IPolys | Er@dmp_resultant]]\" is not assignable to \"list[dmp[Er@dmp_resultant]]\"\n        Type parameter \"_T@list\" is invariant, but \"dmp[Er@IPolys | Er@dmp_resultant]\" is not the same as \"dmp[Er@dmp_resultant]\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant\n      \"list[dmp[Er@IPolys | Er@dmp_resultant]]\" is not assignable to \"tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"",
+          "range": {
+            "start": {
+              "line": 825,
+              "character": 19
+            },
+            "end": {
+              "line": 825,
+              "character": 55
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to declared type \"dmp[Er@dmp_cancel]\"\n  Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to type \"dmp[Er@dmp_cancel]\"\n    \"list[dmp[Er@IPolys]]\" is not assignable to \"list[dmp[Er@dmp_cancel]]\"\n      Type parameter \"_T@list\" is invariant, but \"dmp[Er@IPolys]\" is not the same as \"dmp[Er@dmp_cancel]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1953,
+              "character": 16
+            },
+            "end": {
+              "line": 1953,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to declared type \"dmp[Er@dmp_cancel]\"\n  Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | dmp[Er@dmp_cancel]\" is not assignable to type \"dmp[Er@dmp_cancel]\"\n    \"list[dmp[Er@IPolys]]\" is not assignable to \"list[dmp[Er@dmp_cancel]]\"\n      Type parameter \"_T@list\" is invariant, but \"dmp[Er@IPolys]\" is not the same as \"dmp[Er@dmp_cancel]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1954,
+              "character": 16
+            },
+            "end": {
+              "line": 1954,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "cached_extra_diagnostics": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 25,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 6.405
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex]]\" is not assignable to return type \"tuple[dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex]]\"\n  \"tuple[dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex], dup[Ef@dmp_gcdex]]\" is not assignable to \"tuple[dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex], dmp[Ef@dmp_gcdex]]\"\n    Tuple entry 1 is incorrect type\n      \"list[Ef@dmp_gcdex]\" is not assignable to \"list[dmp[Ef@dmp_gcdex]]\"\n        Type parameter \"_T@list\" is invariant, but \"Ef@dmp_gcdex\" is not the same as \"dmp[Ef@dmp_gcdex]\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 15
+            },
+            "end": {
+              "line": 153,
+              "character": 33
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_gcdex]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_gcdex]\" in function \"dup_gcdex\"\n  \"list[dmp[Ef@dmp_gcdex]]\" is not assignable to \"list[Ef@dmp_gcdex]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_gcdex]\" is not the same as \"Ef@dmp_gcdex\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 25
+            },
+            "end": {
+              "line": 153,
+              "character": 26
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_gcdex]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_gcdex]\" in function \"dup_gcdex\"\n  \"list[dmp[Ef@dmp_gcdex]]\" is not assignable to \"list[Ef@dmp_gcdex]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_gcdex]\" is not the same as \"Ef@dmp_gcdex\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 153,
+              "character": 28
+            },
+            "end": {
+              "line": 153,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dup[Ef@dmp_invert]\" is not assignable to return type \"dmp[Ef@dmp_invert]\"\n  \"list[Ef@dmp_invert]\" is not assignable to \"list[dmp[Ef@dmp_invert]]\"\n    Type parameter \"_T@list\" is invariant, but \"Ef@dmp_invert\" is not the same as \"dmp[Ef@dmp_invert]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 15
+            },
+            "end": {
+              "line": 201,
+              "character": 34
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_invert]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_invert]\" in function \"dup_invert\"\n  \"list[dmp[Ef@dmp_invert]]\" is not assignable to \"list[Ef@dmp_invert]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_invert]\" is not the same as \"Ef@dmp_invert\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 26
+            },
+            "end": {
+              "line": 201,
+              "character": 27
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_invert]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_invert]\" in function \"dup_invert\"\n  \"list[dmp[Ef@dmp_invert]]\" is not assignable to \"list[Ef@dmp_invert]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_invert]\" is not the same as \"Ef@dmp_invert\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 201,
+              "character": 29
+            },
+            "end": {
+              "line": 201,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"list[dup[Ef@dmp_euclidean_prs]]\" is not assignable to return type \"list[dmp[Ef@dmp_euclidean_prs]]\"\n  \"list[dup[Ef@dmp_euclidean_prs]]\" is not assignable to \"list[dmp[Ef@dmp_euclidean_prs]]\"\n    Type parameter \"_T@list\" is invariant, but \"dup[Ef@dmp_euclidean_prs]\" is not the same as \"dmp[Ef@dmp_euclidean_prs]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 15
+            },
+            "end": {
+              "line": 258,
+              "character": 41
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_euclidean_prs]\" cannot be assigned to parameter \"f\" of type \"dup[Ef@dup_euclidean_prs]\" in function \"dup_euclidean_prs\"\n  \"list[dmp[Ef@dmp_euclidean_prs]]\" is not assignable to \"list[Ef@dmp_euclidean_prs]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_euclidean_prs]\" is not the same as \"Ef@dmp_euclidean_prs\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 33
+            },
+            "end": {
+              "line": 258,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Ef@dmp_euclidean_prs]\" cannot be assigned to parameter \"g\" of type \"dup[Ef@dup_euclidean_prs]\" in function \"dup_euclidean_prs\"\n  \"list[dmp[Ef@dmp_euclidean_prs]]\" is not assignable to \"list[Ef@dmp_euclidean_prs]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[Ef@dmp_euclidean_prs]\" is not the same as \"Ef@dmp_euclidean_prs\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 258,
+              "character": 36
+            },
+            "end": {
+              "line": 258,
+              "character": 37
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Unknown] | MPZ | dmp[MPZ]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"dmp[Unknown] | MPZ | dmp[MPZ]\" is not assignable to type \"dmp[MPZ]\"\n    \"MPZ\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 32
+            },
+            "end": {
+              "line": 736,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ | dmp[Unknown]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"MPZ | dmp[Unknown]\" is not assignable to type \"dmp[MPZ]\"\n    \"MPZ\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 35
+            },
+            "end": {
+              "line": 736,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ | dmp[Unknown]\" cannot be assigned to parameter \"g\" of type \"dmp[Er@dmp_apply_pairs]\" in function \"dmp_apply_pairs\"\n  Type \"MPZ | dmp[Unknown]\" is not assignable to type \"dmp[Er@dmp_apply_pairs]\"\n    \"MPZ\" is not assignable to \"list[dmp[Er@dmp_apply_pairs]]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 35
+            },
+            "end": {
+              "line": 736,
+              "character": 36
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Unknown] | MPZ | dmp[MPZ]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_convert]\" in function \"dmp_convert\"\n  Type \"dmp[Unknown] | MPZ | dmp[MPZ]\" is not assignable to type \"dmp[Unknown]\"\n    \"MPZ\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 775,
+              "character": 20
+            },
+            "end": {
+              "line": 775,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[Er@dmp_resultant, list[Unknown]] | tuple[Er@dmp_resultant, list[dup[Er@dmp_resultant]]] | Er@dmp_resultant\" is not assignable to return type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n  Type \"tuple[Er@dmp_resultant, list[Unknown]] | tuple[Er@dmp_resultant, list[dup[Er@dmp_resultant]]] | Er@dmp_resultant\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n    Type \"tuple[Er@dmp_resultant, list[dup[Er@dmp_resultant]]]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n      Type \"tuple[Er@dmp_resultant, list[dup[Er@dmp_resultant]]]\" is not assignable to type \"Er@dmp_resultant\"\n      \"tuple[Er@dmp_resultant, list[dup[Er@dmp_resultant]]]\" is not assignable to \"list[dmp[Er@dmp_resultant]]\"\n      \"tuple[Er@dmp_resultant, list[dup[Er@dmp_resultant]]]\" is not assignable to \"tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n        Tuple entry 2 is incorrect type\n          \"list[dup[Er@dmp_resultant]]\" is not assignable to \"list[dmp[Er@dmp_resultant]]\"",
+          "range": {
+            "start": {
+              "line": 818,
+              "character": 15
+            },
+            "end": {
+              "line": 818,
+              "character": 60
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[Er@dmp_resultant, list[Unknown]] | tuple[Er@dmp_resultant, list[dup[Er@dmp_resultant]]] | tuple[dmp[Er@dmp_resultant], list[Unknown]] | tuple[dmp[Er@dmp_resultant], list[dup[Er@dmp_resultant]] | list[dmp[Er@dmp_resultant]]] | tuple[Er@dmp_resultant | dmp[Er@dmp_resultant], list[dup[Er@dmp_resultant]] | list[dmp[Er@dmp_resultant]]]\" is not assignable to return type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n  Type \"tuple[Er@dmp_resultant, list[Unknown]] | tuple[Er@dmp_resultant, list[dup[Er@dmp_resultant]]] | tuple[dmp[Er@dmp_resultant], list[Unknown]] | tuple[dmp[Er@dmp_resultant], list[dup[Er@dmp_resultant]] | list[dmp[Er@dmp_resultant]]] | tuple[Er@dmp_resultant | dmp[Er@dmp_resultant], list[dup[Er@dmp_resultant]] | list[dmp[Er@dmp_resultant]]]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n    Type \"tuple[Er@dmp_resultant | dmp[Er@dmp_resultant], list[dup[Er@dmp_resultant]] | list[dmp[Er@dmp_resultant]]]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n      Type \"tuple[Er@dmp_resultant | dmp[Er@dmp_resultant], list[dup[Er@dmp_resultant]] | list[dmp[Er@dmp_resultant]]]\" is not assignable to type \"Er@dmp_resultant\"\n      \"tuple[Er@dmp_resultant | dmp[Er@dmp_resultant], list[dup[Er@dmp_resultant]] | list[dmp[Er@dmp_resultant]]]\" is not assignable to \"list[dmp[Er@dmp_resultant]]\"\n      \"tuple[Er@dmp_resultant | dmp[Er@dmp_resultant], list[dup[Er@dmp_resultant]] | list[dmp[Er@dmp_resultant]]]\" is not assignable to \"tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n        Tuple entry 2 is incorrect type\n          Type \"list[dup[Er@dmp_resultant]] | list[dmp[Er@dmp_resultant]]\" is not assignable to type \"list[dmp[Er@dmp_resultant]]\"",
+          "range": {
+            "start": {
+              "line": 821,
+              "character": 15
+            },
+            "end": {
+              "line": 821,
+              "character": 44
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dmp[Er@dmp_resultant] | MPZ | dmp[Unknown] | dmp[MPZ]\" is not assignable to return type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n  Type \"dmp[Er@dmp_resultant] | MPZ | dmp[Unknown] | dmp[MPZ]\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n    Type \"MPZ\" is not assignable to type \"dmp[Er@dmp_resultant] | Er@dmp_resultant | tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"\n      Type \"MPZ\" is not assignable to type \"Er@dmp_resultant\"\n      \"MPZ\" is not assignable to \"list[dmp[Er@dmp_resultant]]\"\n      \"MPZ\" is not assignable to \"tuple[dmp[Er@dmp_resultant] | Er@dmp_resultant, list[dmp[Er@dmp_resultant]]]\"",
+          "range": {
+            "start": {
+              "line": 828,
+              "character": 19
+            },
+            "end": {
+              "line": 828,
+              "character": 55
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1630,
+              "character": 27
+            },
+            "end": {
+              "line": 1630,
+              "character": 28
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1631,
+              "character": 29
+            },
+            "end": {
+              "line": 1631,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[int, ...]\" cannot be assigned to parameter \"M\" of type \"list[int]\" in function \"dmp_inflate\"\n  \"tuple[int, ...]\" is not assignable to \"list[int]\"",
+          "range": {
+            "start": {
+              "line": 1632,
+              "character": 29
+            },
+            "end": {
+              "line": 1632,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dmp[Er@dmp_cancel] | dup[Er@dmp_cancel] | list[Any | Unknown]\" is not assignable to declared type \"dmp[Er@dmp_cancel]\"\n  Type \"dmp[Er@dmp_cancel] | dup[Er@dmp_cancel] | list[Any | Unknown]\" is not assignable to type \"dmp[Er@dmp_cancel]\"\n    \"list[Er@dmp_cancel]\" is not assignable to \"list[dmp[Er@dmp_cancel]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@dmp_cancel\" is not the same as \"dmp[Er@dmp_cancel]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1953,
+              "character": 16
+            },
+            "end": {
+              "line": 1953,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"dmp[Er@dmp_cancel] | dup[Er@dmp_cancel] | list[Any | Unknown]\" is not assignable to declared type \"dmp[Er@dmp_cancel]\"\n  Type \"dmp[Er@dmp_cancel] | dup[Er@dmp_cancel] | list[Any | Unknown]\" is not assignable to type \"dmp[Er@dmp_cancel]\"\n    \"list[Er@dmp_cancel]\" is not assignable to \"list[dmp[Er@dmp_cancel]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@dmp_cancel\" is not the same as \"dmp[Er@dmp_cancel]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1954,
+              "character": 16
+            },
+            "end": {
+              "line": 1954,
+              "character": 59
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to return type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n  Type \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n    \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to \"tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple entry 1 is incorrect type\n        Type \"Er@dmp_cancel | Unknown | RingElement*\" is not assignable to type \"Er@dmp_cancel\"\n    \"tuple[Er@dmp_cancel | Unknown | RingElement*, Er@dmp_cancel | Unknown, dmp[Er@dmp_cancel] | Unknown | dup[Unknown], dmp[Er@dmp_cancel] | Unknown | dup[Unknown]]\" is not assignable to \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple size mismatch; expected 2 but received 4",
+          "range": {
+            "start": {
+              "line": 1979,
+              "character": 15
+            },
+            "end": {
+              "line": 1979,
+              "character": 27
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"dmp[Er@dmp_cancel] | Unknown | dup[Unknown]\" is not assignable to type \"dmp[Er@dmp_mul_ground]\"\n    \"list[dmp[Er@dmp_cancel]]\" is not assignable to \"list[dmp[Er@dmp_mul_ground]]\"\n      Type parameter \"_T@list\" is invariant, but \"dmp[Er@dmp_cancel]\" is not the same as \"dmp[Er@dmp_mul_ground]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1981,
+              "character": 23
+            },
+            "end": {
+              "line": 1981,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_mul_ground]\" in function \"dmp_mul_ground\"\n  Type \"Domain[Er@dmp_cancel] | Ring[Unknown]\" is not assignable to type \"Domain[Er@dmp_mul_ground]\"\n    \"Domain[Er@dmp_cancel]\" is not assignable to \"Domain[Er@dmp_mul_ground]\"\n      Type parameter \"Er@Domain\" is invariant, but \"Er@dmp_cancel\" is not the same as \"Er@dmp_mul_ground\"",
+          "range": {
+            "start": {
+              "line": 1981,
+              "character": 33
+            },
+            "end": {
+              "line": 1981,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Type \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel]]\" is not assignable to return type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n  Type \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel]]\" is not assignable to type \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]] | tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n    \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel]]\" is not assignable to \"tuple[Er@dmp_cancel, Er@dmp_cancel, dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple size mismatch; expected 4 but received 2\n    \"tuple[dmp[Er@dmp_cancel | Unknown | RingElement*], dmp[Er@dmp_cancel]]\" is not assignable to \"tuple[dmp[Er@dmp_cancel], dmp[Er@dmp_cancel]]\"\n      Tuple entry 1 is incorrect type\n        \"list[dmp[Er@dmp_cancel | Unknown | RingElement*]]\" is not assignable to \"list[dmp[Er@dmp_cancel]]\"\n          Type parameter \"_T@list\" is invariant, but \"dmp[Er@dmp_cancel | Unknown | RingElement*]\" is not the same as \"dmp[Er@dmp_cancel]\"\n          Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 1984,
+              "character": 11
+            },
+            "end": {
+              "line": 1984,
+              "character": 15
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "1800": 0
+      },
+      "cached_missing": 2,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_sub]\" in function \"dmp_sub\"\n  Type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" is not assignable to type \"dmp[Unknown]\"\n    \"list[MPZ | dmp[Unknown]]\" is not assignable to \"list[dmp[Unknown]]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ | dmp[Unknown]\" is not the same as \"dmp[Unknown]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 666,
+              "character": 31
+            },
+            "end": {
+              "line": 666,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+          "severity": "error",
+          "message": "Argument of type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_sub]\" in function \"dmp_sub\"\n  Type \"dup[Unknown] | list[MPZ | dmp[Unknown]]\" is not assignable to type \"dmp[Er@dmp_sub]\"\n    \"list[MPZ | dmp[Unknown]]\" is not assignable to \"list[dmp[Er@dmp_sub]]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ | dmp[Unknown]\" is not the same as \"dmp[Er@dmp_sub]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 666,
+              "character": 31
+            },
+            "end": {
+              "line": 666,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "cached_extra_diagnostics": []
+    }
+  },
+  "parent_to_change": {
+    "removed": 18,
+    "added": 18
+  }
+}

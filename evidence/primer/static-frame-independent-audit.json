@@ -1,0 +1,2687 @@
+{
+  "project_revision": "92dd760e7e9a518a8a19a69e18602e8661b1f5af",
+  "records": [
+    {
+      "id": 813,
+      "file": "static_frame/core/frame.py",
+      "line": 761,
+      "col": 17,
+      "new": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ..."
+    },
+    {
+      "id": 814,
+      "file": "static_frame/core/frame.py",
+      "line": 773,
+      "col": 17,
+      "new": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ..."
+    },
+    {
+      "id": 815,
+      "file": "static_frame/core/frame.py",
+      "line": 5560,
+      "col": 54,
+      "new": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ..."
+    },
+    {
+      "id": 816,
+      "file": "static_frame/core/hloc.py",
+      "line": 11,
+      "col": 19,
+      "new": "Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to declared type \"TLocSelector\"\n  Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to type \"TLocSelector\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"int\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"bool\"\n  ..."
+    },
+    {
+      "id": 817,
+      "file": "static_frame/core/index_hierarchy.py",
+      "line": 2184,
+      "col": 19,
+      "new": "Type \"tuple[TLocSelector, ...]\" is not assignable to declared type \"TLocSelector | ILoc | HLoc\"\n  Type \"tuple[TLocSelector, ...]\" is not assignable to type \"TLocSelector | ILoc | HLoc\"\n    \"tuple[TLocSelector, ...]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector, ...]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector, ...]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector, ...]\" is not assignable to \"int\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"bool\"\n  ..."
+    },
+    {
+      "id": 818,
+      "file": "static_frame/core/index_hierarchy.py",
+      "line": 2185,
+      "col": 20,
+      "new": "Argument of type \"TLocSelector | ILoc | HLoc\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"TLocSelector | ILoc | HLoc\" is not assignable to type \"Sized\"\n    \"Hashable\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present"
+    },
+    {
+      "id": 819,
+      "file": "static_frame/core/index_hierarchy.py",
+      "line": 3201,
+      "col": 21,
+      "new": "No overloads for \"__getitem__\" match the provided arguments"
+    },
+    {
+      "id": 820,
+      "file": "static_frame/core/index_hierarchy.py",
+      "line": 3201,
+      "col": 21,
+      "new": "Argument of type \"tuple[slice[None, None, None], Literal[0]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"bool\""
+    },
+    {
+      "id": 821,
+      "file": "static_frame/core/index_hierarchy.py",
+      "line": 3221,
+      "col": 17,
+      "new": "No overloads for \"__getitem__\" match the provided arguments"
+    },
+    {
+      "id": 822,
+      "file": "static_frame/core/index_hierarchy.py",
+      "line": 3221,
+      "col": 17,
+      "new": "Argument of type \"tuple[slice[None, None, None], Literal[-1]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"bool\""
+    },
+    {
+      "id": 823,
+      "file": "static_frame/core/index_hierarchy.py",
+      "line": 3230,
+      "col": 20,
+      "new": "No overloads for \"__getitem__\" match the provided arguments"
+    },
+    {
+      "id": 824,
+      "file": "static_frame/core/index_hierarchy.py",
+      "line": 3230,
+      "col": 20,
+      "new": "Argument of type \"tuple[slice[None, None, None], slice[int, None, None]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"bool\""
+    },
+    {
+      "id": 825,
+      "file": "static_frame/core/quilt.py",
+      "line": 1172,
+      "col": 67,
+      "new": "Argument of type \"tuple[TLabel, slice[Any, Any, Any]]\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"__getitem__\"\n  Type \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to type \"TLocSelector\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to parameter \"self\"\n        \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"int\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"bool\""
+    },
+    {
+      "id": 826,
+      "file": "static_frame/core/quilt.py",
+      "line": 1280,
+      "col": 54,
+      "new": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ..."
+    },
+    {
+      "id": 827,
+      "file": "static_frame/core/reduce.py",
+      "line": 146,
+      "col": 31,
+      "new": "No overloads for \"__getitem__\" match the provided arguments"
+    },
+    {
+      "id": 828,
+      "file": "static_frame/core/reduce.py",
+      "line": 146,
+      "col": 31,
+      "new": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\""
+    },
+    {
+      "id": 829,
+      "file": "static_frame/core/reduce.py",
+      "line": 149,
+      "col": 38,
+      "new": "No overloads for \"__getitem__\" match the provided arguments"
+    },
+    {
+      "id": 830,
+      "file": "static_frame/core/reduce.py",
+      "line": 149,
+      "col": 38,
+      "new": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\""
+    },
+    {
+      "id": 831,
+      "file": "static_frame/core/reduce.py",
+      "line": 785,
+      "col": 41,
+      "new": "No overloads for \"__getitem__\" match the provided arguments"
+    },
+    {
+      "id": 832,
+      "file": "static_frame/core/reduce.py",
+      "line": 785,
+      "col": 41,
+      "new": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\""
+    },
+    {
+      "id": 833,
+      "file": "static_frame/core/reduce.py",
+      "line": 788,
+      "col": 48,
+      "new": "No overloads for \"__getitem__\" match the provided arguments"
+    },
+    {
+      "id": 834,
+      "file": "static_frame/core/reduce.py",
+      "line": 788,
+      "col": 48,
+      "new": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\""
+    },
+    {
+      "id": 835,
+      "file": "static_frame/core/reduce.py",
+      "line": 859,
+      "col": 41,
+      "new": "No overloads for \"__getitem__\" match the provided arguments"
+    },
+    {
+      "id": 836,
+      "file": "static_frame/core/reduce.py",
+      "line": 859,
+      "col": 41,
+      "new": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\""
+    },
+    {
+      "id": 837,
+      "file": "static_frame/core/reduce.py",
+      "line": 866,
+      "col": 41,
+      "new": "No overloads for \"__getitem__\" match the provided arguments"
+    },
+    {
+      "id": 838,
+      "file": "static_frame/core/reduce.py",
+      "line": 866,
+      "col": 41,
+      "new": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\""
+    },
+    {
+      "id": 839,
+      "file": "static_frame/core/reduce.py",
+      "line": 873,
+      "col": 44,
+      "new": "No overloads for \"__getitem__\" match the provided arguments"
+    },
+    {
+      "id": 840,
+      "file": "static_frame/core/reduce.py",
+      "line": 873,
+      "col": 44,
+      "new": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\""
+    },
+    {
+      "id": 841,
+      "file": "static_frame/core/series.py",
+      "line": 477,
+      "col": 17,
+      "new": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ..."
+    }
+  ],
+  "original_python311_sweeps": {
+    "a28cce407": {
+      "files_analyzed": 6,
+      "sha256": "982737b7dfae8455758a9099e948d1de0c251cfcc193f981de4ad789fd00ace9",
+      "exact": {}
+    },
+    "373ab6471": {
+      "files_analyzed": 6,
+      "sha256": "7fddd9ca92d1ae0db0f336b810fedde4b4de525f8eb5c1100da2dd956c62eca6",
+      "exact": {}
+    },
+    "4975f4534": {
+      "files_analyzed": 6,
+      "sha256": "a8cde865d7dd88f4b53f00a6752f8eab9b6431931ca4d9d36427137348467d1d",
+      "exact": {
+        "813": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 760,
+              "character": 16
+            },
+            "end": {
+              "line": 760,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "814": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 772,
+              "character": 16
+            },
+            "end": {
+              "line": 772,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "815": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 5559,
+              "character": 53
+            },
+            "end": {
+              "line": 5559,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "816": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\hloc.py",
+          "severity": "error",
+          "message": "Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to declared type \"TLocSelector\"\n  Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to type \"TLocSelector\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"int\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 18
+            },
+            "end": {
+              "line": 10,
+              "character": 24
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        "817": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Type \"tuple[TLocSelector, ...]\" is not assignable to declared type \"TLocSelector | ILoc | HLoc\"\n  Type \"tuple[TLocSelector, ...]\" is not assignable to type \"TLocSelector | ILoc | HLoc\"\n    \"tuple[TLocSelector, ...]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector, ...]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector, ...]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector, ...]\" is not assignable to \"int\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 18
+            },
+            "end": {
+              "line": 2183,
+              "character": 75
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        "818": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelector | ILoc | HLoc\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"TLocSelector | ILoc | HLoc\" is not assignable to type \"Sized\"\n    \"Hashable\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 2184,
+              "character": 19
+            },
+            "end": {
+              "line": 2184,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "819": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3200,
+              "character": 20
+            },
+            "end": {
+              "line": 3200,
+              "character": 43
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "820": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[None, None, None], Literal[0]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 3200,
+              "character": 20
+            },
+            "end": {
+              "line": 3200,
+              "character": 43
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "821": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3220,
+              "character": 16
+            },
+            "end": {
+              "line": 3220,
+              "character": 40
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "822": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[None, None, None], Literal[-1]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 3220,
+              "character": 16
+            },
+            "end": {
+              "line": 3220,
+              "character": 40
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "823": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3229,
+              "character": 19
+            },
+            "end": {
+              "line": 3229,
+              "character": 47
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "824": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[None, None, None], slice[int, None, None]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 3229,
+              "character": 19
+            },
+            "end": {
+              "line": 3229,
+              "character": 47
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "825": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[TLabel, slice[Any, Any, Any]]\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"__getitem__\"\n  Type \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to type \"TLocSelector\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to parameter \"self\"\n        \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"int\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 1171,
+              "character": 66
+            },
+            "end": {
+              "line": 1171,
+              "character": 87
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "826": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 1279,
+              "character": 53
+            },
+            "end": {
+              "line": 1279,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "827": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 145,
+              "character": 30
+            },
+            "end": {
+              "line": 145,
+              "character": 57
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "828": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 145,
+              "character": 30
+            },
+            "end": {
+              "line": 145,
+              "character": 57
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "829": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 148,
+              "character": 37
+            },
+            "end": {
+              "line": 148,
+              "character": 64
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "830": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 148,
+              "character": 37
+            },
+            "end": {
+              "line": 148,
+              "character": 64
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "831": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 784,
+              "character": 40
+            },
+            "end": {
+              "line": 784,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "832": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 784,
+              "character": 40
+            },
+            "end": {
+              "line": 784,
+              "character": 63
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "833": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 787,
+              "character": 47
+            },
+            "end": {
+              "line": 787,
+              "character": 70
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "834": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 787,
+              "character": 47
+            },
+            "end": {
+              "line": 787,
+              "character": 70
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "835": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 858,
+              "character": 40
+            },
+            "end": {
+              "line": 858,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "836": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 858,
+              "character": 40
+            },
+            "end": {
+              "line": 858,
+              "character": 63
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "837": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 865,
+              "character": 40
+            },
+            "end": {
+              "line": 865,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "838": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 865,
+              "character": 40
+            },
+            "end": {
+              "line": 865,
+              "character": 63
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "839": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 872,
+              "character": 43
+            },
+            "end": {
+              "line": 872,
+              "character": 66
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "840": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 872,
+              "character": 43
+            },
+            "end": {
+              "line": 872,
+              "character": 66
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "841": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\series.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 476,
+              "character": 16
+            },
+            "end": {
+              "line": 476,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      }
+    },
+    "2981f9f1c": {
+      "files_analyzed": 6,
+      "sha256": "5f40eedfa5787d5f3eca8d2f6beb9f626bb6ba599760b33e60413780051baf1f",
+      "exact": {
+        "813": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 760,
+              "character": 16
+            },
+            "end": {
+              "line": 760,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "814": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 772,
+              "character": 16
+            },
+            "end": {
+              "line": 772,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "815": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 5559,
+              "character": 53
+            },
+            "end": {
+              "line": 5559,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "816": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\hloc.py",
+          "severity": "error",
+          "message": "Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to declared type \"TLocSelector\"\n  Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to type \"TLocSelector\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"int\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 18
+            },
+            "end": {
+              "line": 10,
+              "character": 24
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        "817": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Type \"tuple[TLocSelector, ...]\" is not assignable to declared type \"TLocSelector | ILoc | HLoc\"\n  Type \"tuple[TLocSelector, ...]\" is not assignable to type \"TLocSelector | ILoc | HLoc\"\n    \"tuple[TLocSelector, ...]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector, ...]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector, ...]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector, ...]\" is not assignable to \"int\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 18
+            },
+            "end": {
+              "line": 2183,
+              "character": 75
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        "818": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelector | ILoc | HLoc\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"TLocSelector | ILoc | HLoc\" is not assignable to type \"Sized\"\n    \"Hashable\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 2184,
+              "character": 19
+            },
+            "end": {
+              "line": 2184,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "819": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3200,
+              "character": 20
+            },
+            "end": {
+              "line": 3200,
+              "character": 43
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "820": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[None, None, None], Literal[0]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 3200,
+              "character": 20
+            },
+            "end": {
+              "line": 3200,
+              "character": 43
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "821": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3220,
+              "character": 16
+            },
+            "end": {
+              "line": 3220,
+              "character": 40
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "822": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[None, None, None], Literal[-1]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 3220,
+              "character": 16
+            },
+            "end": {
+              "line": 3220,
+              "character": 40
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "823": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3229,
+              "character": 19
+            },
+            "end": {
+              "line": 3229,
+              "character": 47
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "824": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[None, None, None], slice[int, None, None]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 3229,
+              "character": 19
+            },
+            "end": {
+              "line": 3229,
+              "character": 47
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "825": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[TLabel, slice[Any, Any, Any]]\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"__getitem__\"\n  Type \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to type \"TLocSelector\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to parameter \"self\"\n        \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"int\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 1171,
+              "character": 66
+            },
+            "end": {
+              "line": 1171,
+              "character": 87
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "826": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 1279,
+              "character": 53
+            },
+            "end": {
+              "line": 1279,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "827": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 145,
+              "character": 30
+            },
+            "end": {
+              "line": 145,
+              "character": 57
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "828": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 145,
+              "character": 30
+            },
+            "end": {
+              "line": 145,
+              "character": 57
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "829": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 148,
+              "character": 37
+            },
+            "end": {
+              "line": 148,
+              "character": 64
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "830": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 148,
+              "character": 37
+            },
+            "end": {
+              "line": 148,
+              "character": 64
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "831": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 784,
+              "character": 40
+            },
+            "end": {
+              "line": 784,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "832": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 784,
+              "character": 40
+            },
+            "end": {
+              "line": 784,
+              "character": 63
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "833": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 787,
+              "character": 47
+            },
+            "end": {
+              "line": 787,
+              "character": 70
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "834": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 787,
+              "character": 47
+            },
+            "end": {
+              "line": 787,
+              "character": 70
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "835": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 858,
+              "character": 40
+            },
+            "end": {
+              "line": 858,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "836": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 858,
+              "character": 40
+            },
+            "end": {
+              "line": 858,
+              "character": 63
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "837": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 865,
+              "character": 40
+            },
+            "end": {
+              "line": 865,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "838": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 865,
+              "character": 40
+            },
+            "end": {
+              "line": 865,
+              "character": 63
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "839": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 872,
+              "character": 43
+            },
+            "end": {
+              "line": 872,
+              "character": 66
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "840": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 872,
+              "character": 43
+            },
+            "end": {
+              "line": 872,
+              "character": 66
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "841": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\series.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 476,
+              "character": 16
+            },
+            "end": {
+              "line": 476,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      }
+    }
+  },
+  "selected_six_file_replays": {
+    "312-a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:/src/primer-cmp/bis/packages/snap/a28cce407/out/packages/pyright-internal/src/pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static-frame-independent-312.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\hloc.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\series.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\static-frame",
+      "exit_code": 1,
+      "stderr": "",
+      "exact": {}
+    },
+    "312-373ab6471": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:/src/primer-cmp/bis/packages/snap/373ab6471/out/packages/pyright-internal/src/pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static-frame-independent-312.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\373ab6471\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\hloc.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\series.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\static-frame",
+      "exit_code": 1,
+      "stderr": "",
+      "exact": {}
+    },
+    "312-4975f4534": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:/src/primer-cmp/bis/packages/snap/4975f4534/out/packages/pyright-internal/src/pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static-frame-independent-312.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\4975f4534\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\hloc.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\series.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\static-frame",
+      "exit_code": 1,
+      "stderr": "",
+      "exact": {
+        "813": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 760,
+              "character": 16
+            },
+            "end": {
+              "line": 760,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "814": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 772,
+              "character": 16
+            },
+            "end": {
+              "line": 772,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "815": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 5559,
+              "character": 53
+            },
+            "end": {
+              "line": 5559,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "816": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\hloc.py",
+          "severity": "error",
+          "message": "Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to declared type \"TLocSelector\"\n  Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to type \"TLocSelector\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"int\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 18
+            },
+            "end": {
+              "line": 10,
+              "character": 24
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        "817": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Type \"tuple[TLocSelector, ...]\" is not assignable to declared type \"TLocSelector | ILoc | HLoc\"\n  Type \"tuple[TLocSelector, ...]\" is not assignable to type \"TLocSelector | ILoc | HLoc\"\n    \"tuple[TLocSelector, ...]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector, ...]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector, ...]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector, ...]\" is not assignable to \"int\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 18
+            },
+            "end": {
+              "line": 2183,
+              "character": 75
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        "818": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelector | ILoc | HLoc\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"TLocSelector | ILoc | HLoc\" is not assignable to type \"Sized\"\n    \"Hashable\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 2184,
+              "character": 19
+            },
+            "end": {
+              "line": 2184,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "826": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 1279,
+              "character": 53
+            },
+            "end": {
+              "line": 1279,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "841": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\series.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 476,
+              "character": 16
+            },
+            "end": {
+              "line": 476,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      }
+    },
+    "312-2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:/src/primer-cmp/bis/packages/snap/2981f9f1c/out/packages/pyright-internal/src/pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static-frame-independent-312.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\hloc.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\series.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\static-frame",
+      "exit_code": 1,
+      "stderr": "",
+      "exact": {
+        "813": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 760,
+              "character": 16
+            },
+            "end": {
+              "line": 760,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "814": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 772,
+              "character": 16
+            },
+            "end": {
+              "line": 772,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "815": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 5559,
+              "character": 53
+            },
+            "end": {
+              "line": 5559,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "816": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\hloc.py",
+          "severity": "error",
+          "message": "Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to declared type \"TLocSelector\"\n  Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to type \"TLocSelector\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"int\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 18
+            },
+            "end": {
+              "line": 10,
+              "character": 24
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        "817": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Type \"tuple[TLocSelector, ...]\" is not assignable to declared type \"TLocSelector | ILoc | HLoc\"\n  Type \"tuple[TLocSelector, ...]\" is not assignable to type \"TLocSelector | ILoc | HLoc\"\n    \"tuple[TLocSelector, ...]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector, ...]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector, ...]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector, ...]\" is not assignable to \"int\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 18
+            },
+            "end": {
+              "line": 2183,
+              "character": 75
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        "818": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelector | ILoc | HLoc\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"TLocSelector | ILoc | HLoc\" is not assignable to type \"Sized\"\n    \"Hashable\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 2184,
+              "character": 19
+            },
+            "end": {
+              "line": 2184,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "826": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 1279,
+              "character": 53
+            },
+            "end": {
+              "line": 1279,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "841": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\series.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 476,
+              "character": 16
+            },
+            "end": {
+              "line": 476,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      }
+    },
+    "311-373ab6471": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:/src/primer-cmp/bis/packages/snap/373ab6471/out/packages/pyright-internal/src/pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static-frame-independent-311.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\373ab6471\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\hloc.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\series.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\static-frame",
+      "exit_code": 1,
+      "stderr": "",
+      "exact": {}
+    },
+    "311-4975f4534": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:/src/primer-cmp/bis/packages/snap/4975f4534/out/packages/pyright-internal/src/pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static-frame-independent-311.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\4975f4534\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\hloc.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\series.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\static-frame",
+      "exit_code": 1,
+      "stderr": "",
+      "exact": {
+        "813": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 760,
+              "character": 16
+            },
+            "end": {
+              "line": 760,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "814": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 772,
+              "character": 16
+            },
+            "end": {
+              "line": 772,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "815": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 5559,
+              "character": 53
+            },
+            "end": {
+              "line": 5559,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "816": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\hloc.py",
+          "severity": "error",
+          "message": "Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to declared type \"TLocSelector\"\n  Type \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to type \"TLocSelector\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"int\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector | tuple[Unknown, ...]]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 18
+            },
+            "end": {
+              "line": 10,
+              "character": 24
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        "817": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Type \"tuple[TLocSelector, ...]\" is not assignable to declared type \"TLocSelector | ILoc | HLoc\"\n  Type \"tuple[TLocSelector, ...]\" is not assignable to type \"TLocSelector | ILoc | HLoc\"\n    \"tuple[TLocSelector, ...]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLocSelector, ...]\" is not assignable to parameter \"self\"\n        \"tuple[TLocSelector, ...]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLocSelector, ...]\" is not assignable to \"int\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLocSelector, ...]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 18
+            },
+            "end": {
+              "line": 2183,
+              "character": 75
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        "818": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelector | ILoc | HLoc\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"TLocSelector | ILoc | HLoc\" is not assignable to type \"Sized\"\n    \"Hashable\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+          "range": {
+            "start": {
+              "line": 2184,
+              "character": 19
+            },
+            "end": {
+              "line": 2184,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "819": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3200,
+              "character": 20
+            },
+            "end": {
+              "line": 3200,
+              "character": 43
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "820": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[None, None, None], Literal[0]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], Literal[0]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 3200,
+              "character": 20
+            },
+            "end": {
+              "line": 3200,
+              "character": 43
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "821": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3220,
+              "character": 16
+            },
+            "end": {
+              "line": 3220,
+              "character": 40
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "822": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[None, None, None], Literal[-1]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], Literal[-1]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 3220,
+              "character": 16
+            },
+            "end": {
+              "line": 3220,
+              "character": 40
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "823": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 3229,
+              "character": 19
+            },
+            "end": {
+              "line": 3229,
+              "character": 47
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "824": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\index_hierarchy.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[None, None, None], slice[int, None, None]]\" cannot be assigned to parameter \"key\" of type \"TLabel\" in function \"__getitem__\"\n  Type \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to type \"TLabel\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to parameter \"self\"\n        \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"int\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"integer[Any]\"\n    \"tuple[slice[None, None, None], slice[int, None, None]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 3229,
+              "character": 19
+            },
+            "end": {
+              "line": 3229,
+              "character": 47
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "825": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[TLabel, slice[Any, Any, Any]]\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"__getitem__\"\n  Type \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to type \"TLocSelector\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to parameter \"self\"\n        \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"int\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"integer[Any]\"\n    \"tuple[TLabel, slice[Any, Any, Any]]\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 1171,
+              "character": 66
+            },
+            "end": {
+              "line": 1171,
+              "character": 87
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "826": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\quilt.py",
+          "severity": "error",
+          "message": "Argument of type \"TLocSelectorCompound\" cannot be assigned to parameter \"key\" of type \"TLocSelector\" in function \"_loc_to_iloc\"\n  Type \"TLocSelectorCompound\" is not assignable to type \"TLocSelector\"\n    Type \"Tuple[TLocSelector, TLocSelector]\" is not assignable to type \"TLocSelector\"\n      \"Tuple[TLocSelector, TLocSelector]\" is incompatible with protocol \"Hashable\"\n        Could not bind method \"__hash__\" because \"Tuple[TLocSelector, TLocSelector]\" is not assignable to parameter \"self\"\n          \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"tuple[Hashable, ...]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"int\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"integer[Any]\"\n      \"Tuple[TLocSelector, TLocSelector]\" is not assignable to \"bool\"\n  ...",
+          "range": {
+            "start": {
+              "line": 1279,
+              "character": 53
+            },
+            "end": {
+              "line": 1279,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "827": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 145,
+              "character": 30
+            },
+            "end": {
+              "line": 145,
+              "character": 57
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "828": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 145,
+              "character": 30
+            },
+            "end": {
+              "line": 145,
+              "character": 57
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "829": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 148,
+              "character": 37
+            },
+            "end": {
+              "line": 148,
+              "character": 64
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "830": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 148,
+              "character": 37
+            },
+            "end": {
+              "line": 148,
+              "character": 64
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "831": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 784,
+              "character": 40
+            },
+            "end": {
+              "line": 784,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "832": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 784,
+              "character": 40
+            },
+            "end": {
+              "line": 784,
+              "character": 63
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "833": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 787,
+              "character": 47
+            },
+            "end": {
+              "line": 787,
+              "character": 70
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "834": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 787,
+              "character": 47
+            },
+            "end": {
+              "line": 787,
+              "character": 70
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "835": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 858,
+              "character": 40
+            },
+            "end": {
+              "line": 858,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "836": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 858,
+              "character": 40
+            },
+            "end": {
+              "line": 858,
+              "character": 63
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "837": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 865,
+              "character": 40
+            },
+            "end": {
+              "line": 865,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "838": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 865,
+              "character": 40
+            },
+            "end": {
+              "line": 865,
+              "character": 63
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "839": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 872,
+              "character": 43
+            },
+            "end": {
+              "line": 872,
+              "character": 66
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        "840": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\reduce.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" cannot be assigned to parameter \"key\" of type \"TLocSelectorMany\" in function \"__getitem__\"\n  Type \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to type \"TLocSelectorMany\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"slice[Any, Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[str]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[int]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"list[TLabel]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"ndarray[Any, Any]\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"IndexBase\"\n    \"tuple[slice[Any, Any, Any], TILocSelectorOne]\" is not assignable to \"Series[Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 872,
+              "character": 43
+            },
+            "end": {
+              "line": 872,
+              "character": 66
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        "841": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\series.py",
+          "severity": "error",
+          "message": "Argument of type \"Iterator[Tuple[TLabel, IndexBase]]\" cannot be assigned to parameter \"value\" of type \"TIndexInitOrAuto\" in function \"index_from_optional_constructor\"\n  Type \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to type \"TIndexInitOrAuto\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"IndexBase\"\n    \"Iterator[Tuple[TLabel, IndexBase]]\" is not assignable to \"Iterable[TLabel]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Tuple[TLabel, IndexBase]\" is not a subtype of \"TLabel\"\n        Type \"Tuple[TLabel, IndexBase]\" is not assignable to type \"TLabel\"\n          \"Tuple[TLabel, IndexBase]\" is incompatible with protocol \"Hashable\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"int\"\n          \"Tuple[TLabel, IndexBase]\" is not assignable to \"integer[Any]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 476,
+              "character": 16
+            },
+            "end": {
+              "line": 476,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      }
+    }
+  },
+  "static_probe": {
+    "source": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+    "replays": {
+      "311-373ab6471": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:/src/primer-cmp/bis/packages/snap/373ab6471/out/packages/pyright-internal/src/pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static-frame-independent-311.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\373ab6471\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\static-frame",
+        "exit_code": 0,
+        "stderr": "",
+        "by_marker": {
+          "index_pair": [],
+          "list_pair": [],
+          "slice_pair": [],
+          "valid_pair": [],
+          "tuple_assignment": [],
+          "tuple_reveal": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"key\" is \"tuple[list[str]]\"",
+              "range": {
+                "start": {
+                  "line": 23,
+                  "character": 20
+                },
+                "end": {
+                  "line": 23,
+                  "character": 23
+                }
+              }
+            }
+          ],
+          "tuple_len": [],
+          "valid_tuple_assignment": [],
+          "valid_tuple_reveal": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"key\" is \"tuple[list[str]]\"",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 20
+                },
+                "end": {
+                  "line": 31,
+                  "character": 23
+                }
+              }
+            }
+          ],
+          "valid_tuple_len": []
+        }
+      },
+      "311-4975f4534": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:/src/primer-cmp/bis/packages/snap/4975f4534/out/packages/pyright-internal/src/pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static-frame-independent-311.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\4975f4534\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\static-frame",
+        "exit_code": 1,
+        "stderr": "",
+        "by_marker": {
+          "index_pair": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Literal['label'], Index[Any]]\" cannot be assigned to parameter \"value\" of type \"Hashable\" in function \"require_hashable\"\n  \"tuple[Literal['label'], Index[Any]]\" is incompatible with protocol \"Hashable\"\n    Could not bind method \"__hash__\" because \"tuple[Literal['label'], Index[Any]]\" is not assignable to parameter \"self\"\n      \"tuple[Literal['label'], Index[Any]]\" is not assignable to \"tuple[Hashable, ...]\"\n        Tuple entry 1 is incorrect type\n          Type \"Index[Any] | Literal['label']\" is not assignable to type \"Hashable\"",
+              "range": {
+                "start": {
+                  "line": 14,
+                  "character": 17
+                },
+                "end": {
+                  "line": 14,
+                  "character": 27
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "list_pair": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[list[str]]\" cannot be assigned to parameter \"value\" of type \"Hashable\" in function \"require_hashable\"\n  \"tuple[list[str]]\" is incompatible with protocol \"Hashable\"\n    Could not bind method \"__hash__\" because \"tuple[list[str]]\" is not assignable to parameter \"self\"\n      \"tuple[list[str]]\" is not assignable to \"tuple[Hashable, ...]\"\n        Tuple entry 1 is incorrect type\n          \"list[str]\" is incompatible with protocol \"Hashable\"",
+              "range": {
+                "start": {
+                  "line": 15,
+                  "character": 17
+                },
+                "end": {
+                  "line": 15,
+                  "character": 26
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "slice_pair": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[slice[Any, Any, Any], Literal[0]]\" cannot be assigned to parameter \"value\" of type \"Hashable\" in function \"require_hashable\"\n  \"tuple[slice[Any, Any, Any], Literal[0]]\" is incompatible with protocol \"Hashable\"\n    Could not bind method \"__hash__\" because \"tuple[slice[Any, Any, Any], Literal[0]]\" is not assignable to parameter \"self\"\n      \"tuple[slice[Any, Any, Any], Literal[0]]\" is not assignable to \"tuple[Hashable, ...]\"\n        Tuple entry 1 is incorrect type\n          Type \"slice[Any, Any, Any] | Literal[0]\" is not assignable to type \"Hashable\"",
+              "range": {
+                "start": {
+                  "line": 16,
+                  "character": 17
+                },
+                "end": {
+                  "line": 16,
+                  "character": 27
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "valid_pair": [],
+          "tuple_assignment": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "error",
+              "message": "Type \"tuple[list[str]]\" is not assignable to declared type \"Hashable | list[str]\"\n  Type \"tuple[list[str]]\" is not assignable to type \"Hashable | list[str]\"\n    \"tuple[list[str]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[list[str]]\" is not assignable to parameter \"self\"\n        \"tuple[list[str]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[list[str]]\" is not assignable to \"list[str]\"",
+              "range": {
+                "start": {
+                  "line": 22,
+                  "character": 14
+                },
+                "end": {
+                  "line": 22,
+                  "character": 20
+                }
+              },
+              "rule": "reportAssignmentType"
+            }
+          ],
+          "tuple_reveal": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"key\" is \"Hashable | list[str]\"",
+              "range": {
+                "start": {
+                  "line": 23,
+                  "character": 20
+                },
+                "end": {
+                  "line": 23,
+                  "character": 23
+                }
+              }
+            }
+          ],
+          "tuple_len": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"Hashable | list[str]\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"Hashable | list[str]\" is not assignable to type \"Sized\"\n    \"Hashable\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+              "range": {
+                "start": {
+                  "line": 24,
+                  "character": 19
+                },
+                "end": {
+                  "line": 24,
+                  "character": 22
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "valid_tuple_assignment": [],
+          "valid_tuple_reveal": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"key\" is \"tuple[list[str]]\"",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 20
+                },
+                "end": {
+                  "line": 31,
+                  "character": 23
+                }
+              }
+            }
+          ],
+          "valid_tuple_len": []
+        }
+      },
+      "312-373ab6471": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:/src/primer-cmp/bis/packages/snap/373ab6471/out/packages/pyright-internal/src/pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static-frame-independent-312.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\373ab6471\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\static-frame",
+        "exit_code": 0,
+        "stderr": "",
+        "by_marker": {
+          "index_pair": [],
+          "list_pair": [],
+          "slice_pair": [],
+          "valid_pair": [],
+          "tuple_assignment": [],
+          "tuple_reveal": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"key\" is \"tuple[list[str]]\"",
+              "range": {
+                "start": {
+                  "line": 23,
+                  "character": 20
+                },
+                "end": {
+                  "line": 23,
+                  "character": 23
+                }
+              }
+            }
+          ],
+          "tuple_len": [],
+          "valid_tuple_assignment": [],
+          "valid_tuple_reveal": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"key\" is \"tuple[list[str]]\"",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 20
+                },
+                "end": {
+                  "line": 31,
+                  "character": 23
+                }
+              }
+            }
+          ],
+          "valid_tuple_len": []
+        }
+      },
+      "312-4975f4534": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:/src/primer-cmp/bis/packages/snap/4975f4534/out/packages/pyright-internal/src/pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static-frame-independent-312.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\4975f4534\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\static-frame",
+        "exit_code": 1,
+        "stderr": "",
+        "by_marker": {
+          "index_pair": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[Literal['label'], Index[Any]]\" cannot be assigned to parameter \"value\" of type \"Hashable\" in function \"require_hashable\"\n  \"tuple[Literal['label'], Index[Any]]\" is incompatible with protocol \"Hashable\"\n    Could not bind method \"__hash__\" because \"tuple[Literal['label'], Index[Any]]\" is not assignable to parameter \"self\"\n      \"tuple[Literal['label'], Index[Any]]\" is not assignable to \"tuple[Hashable, ...]\"\n        Tuple entry 1 is incorrect type\n          Type \"Index[Any] | Literal['label']\" is not assignable to type \"Hashable\"",
+              "range": {
+                "start": {
+                  "line": 14,
+                  "character": 17
+                },
+                "end": {
+                  "line": 14,
+                  "character": 27
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "list_pair": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"tuple[list[str]]\" cannot be assigned to parameter \"value\" of type \"Hashable\" in function \"require_hashable\"\n  \"tuple[list[str]]\" is incompatible with protocol \"Hashable\"\n    Could not bind method \"__hash__\" because \"tuple[list[str]]\" is not assignable to parameter \"self\"\n      \"tuple[list[str]]\" is not assignable to \"tuple[Hashable, ...]\"\n        Tuple entry 1 is incorrect type\n          \"list[str]\" is incompatible with protocol \"Hashable\"",
+              "range": {
+                "start": {
+                  "line": 15,
+                  "character": 17
+                },
+                "end": {
+                  "line": 15,
+                  "character": 26
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "slice_pair": [],
+          "valid_pair": [],
+          "tuple_assignment": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "error",
+              "message": "Type \"tuple[list[str]]\" is not assignable to declared type \"Hashable | list[str]\"\n  Type \"tuple[list[str]]\" is not assignable to type \"Hashable | list[str]\"\n    \"tuple[list[str]]\" is incompatible with protocol \"Hashable\"\n      Could not bind method \"__hash__\" because \"tuple[list[str]]\" is not assignable to parameter \"self\"\n        \"tuple[list[str]]\" is not assignable to \"tuple[Hashable, ...]\"\n          Tuple entry 1 is incorrect type\n    \"tuple[list[str]]\" is not assignable to \"list[str]\"",
+              "range": {
+                "start": {
+                  "line": 22,
+                  "character": 14
+                },
+                "end": {
+                  "line": 22,
+                  "character": 20
+                }
+              },
+              "rule": "reportAssignmentType"
+            }
+          ],
+          "tuple_reveal": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"key\" is \"Hashable | list[str]\"",
+              "range": {
+                "start": {
+                  "line": 23,
+                  "character": 20
+                },
+                "end": {
+                  "line": 23,
+                  "character": 23
+                }
+              }
+            }
+          ],
+          "tuple_len": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "error",
+              "message": "Argument of type \"Hashable | list[str]\" cannot be assigned to parameter \"obj\" of type \"Sized\" in function \"len\"\n  Type \"Hashable | list[str]\" is not assignable to type \"Sized\"\n    \"Hashable\" is incompatible with protocol \"Sized\"\n      \"__len__\" is not present",
+              "range": {
+                "start": {
+                  "line": 24,
+                  "character": 19
+                },
+                "end": {
+                  "line": 24,
+                  "character": 22
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "valid_tuple_assignment": [],
+          "valid_tuple_reveal": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"key\" is \"tuple[list[str]]\"",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 20
+                },
+                "end": {
+                  "line": 31,
+                  "character": 23
+                }
+              }
+            }
+          ],
+          "valid_tuple_len": []
+        }
+      }
+    }
+  },
+  "len_source_assignment": "key = tuple(key_from_container_key(self, k, True) for k in key)",
+  "len_source_if": "if len(key) > self.depth:",
+  "runtime_command": [
+    "Q:\\perfbench\\venv\\Scripts\\python.exe",
+    "-c",
+    "import sys; p=sys.argv[1]; exec(compile(open(p,encoding='utf-8').read(),p,'exec'),{'__name__':'__main__','__file__':p})",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\static_frame_independent_runtime.py"
+  ],
+  "runtime_stdout": "..........\n10 passed in 3.15s\nRecorded 3 direct tests, 10 pytest tests, and 19 source lines.\n",
+  "runtime_stderr": "",
+  "runtime": {
+    "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.1.3",
+    "arraykit": "1.13.0",
+    "static_frame": "5.2.1",
+    "pytest": "9.0.3",
+    "source_sha256": {
+      "frame.py": "34cf64de949c912a5018b17700c6bdf320a0f7a63082323397c18405dd16103d",
+      "hloc.py": "681d1b5cb6e3b5cb735c5cfde8976d8be0a352eda3abc21c0ea159e50492c8a6",
+      "index_hierarchy.py": "32ecc8149357fea4a0dd73645304b521a626a7250c0acf85b2f72c95bf990965",
+      "quilt.py": "5c8c011eec66801025133b242e93a942baa6c8193f6e8ca8f26e767e206d041c",
+      "reduce.py": "433ac6ab1544aeecc899fb0cfdcbf584c203d6ab17b2ac25da28990f2fbb6295",
+      "series.py": "2f4abebdef9b85343dcadd2460fc71e56bc813e08b0e42f36313c9368c49b799"
+    },
+    "direct_reduce_tests_passed": [
+      "test_reduce_pool_worker_paths",
+      "test_reduce_values_e2",
+      "test_reduce_values_e3"
+    ],
+    "original_pytest_nodeids_passed": [
+      "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\test\\unit\\test_index_hierarchy.py::TestUnit::test_hierarchy_loc_to_iloc_a",
+      "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\test\\unit\\test_index_hierarchy.py::TestUnit::test_hierarchy_drop_level_d",
+      "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\test\\unit\\test_index_hierarchy.py::TestUnit::test_hierarchy_drop_level_e",
+      "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\test\\unit\\test_index_hierarchy.py::TestUnit::test_hierarchy_drop_level_i",
+      "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\test\\unit\\test_index_hierarchy.py::TestUnit::test_hierarchy_drop_level_j",
+      "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\test\\unit\\test_hloc.py::TestUnit::test_hloc_getitem",
+      "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\test\\unit\\test_frame.py::TestUnit::test_frame_from_concat_items_a",
+      "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\test\\unit\\test_frame.py::TestUnit::test_frame_from_concat_items_b",
+      "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\test\\unit\\test_series.py::TestUnit::test_series_from_concat_items_a",
+      "Q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\test\\unit\\test_series.py::TestUnit::test_series_from_concat_items_c"
+    ],
+    "pytest_exit": 0,
+    "line_hits": {
+      "test_reduce_pool_worker_paths:reduce.py:785": {
+        "numpy.ndarray": 5
+      },
+      "test_reduce_pool_worker_paths:reduce.py:146": {
+        "numpy.ndarray": 5
+      },
+      "test_reduce_pool_worker_paths:reduce.py:788": {
+        "numpy.ndarray": 5
+      },
+      "test_reduce_pool_worker_paths:reduce.py:149": {
+        "numpy.ndarray": 5
+      },
+      "test_reduce_values_e2:frame.py:5560": {
+        "line": 1
+      },
+      "test_reduce_values_e2:reduce.py:859": {
+        "numpy.ndarray": 2
+      },
+      "test_reduce_values_e3:frame.py:5560": {
+        "line": 1
+      },
+      "test_reduce_values_e3:reduce.py:873": {
+        "numpy.ndarray": 4
+      },
+      "normal_fallback:reduce.py:866": {
+        "numpy.ndarray": 2
+      },
+      "mixed_components:reduce.py:785": {
+        "numpy.ndarray": 1,
+        "static_frame.core.frame.Frame": 1
+      },
+      "mixed_components:frame.py:5560": {
+        "line": 2
+      },
+      "mixed_components:reduce.py:866": {
+        "numpy.ndarray": 1,
+        "static_frame.core.frame.Frame": 1
+      },
+      "original_pytest:index_hierarchy.py:2184": {
+        "line": 48
+      },
+      "original_pytest:index_hierarchy.py:2185": {
+        "line": 10
+      },
+      "original_pytest:index_hierarchy.py:3221": {
+        "line": 3
+      },
+      "original_pytest:index_hierarchy.py:3230": {
+        "line": 3
+      },
+      "original_pytest:index_hierarchy.py:3201": {
+        "line": 1
+      },
+      "original_pytest:hloc.py:11": {
+        "line": 4
+      },
+      "original_pytest:frame.py:773": {
+        "line": 2
+      },
+      "original_pytest:frame.py:761": {
+        "line": 1
+      },
+      "original_pytest:series.py:477": {
+        "line": 2
+      },
+      "selection_controls:frame.py:5560": {
+        "line": 2
+      },
+      "selection_controls:quilt.py:1280": {
+        "line": 2
+      },
+      "selection_controls:quilt.py:1172": {
+        "line": 2
+      },
+      "selection_controls:index_hierarchy.py:2184": {
+        "line": 12
+      },
+      "selection_controls:index_hierarchy.py:2185": {
+        "line": 3
+      }
+    },
+    "len_key_observations": [
+      {
+        "phase": "original_pytest",
+        "type": "builtins.tuple",
+        "length": 3
+      },
+      {
+        "phase": "original_pytest",
+        "type": "builtins.tuple",
+        "length": 3
+      },
+      {
+        "phase": "original_pytest",
+        "type": "builtins.tuple",
+        "length": 3
+      },
+      {
+        "phase": "original_pytest",
+        "type": "builtins.tuple",
+        "length": 3
+      },
+      {
+        "phase": "original_pytest",
+        "type": "builtins.tuple",
+        "length": 3
+      },
+      {
+        "phase": "original_pytest",
+        "type": "builtins.tuple",
+        "length": 3
+      },
+      {
+        "phase": "original_pytest",
+        "type": "builtins.tuple",
+        "length": 2
+      },
+      {
+        "phase": "original_pytest",
+        "type": "builtins.tuple",
+        "length": 3
+      },
+      {
+        "phase": "original_pytest",
+        "type": "builtins.tuple",
+        "length": 3
+      },
+      {
+        "phase": "original_pytest",
+        "type": "builtins.tuple",
+        "length": 2
+      },
+      {
+        "phase": "selection_controls",
+        "type": "builtins.tuple",
+        "length": 2
+      },
+      {
+        "phase": "selection_controls",
+        "type": "builtins.tuple",
+        "length": 2
+      },
+      {
+        "phase": "selection_controls",
+        "type": "builtins.tuple",
+        "length": 2
+      }
+    ],
+    "mixed_component_controls": {
+      "to_frame": {
+        "exception": "KeyError",
+        "args": "(slice(None, None, None), 0)"
+      },
+      "values": {
+        "exception": "KeyError",
+        "args": "(slice(None, None, None), 0)"
+      }
+    },
+    "invalid_compound_controls": {
+      "Frame": {
+        "exception": "TypeError",
+        "message": "unhashable type: 'list'"
+      },
+      "Quilt": {
+        "exception": "TypeError",
+        "message": "unhashable type: 'list'"
+      }
+    },
+    "hashability": {
+      "index_pair": false,
+      "list_pair": false,
+      "slice_pair": true,
+      "valid_pair": true
+    },
+    "limitations": "Selected original reduce tests ran directly and 10 other original tests ran under pytest; the unused frame_fixtures import is stubbed. Mixed component inputs and invalid compound keys are synthetic. This supported Python 3.12 environment has NumPy 2.1.3, unlike the original Python 3.11 primer environment; no full-project test suite ran."
+  },
+  "python311_slice_hash": {
+    "command": [
+      "Q:\\src\\primer-cmp\\base\\projects\\_static-frame_venv\\Scripts\\python.exe",
+      "-c",
+      "import json,sys\ntry: hash((slice(None),0))\nexcept TypeError: result=False\nelse: result=True\nprint(json.dumps({'python':sys.version,'slice_tuple_hashable':result}))"
+    ],
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "slice_tuple_hashable": false
+  },
+  "expected_ids": [
+    813,
+    814,
+    815,
+    816,
+    817,
+    819,
+    820,
+    821,
+    822,
+    823,
+    824,
+    825,
+    826,
+    827,
+    828,
+    829,
+    830,
+    831,
+    832,
+    833,
+    834,
+    835,
+    836,
+    837,
+    838,
+    839,
+    840,
+    841
+  ],
+  "cascading_false_positive_ids": [
+    818
+  ],
+  "limitations": "The original six-file sweeps use unsupported Python 3.11. Supported 3.12 replays are six-file analyses rather than full-project runs. The false len warning follows an independently correct assignment error caused by the project's too-narrow annotation; a corrected-annotation control has no error. Thus this is a cascade on statically invalid source, not a demonstrated failure of well-typed code. Runtime witnesses are selected original tests and constructed controls, not exhaustive."
+}

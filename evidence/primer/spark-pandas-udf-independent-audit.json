@@ -1,0 +1,28 @@
+{
+  "ids": [
+    3558,
+    3559
+  ],
+  "parent": "7104312c0",
+  "commit": "361c8ffc3",
+  "checks": {
+    "four_full_original_file_diagnostic_multisets_match_cached_sweeps": true,
+    "parent_to_commit_adds_only_two_target_diagnostics": true,
+    "original_overlay_preserves_every_existing_diagnostic": true,
+    "ordinary_column_callback_accepted_and_series_callback_rejected": true,
+    "independently_run_minimal_repro_confirms_old_and_new_diagnostics": true,
+    "existing_decorator_and_column_argument_errors_predate_change": true,
+    "real_pyspark_wrapper_and_transform_python_boundary_execute_original_lambda": true,
+    "pandas_callback_produces_expected_batches": true
+  },
+  "recommendation": "Two bounded compatibility false positives at one pandas_udf transform expression. The changed Series overload inference follows the annotated/stubbed signature, but the actual decorated Spark wrapper accepts and produces Columns at the tested Python boundary.",
+  "qualifications": [
+    "The old version already warned at the decorator, the Column argument, and the unmultiplied analogous lambda; the result was not previously completely accepted.",
+    "This does not establish a general Pyright or pandas Series typing defect.",
+    "The SparkContext and JVM expression boundary were fake; the original distributed DataFrame test and Spark optimizer were not run.",
+    "Runtime used Python 3.12.13, pandas 2.3.3, NumPy 2.5.5 and Arrow 18.1.0; static primer Python 3.11."
+  ],
+  "static": "spark-pandas-udf-independent-static.json",
+  "runtime": "spark-pandas-udf-independent-runtime.json",
+  "minimal": "spark-pandas-udf-minimal-replay.json"
+}

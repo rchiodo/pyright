@@ -1,0 +1,88 @@
+{
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\integrals\\manualintegrate.py": "fbc51f4149f44ddfc4744ddddd70520cbe39e2c5d88e9f83eab243c3968543af",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\integrals\\tests\\test_manual.py": "bcfbc3d5f7f4a15ab59e29762fad6f470ab65659534627a6c206d6d28e7019d2"
+  },
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "pytest_arguments": [
+    "-m",
+    "not slow and not tooslow",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\integrals\\tests\\test_manual.py::test_manualintegrate_trig_poly_product",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\integrals\\tests\\test_manual.py::test_issue_29910"
+  ],
+  "pytest_exit_code": 0,
+  "events": [
+    {
+      "test": "sympy/integrals/tests/test_manual.py::test_manualintegrate_trig_poly_product (call)",
+      "line": 3136,
+      "integrand": "x*cos(x**2 + x)",
+      "integrand_type": "sympy.core.mul.Mul",
+      "new_integrand": "_u*sin(1/4)*sin(_u**2) + _u*cos(1/4)*cos(_u**2) - sin(1/4)*sin(_u**2)/2 - cos(1/4)*cos(_u**2)/2",
+      "new_integrand_type": "sympy.core.add.Add",
+      "rewritten": "(x + 1/2)*sin(1/4)*sin((x + 1/2)**2) + (x + 1/2)*cos(1/4)*cos((x + 1/2)**2) - sin(1/4)*sin((x + 1/2)**2)/2 - cos(1/4)*cos((x + 1/2)**2)/2",
+      "rewritten_type": "sympy.core.add.Add",
+      "rewritten_is_Expr": true,
+      "missing_method_errors": {
+        "new_integrand": "'Add' object has no attribute '__copilot_missing_rewrite_method__'",
+        "rewritten": "'Add' object has no attribute '__copilot_missing_rewrite_method__'"
+      },
+      "substep_type": "sympy.integrals.manualintegrate.AddRule"
+    },
+    {
+      "test": "sympy/integrals/tests/test_manual.py::test_manualintegrate_trig_poly_product (call)",
+      "line": 3137,
+      "integrand": "x*cos(x**2 + x)",
+      "integrand_type": "sympy.core.mul.Mul",
+      "new_integrand": "_u*sin(1/4)*sin(_u**2) + _u*cos(1/4)*cos(_u**2) - sin(1/4)*sin(_u**2)/2 - cos(1/4)*cos(_u**2)/2",
+      "new_integrand_type": "sympy.core.add.Add",
+      "rewritten": "(x + 1/2)*sin(1/4)*sin((x + 1/2)**2) + (x + 1/2)*cos(1/4)*cos((x + 1/2)**2) - sin(1/4)*sin((x + 1/2)**2)/2 - cos(1/4)*cos((x + 1/2)**2)/2",
+      "rewritten_type": "sympy.core.add.Add",
+      "rewritten_is_Expr": true,
+      "missing_method_errors": {
+        "new_integrand": "'Add' object has no attribute '__copilot_missing_rewrite_method__'",
+        "rewritten": "'Add' object has no attribute '__copilot_missing_rewrite_method__'"
+      },
+      "substep_type": "sympy.integrals.manualintegrate.URule"
+    },
+    {
+      "test": "sympy/integrals/tests/test_manual.py::test_manualintegrate_trig_poly_product (call)",
+      "line": 3136,
+      "integrand": "x*sin(x**2 + x)",
+      "integrand_type": "sympy.core.mul.Mul",
+      "new_integrand": "-_u*sin(1/4)*cos(_u**2) + _u*sin(_u**2)*cos(1/4) + sin(1/4)*cos(_u**2)/2 - sin(_u**2)*cos(1/4)/2",
+      "new_integrand_type": "sympy.core.add.Add",
+      "rewritten": "-(x + 1/2)*sin(1/4)*cos((x + 1/2)**2) + (x + 1/2)*sin((x + 1/2)**2)*cos(1/4) + sin(1/4)*cos((x + 1/2)**2)/2 - sin((x + 1/2)**2)*cos(1/4)/2",
+      "rewritten_type": "sympy.core.add.Add",
+      "rewritten_is_Expr": true,
+      "missing_method_errors": {
+        "new_integrand": "'Add' object has no attribute '__copilot_missing_rewrite_method__'",
+        "rewritten": "'Add' object has no attribute '__copilot_missing_rewrite_method__'"
+      },
+      "substep_type": "sympy.integrals.manualintegrate.AddRule"
+    },
+    {
+      "test": "sympy/integrals/tests/test_manual.py::test_manualintegrate_trig_poly_product (call)",
+      "line": 3137,
+      "integrand": "x*sin(x**2 + x)",
+      "integrand_type": "sympy.core.mul.Mul",
+      "new_integrand": "-_u*sin(1/4)*cos(_u**2) + _u*sin(_u**2)*cos(1/4) + sin(1/4)*cos(_u**2)/2 - sin(_u**2)*cos(1/4)/2",
+      "new_integrand_type": "sympy.core.add.Add",
+      "rewritten": "-(x + 1/2)*sin(1/4)*cos((x + 1/2)**2) + (x + 1/2)*sin((x + 1/2)**2)*cos(1/4) + sin(1/4)*cos((x + 1/2)**2)/2 - sin((x + 1/2)**2)*cos(1/4)/2",
+      "rewritten_type": "sympy.core.add.Add",
+      "rewritten_is_Expr": true,
+      "missing_method_errors": {
+        "new_integrand": "'Add' object has no attribute '__copilot_missing_rewrite_method__'",
+        "rewritten": "'Add' object has no attribute '__copilot_missing_rewrite_method__'"
+      },
+      "substep_type": "sympy.integrals.manualintegrate.URule"
+    }
+  ],
+  "limitations": [
+    "Original source and tests ran with a synthetic version module because generated metadata is missing.",
+    "The traced original test inputs do not establish behavior for all custom SymPy expression subclasses."
+  ]
+}

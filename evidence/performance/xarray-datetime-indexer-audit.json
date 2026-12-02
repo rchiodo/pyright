@@ -1,0 +1,486 @@
+{
+  "record": {
+    "id": 157,
+    "proj": "xarray",
+    "file": "xarray/core/dataset.py",
+    "line": 2806,
+    "col": 26,
+    "attr": "b57fefae2",
+    "kind": "changed",
+    "old": "Return type of generator function must be compatible with \"Generator[tuple[Any, duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[Unknown, dtype[Unknown]] | ndarray[tuple[()], dtype[Unknown]] | ndarray[tuple[int, ...], dtype[Unknown]]], Any, Any]\"\n  Type \"duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[Unknown, dtype[Unknown]] | ndarray[tuple[()], dtype[Unknown]] | ndarray[tuple[int, ...], dtype[Unknown]]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"int\"\n      \"arrayapi[Any, Any]\" is not assignable to \"slice[Any, Any, Any]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"Variable[Unknown, Unknown, Hashable]\"",
+    "new": "Return type of generator function must be compatible with \"Generator[tuple[Any, duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[tuple[int, ...], dtype[Any]]], Any, Any]\"\n  Type \"duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[tuple[int, ...], dtype[Any]]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"int\"\n      \"arrayapi[Any, Any]\" is not assignable to \"slice[Any, Any, Any]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"Variable[Unknown, Unknown, Hashable]\"",
+    "category": "unverified",
+    "reason": "group sampled only",
+    "attribution": "exact"
+  },
+  "source_files": [
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\dataset.py",
+      "sha256": "68b7677408da9debdda916b9ace117da7eb57df639f8070829f440edf792f399"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\duck_array_ops.py",
+      "sha256": "83a9594cf7962039745cf91c62f79ef3527dcb793c036dc0854d1e10e02b09c2"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\namedarray\\_typing.py",
+      "sha256": "20230fbc132416f9a3d1dd4c7b0be1e61e24d72cd2dea3bb0a55b1df1be7b9dc"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_interp.py",
+      "sha256": "991cef43b40fca1da5ad30adf1522de5ce21422de082e15c57ab794b6657c61c"
+    }
+  ],
+  "cached_sweeps": {
+    "a28cce407": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\xarray.json",
+    "bd343ad2a": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\xarray.json",
+    "b57fefae2": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\xarray.json",
+    "2981f9f1c": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\xarray.json"
+  },
+  "diagnostics": {
+    "a28cce407": {
+      "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\dataset.py",
+      "severity": "error",
+      "message": "Return type of generator function must be compatible with \"Generator[tuple[Any, duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[Unknown, dtype[Unknown]] | ndarray[tuple[()], dtype[Unknown]] | ndarray[tuple[int, ...], dtype[Unknown]]], Any, Any]\"\n  Type \"duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[Unknown, dtype[Unknown]] | ndarray[tuple[()], dtype[Unknown]] | ndarray[tuple[int, ...], dtype[Unknown]]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"int\"\n      \"arrayapi[Any, Any]\" is not assignable to \"slice[Any, Any, Any]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"Variable[Unknown, Unknown, Hashable]\"",
+      "range": {
+        "start": {
+          "line": 2805,
+          "character": 25
+        },
+        "end": {
+          "line": 2805,
+          "character": 26
+        }
+      },
+      "rule": "reportReturnType"
+    },
+    "bd343ad2a": {
+      "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\dataset.py",
+      "severity": "error",
+      "message": "Return type of generator function must be compatible with \"Generator[tuple[Any, duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[Unknown, dtype[Unknown]] | ndarray[tuple[()], dtype[Unknown]] | ndarray[tuple[int, ...], dtype[Unknown]]], Any, Any]\"\n  Type \"duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[Unknown, dtype[Unknown]] | ndarray[tuple[()], dtype[Unknown]] | ndarray[tuple[int, ...], dtype[Unknown]]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"int\"\n      \"arrayapi[Any, Any]\" is not assignable to \"slice[Any, Any, Any]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"Variable[Unknown, Unknown, Hashable]\"",
+      "range": {
+        "start": {
+          "line": 2805,
+          "character": 25
+        },
+        "end": {
+          "line": 2805,
+          "character": 26
+        }
+      },
+      "rule": "reportReturnType"
+    },
+    "b57fefae2": {
+      "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\dataset.py",
+      "severity": "error",
+      "message": "Return type of generator function must be compatible with \"Generator[tuple[Any, duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[tuple[int, ...], dtype[Any]]], Any, Any]\"\n  Type \"duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[tuple[int, ...], dtype[Any]]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"int\"\n      \"arrayapi[Any, Any]\" is not assignable to \"slice[Any, Any, Any]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"Variable[Unknown, Unknown, Hashable]\"",
+      "range": {
+        "start": {
+          "line": 2805,
+          "character": 25
+        },
+        "end": {
+          "line": 2805,
+          "character": 26
+        }
+      },
+      "rule": "reportReturnType"
+    },
+    "2981f9f1c": {
+      "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\dataset.py",
+      "severity": "error",
+      "message": "Return type of generator function must be compatible with \"Generator[tuple[Any, duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[tuple[int, ...], dtype[Any]]], Any, Any]\"\n  Type \"duckarray[Any, Any] | ndarray[_AnyShape, dtype[Any]] | Unknown | ndarray[tuple[int, ...], dtype[Any]]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n    Type \"arrayapi[Any, Any]\" is not assignable to type \"int | slice[Any, Any, Any] | ndarray[_AnyShape, dtype[Any]] | Variable[Unknown, Unknown, Hashable]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"int\"\n      \"arrayapi[Any, Any]\" is not assignable to \"slice[Any, Any, Any]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"arrayapi[Any, Any]\" is not assignable to \"Variable[Unknown, Unknown, Hashable]\"",
+      "range": {
+        "start": {
+          "line": 2805,
+          "character": 25
+        },
+        "end": {
+          "line": 2805,
+          "character": 26
+        }
+      },
+      "rule": "reportReturnType"
+    }
+  },
+  "runtime": {
+    "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\rchiodo\\AppData\\Roaming\\uv\\python\\cpython-3.12.13-windows-x86_64-none\\python.exe",
+    "xarray_source": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\__init__.py",
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "dask": "2026.11.0",
+      "scipy": "1.18.1"
+    },
+    "original_tests": {
+      "test_datetime[pandas_datetime_index]": "passed",
+      "test_datetime[numpy_datetime_array]": "passed",
+      "test_datetime[string_list]": "passed",
+      "test_datetime[string_list_with_nat]": "passed",
+      "test_datetime[one_string_list]": "passed",
+      "test_datetime_single_string": "passed",
+      "test_dataset_interp_datetime_variable": "passed",
+      "test_cftime_list_of_strings": "passed",
+      "test_cftime_single_string": "passed",
+      "test_datetime_to_non_datetime_error": "passed"
+    },
+    "events_at_cast_and_yield": [
+      {
+        "scenario": "pandas_datetime_index",
+        "line": 2806,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "datetime64[us]",
+        "shape": [
+          3
+        ]
+      },
+      {
+        "scenario": "numpy_datetime_array",
+        "line": 2806,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "datetime64[m]",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "scenario": "string_list",
+        "line": 2797,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "<U16",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "scenario": "string_list",
+        "line": 2806,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "datetime64[ns]",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "scenario": "string_list_with_nat",
+        "line": 2797,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "<U16",
+        "shape": [
+          3
+        ]
+      },
+      {
+        "scenario": "string_list_with_nat",
+        "line": 2806,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "datetime64[ns]",
+        "shape": [
+          3
+        ]
+      },
+      {
+        "scenario": "one_string_list",
+        "line": 2797,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "<U16",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "scenario": "one_string_list",
+        "line": 2806,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "datetime64[ns]",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "scenario": "single_string",
+        "line": 2797,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "<U16",
+        "shape": []
+      },
+      {
+        "scenario": "single_string",
+        "line": 2806,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "datetime64[ns]",
+        "shape": []
+      },
+      {
+        "scenario": "datetime_data_variable",
+        "line": 2806,
+        "key": "x",
+        "type": "numpy.ndarray",
+        "dtype": "float64",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "scenario": "datetime_data_variable",
+        "line": 2806,
+        "key": "y",
+        "type": "numpy.ndarray",
+        "dtype": "float64",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "scenario": "cftime_strings",
+        "line": 2799,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "<U16",
+        "shape": [
+          3
+        ]
+      },
+      {
+        "scenario": "cftime_strings",
+        "line": 2806,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "object",
+        "shape": [
+          3
+        ]
+      },
+      {
+        "scenario": "cftime_single_string",
+        "line": 2799,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "<U16",
+        "shape": []
+      },
+      {
+        "scenario": "cftime_single_string",
+        "line": 2806,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "object",
+        "shape": []
+      },
+      {
+        "scenario": "datetime_non_datetime_error",
+        "line": 2806,
+        "key": "time",
+        "type": "numpy.ndarray",
+        "dtype": "float64",
+        "shape": []
+      },
+      {
+        "scenario": "numpy_indexer",
+        "line": 2806,
+        "key": "x",
+        "type": "numpy.ndarray",
+        "dtype": "int64",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "scenario": "dask_indexer",
+        "line": 2806,
+        "key": "x",
+        "type": "dask.array.core.Array",
+        "dtype": "int64",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "scenario": "dask_indexer",
+        "line": 2806,
+        "key": "x",
+        "type": "dask.array.core.Array",
+        "dtype": "int64",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "scenario": "dask_string_datetime_indexer",
+        "line": 2797,
+        "key": "time",
+        "type": "dask.array.core.Array",
+        "dtype": "<U16",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "scenario": "dask_string_datetime_indexer",
+        "line": 2806,
+        "key": "time",
+        "type": "dask.array.core.Array",
+        "dtype": "datetime64[ns]",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "scenario": "dask_string_datetime_indexer",
+        "line": 2797,
+        "key": "time",
+        "type": "dask.array.core.Array",
+        "dtype": "<U16",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "scenario": "dask_string_datetime_indexer",
+        "line": 2806,
+        "key": "time",
+        "type": "dask.array.core.Array",
+        "dtype": "datetime64[ns]",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "scenario": "constructed_array_api_only",
+        "line": 2806,
+        "key": "x",
+        "type": "__main__.ApiOnlyArray",
+        "dtype": "int64",
+        "shape": [
+          2
+        ]
+      },
+      {
+        "scenario": "constructed_array_api_only",
+        "line": 2806,
+        "key": "x",
+        "type": "__main__.ApiOnlyArray",
+        "dtype": "int64",
+        "shape": [
+          2
+        ]
+      }
+    ],
+    "controls": {
+      "numpy_indexer": "Original ndarray returned; Dataset.isel selected [0, 2].",
+      "dask_indexer": "Original Dask array returned, not an ndarray; Dataset.isel selected [0, 2].",
+      "dask_string_datetime_indexer": "The datetime cast returns a Dask datetime64[ns] array, which is yielded unchanged; Dataset.interp rejects that indexer with TypeError.",
+      "constructed_array_api_only": "The minimal object is recognized as a duck array and returned unchanged by _validate_indexers; _validate_interp_indexers raises TypeError. It is not a fully conforming Array API implementation."
+    },
+    "scope": "Original tests run directly, not through pytest, with the real DaskManager registered in memory because the source checkout lacks installed xarray entry-point metadata. Runtime Python and dependency versions differ from the primer. The Array API-only object is a constructed minimal control."
+  },
+  "runtime_path": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray-datetime-indexer-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_datetime_indexer_runtime.py",
+  "static_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_datetime_indexer_type_probe.py",
+  "independent_static_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-datetime-indexer-type-probe-independent.json",
+  "independent_original_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-duck-where-reduce-validate-indexers-original-replay.json",
+  "independent_original_replay_summary": {
+    "a28cce407": {
+      "diagnostic_count": 77,
+      "cached_equal_file": false,
+      "cached_only": [],
+      "selected_only": [
+        [
+          225,
+          9,
+          228,
+          10,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"list[ndarray[_AnyShape, dtype[Any]]]\" cannot be assigned to parameter \"levels\" of type \"Sequence[SequenceNotStr[Hashable]]\" in function \"set_levels\""
+        ]
+      ],
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "YIELD_V": "Type of \"v\" is \"ndarray[tuple[Any, ...], dtype[Any]] | Unknown | ndarray[Unknown, dtype[Unknown]] | ndarray[tuple[()], dtype[Unknown]] | ndarray[tuple[int, ...], dtype[Unknown]] | arrayfunction[Any, Any] | arrayapi[Any, Any]\"",
+        "YIELD_DTYPE": "Type of \"v.dtype\" is \"dtype[Any] | Unknown | dtype[Unknown] | Any\""
+      }
+    },
+    "bd343ad2a": {
+      "diagnostic_count": 77,
+      "cached_equal_file": false,
+      "cached_only": [],
+      "selected_only": [
+        [
+          225,
+          9,
+          228,
+          10,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"list[ndarray[_AnyShape, dtype[Any]]]\" cannot be assigned to parameter \"levels\" of type \"Sequence[SequenceNotStr[Hashable]]\" in function \"set_levels\""
+        ]
+      ],
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "YIELD_V": "Type of \"v\" is \"ndarray[tuple[Any, ...], dtype[Any]] | Unknown | ndarray[Unknown, dtype[Unknown]] | ndarray[tuple[()], dtype[Unknown]] | ndarray[tuple[int, ...], dtype[Unknown]] | arrayfunction[Any, Any] | arrayapi[Any, Any]\"",
+        "YIELD_DTYPE": "Type of \"v.dtype\" is \"dtype[Any] | Unknown | dtype[Unknown] | Any\""
+      }
+    },
+    "b57fefae2": {
+      "diagnostic_count": 78,
+      "cached_equal_file": false,
+      "cached_only": [],
+      "selected_only": [
+        [
+          225,
+          9,
+          228,
+          10,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"list[ndarray[_AnyShape, dtype[Any]]]\" cannot be assigned to parameter \"levels\" of type \"Sequence[SequenceNotStr[Hashable]]\" in function \"set_levels\""
+        ]
+      ],
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "YIELD_V": "Type of \"v\" is \"ndarray[tuple[Any, ...], dtype[Any]] | Unknown | ndarray[tuple[int, ...], dtype[Any]] | arrayfunction[Any, Any] | arrayapi[Any, Any]\"",
+        "YIELD_DTYPE": "Type of \"v.dtype\" is \"dtype[Any] | Unknown | Any\""
+      }
+    },
+    "2981f9f1c": {
+      "diagnostic_count": 78,
+      "cached_equal_file": false,
+      "cached_only": [],
+      "selected_only": [
+        [
+          225,
+          9,
+          228,
+          10,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"list[ndarray[_AnyShape, dtype[Any]]]\" cannot be assigned to parameter \"levels\" of type \"Sequence[SequenceNotStr[Hashable]]\" in function \"set_levels\""
+        ]
+      ],
+      "overlay_preserves_diagnostics": true,
+      "reveals": {
+        "YIELD_V": "Type of \"v\" is \"ndarray[tuple[Any, ...], dtype[Any]] | Unknown | ndarray[tuple[int, ...], dtype[Any]] | arrayfunction[Any, Any] | arrayapi[Any, Any]\"",
+        "YIELD_DTYPE": "Type of \"v.dtype\" is \"dtype[Any] | Unknown | Any\""
+      }
+    }
+  },
+  "observations": [
+    "Each complete release message and full range matches parent, and each candidate message matches the commit; severity and rule remain unchanged. The inferred union removes three Unknown-dtype ndarray alternatives and introduces an ndarray with dtype[Any]; the arrayapi incompatibility remains.",
+    "Selected-file target diagnostics exactly match cached target diagnostics on all four builds, and overlays preserve ordinary diagnostics. Each selected file has the same extra set_levels error at line 225 that is absent from the cached sweep; no cause for this invocation-scope discrepancy is established.",
+    "Ten original NumPy and CFTime interpolation tests pass. Runtime tracing shows NumPy string indexers become datetime64[ns] ndarrays and CFTime string indexers become object ndarrays at the yield.",
+    "A real Dask integer indexer is yielded as a Dask array and accepted by Dataset.isel, while a Dask datetime string indexer is yielded as a Dask datetime64[ns] array and rejected by Dataset.interp. A constructed minimal array-API-like object is also yielded and rejected by interpolation. Thus the narrower declared return annotation does not represent every actual yielded value. The constructed object is not a full API implementation.",
+    "A separate static probe accepts NumPy indexer generators and retains identical arrayapi and arrayfunction return errors on all builds. For a typed string ndarray, the candidate cast has ndarray[dtype[Any]] | Unknown rather than tracking concrete datetime64. Runtime dependency versions differ from the primer environment."
+  ]
+}

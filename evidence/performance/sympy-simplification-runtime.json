@@ -1,0 +1,449 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "random_seed": 0,
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_hyperexpand.py": "b56cf669a1c4a89d9f3bf9c7a772163fb913ce3a72a3e2715fc69ec3f2823f10",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_powsimp.py": "02b60d80307d7b2eaba55409545206067adb5b9a4febe639f5937da9573b6763"
+  },
+  "original_tests": {
+    "hyperexpand": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 8.69,
+      "instrumented": "passed",
+      "instrumented_seconds": 7.507
+    },
+    "powsimp": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.16,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.125
+    }
+  },
+  "events": {
+    "substitutions": [
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((-log(z), Abs(z) < 1), (0, 1/Abs(z) < 1), (meijerg(((), (1, 1)), ((0, 0), ()), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "-log(11/250 + 17*I/250)"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "-log(z)"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "-log(11/250 + 17*I/250)"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((-log(z), Abs(z) < 1), (0, 1/Abs(z) < 1), (meijerg(((), (1, 1)), ((0, 0), ()), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((-z**2/4 + z - log(z)/2 - 3/4, Abs(z) < 1), (0, 1/Abs(z) < 1), (meijerg(((), (1, 3)), ((0, 0), ()), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "-(13/250 + I/20)**2/4 - log(13/250 + I/20)/2 - 349/500 + I/20"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "-z**2/4 + z - log(z)/2 - 3/4"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "-(13/250 + I/20)**2/4 - log(13/250 + I/20)/2 - 349/500 + I/20"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((-z**2/4 + z - log(z)/2 - 3/4, Abs(z) < 1), (0, 1/Abs(z) < 1), (meijerg(((), (1, 3)), ((0, 0), ()), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((z**2/12 - z/2 + log(z)/2 + 1/4 + 1/(6*z), Abs(z) < 1), (0, 1/Abs(z) < 1), (meijerg(((), (1, 3)), ((-1, 0), ()), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "5000*(17/250 - 13*I/500)/159 + (17/250 + 13*I/500)**2/12 + log(17/250 + 13*I/500)/2 + 27/125 - 13*I/1000"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "z**2/12 - z/2 + log(z)/2 + 1/4 + 1/(6*z)"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "5000*(17/250 - 13*I/500)/159 + (17/250 + 13*I/500)**2/12 + log(17/250 + 13*I/500)/2 + 27/125 - 13*I/1000"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((z**2/12 - z/2 + log(z)/2 + 1/4 + 1/(6*z), Abs(z) < 1), (0, 1/Abs(z) < 1), (meijerg(((), (1, 3)), ((-1, 0), ()), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((-log(z)**3/6, Abs(z) < 1), (0, 1/Abs(z) < 1), (meijerg(((), (1, 1, 1, 1)), ((0, 0, 0, 0), ()), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "-log(29/500 + 9*I/250)**3/6"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "-log(z)**3/6"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "-log(29/500 + 9*I/250)**3/6"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((-log(z)**3/6, Abs(z) < 1), (0, 1/Abs(z) < 1), (meijerg(((), (1, 1, 1, 1)), ((0, 0, 0, 0), ()), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((0, Abs(z) < 1), (-log(1/z), 1/Abs(z) < 1), (meijerg(((1, 1), ()), ((), (0, 0)), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((0, Abs(z) < 1), (-log(1/z), 1/Abs(z) < 1), (meijerg(((1, 1), ()), ((), (0, 0)), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "-log(27/500 + 8*I/125)"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "-log(1/z)"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "-log(27/500 + 8*I/125)"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((2*z - z*log(z), Abs(z) < 1), (2 - log(1/z), 1/Abs(z) < 1), (meijerg(((1, 1), (2, 2)), ((1, 1), (0, 0)), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "-(19/500 + 13*I/500)*log(19/500 + 13*I/500) + 19/250 + 13*I/250"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "2*z - z*log(z)"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "-(19/500 + 13*I/500)*log(19/500 + 13*I/500) + 19/250 + 13*I/250"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((2*z - z*log(z), Abs(z) < 1), (2 - log(1/z), 1/Abs(z) < 1), (meijerg(((1, 1), (2, 2)), ((1, 1), (0, 0)), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "2 - log(19/500 + 13*I/500)"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "2 - log(1/z)"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "2 - log(19/500 + 13*I/500)"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((log(z)/2 - 1, Abs(z) < 1), (0, 1/Abs(z) < 1), (meijerg(((1/2,), (1, 1)), ((0, 0), (3/2,)), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "log(33/500 + 3*I/125)/2 - 1"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 561,
+        "receiver": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "log(z)/2 - 1"
+        },
+        "result": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "log(33/500 + 3*I/125)/2 - 1"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.functions.elementary.piecewise.Piecewise",
+          "is_expr": true,
+          "value": "Piecewise((log(z)/2 - 1, Abs(z) < 1), (0, 1/Abs(z) < 1), (meijerg(((1/2,), (1, 1)), ((0, 0), (3/2,)), z), True))"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      },
+      {
+        "line": 563,
+        "receiver": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        },
+        "has_callable_n": true
+      }
+    ],
+    "normal": [
+      {
+        "line": 247,
+        "receiver": {
+          "type": "sympy.core.add.Add",
+          "is_expr": true,
+          "value": "sqrt(1/2 - sqrt(29)/29) - 5*sqrt(2)/(2*sqrt(2*sqrt(29) + 29))"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "sqrt(58)*(2*sqrt(29 - 2*sqrt(29))*sqrt(2*sqrt(29) + 29) - 10*sqrt(29))/(116*sqrt(2*sqrt(29) + 29))"
+        }
+      }
+    ]
+  },
+  "constructed_controls": {
+    "basic_n_error": "'Basic' object has no attribute 'n'",
+    "mul_make_args_basic": [
+      {
+        "type": "sympy.core.basic.Basic",
+        "is_expr": false,
+        "value": "Basic()"
+      }
+    ]
+  },
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test functions are called directly, not through the whole pytest suite; the random generator is seeded to 0 before each run.",
+    "The instrumented run wraps Basic.subs and Expr.normal in memory; each calls the original implementation once without reevaluating inputs.",
+    "A plain Basic value in the controls is not produced by these fixed-fixture expressions; Mul.make_args(Basic()) is outside its Expr type annotation."
+  ]
+}

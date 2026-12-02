@@ -1,0 +1,1114 @@
+{
+  "ids": [
+    3476,
+    3477,
+    3478
+  ],
+  "project": "zulip",
+  "revision": "f88c10276dfee55908a7cf25cb3988da2698175c",
+  "status": "",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+  "source_sha256": "f462d9fb810defe934e1fcfcaa2c545a57a33d60aa55f5a8ba25f311bac4396e",
+  "runs": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\zulip",
+        "Q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\zulip",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 6,
+        "warningCount": 8,
+        "informationCount": 0,
+        "timeInSec": 1.245
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"orjson\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 7
+            },
+            "end": {
+              "line": 10,
+              "character": 13
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 11,
+              "character": 7
+            },
+            "end": {
+              "line": 11,
+              "character": 11
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.adapters.tornado_connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 7
+            },
+            "end": {
+              "line": 12,
+              "character": 39
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 7
+            },
+            "end": {
+              "line": 13,
+              "character": 22
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.exceptions\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 7
+            },
+            "end": {
+              "line": 14,
+              "character": 22
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.adapters.blocking_connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 5
+            },
+            "end": {
+              "line": 17,
+              "character": 38
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.channel\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 5
+            },
+            "end": {
+              "line": 18,
+              "character": 17
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.spec\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 5
+            },
+            "end": {
+              "line": 19,
+              "character": 14
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "\"ioloop\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 20,
+              "character": 20
+            },
+            "end": {
+              "line": 20,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_DEFAULT\" for class \"type[ConnectionParameters]\"\n  Attribute \"_DEFAULT\" is unknown",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 52
+            },
+            "end": {
+              "line": 83,
+              "character": 60
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_DEFAULT\" for class \"type[ConnectionParameters]\"\n  Attribute \"_DEFAULT\" is unknown",
+          "range": {
+            "start": {
+              "line": 84,
+              "character": 38
+            },
+            "end": {
+              "line": 84,
+              "character": 46
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"SSLOptions | Unknown | type[Unknown]\" cannot be assigned to parameter \"ssl_options\" of type \"SSLOptions | None\" in function \"__init__\"\n  Type \"SSLOptions | Unknown | type[Unknown]\" is not assignable to type \"SSLOptions | None\"\n    Type \"type[Unknown]\" is not assignable to type \"SSLOptions | None\"\n      \"type[Unknown]\" is not assignable to \"SSLOptions\"\n      \"type[Unknown]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 95,
+              "character": 24
+            },
+            "end": {
+              "line": 95,
+              "character": 35
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"Consumer[ChannelT@QueueClient]\" cannot be assigned to parameter \"on_message_callback\" of type \"(Channel, Deliver, BasicProperties, bytes) -> object\" in function \"basic_consume\"\n  Type \"Consumer[ChannelT@QueueClient]\" is not assignable to type \"(Channel, Deliver, BasicProperties, bytes) -> object\"\n    Parameter 1: type \"Channel\" is incompatible with type \"ChannelT@QueueClient\"\n      Type \"Channel\" is not assignable to type \"ChannelT@QueueClient\"",
+          "range": {
+            "start": {
+              "line": 108,
+              "character": 16
+            },
+            "end": {
+              "line": 108,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"Consumer[ChannelT@QueueClient]\" cannot be assigned to parameter \"on_message_callback\" of type \"(BlockingChannel, Deliver, BasicProperties, bytes) -> object\" in function \"basic_consume\"\n  Type \"Consumer[ChannelT@QueueClient]\" is not assignable to type \"(BlockingChannel, Deliver, BasicProperties, bytes) -> object\"\n    Parameter 1: type \"BlockingChannel\" is incompatible with type \"ChannelT@QueueClient\"\n      Type \"BlockingChannel\" is not assignable to type \"ChannelT@QueueClient\"",
+          "range": {
+            "start": {
+              "line": 108,
+              "character": 16
+            },
+            "end": {
+              "line": 108,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "3476": 1,
+        "3477": 0,
+        "3478": 0
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "361c8ffc3": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\zulip",
+        "Q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\zulip",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 6,
+        "warningCount": 8,
+        "informationCount": 0,
+        "timeInSec": 1.029
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"orjson\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 7
+            },
+            "end": {
+              "line": 10,
+              "character": 13
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 11,
+              "character": 7
+            },
+            "end": {
+              "line": 11,
+              "character": 11
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.adapters.tornado_connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 7
+            },
+            "end": {
+              "line": 12,
+              "character": 39
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 7
+            },
+            "end": {
+              "line": 13,
+              "character": 22
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.exceptions\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 7
+            },
+            "end": {
+              "line": 14,
+              "character": 22
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.adapters.blocking_connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 5
+            },
+            "end": {
+              "line": 17,
+              "character": 38
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.channel\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 5
+            },
+            "end": {
+              "line": 18,
+              "character": 17
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.spec\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 5
+            },
+            "end": {
+              "line": 19,
+              "character": 14
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "\"ioloop\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 20,
+              "character": 20
+            },
+            "end": {
+              "line": 20,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_DEFAULT\" for class \"type[ConnectionParameters]\"\n  Attribute \"_DEFAULT\" is unknown",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 52
+            },
+            "end": {
+              "line": 83,
+              "character": 60
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_DEFAULT\" for class \"type[ConnectionParameters]\"\n  Attribute \"_DEFAULT\" is unknown",
+          "range": {
+            "start": {
+              "line": 84,
+              "character": 38
+            },
+            "end": {
+              "line": 84,
+              "character": 46
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"SSLOptions | Unknown | type[Unknown]\" cannot be assigned to parameter \"ssl_options\" of type \"SSLOptions | None\" in function \"__init__\"\n  Type \"SSLOptions | Unknown | type[Unknown]\" is not assignable to type \"SSLOptions | None\"\n    Type \"type[Unknown]\" is not assignable to type \"SSLOptions | None\"\n      \"type[Unknown]\" is not assignable to \"SSLOptions\"\n      \"type[Unknown]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 95,
+              "character": 24
+            },
+            "end": {
+              "line": 95,
+              "character": 35
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"Consumer[ChannelT@QueueClient]\" cannot be assigned to parameter \"on_message_callback\" of type \"(Channel, Deliver, BasicProperties, bytes) -> object\" in function \"basic_consume\"\n  Type \"Consumer[ChannelT@QueueClient]\" is not assignable to type \"(Channel, Deliver, BasicProperties, bytes) -> object\"\n    Parameter 1: type \"Channel\" is incompatible with type \"ChannelT@QueueClient\"\n      Type \"Channel\" is not assignable to type \"ChannelT@QueueClient\"",
+          "range": {
+            "start": {
+              "line": 108,
+              "character": 16
+            },
+            "end": {
+              "line": 108,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"Consumer[ChannelT@QueueClient]\" cannot be assigned to parameter \"on_message_callback\" of type \"(BlockingChannel, Deliver, BasicProperties, bytes) -> object\" in function \"basic_consume\"\n  Type \"Consumer[ChannelT@QueueClient]\" is not assignable to type \"(BlockingChannel, Deliver, BasicProperties, bytes) -> object\"\n    Parameter 1: type \"BlockingChannel\" is incompatible with type \"ChannelT@QueueClient\"\n      Type \"BlockingChannel\" is not assignable to type \"ChannelT@QueueClient\"",
+          "range": {
+            "start": {
+              "line": 108,
+              "character": 16
+            },
+            "end": {
+              "line": 108,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "3476": 1,
+        "3477": 0,
+        "3478": 0
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "81d8253e1": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\zulip",
+        "Q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\zulip",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 8,
+        "warningCount": 8,
+        "informationCount": 0,
+        "timeInSec": 1.221
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"orjson\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 7
+            },
+            "end": {
+              "line": 10,
+              "character": 13
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 11,
+              "character": 7
+            },
+            "end": {
+              "line": 11,
+              "character": 11
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.adapters.tornado_connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 7
+            },
+            "end": {
+              "line": 12,
+              "character": 39
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 7
+            },
+            "end": {
+              "line": 13,
+              "character": 22
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.exceptions\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 7
+            },
+            "end": {
+              "line": 14,
+              "character": 22
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.adapters.blocking_connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 5
+            },
+            "end": {
+              "line": 17,
+              "character": 38
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.channel\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 5
+            },
+            "end": {
+              "line": 18,
+              "character": 17
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.spec\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 5
+            },
+            "end": {
+              "line": 19,
+              "character": 14
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "\"ioloop\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 20,
+              "character": 20
+            },
+            "end": {
+              "line": 20,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_DEFAULT\" for class \"type[ConnectionParameters]\"\n  Attribute \"_DEFAULT\" is unknown",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 52
+            },
+            "end": {
+              "line": 83,
+              "character": 60
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_DEFAULT\" for class \"type[ConnectionParameters]\"\n  Attribute \"_DEFAULT\" is unknown",
+          "range": {
+            "start": {
+              "line": 84,
+              "character": 38
+            },
+            "end": {
+              "line": 84,
+              "character": 46
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"SSLOptions | Unknown | type[Unknown]\" cannot be assigned to parameter \"ssl_options\" of type \"SSLOptions | None\" in function \"__init__\"\n  Type \"SSLOptions | Unknown | type[Unknown]\" is not assignable to type \"SSLOptions | None\"\n    Type \"type[Unknown]\" is not assignable to type \"SSLOptions | None\"\n      \"type[Unknown]\" is not assignable to \"SSLOptions\"\n      \"type[Unknown]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 95,
+              "character": 24
+            },
+            "end": {
+              "line": 95,
+              "character": 35
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"Consumer[ChannelT@QueueClient]\" cannot be assigned to parameter \"on_message_callback\" of type \"(Channel, Deliver, BasicProperties, bytes) -> object\" in function \"basic_consume\"\n  Type \"Consumer[ChannelT@QueueClient]\" is not assignable to type \"(Channel, Deliver, BasicProperties, bytes) -> object\"\n    Parameter 1: type \"Channel\" is incompatible with type \"ChannelT@QueueClient\"\n      Type \"Channel\" is not assignable to type \"ChannelT@QueueClient\"",
+          "range": {
+            "start": {
+              "line": 108,
+              "character": 16
+            },
+            "end": {
+              "line": 108,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"Consumer[ChannelT@QueueClient]\" cannot be assigned to parameter \"on_message_callback\" of type \"(BlockingChannel, Deliver, BasicProperties, bytes) -> None\" in function \"basic_consume\"\n  Type \"Consumer[ChannelT@QueueClient]\" is not assignable to type \"(BlockingChannel, Deliver, BasicProperties, bytes) -> None\"\n    Parameter 1: type \"BlockingChannel\" is incompatible with type \"ChannelT@QueueClient\"\n      Type \"BlockingChannel\" is not assignable to type \"ChannelT@QueueClient\"",
+          "range": {
+            "start": {
+              "line": 108,
+              "character": 16
+            },
+            "end": {
+              "line": 108,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"(connection: Connection, reason: str | Exception) -> None\" cannot be assigned to parameter \"on_open_error_callback\" of type \"((ExceptionFreeTornadoConnection, BaseException) -> object) | None\" in function \"__init__\"\n  Type \"(connection: Connection, reason: str | Exception) -> None\" is not assignable to type \"((ExceptionFreeTornadoConnection, BaseException) -> object) | None\"\n    Type \"(connection: Connection, reason: str | Exception) -> None\" is not assignable to type \"(ExceptionFreeTornadoConnection, BaseException) -> object\"\n      Parameter 2: type \"BaseException\" is incompatible with type \"str | Exception\"\n        Type \"BaseException\" is not assignable to type \"str | Exception\"\n          \"BaseException\" is not assignable to \"str\"\n          \"BaseException\" is not assignable to \"Exception\"\n    \"MethodType\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 285,
+              "character": 35
+            },
+            "end": {
+              "line": 285,
+              "character": 65
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"(connection: Connection, reason: Exception) -> None\" cannot be assigned to parameter \"on_close_callback\" of type \"((ExceptionFreeTornadoConnection, BaseException) -> object) | None\" in function \"__init__\"\n  Type \"(connection: Connection, reason: Exception) -> None\" is not assignable to type \"((ExceptionFreeTornadoConnection, BaseException) -> object) | None\"\n    Type \"(connection: Connection, reason: Exception) -> None\" is not assignable to type \"(ExceptionFreeTornadoConnection, BaseException) -> object\"\n      Parameter 2: type \"BaseException\" is incompatible with type \"Exception\"\n        \"BaseException\" is not assignable to \"Exception\"\n    \"MethodType\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 286,
+              "character": 30
+            },
+            "end": {
+              "line": 286,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "3476": 1,
+        "3477": 1,
+        "3478": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\zulip",
+        "Q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\zulip",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 8,
+        "warningCount": 8,
+        "informationCount": 0,
+        "timeInSec": 0.946
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"orjson\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 10,
+              "character": 7
+            },
+            "end": {
+              "line": 10,
+              "character": 13
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 11,
+              "character": 7
+            },
+            "end": {
+              "line": 11,
+              "character": 11
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.adapters.tornado_connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 12,
+              "character": 7
+            },
+            "end": {
+              "line": 12,
+              "character": 39
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 13,
+              "character": 7
+            },
+            "end": {
+              "line": 13,
+              "character": 22
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.exceptions\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 14,
+              "character": 7
+            },
+            "end": {
+              "line": 14,
+              "character": 22
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.adapters.blocking_connection\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 17,
+              "character": 5
+            },
+            "end": {
+              "line": 17,
+              "character": 38
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.channel\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 5
+            },
+            "end": {
+              "line": 18,
+              "character": 17
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "warning",
+          "message": "Import \"pika.spec\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 5
+            },
+            "end": {
+              "line": 19,
+              "character": 14
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "\"ioloop\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 20,
+              "character": 20
+            },
+            "end": {
+              "line": 20,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_DEFAULT\" for class \"type[ConnectionParameters]\"\n  Attribute \"_DEFAULT\" is unknown",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 52
+            },
+            "end": {
+              "line": 83,
+              "character": 60
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_DEFAULT\" for class \"type[ConnectionParameters]\"\n  Attribute \"_DEFAULT\" is unknown",
+          "range": {
+            "start": {
+              "line": 84,
+              "character": 38
+            },
+            "end": {
+              "line": 84,
+              "character": 46
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"SSLOptions | Unknown | type[Unknown]\" cannot be assigned to parameter \"ssl_options\" of type \"SSLOptions | None\" in function \"__init__\"\n  Type \"SSLOptions | Unknown | type[Unknown]\" is not assignable to type \"SSLOptions | None\"\n    Type \"type[Unknown]\" is not assignable to type \"SSLOptions | None\"\n      \"type[Unknown]\" is not assignable to \"SSLOptions\"\n      \"type[Unknown]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 95,
+              "character": 24
+            },
+            "end": {
+              "line": 95,
+              "character": 35
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"Consumer[ChannelT@QueueClient]\" cannot be assigned to parameter \"on_message_callback\" of type \"(Channel, Deliver, BasicProperties, bytes) -> object\" in function \"basic_consume\"\n  Type \"Consumer[ChannelT@QueueClient]\" is not assignable to type \"(Channel, Deliver, BasicProperties, bytes) -> object\"\n    Parameter 1: type \"Channel\" is incompatible with type \"ChannelT@QueueClient\"\n      Type \"Channel\" is not assignable to type \"ChannelT@QueueClient\"",
+          "range": {
+            "start": {
+              "line": 108,
+              "character": 16
+            },
+            "end": {
+              "line": 108,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"Consumer[ChannelT@QueueClient]\" cannot be assigned to parameter \"on_message_callback\" of type \"(BlockingChannel, Deliver, BasicProperties, bytes) -> None\" in function \"basic_consume\"\n  Type \"Consumer[ChannelT@QueueClient]\" is not assignable to type \"(BlockingChannel, Deliver, BasicProperties, bytes) -> None\"\n    Parameter 1: type \"BlockingChannel\" is incompatible with type \"ChannelT@QueueClient\"\n      Type \"BlockingChannel\" is not assignable to type \"ChannelT@QueueClient\"",
+          "range": {
+            "start": {
+              "line": 108,
+              "character": 16
+            },
+            "end": {
+              "line": 108,
+              "character": 24
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"(connection: Connection, reason: str | Exception) -> None\" cannot be assigned to parameter \"on_open_error_callback\" of type \"((ExceptionFreeTornadoConnection, BaseException) -> object) | None\" in function \"__init__\"\n  Type \"(connection: Connection, reason: str | Exception) -> None\" is not assignable to type \"((ExceptionFreeTornadoConnection, BaseException) -> object) | None\"\n    Type \"(connection: Connection, reason: str | Exception) -> None\" is not assignable to type \"(ExceptionFreeTornadoConnection, BaseException) -> object\"\n      Parameter 2: type \"BaseException\" is incompatible with type \"str | Exception\"\n        Type \"BaseException\" is not assignable to type \"str | Exception\"\n          \"BaseException\" is not assignable to \"str\"\n          \"BaseException\" is not assignable to \"Exception\"\n    \"MethodType\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 285,
+              "character": 35
+            },
+            "end": {
+              "line": 285,
+              "character": 65
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\zulip\\zerver\\lib\\queue.py",
+          "severity": "error",
+          "message": "Argument of type \"(connection: Connection, reason: Exception) -> None\" cannot be assigned to parameter \"on_close_callback\" of type \"((ExceptionFreeTornadoConnection, BaseException) -> object) | None\" in function \"__init__\"\n  Type \"(connection: Connection, reason: Exception) -> None\" is not assignable to type \"((ExceptionFreeTornadoConnection, BaseException) -> object) | None\"\n    Type \"(connection: Connection, reason: Exception) -> None\" is not assignable to type \"(ExceptionFreeTornadoConnection, BaseException) -> object\"\n      Parameter 2: type \"BaseException\" is incompatible with type \"Exception\"\n        \"BaseException\" is not assignable to \"Exception\"\n    \"MethodType\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 286,
+              "character": 30
+            },
+            "end": {
+              "line": 286,
+              "character": 56
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "3476": 1,
+        "3477": 1,
+        "3478": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    }
+  },
+  "parent_to_change": {
+    "removed": 1,
+    "added": 3
+  }
+}

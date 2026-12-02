@@ -1,0 +1,153 @@
+{
+  "project": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+  "source_sha256": {
+    "sympy\\polys\\compatibility.py": "03344e41aa053b8465d1f2dbe042d04af3d00d8f0a36788b6f36fab3d33e6a3a",
+    "sympy\\polys\\euclidtools.py": "17257c78bff742bf87b4e35eff7e10f53434c96bd10fb04c321afaffcb661a45",
+    "sympy\\polys\\sqfreetools.py": "1777a117b74cb8e39c405447cc0cb796295b5cf3326b8fccb0b99fa8760a7e8d"
+  },
+  "line_hits": {
+    "932": 1,
+    "943": 1,
+    "952": 1,
+    "962": 1,
+    "1382": 1,
+    "1383": 1
+  },
+  "callee_inputs": {
+    "dmp_gcdex": [
+      {
+        "f": {
+          "top_type": "list",
+          "max_depth": 1,
+          "leaf_types": [
+            "sympy.external.pythonmpq.PythonMPQ"
+          ],
+          "leaf_count": 5
+        },
+        "u": 0,
+        "g": {
+          "top_type": "list",
+          "max_depth": 1,
+          "leaf_types": [
+            "sympy.external.pythonmpq.PythonMPQ"
+          ],
+          "leaf_count": 4
+        }
+      }
+    ],
+    "dmp_invert": [
+      {
+        "f": {
+          "top_type": "list",
+          "max_depth": 1,
+          "leaf_types": [
+            "sympy.external.pythonmpq.PythonMPQ"
+          ],
+          "leaf_count": 3
+        },
+        "u": 0,
+        "g": {
+          "top_type": "list",
+          "max_depth": 1,
+          "leaf_types": [
+            "sympy.external.pythonmpq.PythonMPQ"
+          ],
+          "leaf_count": 2
+        }
+      }
+    ],
+    "dmp_euclidean_prs": [
+      {
+        "f": {
+          "top_type": "list",
+          "max_depth": 1,
+          "leaf_types": [
+            "sympy.external.pythonmpq.PythonMPQ"
+          ],
+          "leaf_count": 9
+        },
+        "u": 0,
+        "g": {
+          "top_type": "list",
+          "max_depth": 1,
+          "leaf_types": [
+            "sympy.external.pythonmpq.PythonMPQ"
+          ],
+          "leaf_count": 7
+        }
+      }
+    ],
+    "dmp_primitive_prs": [
+      {
+        "f": {
+          "top_type": "list",
+          "max_depth": 1,
+          "leaf_types": [
+            "builtins.int"
+          ],
+          "leaf_count": 9
+        },
+        "u": 0,
+        "g": {
+          "top_type": "list",
+          "max_depth": 1,
+          "leaf_types": [
+            "builtins.int"
+          ],
+          "leaf_count": 7
+        }
+      }
+    ],
+    "dmp_sqf_norm": [
+      {
+        "f": {
+          "top_type": "list",
+          "max_depth": 2,
+          "leaf_types": [
+            "sympy.polys.polyclasses.ANP"
+          ],
+          "leaf_count": 5
+        },
+        "u": 1
+      }
+    ]
+  },
+  "norm_from_dense_arguments": [
+    {
+      "top_type": "list",
+      "max_depth": 2,
+      "leaf_types": [
+        "sympy.polys.polyclasses.ANP"
+      ],
+      "leaf_count": 5
+    },
+    {
+      "top_type": "list",
+      "max_depth": 2,
+      "leaf_types": [
+        "sympy.external.pythonmpq.PythonMPQ"
+      ],
+      "leaf_count": 12
+    }
+  ],
+  "results": {
+    "gcdex_bezout": "True",
+    "invert_remainder": "1",
+    "euclidean_sequence_length": 6,
+    "primitive_sequence_length": 6,
+    "sqf_norm_shifts": [
+      0,
+      1
+    ],
+    "sqf_norm_shift_norm_squarefree_checks": true
+  },
+  "invalid_controls": {
+    "multivariate_euclidean_operations": {
+      "dmp_gcdex": "MultivariatePolynomialError",
+      "dmp_invert": "MultivariatePolynomialError",
+      "dmp_euclidean_prs": "MultivariatePolynomialError",
+      "dmp_primitive_prs": "MultivariatePolynomialError"
+    },
+    "sqf_norm_non_algebraic_field": "DomainError"
+  }
+}

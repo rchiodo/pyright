@@ -1,0 +1,1991 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\fu.py": "1bc4e90d8ef64122e85a6589f5e877f97cc94fec92874b324a105faaf7b8eb29",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_fu.py": "d976cefd5fe92c3bc9ff7a2f092b54378ac54d3b93dc3c00a9ce25838fdb5532",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\exprtools.py": "a6a56d3eb05fd799d50c407237d35b6b019f257fc258c000b81281d1216a96a3"
+  },
+  "original_tests": [
+    "test_trig_split",
+    "test_as_f_sign_1"
+  ],
+  "control_results": {
+    "trig-symbolic-positive": "None",
+    "trig-symbolic-first-negative": "None",
+    "trig-symbolic-second-negative": "None",
+    "sum-symbolic-positive": "None",
+    "sum-symbolic-first-negative": "None",
+    "sum-symbolic-second-negative": "None"
+  },
+  "line_observations": {
+    "1787": {
+      "count": 23,
+      "sample": [
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(y)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(y)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(y)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "3",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "-1/2",
+                "value_type": "sympy.core.numbers.Rational",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "-1/2",
+                "value_type": "sympy.core.numbers.Rational",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(z)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        }
+      ],
+      "symbolic": [
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "3",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "-1/2",
+                "value_type": "sympy.core.numbers.Rational",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "-1/2",
+                "value_type": "sympy.core.numbers.Rational",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "3",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "sin(y)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "3",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "x",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(3)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "3",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "x",
+                "value": "1/3",
+                "value_type": "sympy.core.numbers.Rational",
+                "integer": false
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(2)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "sin(3)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "trig-symbolic-positive",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "trig-symbolic-first-negative",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "trig-symbolic-second-negative",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "1790": {
+      "count": 21,
+      "sample": [
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(y)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(y)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(y)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "3",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "-1/2",
+                "value_type": "sympy.core.numbers.Rational",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "-1/2",
+                "value_type": "sympy.core.numbers.Rational",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(z)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        }
+      ],
+      "symbolic": [
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "3",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "-1/2",
+                "value_type": "sympy.core.numbers.Rational",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "-1/2",
+                "value_type": "sympy.core.numbers.Rational",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "6",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "3",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "3",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "x",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(3)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_trig_split",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "3",
+                "value": "1/2",
+                "value_type": "sympy.core.numbers.Half",
+                "integer": false
+              },
+              {
+                "key": "x",
+                "value": "1/3",
+                "value_type": "sympy.core.numbers.Rational",
+                "integer": false
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(2)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "sin(3)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "trig-symbolic-positive",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "trig-symbolic-second-negative",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "cos(x)",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "sin(x)",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "1946": {
+      "count": 6,
+      "sample": [
+        {
+          "scenario": "test_as_f_sign_1",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": []
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_as_f_sign_1",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_as_f_sign_1",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": []
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "sum-symbolic-positive",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "sum-symbolic-first-negative",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "sum-symbolic-second-negative",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        }
+      ],
+      "symbolic": [
+        {
+          "scenario": "sum-symbolic-positive",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "sum-symbolic-first-negative",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "sum-symbolic-second-negative",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "1950": {
+      "count": 4,
+      "sample": [
+        {
+          "scenario": "test_as_f_sign_1",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": []
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "test_as_f_sign_1",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": []
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "sum-symbolic-positive",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "sum-symbolic-second-negative",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        }
+      ],
+      "symbolic": [
+        {
+          "scenario": "sum-symbolic-positive",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              }
+            ]
+          }
+        },
+        {
+          "scenario": "sum-symbolic-second-negative",
+          "ua": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "2",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          },
+          "ub": {
+            "type": "builtins.dict",
+            "entries": [
+              {
+                "key": "x",
+                "value": "n",
+                "value_type": "sympy.core.symbol.Symbol",
+                "integer": false
+              },
+              {
+                "key": "-1",
+                "value": "1",
+                "value_type": "sympy.core.numbers.One",
+                "integer": true
+              }
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "The pinned checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "Original tests are called directly, not through the whole pytest suite.",
+    "Constructed symbolic-exponent controls are separate from the original tests.",
+    "Samples are capped; counts cover every observed line event."
+  ]
+}

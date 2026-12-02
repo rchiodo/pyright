@@ -1,0 +1,2207 @@
+{
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+  "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py": "b033c18db10be8e61b9f7ce2ffc21c201a452b4a3fee86da92e4d4ac9505651c",
+    "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py": "c8856ab8c3a9a1a9b7d977554b5fe33c9e3f52f3570a6befa5130a831002c314",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py": "dabcbe3dc7c42a492616b11eb9933f05c62d90b0337fde45c3c34f9b67cdcac2"
+  },
+  "venv": "Q:\\src\\primer-cmp\\base\\projects\\_jax_venv",
+  "overlay": {
+    "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\0-hijax.py",
+    "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\1-convolution.py"
+  },
+  "probe_config": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\probe-config.json",
+  "limitations": [
+    "The exact parent ff00b031c of d95fe63b7 has no cached or built analyzer snapshot.",
+    "Original and overlay runs select two files; their diagnostic multisets are compared with cached 19-file sweeps.",
+    "The standalone probe is a separate selected-file analysis and can have different inferred context."
+  ],
+  "builds": {
+    "a28cce407": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 5.199
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\original-a28cce407.json",
+        "overlay_reads": null,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            36,
+            40,
+            36,
+            43,
+            "error",
+            "reportAttributeAccessIssue",
+            "\"hlo\" is unknown import symbol"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            847,
+            33,
+            847,
+            34,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" cannot be assigned to parameter \"s\" of type \"Shape\" in function \"is_constant_shape\"\n  Type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" is not assignable to type \"Shape\"\n    \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]]\" is not assignable to \"Sequence[DimSize]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            869,
+            32,
+            869,
+            39,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never], Any]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[int], dtype[_NonObjectScalarT@__iter__]]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[int]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            24,
+            8,
+            24,
+            18,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            25,
+            6,
+            25,
+            23,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum.parser\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            185,
+            7,
+            185,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3\n  Parameter \"args\" is missing in override"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            353,
+            7,
+            353,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            492,
+            12,
+            494,
+            60,
+            "error",
+            "reportReturnType",
+            "Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to return type \"Array\"\n  Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to type \"Array\"\n    \"complex\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            24,
+            740,
+            31,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            55,
+            740,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            804,
+            22,
+            804,
+            25,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"sum\" is not a known attribute of \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            14,
+            930,
+            49,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to declared type \"tuple[ArrayLike, ...]\"\n  Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to type \"tuple[ArrayLike, ...]\"\n    \"list[Unknown]\" is not assignable to \"tuple[ArrayLike, ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            934,
+            16,
+            934,
+            75,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"__init__\"\n  Type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    Type \"tuple[str | tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"str\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"bool\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"tuple[tuple[int, ...], ...]\"\n        Tuple entry 1 is incorrect type\n          Type \"str | tuple[int, ...]\" is not assignable to type \"tuple[int, ...]\""
+          ]
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\mkdocs_weak_property_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\",{\"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\_src\\\\numpy\\\\hijax.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-einsum-convolution-static\\\\0-hijax.py\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\_src\\\\lax\\\\convolution.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-einsum-convolution-static\\\\1-convolution.py\"})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 4.414
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\overlay-a28cce407.json",
+        "overlay_reads": [
+          "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            36,
+            40,
+            36,
+            43,
+            "error",
+            "reportAttributeAccessIssue",
+            "\"hlo\" is unknown import symbol"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            385,
+            67,
+            385,
+            70,
+            "information",
+            null,
+            "Type of \"rhs\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            847,
+            33,
+            847,
+            34,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" cannot be assigned to parameter \"s\" of type \"Shape\" in function \"is_constant_shape\"\n  Type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" is not assignable to type \"Shape\"\n    \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]]\" is not assignable to \"Sequence[DimSize]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            869,
+            32,
+            869,
+            39,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never], Any]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[int], dtype[_NonObjectScalarT@__iter__]]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[int]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            24,
+            8,
+            24,
+            18,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            25,
+            6,
+            25,
+            23,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum.parser\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            185,
+            7,
+            185,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3\n  Parameter \"args\" is missing in override"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            353,
+            7,
+            353,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            492,
+            12,
+            494,
+            60,
+            "error",
+            "reportReturnType",
+            "Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to return type \"Array\"\n  Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to type \"Array\"\n    \"complex\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            24,
+            740,
+            31,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            55,
+            740,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            804,
+            22,
+            804,
+            25,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"sum\" is not a known attribute of \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            14,
+            930,
+            49,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to declared type \"tuple[ArrayLike, ...]\"\n  Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to type \"tuple[ArrayLike, ...]\"\n    \"list[Unknown]\" is not assignable to \"tuple[ArrayLike, ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            63,
+            930,
+            71,
+            "information",
+            null,
+            "Type of \"optimize\" is \"str | bool | tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            86,
+            930,
+            145,
+            "information",
+            null,
+            "Type of \"tuple(optimize) if isinstance(optimize, list) else optimize\" is \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            934,
+            16,
+            934,
+            75,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"__init__\"\n  Type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    Type \"tuple[str | tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"str\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"bool\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"tuple[tuple[int, ...], ...]\"\n        Tuple entry 1 is incorrect type\n          Type \"str | tuple[int, ...]\" is not assignable to type \"tuple[int, ...]\""
+          ]
+        ]
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 2,
+          "timeInSec": 1.769
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\probe-a28cce407.json",
+        "overlay_reads": null,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            16,
+            17,
+            16,
+            21,
+            "information",
+            null,
+            "Type of \"path\" is \"list[tuple[int, ...]]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            17,
+            52,
+            17,
+            56,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"list[tuple[int, ...]]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"einsum\"\n  Type \"list[tuple[int, ...]]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    \"list[tuple[int, ...]]\" is not assignable to \"str\"\n    \"list[tuple[int, ...]]\" is not assignable to \"bool\"\n    \"list[tuple[int, ...]]\" is not assignable to \"tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            19,
+            52,
+            19,
+            67,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal['not-a-path']]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"einsum\"\n  Type \"tuple[Literal['not-a-path']]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"str\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"bool\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"tuple[tuple[int, ...], ...]\"\n      Tuple entry 1 is incorrect type\n        \"Literal['not-a-path']\" is not assignable to \"tuple[int, ...]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            22,
+            17,
+            22,
+            24,
+            "information",
+            null,
+            "Type of \"flipped\" is \"Array | ndarray[tuple[Any, ...], dtype[Any]]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            23,
+            23,
+            23,
+            30,
+            "error",
+            "reportAssignmentType",
+            "Type \"Array | NDArray[Any]\" is not assignable to declared type \"Array\"\n  Type \"Array | NDArray[Any]\" is not assignable to type \"Array\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"Array\""
+          ]
+        ]
+      },
+      "cached": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\jax.json",
+      "cached_files_analyzed": 19,
+      "cached_multiset_equal": true,
+      "cached_only": [],
+      "selected_only": [],
+      "overlay_ordinary_equal": true,
+      "overlay_lost": [],
+      "overlay_added": []
+    },
+    "d95fe63b7": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\d95fe63b7\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\d95fe63b7\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 5.259
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\original-d95fe63b7.json",
+        "overlay_reads": null,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            36,
+            40,
+            36,
+            43,
+            "error",
+            "reportAttributeAccessIssue",
+            "\"hlo\" is unknown import symbol"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            385,
+            11,
+            385,
+            53,
+            "error",
+            "reportAssignmentType",
+            "Type \"Array | NDArray[Any]\" is not assignable to declared type \"Array\"\n  Type \"Array | NDArray[Any]\" is not assignable to type \"Array\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            847,
+            33,
+            847,
+            34,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" cannot be assigned to parameter \"s\" of type \"Shape\" in function \"is_constant_shape\"\n  Type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" is not assignable to type \"Shape\"\n    \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]]\" is not assignable to \"Sequence[DimSize]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            869,
+            32,
+            869,
+            39,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never], Any]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[int], dtype[_NonObjectScalarT@__iter__]]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[int]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            24,
+            8,
+            24,
+            18,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            25,
+            6,
+            25,
+            23,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum.parser\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            185,
+            7,
+            185,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3\n  Parameter \"args\" is missing in override"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            353,
+            7,
+            353,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            492,
+            12,
+            494,
+            60,
+            "error",
+            "reportReturnType",
+            "Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to return type \"Array\"\n  Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to type \"Array\"\n    \"complex\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            24,
+            740,
+            31,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            55,
+            740,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            804,
+            22,
+            804,
+            25,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"sum\" is not a known attribute of \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            14,
+            930,
+            49,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to declared type \"tuple[ArrayLike, ...]\"\n  Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to type \"tuple[ArrayLike, ...]\"\n    \"list[Unknown]\" is not assignable to \"tuple[ArrayLike, ...]\""
+          ]
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\mkdocs_weak_property_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\d95fe63b7\",{\"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\_src\\\\numpy\\\\hijax.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-einsum-convolution-static\\\\0-hijax.py\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\_src\\\\lax\\\\convolution.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-einsum-convolution-static\\\\1-convolution.py\"})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\d95fe63b7\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 5.285
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\overlay-d95fe63b7.json",
+        "overlay_reads": [
+          "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            36,
+            40,
+            36,
+            43,
+            "error",
+            "reportAttributeAccessIssue",
+            "\"hlo\" is unknown import symbol"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            385,
+            11,
+            385,
+            53,
+            "error",
+            "reportAssignmentType",
+            "Type \"Array | NDArray[Any]\" is not assignable to declared type \"Array\"\n  Type \"Array | NDArray[Any]\" is not assignable to type \"Array\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            385,
+            67,
+            385,
+            70,
+            "information",
+            null,
+            "Type of \"rhs\" is \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            847,
+            33,
+            847,
+            34,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" cannot be assigned to parameter \"s\" of type \"Shape\" in function \"is_constant_shape\"\n  Type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" is not assignable to type \"Shape\"\n    \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]]\" is not assignable to \"Sequence[DimSize]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            869,
+            32,
+            869,
+            39,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never], Any]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[int], dtype[_NonObjectScalarT@__iter__]]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[int]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            24,
+            8,
+            24,
+            18,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            25,
+            6,
+            25,
+            23,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum.parser\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            185,
+            7,
+            185,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3\n  Parameter \"args\" is missing in override"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            353,
+            7,
+            353,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            492,
+            12,
+            494,
+            60,
+            "error",
+            "reportReturnType",
+            "Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to return type \"Array\"\n  Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to type \"Array\"\n    \"complex\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            24,
+            740,
+            31,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            55,
+            740,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            804,
+            22,
+            804,
+            25,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"sum\" is not a known attribute of \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            14,
+            930,
+            49,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to declared type \"tuple[ArrayLike, ...]\"\n  Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to type \"tuple[ArrayLike, ...]\"\n    \"list[Unknown]\" is not assignable to \"tuple[ArrayLike, ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            63,
+            930,
+            71,
+            "information",
+            null,
+            "Type of \"optimize\" is \"str | bool | tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            86,
+            930,
+            145,
+            "information",
+            null,
+            "Type of \"tuple(optimize) if isinstance(optimize, list) else optimize\" is \"tuple[Unknown, ...] | str | bool | tuple[tuple[int, ...], ...]\""
+          ]
+        ]
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\d95fe63b7\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\d95fe63b7\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 2,
+          "timeInSec": 1.624
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\probe-d95fe63b7.json",
+        "overlay_reads": null,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            16,
+            17,
+            16,
+            21,
+            "information",
+            null,
+            "Type of \"path\" is \"list[tuple[int, ...]]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            17,
+            52,
+            17,
+            56,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"list[tuple[int, ...]]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"einsum\"\n  Type \"list[tuple[int, ...]]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    \"list[tuple[int, ...]]\" is not assignable to \"str\"\n    \"list[tuple[int, ...]]\" is not assignable to \"bool\"\n    \"list[tuple[int, ...]]\" is not assignable to \"tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            19,
+            52,
+            19,
+            67,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal['not-a-path']]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"einsum\"\n  Type \"tuple[Literal['not-a-path']]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"str\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"bool\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"tuple[tuple[int, ...], ...]\"\n      Tuple entry 1 is incorrect type\n        \"Literal['not-a-path']\" is not assignable to \"tuple[int, ...]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            22,
+            17,
+            22,
+            24,
+            "information",
+            null,
+            "Type of \"flipped\" is \"Array | ndarray[tuple[Any, ...], dtype[Any]]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            23,
+            23,
+            23,
+            30,
+            "error",
+            "reportAssignmentType",
+            "Type \"Array | NDArray[Any]\" is not assignable to declared type \"Array\"\n  Type \"Array | NDArray[Any]\" is not assignable to type \"Array\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"Array\""
+          ]
+        ]
+      },
+      "cached": "Q:\\src\\primer-cmp\\sweep\\d95fe63b7\\jax.json",
+      "cached_files_analyzed": 19,
+      "cached_multiset_equal": true,
+      "cached_only": [],
+      "selected_only": [],
+      "overlay_ordinary_equal": true,
+      "overlay_lost": [],
+      "overlay_added": []
+    },
+    "bd343ad2a": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 5.319
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\original-bd343ad2a.json",
+        "overlay_reads": null,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            36,
+            40,
+            36,
+            43,
+            "error",
+            "reportAttributeAccessIssue",
+            "\"hlo\" is unknown import symbol"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            847,
+            33,
+            847,
+            34,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" cannot be assigned to parameter \"s\" of type \"Shape\" in function \"is_constant_shape\"\n  Type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" is not assignable to type \"Shape\"\n    \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]]\" is not assignable to \"Sequence[DimSize]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            869,
+            32,
+            869,
+            39,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never], Any]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[int], dtype[_NonObjectScalarT@__iter__]]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[int]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            24,
+            8,
+            24,
+            18,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            25,
+            6,
+            25,
+            23,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum.parser\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            185,
+            7,
+            185,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3\n  Parameter \"args\" is missing in override"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            353,
+            7,
+            353,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            492,
+            12,
+            494,
+            60,
+            "error",
+            "reportReturnType",
+            "Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to return type \"Array\"\n  Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to type \"Array\"\n    \"complex\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            24,
+            740,
+            31,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            55,
+            740,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            804,
+            22,
+            804,
+            25,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"sum\" is not a known attribute of \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            14,
+            930,
+            49,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to declared type \"tuple[ArrayLike, ...]\"\n  Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to type \"tuple[ArrayLike, ...]\"\n    \"list[Unknown]\" is not assignable to \"tuple[ArrayLike, ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            934,
+            16,
+            934,
+            75,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"__init__\"\n  Type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    Type \"tuple[str | tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"str\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"bool\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"tuple[tuple[int, ...], ...]\"\n        Tuple entry 1 is incorrect type\n          Type \"str | tuple[int, ...]\" is not assignable to type \"tuple[int, ...]\""
+          ]
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\mkdocs_weak_property_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\",{\"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\_src\\\\numpy\\\\hijax.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-einsum-convolution-static\\\\0-hijax.py\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\_src\\\\lax\\\\convolution.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-einsum-convolution-static\\\\1-convolution.py\"})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 5.793
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\overlay-bd343ad2a.json",
+        "overlay_reads": [
+          "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            36,
+            40,
+            36,
+            43,
+            "error",
+            "reportAttributeAccessIssue",
+            "\"hlo\" is unknown import symbol"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            385,
+            67,
+            385,
+            70,
+            "information",
+            null,
+            "Type of \"rhs\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            847,
+            33,
+            847,
+            34,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" cannot be assigned to parameter \"s\" of type \"Shape\" in function \"is_constant_shape\"\n  Type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" is not assignable to type \"Shape\"\n    \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]]\" is not assignable to \"Sequence[DimSize]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            869,
+            32,
+            869,
+            39,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never], Any]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[int], dtype[_NonObjectScalarT@__iter__]]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[int]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            24,
+            8,
+            24,
+            18,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            25,
+            6,
+            25,
+            23,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum.parser\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            185,
+            7,
+            185,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3\n  Parameter \"args\" is missing in override"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            353,
+            7,
+            353,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            492,
+            12,
+            494,
+            60,
+            "error",
+            "reportReturnType",
+            "Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to return type \"Array\"\n  Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to type \"Array\"\n    \"complex\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            24,
+            740,
+            31,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            55,
+            740,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            804,
+            22,
+            804,
+            25,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"sum\" is not a known attribute of \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            14,
+            930,
+            49,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to declared type \"tuple[ArrayLike, ...]\"\n  Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to type \"tuple[ArrayLike, ...]\"\n    \"list[Unknown]\" is not assignable to \"tuple[ArrayLike, ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            63,
+            930,
+            71,
+            "information",
+            null,
+            "Type of \"optimize\" is \"str | bool | tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            86,
+            930,
+            145,
+            "information",
+            null,
+            "Type of \"tuple(optimize) if isinstance(optimize, list) else optimize\" is \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            934,
+            16,
+            934,
+            75,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"__init__\"\n  Type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    Type \"tuple[str | tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"str\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"bool\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"tuple[tuple[int, ...], ...]\"\n        Tuple entry 1 is incorrect type\n          Type \"str | tuple[int, ...]\" is not assignable to type \"tuple[int, ...]\""
+          ]
+        ]
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 2,
+          "timeInSec": 2.232
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\probe-bd343ad2a.json",
+        "overlay_reads": null,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            16,
+            17,
+            16,
+            21,
+            "information",
+            null,
+            "Type of \"path\" is \"list[tuple[int, ...]]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            17,
+            52,
+            17,
+            56,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"list[tuple[int, ...]]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"einsum\"\n  Type \"list[tuple[int, ...]]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    \"list[tuple[int, ...]]\" is not assignable to \"str\"\n    \"list[tuple[int, ...]]\" is not assignable to \"bool\"\n    \"list[tuple[int, ...]]\" is not assignable to \"tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            19,
+            52,
+            19,
+            67,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal['not-a-path']]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"einsum\"\n  Type \"tuple[Literal['not-a-path']]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"str\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"bool\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"tuple[tuple[int, ...], ...]\"\n      Tuple entry 1 is incorrect type\n        \"Literal['not-a-path']\" is not assignable to \"tuple[int, ...]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            22,
+            17,
+            22,
+            24,
+            "information",
+            null,
+            "Type of \"flipped\" is \"Array | ndarray[tuple[Any, ...], dtype[Any]]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            23,
+            23,
+            23,
+            30,
+            "error",
+            "reportAssignmentType",
+            "Type \"Array | NDArray[Any]\" is not assignable to declared type \"Array\"\n  Type \"Array | NDArray[Any]\" is not assignable to type \"Array\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"Array\""
+          ]
+        ]
+      },
+      "cached": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\jax.json",
+      "cached_files_analyzed": 19,
+      "cached_multiset_equal": true,
+      "cached_only": [],
+      "selected_only": [],
+      "overlay_ordinary_equal": true,
+      "overlay_lost": [],
+      "overlay_added": []
+    },
+    "b57fefae2": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 14,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 5.839
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\original-b57fefae2.json",
+        "overlay_reads": null,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            36,
+            40,
+            36,
+            43,
+            "error",
+            "reportAttributeAccessIssue",
+            "\"hlo\" is unknown import symbol"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            385,
+            11,
+            385,
+            53,
+            "error",
+            "reportAssignmentType",
+            "Type \"Array | NDArray[Any]\" is not assignable to declared type \"Array\"\n  Type \"Array | NDArray[Any]\" is not assignable to type \"Array\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            847,
+            33,
+            847,
+            34,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" cannot be assigned to parameter \"s\" of type \"Shape\" in function \"is_constant_shape\"\n  Type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" is not assignable to type \"Shape\"\n    \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]]\" is not assignable to \"Sequence[DimSize]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            869,
+            32,
+            869,
+            39,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never], Any]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[int], dtype[_NonObjectScalarT@__iter__]]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[int]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            24,
+            8,
+            24,
+            18,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            25,
+            6,
+            25,
+            23,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum.parser\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            185,
+            7,
+            185,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3\n  Parameter \"args\" is missing in override"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            353,
+            7,
+            353,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            492,
+            12,
+            494,
+            60,
+            "error",
+            "reportReturnType",
+            "Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to return type \"Array\"\n  Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to type \"Array\"\n    \"complex\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            24,
+            740,
+            31,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            55,
+            740,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            804,
+            22,
+            804,
+            25,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"sum\" is not a known attribute of \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            14,
+            930,
+            49,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to declared type \"tuple[ArrayLike, ...]\"\n  Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to type \"tuple[ArrayLike, ...]\"\n    \"list[Unknown]\" is not assignable to \"tuple[ArrayLike, ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            934,
+            16,
+            934,
+            75,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"__init__\"\n  Type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    Type \"tuple[str | tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"str\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"bool\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"tuple[tuple[int, ...], ...]\"\n        Tuple entry 1 is incorrect type\n          Type \"str | tuple[int, ...]\" is not assignable to type \"tuple[int, ...]\""
+          ]
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\mkdocs_weak_property_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\",{\"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\_src\\\\numpy\\\\hijax.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-einsum-convolution-static\\\\0-hijax.py\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\_src\\\\lax\\\\convolution.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-einsum-convolution-static\\\\1-convolution.py\"})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 14,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 5.203
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\overlay-b57fefae2.json",
+        "overlay_reads": [
+          "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            36,
+            40,
+            36,
+            43,
+            "error",
+            "reportAttributeAccessIssue",
+            "\"hlo\" is unknown import symbol"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            385,
+            11,
+            385,
+            53,
+            "error",
+            "reportAssignmentType",
+            "Type \"Array | NDArray[Any]\" is not assignable to declared type \"Array\"\n  Type \"Array | NDArray[Any]\" is not assignable to type \"Array\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            385,
+            67,
+            385,
+            70,
+            "information",
+            null,
+            "Type of \"rhs\" is \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            847,
+            33,
+            847,
+            34,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" cannot be assigned to parameter \"s\" of type \"Shape\" in function \"is_constant_shape\"\n  Type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" is not assignable to type \"Shape\"\n    \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]]\" is not assignable to \"Sequence[DimSize]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            869,
+            32,
+            869,
+            39,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never], Any]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[int], dtype[_NonObjectScalarT@__iter__]]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[int]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            24,
+            8,
+            24,
+            18,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            25,
+            6,
+            25,
+            23,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum.parser\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            185,
+            7,
+            185,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3\n  Parameter \"args\" is missing in override"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            353,
+            7,
+            353,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            492,
+            12,
+            494,
+            60,
+            "error",
+            "reportReturnType",
+            "Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to return type \"Array\"\n  Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to type \"Array\"\n    \"complex\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            24,
+            740,
+            31,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            55,
+            740,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            804,
+            22,
+            804,
+            25,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"sum\" is not a known attribute of \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            14,
+            930,
+            49,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to declared type \"tuple[ArrayLike, ...]\"\n  Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to type \"tuple[ArrayLike, ...]\"\n    \"list[Unknown]\" is not assignable to \"tuple[ArrayLike, ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            63,
+            930,
+            71,
+            "information",
+            null,
+            "Type of \"optimize\" is \"str | bool | tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            86,
+            930,
+            145,
+            "information",
+            null,
+            "Type of \"tuple(optimize) if isinstance(optimize, list) else optimize\" is \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            934,
+            16,
+            934,
+            75,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"__init__\"\n  Type \"tuple[str | tuple[int, ...], ...] | str | bool | tuple[tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    Type \"tuple[str | tuple[int, ...], ...]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"str\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"bool\"\n      \"tuple[str | tuple[int, ...], ...]\" is not assignable to \"tuple[tuple[int, ...], ...]\"\n        Tuple entry 1 is incorrect type\n          Type \"str | tuple[int, ...]\" is not assignable to type \"tuple[int, ...]\""
+          ]
+        ]
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 2,
+          "timeInSec": 1.882
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\probe-b57fefae2.json",
+        "overlay_reads": null,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            16,
+            17,
+            16,
+            21,
+            "information",
+            null,
+            "Type of \"path\" is \"list[tuple[int, ...]]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            17,
+            52,
+            17,
+            56,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"list[tuple[int, ...]]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"einsum\"\n  Type \"list[tuple[int, ...]]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    \"list[tuple[int, ...]]\" is not assignable to \"str\"\n    \"list[tuple[int, ...]]\" is not assignable to \"bool\"\n    \"list[tuple[int, ...]]\" is not assignable to \"tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            19,
+            52,
+            19,
+            67,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal['not-a-path']]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"einsum\"\n  Type \"tuple[Literal['not-a-path']]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"str\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"bool\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"tuple[tuple[int, ...], ...]\"\n      Tuple entry 1 is incorrect type\n        \"Literal['not-a-path']\" is not assignable to \"tuple[int, ...]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            22,
+            17,
+            22,
+            24,
+            "information",
+            null,
+            "Type of \"flipped\" is \"Array | ndarray[tuple[Any, ...], dtype[Any]]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            23,
+            23,
+            23,
+            30,
+            "error",
+            "reportAssignmentType",
+            "Type \"Array | NDArray[Any]\" is not assignable to declared type \"Array\"\n  Type \"Array | NDArray[Any]\" is not assignable to type \"Array\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"Array\""
+          ]
+        ]
+      },
+      "cached": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\jax.json",
+      "cached_files_analyzed": 19,
+      "cached_multiset_equal": true,
+      "cached_only": [],
+      "selected_only": [],
+      "overlay_ordinary_equal": true,
+      "overlay_lost": [],
+      "overlay_added": []
+    },
+    "2981f9f1c": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 5.903
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\original-2981f9f1c.json",
+        "overlay_reads": null,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            36,
+            40,
+            36,
+            43,
+            "error",
+            "reportAttributeAccessIssue",
+            "\"hlo\" is unknown import symbol"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            385,
+            11,
+            385,
+            53,
+            "error",
+            "reportAssignmentType",
+            "Type \"Array | NDArray[Any]\" is not assignable to declared type \"Array\"\n  Type \"Array | NDArray[Any]\" is not assignable to type \"Array\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            847,
+            33,
+            847,
+            34,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" cannot be assigned to parameter \"s\" of type \"Shape\" in function \"is_constant_shape\"\n  Type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" is not assignable to type \"Shape\"\n    \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]]\" is not assignable to \"Sequence[DimSize]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            869,
+            32,
+            869,
+            39,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never], Any]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[int], dtype[_NonObjectScalarT@__iter__]]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[int]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            24,
+            8,
+            24,
+            18,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            25,
+            6,
+            25,
+            23,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum.parser\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            185,
+            7,
+            185,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3\n  Parameter \"args\" is missing in override"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            353,
+            7,
+            353,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            492,
+            12,
+            494,
+            60,
+            "error",
+            "reportReturnType",
+            "Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to return type \"Array\"\n  Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to type \"Array\"\n    \"complex\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            24,
+            740,
+            31,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            55,
+            740,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            804,
+            22,
+            804,
+            25,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"sum\" is not a known attribute of \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            14,
+            930,
+            49,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to declared type \"tuple[ArrayLike, ...]\"\n  Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to type \"tuple[ArrayLike, ...]\"\n    \"list[Unknown]\" is not assignable to \"tuple[ArrayLike, ...]\""
+          ]
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\mkdocs_weak_property_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\",{\"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\_src\\\\numpy\\\\hijax.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-einsum-convolution-static\\\\0-hijax.py\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\_src\\\\lax\\\\convolution.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-einsum-convolution-static\\\\1-convolution.py\"})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 13,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 5.948
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\overlay-2981f9f1c.json",
+        "overlay_reads": [
+          "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+          "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py"
+        ],
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            36,
+            40,
+            36,
+            43,
+            "error",
+            "reportAttributeAccessIssue",
+            "\"hlo\" is unknown import symbol"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            385,
+            11,
+            385,
+            53,
+            "error",
+            "reportAssignmentType",
+            "Type \"Array | NDArray[Any]\" is not assignable to declared type \"Array\"\n  Type \"Array | NDArray[Any]\" is not assignable to type \"Array\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            385,
+            67,
+            385,
+            70,
+            "information",
+            null,
+            "Type of \"rhs\" is \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            847,
+            33,
+            847,
+            34,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" cannot be assigned to parameter \"s\" of type \"Shape\" in function \"is_constant_shape\"\n  Type \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Unknown\" is not assignable to type \"Shape\"\n    \"ndarray[_AnyShape, dtype[signedinteger[_64Bit]]]\" is not assignable to \"Sequence[DimSize]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax\\convolution.py",
+            869,
+            32,
+            869,
+            39,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"_Array[tuple[int, int], signedinteger[_64Bit]] | Unknown\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never], Any]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[Never, Never, Never, Never, Never, Never, Never, Never, Never]\"\n      Could not bind method \"__iter__\" because \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to parameter \"self\"\n        \"ndarray[tuple[int, int], dtype[signedinteger[_64Bit]]]\" is not assignable to \"ndarray[tuple[int], dtype[_NonObjectScalarT@__iter__]]\"\n          Type parameter \"_ShapeT_co@ndarray\" is covariant, but \"tuple[int, int]\" is not a subtype of \"tuple[int]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            24,
+            8,
+            24,
+            18,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            25,
+            6,
+            25,
+            23,
+            "error",
+            "reportMissingImports",
+            "Import \"opt_einsum.parser\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            185,
+            7,
+            185,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3\n  Parameter \"args\" is missing in override"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            353,
+            7,
+            353,
+            13,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"expand\" overrides class \"HiPrim\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            492,
+            12,
+            494,
+            60,
+            "error",
+            "reportReturnType",
+            "Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to return type \"Array\"\n  Type \"ArrayLike | TypedNdArray | Tracer[Unknown] | Unknown | Any\" is not assignable to type \"Array\"\n    \"complex\" is not assignable to \"Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            24,
+            740,
+            31,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            740,
+            55,
+            740,
+            62,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"Array | Unknown | None\" cannot be assigned to parameter \"pred\" of type \"ArrayLike\" in function \"select\"\n  Type \"Array | Unknown | None\" is not assignable to type \"ArrayLike\"\n    Type \"None\" is not assignable to type \"ArrayLike\"\n      \"None\" is not assignable to \"Array\"\n      \"None\" is not assignable to \"ndarray[_AnyShape, dtype[Any]]\"\n      \"None\" is not assignable to \"numpy.bool[builtins.bool]\"\n      \"None\" is not assignable to \"number[Any, int | float | complex]\"\n      \"None\" is not assignable to \"bool\"\n      \"None\" is not assignable to \"int\"\n  ..."
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            804,
+            22,
+            804,
+            25,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"sum\" is not a known attribute of \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            14,
+            930,
+            49,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to declared type \"tuple[ArrayLike, ...]\"\n  Type \"tuple[Unknown, ...] | Unknown | list[Unknown]\" is not assignable to type \"tuple[ArrayLike, ...]\"\n    \"list[Unknown]\" is not assignable to \"tuple[ArrayLike, ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            63,
+            930,
+            71,
+            "information",
+            null,
+            "Type of \"optimize\" is \"str | bool | tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\numpy\\hijax.py",
+            930,
+            86,
+            930,
+            145,
+            "information",
+            null,
+            "Type of \"tuple(optimize) if isinstance(optimize, list) else optimize\" is \"tuple[Unknown, ...] | str | bool | tuple[tuple[int, ...], ...]\""
+          ]
+        ]
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py"
+        ],
+        "exit": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 0,
+          "informationCount": 2,
+          "timeInSec": 1.819
+        },
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-einsum-convolution-static\\probe-2981f9f1c.json",
+        "overlay_reads": null,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            16,
+            17,
+            16,
+            21,
+            "information",
+            null,
+            "Type of \"path\" is \"list[tuple[int, ...]]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            17,
+            52,
+            17,
+            56,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"list[tuple[int, ...]]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"einsum\"\n  Type \"list[tuple[int, ...]]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    \"list[tuple[int, ...]]\" is not assignable to \"str\"\n    \"list[tuple[int, ...]]\" is not assignable to \"bool\"\n    \"list[tuple[int, ...]]\" is not assignable to \"tuple[tuple[int, ...], ...]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            19,
+            52,
+            19,
+            67,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal['not-a-path']]\" cannot be assigned to parameter \"optimize\" of type \"str | bool | tuple[tuple[int, ...], ...]\" in function \"einsum\"\n  Type \"tuple[Literal['not-a-path']]\" is not assignable to type \"str | bool | tuple[tuple[int, ...], ...]\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"str\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"bool\"\n    \"tuple[Literal['not-a-path']]\" is not assignable to \"tuple[tuple[int, ...], ...]\"\n      Tuple entry 1 is incorrect type\n        \"Literal['not-a-path']\" is not assignable to \"tuple[int, ...]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            22,
+            17,
+            22,
+            24,
+            "information",
+            null,
+            "Type of \"flipped\" is \"Array | ndarray[tuple[Any, ...], dtype[Any]]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_einsum_convolution_static_probe.py",
+            23,
+            23,
+            23,
+            30,
+            "error",
+            "reportAssignmentType",
+            "Type \"Array | NDArray[Any]\" is not assignable to declared type \"Array\"\n  Type \"Array | NDArray[Any]\" is not assignable to type \"Array\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"Array\""
+          ]
+        ]
+      },
+      "cached": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\jax.json",
+      "cached_files_analyzed": 19,
+      "cached_multiset_equal": true,
+      "cached_only": [],
+      "selected_only": [],
+      "overlay_ordinary_equal": true,
+      "overlay_lost": [],
+      "overlay_added": []
+    }
+  }
+}

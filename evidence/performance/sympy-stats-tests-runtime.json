@@ -1,0 +1,146 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\tests\\test_joint_rv.py": "0a8263f1a7e729605ec871dafd86a41994331bad5afa1d7a9e7a6bbab3c04137",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\tests\\test_symbolic_probability.py": "4da0851f70d5d272b4b7cd7ea94ca47d15534b7b9569c5dc4d081c67051d04dd",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\stats\\symbolic_probability.py": "e08f490596d71b276ce16bd67b313bd13f6faebeb1aa1a1fe745bd3f968bd3cb"
+  },
+  "optional_sampling_libraries": {
+    "numpy": false,
+    "scipy": false,
+    "pymc": false
+  },
+  "original_tests": {
+    "test_JointRV": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.322,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.092
+    },
+    "test_sample_seed": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.004,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.019
+    },
+    "test_literal_probability": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 4.775,
+      "instrumented": "passed",
+      "instrumented_seconds": 2.46
+    }
+  },
+  "joint_fixture_subtractions": [
+    {
+      "line": 289,
+      "left": {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "value": "x[1] - x[1]**2/2"
+      },
+      "right": {
+        "type": "sympy.core.mul.Mul",
+        "is_expr": true,
+        "value": "x[2]**2/2"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "value": "-x[1]**2/2 + x[1] - x[2]**2/2"
+      }
+    },
+    {
+      "line": 289,
+      "left": {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "value": "-x[1]**2/2 + x[1] - x[2]**2/2"
+      },
+      "right": {
+        "type": "sympy.core.numbers.Half",
+        "is_expr": true,
+        "value": "1/2"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "value": "-x[1]**2/2 + x[1] - x[2]**2/2 - 1/2"
+      }
+    },
+    {
+      "line": 371,
+      "left": {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "value": "x[1] - x[1]**2/2"
+      },
+      "right": {
+        "type": "sympy.core.mul.Mul",
+        "is_expr": true,
+        "value": "x[2]**2/2"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "value": "-x[1]**2/2 + x[1] - x[2]**2/2"
+      }
+    },
+    {
+      "line": 371,
+      "left": {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "value": "-x[1]**2/2 + x[1] - x[2]**2/2"
+      },
+      "right": {
+        "type": "sympy.core.numbers.Half",
+        "is_expr": true,
+        "value": "1/2"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "value": "-x[1]**2/2 + x[1] - x[2]**2/2 - 1/2"
+      }
+    }
+  ],
+  "expectation_receivers": [
+    {
+      "line": 31,
+      "receiver": {
+        "type": "sympy.stats.symbolic_probability.Expectation",
+        "is_expr": true,
+        "value": "Expectation(X)"
+      },
+      "result": {
+        "type": "sympy.core.numbers.Integer",
+        "is_expr": true,
+        "value": "2"
+      }
+    },
+    {
+      "line": 33,
+      "receiver": {
+        "type": "sympy.stats.symbolic_probability.Expectation",
+        "is_expr": true,
+        "value": "Expectation(X**2)"
+      },
+      "result": {
+        "type": "sympy.core.numbers.Integer",
+        "is_expr": true,
+        "value": "13"
+      }
+    }
+  ],
+  "constructed_controls": {
+    "tuple_minus_expr": "unsupported operand type(s) for -: 'Tuple' and 'Symbol'",
+    "non_random_expectation": "'One' object has no attribute 'evaluate_integral'"
+  },
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test functions are called directly, not through the whole pytest suite.",
+    "The optional numpy, scipy, and pymc sampling libraries are absent, so test_sample_seed executes its original PDF setup but skips all actual sampling branches.",
+    "Expr.__sub__ and Expectation.evaluate_integral are wrapped in memory only for the instrumented run; the wrappers call original implementations without reevaluating operands or receivers.",
+    "Tuple minus Expr and Expectation of a non-random value are constructed controls; neither appears as the receiver or operand at the four warned fixed-fixture sites."
+  ]
+}

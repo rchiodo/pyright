@@ -1,0 +1,107 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_pandas-stubs_venv\\Scripts\\python.exe",
+  "pandas": "3.1.1",
+  "numpy": "2.4.6",
+  "valid_series_dtype": "timedelta64[us]",
+  "integer_series_dtype": "int64",
+  "array_dtype": "timedelta64[s]",
+  "index_dtype": "timedelta64[us]",
+  "cases": {
+    "array_floor_method": {
+      "valid_type": "Series",
+      "valid_dtype": "int64",
+      "valid_values": [
+        "1",
+        "1",
+        "1"
+      ],
+      "integer_exception": "UFuncTypeError",
+      "downstream_exception": "unsupported operand type(s) for +: 'int' and 'str'"
+    },
+    "index_floor_operator": {
+      "valid_type": "Series",
+      "valid_dtype": "int64",
+      "valid_values": [
+        "1",
+        "1",
+        "1"
+      ],
+      "integer_exception": "UFuncTypeError",
+      "downstream_exception": "unsupported operand type(s) for +: 'int' and 'str'"
+    },
+    "index_floor_method": {
+      "valid_type": "Series",
+      "valid_dtype": "int64",
+      "valid_values": [
+        "1",
+        "1",
+        "1"
+      ],
+      "integer_exception": "UFuncTypeError",
+      "downstream_exception": "unsupported operand type(s) for +: 'int' and 'str'"
+    },
+    "array_true_method": {
+      "valid_type": "Series",
+      "valid_dtype": "float64",
+      "valid_values": [
+        "1.0",
+        "1.0",
+        "1.0"
+      ],
+      "integer_exception": "UFuncTypeError",
+      "downstream_exception": "unsupported operand type(s) for +: 'int' and 'str'"
+    },
+    "array_div_method": {
+      "valid_type": "Series",
+      "valid_dtype": "float64",
+      "valid_values": [
+        "1.0",
+        "1.0",
+        "1.0"
+      ],
+      "integer_exception": "UFuncTypeError",
+      "downstream_exception": "unsupported operand type(s) for +: 'int' and 'str'"
+    },
+    "index_true_operator": {
+      "valid_type": "Series",
+      "valid_dtype": "float64",
+      "valid_values": [
+        "1.0",
+        "1.0",
+        "1.0"
+      ],
+      "integer_exception": "UFuncTypeError",
+      "downstream_exception": "unsupported operand type(s) for +: 'int' and 'str'"
+    },
+    "index_true_method": {
+      "valid_type": "Series",
+      "valid_dtype": "float64",
+      "valid_values": [
+        "1.0",
+        "1.0",
+        "1.0"
+      ],
+      "integer_exception": "UFuncTypeError",
+      "downstream_exception": "unsupported operand type(s) for +: 'int' and 'str'"
+    },
+    "index_div_method": {
+      "valid_type": "Series",
+      "valid_dtype": "float64",
+      "valid_values": [
+        "1.0",
+        "1.0",
+        "1.0"
+      ],
+      "integer_exception": "UFuncTypeError",
+      "downstream_exception": "unsupported operand type(s) for +: 'int' and 'str'"
+    }
+  },
+  "minimal_consumer": {
+    "type": "TypeError",
+    "line": 14,
+    "message": "unsupported operand type(s) for +: 'int' and 'str'"
+  },
+  "minimal_operator_returns_normally": true,
+  "limitations": "Constructed values, not the original test fixture execution; downstream TypeError is executed after each successful operation."
+}

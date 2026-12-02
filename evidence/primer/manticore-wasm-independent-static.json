@@ -1,0 +1,1466 @@
+{
+  "ids": [
+    122,
+    123,
+    135
+  ],
+  "project": "manticore",
+  "revision": "cdf6c4b49603cc1d70a09cabe74e0f786df1e13f",
+  "status": "",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+  "source_sha256": "8366b99b1c596679ccbff742d683c2864def4e47741b96eb0d3ab73996110fd4",
+  "runs": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+        "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 20,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 2.746
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"decode_module\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 51,
+              "character": 17
+            },
+            "end": {
+              "line": 51,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"Section\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 51,
+              "character": 32
+            },
+            "end": {
+              "line": 51,
+              "character": 39
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Import \"wasm.wasmtypes\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 52,
+              "character": 5
+            },
+            "end": {
+              "line": 52,
+              "character": 19
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 566,
+              "character": 8
+            },
+            "end": {
+              "line": 566,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"list[BitVecExtract | BitVec | bytes | Unknown]\" cannot be assigned to parameter \"data\" of type \"str | Sequence[int] | Sequence[bytes]\" in function \"write_bytes\"\n  Type \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to type \"str | Sequence[int] | Sequence[bytes]\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"str\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"Sequence[int]\"\n      Type parameter \"_T_co@Sequence\" is covariant, but \"BitVecExtract | BitVec | bytes | Unknown\" is not a subtype of \"int\"\n        Type \"BitVecExtract | BitVec | bytes | Unknown\" is not assignable to type \"int\"\n          \"bytes\" is not assignable to \"int\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"Sequence[bytes]\"\n      Type parameter \"_T_co@Sequence\" is covariant, but \"BitVecExtract | BitVec | bytes | Unknown\" is not a subtype of \"bytes\"\n  ...",
+          "range": {
+            "start": {
+              "line": 624,
+              "character": 31
+            },
+            "end": {
+              "line": 624,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Type \"BitVecConcat | Unknown | Literal[0]\" is not assignable to return type \"int\"\n  Type \"BitVecConcat | Unknown | Literal[0]\" is not assignable to type \"int\"\n    \"BitVecConcat\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 648,
+              "character": 15
+            },
+            "end": {
+              "line": 650,
+              "character": 9
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 813,
+              "character": 22
+            },
+            "end": {
+              "line": 813,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 837,
+              "character": 8
+            },
+            "end": {
+              "line": 837,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 851,
+              "character": 22
+            },
+            "end": {
+              "line": 851,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"list[StackItem]\" cannot be assigned to parameter \"values\" of type \"List[Value]\" in function \"allocate\"\n  \"list[StackItem]\" is not assignable to \"List[Value]\"\n    Type parameter \"_T@list\" is invariant, but \"StackItem\" is not the same as \"Value\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 908,
+              "character": 50
+            },
+            "end": {
+              "line": 908,
+              "character": 54
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  Type \"Unknown | None\" is not assignable to type \"State\"\n    \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 1259,
+              "character": 22
+            },
+            "end": {
+              "line": 1259,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"inst\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1329,
+              "character": 55
+            },
+            "end": {
+              "line": 1329,
+              "character": 59
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Type \"StackItem | Unknown | None\" is not assignable to declared type \"Label\"\n  Type \"StackItem | Unknown | None\" is not assignable to type \"Label\"\n    \"F32\" is not assignable to \"Label\"",
+          "range": {
+            "start": {
+              "line": 1520,
+              "character": 23
+            },
+            "end": {
+              "line": 1520,
+              "character": 56
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Invalid conditional operand of type \"bool | BoolEqual | Unknown\"\n  Method __bool__ for type \"BoolEqual\" returns type \"int | bool\" rather than \"bool\"",
+          "range": {
+            "start": {
+              "line": 1607,
+              "character": 15
+            },
+            "end": {
+              "line": 1607,
+              "character": 32
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1669,
+              "character": 11
+            },
+            "end": {
+              "line": 1669,
+              "character": 22
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"StackItem | Unknown | Self@I32\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"StackItem | Unknown | I32*\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"F32\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 1669,
+              "character": 11
+            },
+            "end": {
+              "line": 1669,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1671,
+              "character": 12
+            },
+            "end": {
+              "line": 1671,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"StackItem | Unknown | Self@I32\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"StackItem | Unknown | I32*\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"F32\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 1671,
+              "character": 12
+            },
+            "end": {
+              "line": 1671,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 1751,
+              "character": 8
+            },
+            "end": {
+              "line": 1751,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Function with declared return type \"FuncAddr\" must return value on all code paths\n  \"None\" is not assignable to \"FuncAddr\"",
+          "range": {
+            "start": {
+              "line": 1950,
+              "character": 9
+            },
+            "end": {
+              "line": 1950,
+              "character": 17
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "122": 1,
+        "123": 1,
+        "135": 0
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+        "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 20,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.182
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"decode_module\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 51,
+              "character": 17
+            },
+            "end": {
+              "line": 51,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"Section\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 51,
+              "character": 32
+            },
+            "end": {
+              "line": 51,
+              "character": 39
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Import \"wasm.wasmtypes\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 52,
+              "character": 5
+            },
+            "end": {
+              "line": 52,
+              "character": 19
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 566,
+              "character": 8
+            },
+            "end": {
+              "line": 566,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"list[BitVecExtract | BitVec | bytes | Unknown]\" cannot be assigned to parameter \"data\" of type \"str | Sequence[int] | Sequence[bytes]\" in function \"write_bytes\"\n  Type \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to type \"str | Sequence[int] | Sequence[bytes]\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"str\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"Sequence[int]\"\n      Type parameter \"_T_co@Sequence\" is covariant, but \"BitVecExtract | BitVec | bytes | Unknown\" is not a subtype of \"int\"\n        Type \"BitVecExtract | BitVec | bytes | Unknown\" is not assignable to type \"int\"\n          \"bytes\" is not assignable to \"int\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"Sequence[bytes]\"\n      Type parameter \"_T_co@Sequence\" is covariant, but \"BitVecExtract | BitVec | bytes | Unknown\" is not a subtype of \"bytes\"\n  ...",
+          "range": {
+            "start": {
+              "line": 624,
+              "character": 31
+            },
+            "end": {
+              "line": 624,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Type \"BitVecConcat | Unknown | Literal[0]\" is not assignable to return type \"int\"\n  Type \"BitVecConcat | Unknown | Literal[0]\" is not assignable to type \"int\"\n    \"BitVecConcat\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 648,
+              "character": 15
+            },
+            "end": {
+              "line": 650,
+              "character": 9
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 813,
+              "character": 22
+            },
+            "end": {
+              "line": 813,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 837,
+              "character": 8
+            },
+            "end": {
+              "line": 837,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 851,
+              "character": 22
+            },
+            "end": {
+              "line": 851,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"list[StackItem]\" cannot be assigned to parameter \"values\" of type \"List[Value]\" in function \"allocate\"\n  \"list[StackItem]\" is not assignable to \"List[Value]\"\n    Type parameter \"_T@list\" is invariant, but \"StackItem\" is not the same as \"Value\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 908,
+              "character": 50
+            },
+            "end": {
+              "line": 908,
+              "character": 54
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  Type \"Unknown | None\" is not assignable to type \"State\"\n    \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 1259,
+              "character": 22
+            },
+            "end": {
+              "line": 1259,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"inst\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1329,
+              "character": 55
+            },
+            "end": {
+              "line": 1329,
+              "character": 59
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Type \"StackItem | Unknown | None\" is not assignable to declared type \"Label\"\n  Type \"StackItem | Unknown | None\" is not assignable to type \"Label\"\n    \"F32\" is not assignable to \"Label\"",
+          "range": {
+            "start": {
+              "line": 1520,
+              "character": 23
+            },
+            "end": {
+              "line": 1520,
+              "character": 56
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Invalid conditional operand of type \"bool | BoolEqual | Unknown\"\n  Method __bool__ for type \"BoolEqual\" returns type \"int | bool\" rather than \"bool\"",
+          "range": {
+            "start": {
+              "line": 1607,
+              "character": 15
+            },
+            "end": {
+              "line": 1607,
+              "character": 32
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1669,
+              "character": 11
+            },
+            "end": {
+              "line": 1669,
+              "character": 22
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"StackItem | Unknown | Self@I32\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"StackItem | Unknown | I32*\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"F32\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 1669,
+              "character": 11
+            },
+            "end": {
+              "line": 1669,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1671,
+              "character": 12
+            },
+            "end": {
+              "line": 1671,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"StackItem | Unknown | Self@I32\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"StackItem | Unknown | I32*\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"F32\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 1671,
+              "character": 12
+            },
+            "end": {
+              "line": 1671,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 1751,
+              "character": 8
+            },
+            "end": {
+              "line": 1751,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Function with declared return type \"FuncAddr\" must return value on all code paths\n  \"None\" is not assignable to \"FuncAddr\"",
+          "range": {
+            "start": {
+              "line": 1950,
+              "character": 9
+            },
+            "end": {
+              "line": 1950,
+              "character": 17
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "122": 1,
+        "123": 1,
+        "135": 0
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+        "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 21,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.08
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"decode_module\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 51,
+              "character": 17
+            },
+            "end": {
+              "line": 51,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"Section\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 51,
+              "character": 32
+            },
+            "end": {
+              "line": 51,
+              "character": 39
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Import \"wasm.wasmtypes\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 52,
+              "character": 5
+            },
+            "end": {
+              "line": 52,
+              "character": 19
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 566,
+              "character": 8
+            },
+            "end": {
+              "line": 566,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"list[BitVecExtract | BitVec | bytes | Unknown]\" cannot be assigned to parameter \"data\" of type \"str | Sequence[int] | Sequence[bytes]\" in function \"write_bytes\"\n  Type \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to type \"str | Sequence[int] | Sequence[bytes]\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"str\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"Sequence[int]\"\n      Type parameter \"_T_co@Sequence\" is covariant, but \"BitVecExtract | BitVec | bytes | Unknown\" is not a subtype of \"int\"\n        Type \"BitVecExtract | BitVec | bytes | Unknown\" is not assignable to type \"int\"\n          \"bytes\" is not assignable to \"int\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"Sequence[bytes]\"\n      Type parameter \"_T_co@Sequence\" is covariant, but \"BitVecExtract | BitVec | bytes | Unknown\" is not a subtype of \"bytes\"\n  ...",
+          "range": {
+            "start": {
+              "line": 624,
+              "character": 31
+            },
+            "end": {
+              "line": 624,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Type \"BitVecConcat | Unknown | Literal[0]\" is not assignable to return type \"int\"\n  Type \"BitVecConcat | Unknown | Literal[0]\" is not assignable to type \"int\"\n    \"BitVecConcat\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 648,
+              "character": 15
+            },
+            "end": {
+              "line": 650,
+              "character": 9
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Type \"list[int]\" is not assignable to return type \"List[int | bytes]\"\n  \"list[int]\" is not assignable to \"List[int | bytes]\"\n    Type parameter \"_T@list\" is invariant, but \"int\" is not the same as \"int | bytes\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 663,
+              "character": 15
+            },
+            "end": {
+              "line": 663,
+              "character": 16
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 813,
+              "character": 22
+            },
+            "end": {
+              "line": 813,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 837,
+              "character": 8
+            },
+            "end": {
+              "line": 837,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 851,
+              "character": 22
+            },
+            "end": {
+              "line": 851,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"list[StackItem]\" cannot be assigned to parameter \"values\" of type \"List[Value]\" in function \"allocate\"\n  \"list[StackItem]\" is not assignable to \"List[Value]\"\n    Type parameter \"_T@list\" is invariant, but \"StackItem\" is not the same as \"Value\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 908,
+              "character": 50
+            },
+            "end": {
+              "line": 908,
+              "character": 54
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  Type \"Unknown | None\" is not assignable to type \"State\"\n    \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 1259,
+              "character": 22
+            },
+            "end": {
+              "line": 1259,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"inst\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1329,
+              "character": 55
+            },
+            "end": {
+              "line": 1329,
+              "character": 59
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Type \"StackItem | Unknown | None\" is not assignable to declared type \"Label\"\n  Type \"StackItem | Unknown | None\" is not assignable to type \"Label\"\n    \"F32\" is not assignable to \"Label\"",
+          "range": {
+            "start": {
+              "line": 1520,
+              "character": 23
+            },
+            "end": {
+              "line": 1520,
+              "character": 56
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Invalid conditional operand of type \"bool | BoolEqual | Unknown\"\n  Method __bool__ for type \"BoolEqual\" returns type \"int | bool\" rather than \"bool\"",
+          "range": {
+            "start": {
+              "line": 1607,
+              "character": 15
+            },
+            "end": {
+              "line": 1607,
+              "character": 32
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1669,
+              "character": 11
+            },
+            "end": {
+              "line": 1669,
+              "character": 22
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"StackItem | Unknown\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"StackItem | Unknown\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"F32\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 1669,
+              "character": 11
+            },
+            "end": {
+              "line": 1669,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1671,
+              "character": 12
+            },
+            "end": {
+              "line": 1671,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"StackItem | Unknown\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"StackItem | Unknown\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"F32\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 1671,
+              "character": 12
+            },
+            "end": {
+              "line": 1671,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 1751,
+              "character": 8
+            },
+            "end": {
+              "line": 1751,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Function with declared return type \"FuncAddr\" must return value on all code paths\n  \"None\" is not assignable to \"FuncAddr\"",
+          "range": {
+            "start": {
+              "line": 1950,
+              "character": 9
+            },
+            "end": {
+              "line": 1950,
+              "character": 17
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "122": 1,
+        "123": 1,
+        "135": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+        "Q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 21,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 2.677
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"decode_module\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 51,
+              "character": 17
+            },
+            "end": {
+              "line": 51,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"Section\" is unknown import symbol",
+          "range": {
+            "start": {
+              "line": 51,
+              "character": 32
+            },
+            "end": {
+              "line": 51,
+              "character": 39
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Import \"wasm.wasmtypes\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 52,
+              "character": 5
+            },
+            "end": {
+              "line": 52,
+              "character": 19
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 566,
+              "character": 8
+            },
+            "end": {
+              "line": 566,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"list[BitVecExtract | BitVec | bytes | Unknown]\" cannot be assigned to parameter \"data\" of type \"str | Sequence[int] | Sequence[bytes]\" in function \"write_bytes\"\n  Type \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to type \"str | Sequence[int] | Sequence[bytes]\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"str\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"Sequence[int]\"\n      Type parameter \"_T_co@Sequence\" is covariant, but \"BitVecExtract | BitVec | bytes | Unknown\" is not a subtype of \"int\"\n        Type \"BitVecExtract | BitVec | bytes | Unknown\" is not assignable to type \"int\"\n          \"bytes\" is not assignable to \"int\"\n    \"list[BitVecExtract | BitVec | bytes | Unknown]\" is not assignable to \"Sequence[bytes]\"\n      Type parameter \"_T_co@Sequence\" is covariant, but \"BitVecExtract | BitVec | bytes | Unknown\" is not a subtype of \"bytes\"\n  ...",
+          "range": {
+            "start": {
+              "line": 624,
+              "character": 31
+            },
+            "end": {
+              "line": 624,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Type \"BitVecConcat | Unknown | Literal[0]\" is not assignable to return type \"int\"\n  Type \"BitVecConcat | Unknown | Literal[0]\" is not assignable to type \"int\"\n    \"BitVecConcat\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 648,
+              "character": 15
+            },
+            "end": {
+              "line": 650,
+              "character": 9
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Type \"list[int]\" is not assignable to return type \"List[int | bytes]\"\n  \"list[int]\" is not assignable to \"List[int | bytes]\"\n    Type parameter \"_T@list\" is invariant, but \"int\" is not the same as \"int | bytes\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 663,
+              "character": 15
+            },
+            "end": {
+              "line": 663,
+              "character": 16
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 813,
+              "character": 22
+            },
+            "end": {
+              "line": 813,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 837,
+              "character": 8
+            },
+            "end": {
+              "line": 837,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 851,
+              "character": 22
+            },
+            "end": {
+              "line": 851,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"list[StackItem]\" cannot be assigned to parameter \"values\" of type \"List[Value]\" in function \"allocate\"\n  \"list[StackItem]\" is not assignable to \"List[Value]\"\n    Type parameter \"_T@list\" is invariant, but \"StackItem\" is not the same as \"Value\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 908,
+              "character": 50
+            },
+            "end": {
+              "line": 908,
+              "character": 54
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Cannot assign to attribute \"_state\" for class \"ModuleInstance*\"\n  Type \"Unknown | None\" is not assignable to type \"State\"\n    \"None\" is not assignable to \"State\"",
+          "range": {
+            "start": {
+              "line": 1259,
+              "character": 22
+            },
+            "end": {
+              "line": 1259,
+              "character": 35
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "\"inst\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1329,
+              "character": 55
+            },
+            "end": {
+              "line": 1329,
+              "character": 59
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Type \"StackItem | Unknown | None\" is not assignable to declared type \"Label\"\n  Type \"StackItem | Unknown | None\" is not assignable to type \"Label\"\n    \"F32\" is not assignable to \"Label\"",
+          "range": {
+            "start": {
+              "line": 1520,
+              "character": 23
+            },
+            "end": {
+              "line": 1520,
+              "character": 56
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Invalid conditional operand of type \"bool | BoolEqual | Unknown\"\n  Method __bool__ for type \"BoolEqual\" returns type \"int | bool\" rather than \"bool\"",
+          "range": {
+            "start": {
+              "line": 1607,
+              "character": 15
+            },
+            "end": {
+              "line": 1607,
+              "character": 32
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1669,
+              "character": 11
+            },
+            "end": {
+              "line": 1669,
+              "character": 22
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"StackItem | Unknown\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"StackItem | Unknown\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"F32\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 1669,
+              "character": 11
+            },
+            "end": {
+              "line": 1669,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1671,
+              "character": 12
+            },
+            "end": {
+              "line": 1671,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Argument of type \"StackItem | Unknown\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"StackItem | Unknown\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"F32\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 1671,
+              "character": 12
+            },
+            "end": {
+              "line": 1671,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Method \"__setstate__\" overrides class \"Eventful\" in an incompatible manner\n  Return type mismatch: base method returns type \"Literal[True]\", override returns type \"None\"\n    \"None\" is not assignable to \"Literal[True]\"",
+          "range": {
+            "start": {
+              "line": 1751,
+              "character": 8
+            },
+            "end": {
+              "line": 1751,
+              "character": 20
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\manticore\\manticore\\wasm\\structure.py",
+          "severity": "error",
+          "message": "Function with declared return type \"FuncAddr\" must return value on all code paths\n  \"None\" is not assignable to \"FuncAddr\"",
+          "range": {
+            "start": {
+              "line": 1950,
+              "character": 9
+            },
+            "end": {
+              "line": 1950,
+              "character": 17
+            }
+          },
+          "rule": "reportReturnType"
+        }
+      ],
+      "target_matches": {
+        "122": 1,
+        "123": 1,
+        "135": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    }
+  },
+  "parent_to_change": {
+    "removed": 2,
+    "added": 3
+  }
+}

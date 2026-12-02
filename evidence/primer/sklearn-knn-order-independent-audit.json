@@ -1,0 +1,43 @@
+{
+  "ids": [
+    529,
+    748,
+    749,
+    751
+  ],
+  "category": "verified-expected",
+  "qualification": "The new builtins.bool alternative is a real invalid mask for a statically accepted unusual float subclass, so these are locally correct conservative index checks. Ordinary tested masks are ndarrays, and the later reported indexing operations are preceded by another failing operation for the witnessed builtins-bool paths. They are redundant at runtime in that scope, not four independently reached bugs.",
+  "exact_parent_change_68_file_multisets_preserved": true,
+  "independent_four_build_marker_controls_accepted": true,
+  "candidate_mask_reveals_add_builtin_bool": true,
+  "guard_removes_five_bool_errors_but_changes_another_explanation": true,
+  "original_675_file_endpoint_outputs_verified": true,
+  "record_529_old_argument_warning_persists_as_record_750": true,
+  "first_line_change_for_four_records": {
+    "added": 4,
+    "removed": 1
+  },
+  "ordinary_test_case_visits": {
+    "288": 24,
+    "302": 24,
+    "319": 66,
+    "340": 12,
+    "359": 28
+  },
+  "constructed_failure_lines": [
+    288,
+    315,
+    324
+  ],
+  "runtime_and_fixture_limitations": [
+    "Original KNN, mask and parameter-constraint methods were source-extracted, with validation, class plumbing and distances substituted.",
+    "The accepted float subclasses intentionally override NumPy equality and are stateful.",
+    "The repaired-private-state case deliberately changes _valid_mask after fit.",
+    "No full scikit-learn import or pytest ran; these traces do not exhaust arbitrary dynamic mutation."
+  ],
+  "evidence": [
+    "sklearn-knn-order-independent-replay.json",
+    "sklearn-knn-order-independent-runtime.json",
+    "sklearn-knn-mask-audit.json"
+  ]
+}

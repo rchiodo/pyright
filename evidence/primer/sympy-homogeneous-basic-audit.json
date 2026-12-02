@@ -1,0 +1,1465 @@
+{
+  "ids": [
+    2591,
+    2686,
+    2451,
+    2452
+  ],
+  "project_revision": "9b056230e0dba5ba4b2ce3dd4f8bea513a0963dc",
+  "python_version": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\ode.py",
+  "source_sha256": "9f1ca3b45b89f0094c7f5f8050c1ce1c63b9189d40d4ab19ff4c91feef3ddd29",
+  "bivariate_source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\bivariate.py",
+  "bivariate_source_sha256": "af4c5f6b91436b44d96868c3ed1a0ff6e657d16d33385a99bfdc0cc50465fff5",
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+  "probe_sha256": "426cae8fbc70a6284154c1ef16916b891da4daf6d5c56bbcc1bb9a3f140c849d",
+  "limit_contract_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_limit_subs_contract_probe.py",
+  "limit_contract_probe_sha256": "100dd6960858ee1d936257f3f1e3c8082932c7c0cdb60a7f49c0ad4e53d4bbc1",
+  "limit_original_probe_sha256": "acdb85e33f7d618f542728d44fb75fc46f3df54bc82b6e6f5b3fd51ba14c3524",
+  "config": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+  "config_sha256": "14f08a6508dff9ee3b880bfaeb20375fe8894a93d5b5b2788c1677b64b0b459d",
+  "runtime": {
+    "original_site_failure": {
+      "exception": "AttributeError: 'Basic' object has no attribute 'as_independent'",
+      "traceback_tail": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_audit.py",
+          "line": 92,
+          "function": "<module>"
+        },
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+          "line": 22,
+          "function": "original_site_failure"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\ode.py",
+          "line": 2350,
+          "function": "homogeneous_order"
+        }
+      ],
+      "warnings": [
+        {
+          "category": "SymPyDeprecationWarning",
+          "message": "\n\nUsing non-Expr arguments in Mul is deprecated (in this case, one of\nthe arguments has type 'Basic').\n\nIf you really did intend to use a multiplication or addition operation with\nthis object, use the * or + operator instead.\n\nSee https://docs.sympy.org/latest/explanation/active-deprecations.html#non-expr-args-deprecated\nfor details.\n\nThis has been deprecated since SymPy version 1.7. It\nwill be removed in a future version of SymPy.\n"
+        }
+      ]
+    },
+    "bivariate_site_failure": {
+      "exception": "AttributeError: 'Basic' object has no attribute 'as_independent'",
+      "traceback_tail": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_audit.py",
+          "line": 92,
+          "function": "<module>"
+        },
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+          "line": 39,
+          "function": "bivariate_site_failure"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\bivariate.py",
+          "line": 115,
+          "function": "_linab"
+        }
+      ],
+      "warnings": []
+    },
+    "ordinary_control": {
+      "result": "2"
+    },
+    "bivariate_ordinary_control": {
+      "result": [
+        "2",
+        "3",
+        "x"
+      ]
+    },
+    "declared_expr_substitution": {
+      "return_type": "Basic",
+      "return_repr": "Basic(_t)"
+    },
+    "declared_expr_expansion": {
+      "return_type": "Basic",
+      "return_repr": "Basic()"
+    },
+    "leadterm_declared_substitution": {
+      "return_type": "Basic",
+      "return_repr": "Basic()"
+    },
+    "fallback_declared_substitution": {
+      "return_type": "LeadTermOnly",
+      "return_repr": "LeadTermOnly()"
+    }
+  },
+  "events": [
+    {
+      "case": "original_site_failure",
+      "line": 2347,
+      "source": "homogeneous_order",
+      "receiver_type": null,
+      "receiver_repr": null
+    },
+    {
+      "case": "original_site_failure",
+      "line": 134,
+      "source": "separatevars:return",
+      "result_type": "dict",
+      "result_repr": "{_t: Basic(_t), 'coeff': 1}"
+    },
+    {
+      "case": "original_site_failure",
+      "line": 2350,
+      "source": "homogeneous_order",
+      "receiver_type": "Basic",
+      "receiver_repr": "Basic(_t)"
+    },
+    {
+      "case": "bivariate_site_failure",
+      "line": 115,
+      "source": "_linab",
+      "dependent_type": "BasicDuringExpand",
+      "dependent_repr": "BasicDuringExpand(x, y)"
+    },
+    {
+      "case": "bivariate_site_failure",
+      "line": 136,
+      "source": "separatevars:return",
+      "result_type": "Basic",
+      "result_repr": "Basic()"
+    }
+  ],
+  "static": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_limit_subs_contract_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 2,
+        "errorCount": 1,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 4.213
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 53,
+              "character": 19
+            },
+            "end": {
+              "line": 53,
+              "character": 33
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ]
+    },
+    "e73e6c209": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\e73e6c209\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\e73e6c209\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_limit_subs_contract_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 2,
+        "errorCount": 1,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.681
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 53,
+              "character": 19
+            },
+            "end": {
+              "line": 53,
+              "character": 33
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ]
+    },
+    "3e6e26db5": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3e6e26db5\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3e6e26db5\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_limit_subs_contract_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 2,
+        "errorCount": 1,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.852
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 53,
+              "character": 19
+            },
+            "end": {
+              "line": 53,
+              "character": 33
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ]
+    },
+    "543798c27": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\543798c27\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\543798c27\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_limit_subs_contract_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 2,
+        "errorCount": 1,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.559
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 53,
+              "character": 19
+            },
+            "end": {
+              "line": 53,
+              "character": 33
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ]
+    },
+    "cd578624f": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\cd578624f\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\cd578624f\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_limit_subs_contract_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 2,
+        "errorCount": 1,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.946
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 53,
+              "character": 19
+            },
+            "end": {
+              "line": 53,
+              "character": 33
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-ellipse-details-config.json",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_limit_subs_contract_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 2,
+        "errorCount": 1,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.641
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_homogeneous_basic_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 53,
+              "character": 19
+            },
+            "end": {
+              "line": 53,
+              "character": 33
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ]
+    }
+  },
+  "original_diagnostic_evidence": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\independent-sympy-separatevars-consumers-audit.json",
+  "original_diagnostic_identities": {
+    "2591": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[str, Expr | Abs | Unknown | Basic]\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportOptionalMemberAccess",
+            "severity": "error",
+            "message": "\"as_independent\" is not a known attribute of \"None\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[Unknown | Basic, list[Unknown]]\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[str, Expr | Abs | Unknown | Basic]\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportOptionalMemberAccess",
+            "severity": "error",
+            "message": "\"as_independent\" is not a known attribute of \"None\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[Unknown | Basic, list[Unknown]]\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[str, Expr | Abs | Unknown | Basic]\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportOptionalMemberAccess",
+            "severity": "error",
+            "message": "\"as_independent\" is not a known attribute of \"None\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[Unknown | Basic, list[Unknown]]\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[str, Unknown]\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportOptionalMemberAccess",
+            "severity": "error",
+            "message": "\"as_independent\" is not a known attribute of \"None\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[Unknown, list[Unknown]]\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      },
+      "main_selected": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[str, Unknown]\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportOptionalMemberAccess",
+            "severity": "error",
+            "message": "\"as_independent\" is not a known attribute of \"None\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[Unknown, list[Unknown]]\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      },
+      "main_full": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[str, Unknown]\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportOptionalMemberAccess",
+            "severity": "error",
+            "message": "\"as_independent\" is not a known attribute of \"None\""
+          },
+          {
+            "range": {
+              "start": {
+                "line": 114,
+                "character": 33
+              },
+              "end": {
+                "line": 114,
+                "character": 47
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"dict[Unknown, list[Unknown]]\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      }
+    },
+    "2686": {
+      "release_full": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"list[Unknown]\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      },
+      "release_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"list[Unknown]\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      },
+      "parent_selected": {
+        "matching": [
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error"
+          }
+        ],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown"
+          },
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"list[Unknown]\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      },
+      "commit_selected": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"list[Unknown]\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      },
+      "main_selected": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"list[Unknown]\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      },
+      "main_full": {
+        "matching": [],
+        "same_start": [
+          {
+            "range": {
+              "start": {
+                "line": 2349,
+                "character": 15
+              },
+              "end": {
+                "line": 2349,
+                "character": 29
+              }
+            },
+            "rule": "reportAttributeAccessIssue",
+            "severity": "error",
+            "message": "Cannot access attribute \"as_independent\" for class \"list[Unknown]\"\n  Attribute \"as_independent\" is unknown"
+          }
+        ]
+      }
+    }
+  },
+  "original_test_events": {
+    "2591": [
+      {
+        "kind": "line",
+        "test": "test_lambert_multivariate",
+        "file": "sympy/solvers/bivariate.py",
+        "line": 115,
+        "values": {
+          "dep": {
+            "repr": "3*_x",
+            "type": "Mul",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_lambert_multivariate",
+        "file": "sympy/solvers/bivariate.py",
+        "line": 115,
+        "values": {
+          "dep": {
+            "repr": "3*_x",
+            "type": "Mul",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_lambert_multivariate",
+        "file": "sympy/solvers/bivariate.py",
+        "line": 115,
+        "values": {
+          "dep": {
+            "repr": "3*_x",
+            "type": "Mul",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_lambert_multivariate",
+        "file": "sympy/solvers/bivariate.py",
+        "line": 115,
+        "values": {
+          "dep": {
+            "repr": "x*exp(x) + x",
+            "type": "Add",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_lambert_multivariate",
+        "file": "sympy/solvers/bivariate.py",
+        "line": 115,
+        "values": {
+          "dep": {
+            "repr": "-x - log(x)",
+            "type": "Add",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_lambert_multivariate",
+        "file": "sympy/solvers/bivariate.py",
+        "line": 115,
+        "values": {
+          "dep": {
+            "repr": "_x*exp(_x) + _x",
+            "type": "Add",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_lambert_multivariate",
+        "file": "sympy/solvers/bivariate.py",
+        "line": 115,
+        "values": {
+          "dep": {
+            "repr": "_x + log(_x)",
+            "type": "Add",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_lambert_multivariate",
+        "file": "sympy/solvers/bivariate.py",
+        "line": 115,
+        "values": {
+          "dep": {
+            "repr": "-_x - log(_x)",
+            "type": "Add",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_lambert_multivariate",
+        "file": "sympy/solvers/bivariate.py",
+        "line": 115,
+        "values": {
+          "dep": {
+            "repr": "_x",
+            "type": "Dummy",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "linab_doctest",
+        "file": "sympy/solvers/bivariate.py",
+        "line": 115,
+        "values": {
+          "dep": {
+            "repr": "x*y + 2*x",
+            "type": "Add",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      }
+    ],
+    "2686": [
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "_t**2*x**2 + sin(_t*x)*cos(_t*y)",
+            "type": "Add",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "_t",
+            "type": "Dummy",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "_t**(-1/6)",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "_t",
+            "type": "Dummy",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "_t**2",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "_t**2",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "_t**3",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "_t**2",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "f(_t*x, _t*y)**2",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "f(_t*y, _t*x)**2",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "log(_t) + log(x**2) + log(1/y)",
+            "type": "Add",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "_t**pi",
+            "type": "Pow",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      },
+      {
+        "kind": "line",
+        "test": "test_homogeneous_order",
+        "file": "sympy/solvers/ode/ode.py",
+        "line": 2350,
+        "values": {
+          "eqs": {
+            "repr": "_t**(_t*x)*x**(_t*x)",
+            "type": "Mul",
+            "is_basic": true,
+            "is_expr": true
+          }
+        }
+      }
+    ]
+  },
+  "bivariate_original_separation_returns": [
+    {
+      "kind": "return",
+      "test": "test_lambert_multivariate",
+      "file": "sympy/solvers/bivariate.py",
+      "line": 115,
+      "value": {
+        "repr": "3*_x",
+        "type": "Mul",
+        "is_basic": true,
+        "is_expr": true
+      },
+      "kwargs": {}
+    },
+    {
+      "kind": "return",
+      "test": "test_lambert_multivariate",
+      "file": "sympy/solvers/bivariate.py",
+      "line": 115,
+      "value": {
+        "repr": "3*_x",
+        "type": "Mul",
+        "is_basic": true,
+        "is_expr": true
+      },
+      "kwargs": {}
+    },
+    {
+      "kind": "return",
+      "test": "test_lambert_multivariate",
+      "file": "sympy/solvers/bivariate.py",
+      "line": 115,
+      "value": {
+        "repr": "3*_x",
+        "type": "Mul",
+        "is_basic": true,
+        "is_expr": true
+      },
+      "kwargs": {}
+    },
+    {
+      "kind": "return",
+      "test": "test_lambert_multivariate",
+      "file": "sympy/solvers/bivariate.py",
+      "line": 115,
+      "value": {
+        "repr": "x*exp(x) + x",
+        "type": "Add",
+        "is_basic": true,
+        "is_expr": true
+      },
+      "kwargs": {}
+    },
+    {
+      "kind": "return",
+      "test": "test_lambert_multivariate",
+      "file": "sympy/solvers/bivariate.py",
+      "line": 115,
+      "value": {
+        "repr": "-x - log(x)",
+        "type": "Add",
+        "is_basic": true,
+        "is_expr": true
+      },
+      "kwargs": {}
+    },
+    {
+      "kind": "return",
+      "test": "test_lambert_multivariate",
+      "file": "sympy/solvers/bivariate.py",
+      "line": 115,
+      "value": {
+        "repr": "_x*exp(_x) + _x",
+        "type": "Add",
+        "is_basic": true,
+        "is_expr": true
+      },
+      "kwargs": {}
+    },
+    {
+      "kind": "return",
+      "test": "test_lambert_multivariate",
+      "file": "sympy/solvers/bivariate.py",
+      "line": 115,
+      "value": {
+        "repr": "_x + log(_x)",
+        "type": "Add",
+        "is_basic": true,
+        "is_expr": true
+      },
+      "kwargs": {}
+    },
+    {
+      "kind": "return",
+      "test": "test_lambert_multivariate",
+      "file": "sympy/solvers/bivariate.py",
+      "line": 115,
+      "value": {
+        "repr": "-_x - log(_x)",
+        "type": "Add",
+        "is_basic": true,
+        "is_expr": true
+      },
+      "kwargs": {}
+    },
+    {
+      "kind": "return",
+      "test": "test_lambert_multivariate",
+      "file": "sympy/solvers/bivariate.py",
+      "line": 115,
+      "value": {
+        "repr": "_x",
+        "type": "Dummy",
+        "is_basic": true,
+        "is_expr": true
+      },
+      "kwargs": {}
+    },
+    {
+      "kind": "return",
+      "test": "linab_doctest",
+      "file": "sympy/solvers/bivariate.py",
+      "line": 115,
+      "value": {
+        "repr": "x*(y + 2)",
+        "type": "Mul",
+        "is_basic": true,
+        "is_expr": true
+      },
+      "kwargs": {}
+    }
+  ],
+  "limitations": [
+    "The failure uses a constructed Expr subclass whose _eval_subs returns a non-Expr Basic.",
+    "Basic._eval_subs permits Basic | None, but Expr.subs promises Expr for Expr replacements; the custom hook violates the latter contract.",
+    "The earlier limit subclasses likewise return Basic or LeadTermOnly for Expr substitutions, despite the Expr.subs promise.",
+    "The bivariate failure uses a constructed Expr subclass whose custom expansion returns Basic, despite Expr.expand promising Expr.",
+    "Other same-range member errors persist at both original sites; the Basic explanations are lost, not the entire warnings.",
+    "SymPy warns that Mul with non-Expr arguments is deprecated; this behavior may change in a future SymPy version.",
+    "The exact parent/commit evidence uses the selected-file scope; release and main are also checked in full-project snapshots.",
+    "The shallow SymPy checkout needs an in-memory _version shim."
+  ]
+}

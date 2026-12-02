@@ -1,0 +1,105 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "Q:\\src\\primer-cmp\\base\\projects\\_pandas-stubs_venv\\Scripts\\python.exe",
+  "pandas": "3.1.1",
+  "numpy": "2.4.6",
+  "original_test_passed_with_real_and_recording_check": true,
+  "original_observation": {
+    "line": 692,
+    "type": "float64",
+    "value": "3.0",
+    "is_floating": true,
+    "is_integer": false
+  },
+  "check_calls": 15,
+  "cases": [
+    {
+      "series": "integer",
+      "interpolation": "nearest",
+      "result_type": "int64",
+      "value": "3",
+      "is_integer": true,
+      "is_floating": false
+    },
+    {
+      "series": "integer",
+      "interpolation": "lower",
+      "result_type": "int64",
+      "value": "2",
+      "is_integer": true,
+      "is_floating": false
+    },
+    {
+      "series": "integer",
+      "interpolation": "higher",
+      "result_type": "int64",
+      "value": "3",
+      "is_integer": true,
+      "is_floating": false
+    },
+    {
+      "series": "integer",
+      "interpolation": "linear",
+      "result_type": "float64",
+      "value": "2.5",
+      "is_integer": false,
+      "is_floating": true
+    },
+    {
+      "series": "integer",
+      "interpolation": "midpoint",
+      "result_type": "float64",
+      "value": "2.5",
+      "is_integer": false,
+      "is_floating": true
+    },
+    {
+      "series": "float",
+      "interpolation": "nearest",
+      "result_type": "float64",
+      "value": "3.0",
+      "is_integer": false,
+      "is_floating": true
+    },
+    {
+      "series": "float",
+      "interpolation": "lower",
+      "result_type": "float64",
+      "value": "2.0",
+      "is_integer": false,
+      "is_floating": true
+    },
+    {
+      "series": "float",
+      "interpolation": "higher",
+      "result_type": "float64",
+      "value": "3.0",
+      "is_integer": false,
+      "is_floating": true
+    },
+    {
+      "series": "float",
+      "interpolation": "linear",
+      "result_type": "float64",
+      "value": "2.5",
+      "is_integer": false,
+      "is_floating": true
+    },
+    {
+      "series": "float",
+      "interpolation": "midpoint",
+      "result_type": "float64",
+      "value": "2.5",
+      "is_integer": false,
+      "is_floating": true
+    }
+  ],
+  "integer_ratio_failure": {
+    "exception": "AttributeError",
+    "message": "'numpy.int64' object has no attribute 'as_integer_ratio'"
+  },
+  "matrix_original_and_failure_match_coordinator": true,
+  "minimal_stdout": "AttributeError 'numpy.int64' object has no attribute 'as_integer_ratio'\n",
+  "minimal_stderr": "Runtime type is 'float64'\nRuntime type is 'int64'\n",
+  "fixture_note": "pyproject pins pandas 3.1.0; primer venv contains 3.1.1"
+}

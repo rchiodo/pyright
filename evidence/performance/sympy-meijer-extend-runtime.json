@@ -1,0 +1,107 @@
+{
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\integrals\\meijerint.py": "b3b751429f63f54dafcb7057d87aa034c65016a57cdd02c899fff9c8885da41d",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\integrals\\tests\\test_meijerint.py": "07e210e460abcd3ed93163391bf0da2d27bcc6f18cb06638181772f3a56f7c9f"
+  },
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "pytest_arguments": [
+    "-m",
+    "not slow and not tooslow",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\integrals\\tests\\test_meijerint.py::test_inversion",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\integrals\\tests\\test_meijerint.py::test_inversion_conditional_output",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\integrals\\tests\\test_meijerint.py::test_inversion_exp_real_nonreal_shift"
+  ],
+  "pytest_exit_code": 0,
+  "events": [
+    {
+      "case": "unevaluated_power_product",
+      "input_f": "(2*s)**2*exp(-s)",
+      "arg": "(2*s)**2",
+      "expanded": "4*s**2",
+      "args_before": [
+        "exp(-s)"
+      ],
+      "args_before_type": "builtins.list",
+      "args_before_types": [
+        "sympy.functions.elementary.exponential.exp"
+      ],
+      "missing_method_errors": {
+        "args": "'list' object has no attribute '__copilot_missing_meijer_method__'",
+        "arg2.args": "'tuple' object has no attribute '__copilot_missing_meijer_method__'"
+      },
+      "added": [
+        "4",
+        "s**2"
+      ],
+      "added_type": "builtins.tuple",
+      "added_item_types": [
+        "sympy.core.numbers.Integer",
+        "sympy.core.power.Pow"
+      ],
+      "completed": true,
+      "args_after": [
+        "exp(-s)",
+        "4",
+        "s**2"
+      ]
+    },
+    {
+      "case": "unevaluated_power_reciprocal",
+      "input_f": "exp(-s)/(2*s)",
+      "arg": "1/(2*s)",
+      "expanded": "1/(2*s)",
+      "args_before": [
+        "exp(-s)"
+      ],
+      "args_before_type": "builtins.list",
+      "args_before_types": [
+        "sympy.functions.elementary.exponential.exp"
+      ],
+      "missing_method_errors": {
+        "args": "'list' object has no attribute '__copilot_missing_meijer_method__'",
+        "arg2.args": "'tuple' object has no attribute '__copilot_missing_meijer_method__'"
+      },
+      "added": [
+        "1/2",
+        "1/s"
+      ],
+      "added_type": "builtins.tuple",
+      "added_item_types": [
+        "sympy.core.numbers.Half",
+        "sympy.core.power.Pow"
+      ],
+      "completed": true,
+      "args_after": [
+        "exp(-s)",
+        "1/2",
+        "1/s"
+      ]
+    }
+  ],
+  "controls": {
+    "unevaluated_power_product": {
+      "expression": "(2*s)**2*exp(-s)",
+      "result": "None",
+      "target_events": 1
+    },
+    "unevaluated_power_reciprocal": {
+      "expression": "exp(-s)/(2*s)",
+      "result": "Heaviside(t - 1)/2",
+      "target_events": 1
+    },
+    "ordinary_factor": {
+      "expression": "(4*s**2)*exp(-s)",
+      "result": "None",
+      "target_events": 0
+    }
+  },
+  "limitations": [
+    "Original source and tests ran with a synthetic version module because generated metadata is missing.",
+    "Constructed unevaluated expression controls are distinguished from the original tests.",
+    "The original += extends a list by a tuple and is not the same operation as list + tuple."
+  ]
+}

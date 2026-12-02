@@ -1,0 +1,137 @@
+{
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\rchiodo\\AppData\\Roaming\\uv\\python\\cpython-3.12.13-windows-x86_64-none\\python.exe",
+  "pyspark": "5.0.0.dev0",
+  "pandas": "2.3.3",
+  "numpy": "2.5.5",
+  "pyarrow": "18.1.0",
+  "kafka_python_ng": "2.2.3",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\streaming\\state.py": "da4e51f02748018065700a11498b5c84891875c2559bbef8f2624b7d3875be0b",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\streaming\\stateful_processor_api_client.py": "67f04e8c3fb4e17c0b9753e629d5cbfbc2e90e95ffa8ee9a0749aa013bd21de2",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py": "4c3c18ed906e75ef632dd47c4a9f23ba01189201b66d1e446daf8f62eb342560",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\indexes\\base.py": "0af47f7d1681593970f258ea10cd82bc34ded2d73e9e1f20b51be5ed8ad1a1ac",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\indexes\\multi.py": "593d7c68e76db45de1f8e3636839cb5d8fd098a5237e538714d7757b14fde504",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\tests\\indexes\\test_diff.py": "10a7defa79de2c46d8de2bbb0f079207adf24be7ab8c55c4864613f5f0bae754"
+  },
+  "timestamps": [
+    {
+      "input": "integer",
+      "is_int": true,
+      "is_datetime": false,
+      "stored": 1000,
+      "stored_type": "int",
+      "serialized": 1000
+    },
+    {
+      "input": "datetime",
+      "is_int": false,
+      "is_datetime": true,
+      "stored": 1735689600123.456,
+      "stored_type": "float",
+      "serialized": 1735689600123.456,
+      "int_consumer_error": "'float' object has no attribute 'bit_length'"
+    },
+    {
+      "input": "artificial_int_date",
+      "is_int": true,
+      "is_datetime": true,
+      "stored": 1735689600123.456,
+      "stored_type": "float",
+      "serialized": 1735689600123.456,
+      "int_consumer_error": "'float' object has no attribute 'bit_length'"
+    }
+  ],
+  "receives": [
+    {
+      "unicode": true,
+      "result": "abc",
+      "type": "str"
+    },
+    {
+      "unicode": true,
+      "result": null,
+      "type": "NoneType"
+    },
+    {
+      "unicode": false,
+      "result": "abc",
+      "type": "bytes"
+    }
+  ],
+  "kafka_events": [
+    {
+      "bootstrap_servers": "test-broker:9092",
+      "request_timeout_ms": 10000,
+      "api_version_auto_timeout_ms": 10000
+    },
+    {
+      "check_version_seconds": 10.0
+    }
+  ],
+  "invalid_kafka_config": "KafkaConfigurationError: Unrecognized configs: {'nonexistent_timeout_ms'}",
+  "index_results": {
+    "105": {
+      "input": "list",
+      "status": "other must be a MultiIndex or a list of tuples",
+      "converted": []
+    },
+    "95": {
+      "input": "set",
+      "status": "boundary",
+      "converted": [
+        [
+          [
+            "a",
+            "x",
+            1
+          ]
+        ]
+      ],
+      "pandas_result": [
+        [
+          "b",
+          "y",
+          2
+        ],
+        [
+          "c",
+          "z",
+          3
+        ]
+      ]
+    },
+    "99": {
+      "input": "dict",
+      "status": "boundary",
+      "converted": [
+        [
+          [
+            "a",
+            "x",
+            1
+          ]
+        ]
+      ],
+      "pandas_result": [
+        [
+          "b",
+          "y",
+          2
+        ],
+        [
+          "c",
+          "z",
+          3
+        ]
+      ]
+    }
+  },
+  "limitations": [
+    "Datetime input violates the int annotation, and the artificial int subclass overrides __class__, which all tested Pyright versions flag.",
+    "The bytes case changes the deserializer's default; the NULL sentinel returns None by default.",
+    "Kafka 2.2.3 was installed in coordinator session files; fake transport/controller, no Kafka broker.",
+    "Index cases use original operands, an uninitialized MultiIndex and a patched pandas-to-Spark boundary.",
+    "No Spark JVM or original distributed tests ran; static primer target was Python 3.11."
+  ]
+}

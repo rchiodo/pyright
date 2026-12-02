@@ -1,0 +1,88 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "source_sha256": {
+    "limit": "7ef2092bc16f2f2f2bbb72f0d7beb07cb099a6efca004f0b9b310668568d6c8e",
+    "trig": "de047eb4886cbb20837a84e5adf6243e2b9d0722c4e2d78be1151b5d9c34ae80",
+    "meijer": "b3b751429f63f54dafcb7057d87aa034c65016a57cdd02c899fff9c8885da41d",
+    "root": "f299e5d79e3d030f4cba93d2f30a28133e6d346bbeff74e73e931f2d3b73d859",
+    "ode": "34176ec65881f005a6dd46e97aac67be0c6242ce6ad8bbe6b42cb77662d74f05",
+    "solve": "1c1201dc4803cc918f6e13eb5ac0ee237049b387993b488d9fdf3c0095fa9cc9"
+  },
+  "results": {
+    "limit": "0",
+    "trig": "2*sin(x)",
+    "meijer": "Heaviside(t - 1)/2",
+    "root": "0",
+    "ode": "Eq(f(x), (C1*sin(sqrt(3)*x/2) + C2*cos(sqrt(3)*x/2))*exp(-x/2) - cos(x))",
+    "solve": "[-pi/(4*a)]"
+  },
+  "events": [
+    {
+      "case": "limit",
+      "line": 324,
+      "cdir_type": "One",
+      "cdir": "1",
+      "receiver_type": "Symbol"
+    },
+    {
+      "case": "trig",
+      "line": 1252,
+      "receiver": "2*sin(x)",
+      "receiver_type": "Mul",
+      "has_as_coeff_mul": true
+    },
+    {
+      "case": "meijer",
+      "line": 2140,
+      "rhs_type": "tuple",
+      "rhs_has_injected_method": false
+    },
+    {
+      "case": "root",
+      "line": 364,
+      "index_type": "int",
+      "roots_type": "list"
+    },
+    {
+      "case": "ode",
+      "line": 473,
+      "coefficient": "-1",
+      "coefficient_type": "NegativeOne",
+      "has_injected_method": false
+    },
+    {
+      "case": "ode",
+      "line": 473,
+      "coefficient": "_a0",
+      "coefficient_type": "Dummy",
+      "has_injected_method": false
+    },
+    {
+      "case": "ode",
+      "line": 471,
+      "coefficient": "-_a1",
+      "coefficient_type": "Mul",
+      "has_injected_method": false
+    },
+    {
+      "case": "solve",
+      "line": 1582,
+      "numerator": "sin(a*x)",
+      "denominator": "cos(a*x)",
+      "has_injected_method": false
+    },
+    {
+      "case": "solve",
+      "line": 1582,
+      "numerator": "sin(a*x)",
+      "denominator": "cos(a*x)",
+      "has_injected_method": false
+    }
+  ],
+  "limitations": [
+    "Each example uses a synthetic generated-version module.",
+    "The Meijer expression is constructed with evaluate=False; it is not an original test fixture.",
+    "Each example covers the observed input, not arbitrary subclasses."
+  ]
+}

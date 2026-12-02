@@ -1,0 +1,108 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "Q:\\src\\primer-cmp\\base\\projects\\_pandas-stubs_venv\\Scripts\\python.exe",
+  "pandas": "3.1.1",
+  "numpy": "2.4.6",
+  "both_original_tests_passed_with_real_fixture_and_check": [
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\tests\\indexes\\test_truediv.py",
+      "observation": {
+        "line": 61,
+        "type": "Index",
+        "dtype": "float64",
+        "is_index": true,
+        "is_series": false,
+        "length": 3,
+        "middle_is_positive_infinity": true
+      }
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\tests\\series\\test_truediv.py",
+      "observation": {
+        "line": 149,
+        "type": "Series",
+        "dtype": "float64",
+        "is_index": false,
+        "is_series": true,
+        "length": 3,
+        "middle_is_positive_infinity": true
+      }
+    }
+  ],
+  "cases": [
+    {
+      "container": "Index",
+      "case": "integer",
+      "result_type": "Index",
+      "result_dtype": "float64",
+      "matches_container": true,
+      "length": 3
+    },
+    {
+      "container": "Index",
+      "case": "float",
+      "result_type": "Index",
+      "result_dtype": "float64",
+      "matches_container": true,
+      "length": 3
+    },
+    {
+      "container": "Index",
+      "case": "complex",
+      "result_type": "Index",
+      "result_dtype": "complex128",
+      "matches_container": true,
+      "length": 3
+    },
+    {
+      "container": "Index",
+      "case": "bool",
+      "exception": "NotImplementedError",
+      "message": "operator 'truediv' not implemented for bool dtypes"
+    },
+    {
+      "container": "Index",
+      "case": "timedelta",
+      "exception": "UFuncTypeError",
+      "message": "ufunc 'divide' cannot use operands with types dtype('<m8[us]') and dtype('bool')"
+    },
+    {
+      "container": "Series",
+      "case": "integer",
+      "result_type": "Series",
+      "result_dtype": "float64",
+      "matches_container": true,
+      "length": 3
+    },
+    {
+      "container": "Series",
+      "case": "float",
+      "result_type": "Series",
+      "result_dtype": "float64",
+      "matches_container": true,
+      "length": 3
+    },
+    {
+      "container": "Series",
+      "case": "complex",
+      "result_type": "Series",
+      "result_dtype": "complex128",
+      "matches_container": true,
+      "length": 3
+    },
+    {
+      "container": "Series",
+      "case": "bool",
+      "exception": "NotImplementedError",
+      "message": "operator 'truediv' not implemented for bool dtypes"
+    },
+    {
+      "container": "Series",
+      "case": "timedelta",
+      "exception": "UFuncTypeError",
+      "message": "ufunc 'divide' cannot use operands with types dtype('<m8[us]') and dtype('bool')"
+    }
+  ],
+  "matrix_and_original_observations_match_coordinator": true,
+  "fixture_note": "pyproject pins pandas 3.1.0; primer venv contains 3.1.1"
+}

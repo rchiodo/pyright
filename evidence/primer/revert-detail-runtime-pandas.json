@@ -1,0 +1,61 @@
+{
+  "case": "pandas",
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "Q:\\src\\primer-cmp\\base\\projects\\_pandas-stubs_venv\\Scripts\\python.exe",
+  "pandas": "3.1.1",
+  "numpy": "2.4.6",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\pandas\\pandas\\core\\array_algos\\replace.py",
+  "cases": [
+    {
+      "replacement": "X",
+      "mask": null,
+      "result": [
+        "X",
+        "bar",
+        "Xd",
+        null
+      ]
+    },
+    {
+      "replacement": 42,
+      "mask": null,
+      "result": [
+        42,
+        "bar",
+        42,
+        null
+      ]
+    },
+    {
+      "replacement": "X",
+      "mask": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "result": [
+        "X",
+        "bar",
+        "food",
+        null
+      ]
+    },
+    {
+      "replacement": 42,
+      "mask": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "result": [
+        42,
+        "bar",
+        "food",
+        null
+      ]
+    }
+  ],
+  "limitation": "Original function AST extracted from the project; runtime pandas is not the checkout build."
+}

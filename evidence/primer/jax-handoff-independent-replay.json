@@ -1,0 +1,754 @@
+{
+  "jax-protocol-detail|a28cce407": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+      "--pythonpath",
+      "Q:\\src\\primer-cmp\\base\\projects\\_jax_venv\\Scripts\\python.exe",
+      "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+      "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 2,
+      "errorCount": 9,
+      "warningCount": 1,
+      "informationCount": 0,
+      "timeInSec": 8.685
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Import \"opt_einsum\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 7
+          },
+          "end": {
+            "line": 21,
+            "character": 17
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "warning",
+        "message": "Import \"scipy.special\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 22,
+            "character": 7
+          },
+          "end": {
+            "line": 22,
+            "character": 20
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "No overloads for \"einsum\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 515,
+            "character": 8
+          },
+          "end": {
+            "line": 517,
+            "character": 3
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"list[int | None]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"list[int | None]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"list[int | None]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[int | None]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 11
+          },
+          "end": {
+            "line": 516,
+            "character": 23
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"list[int | None]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"list[int | None]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"list[int | None]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[int | None]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 30
+          },
+          "end": {
+            "line": 516,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"filter[Unknown]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"filter[Unknown]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"filter[Unknown]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"filter[Unknown]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present\n      \"__contains__\" is not present\n      \"__reversed__\" is not present\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 44
+          },
+          "end": {
+            "line": 516,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Unknown, ...]\" cannot be assigned to parameter \"axis\" of type \"int\" in function \"reducer\"\n  \"tuple[Unknown, ...]\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 615,
+            "character": 26
+          },
+          "end": {
+            "line": 615,
+            "character": 43
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "No overloads for \"__setitem__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 341,
+            "character": 4
+          },
+          "end": {
+            "line": 341,
+            "character": 22
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | Any | Array\" cannot be assigned to parameter \"value\" of type \"Iterable[None]\" in function \"__setitem__\"\n  Type \"Unknown | Any | Array\" is not assignable to type \"Iterable[None]\"\n    \"Array\" is incompatible with protocol \"Iterable[None]\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Array]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n          Function return type \"Iterator[Array]\" is incompatible with type \"Iterator[_T_co@Iterable]\"",
+        "range": {
+          "start": {
+            "line": 341,
+            "character": 4
+          },
+          "end": {
+            "line": 341,
+            "character": 22
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "\"NoReturn\" is not iterable",
+        "range": {
+          "start": {
+            "line": 1100,
+            "character": 15
+          },
+          "end": {
+            "line": 1100,
+            "character": 24
+          }
+        },
+        "rule": "reportGeneralTypeIssues"
+      }
+    ]
+  },
+  "jax-protocol-detail|bcdd89225": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bcdd89225\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed",
+      "--pythonpath",
+      "Q:\\src\\primer-cmp\\base\\projects\\_jax_venv\\Scripts\\python.exe",
+      "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+      "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 2,
+      "errorCount": 9,
+      "warningCount": 1,
+      "informationCount": 0,
+      "timeInSec": 8.011
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Import \"opt_einsum\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 7
+          },
+          "end": {
+            "line": 21,
+            "character": 17
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "warning",
+        "message": "Import \"scipy.special\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 22,
+            "character": 7
+          },
+          "end": {
+            "line": 22,
+            "character": 20
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "No overloads for \"einsum\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 515,
+            "character": 8
+          },
+          "end": {
+            "line": 517,
+            "character": 3
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"list[int | None]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"list[int | None]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"list[int | None]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[int | None]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 11
+          },
+          "end": {
+            "line": 516,
+            "character": 23
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"list[int | None]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"list[int | None]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"list[int | None]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[int | None]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 30
+          },
+          "end": {
+            "line": 516,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"filter[Unknown]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"filter[Unknown]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"filter[Unknown]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"filter[Unknown]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present\n      \"__contains__\" is not present\n      \"__reversed__\" is not present\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 44
+          },
+          "end": {
+            "line": 516,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Unknown, ...]\" cannot be assigned to parameter \"axis\" of type \"int\" in function \"reducer\"\n  \"tuple[Unknown, ...]\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 615,
+            "character": 26
+          },
+          "end": {
+            "line": 615,
+            "character": 43
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "No overloads for \"__setitem__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 341,
+            "character": 4
+          },
+          "end": {
+            "line": 341,
+            "character": 22
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | Any | Array\" cannot be assigned to parameter \"value\" of type \"Iterable[None]\" in function \"__setitem__\"\n  Type \"Unknown | Any | Array\" is not assignable to type \"Iterable[None]\"\n    \"Array\" is incompatible with protocol \"Iterable[None]\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Array]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n          Function return type \"Iterator[Array]\" is incompatible with type \"Iterator[_T_co@Iterable]\"",
+        "range": {
+          "start": {
+            "line": 341,
+            "character": 4
+          },
+          "end": {
+            "line": 341,
+            "character": 22
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "\"NoReturn\" is not iterable",
+        "range": {
+          "start": {
+            "line": 1100,
+            "character": 15
+          },
+          "end": {
+            "line": 1100,
+            "character": 24
+          }
+        },
+        "rule": "reportGeneralTypeIssues"
+      }
+    ]
+  },
+  "jax-protocol-detail|3c6d80ab9": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3c6d80ab9\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed",
+      "--pythonpath",
+      "Q:\\src\\primer-cmp\\base\\projects\\_jax_venv\\Scripts\\python.exe",
+      "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+      "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 2,
+      "errorCount": 9,
+      "warningCount": 1,
+      "informationCount": 0,
+      "timeInSec": 7.224
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Import \"opt_einsum\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 7
+          },
+          "end": {
+            "line": 21,
+            "character": 17
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "warning",
+        "message": "Import \"scipy.special\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 22,
+            "character": 7
+          },
+          "end": {
+            "line": 22,
+            "character": 20
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "No overloads for \"einsum\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 515,
+            "character": 8
+          },
+          "end": {
+            "line": 517,
+            "character": 3
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"list[int | None]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"list[int | None]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"list[int | None]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(i: SupportsIndex, /) -> (int | None), (s: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> list[int | None]]\" is not assignable to type \"(index: int, /) -> (_SupportsArray[dtype[object_]] | _NestedSequence[_SupportsArray[dtype[object_]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[int | None]\" is not assignable to type \"() -> Iterator[_SupportsArray[dtype[object_]] | _NestedSequence[_SupportsArray[dtype[object_]]]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 11
+          },
+          "end": {
+            "line": 516,
+            "character": 23
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"list[int | None]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"list[int | None]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"list[int | None]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(i: SupportsIndex, /) -> (int | None), (s: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> list[int | None]]\" is not assignable to type \"(index: int, /) -> (_SupportsArray[dtype[object_]] | _NestedSequence[_SupportsArray[dtype[object_]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[int | None]\" is not assignable to type \"() -> Iterator[_SupportsArray[dtype[object_]] | _NestedSequence[_SupportsArray[dtype[object_]]]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 30
+          },
+          "end": {
+            "line": 516,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"filter[Unknown]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"filter[Unknown]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"filter[Unknown]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"filter[Unknown]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present\n      \"__contains__\" is not present\n      \"__reversed__\" is not present\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 44
+          },
+          "end": {
+            "line": 516,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Unknown, ...]\" cannot be assigned to parameter \"axis\" of type \"int\" in function \"reducer\"\n  \"tuple[Unknown, ...]\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 615,
+            "character": 26
+          },
+          "end": {
+            "line": 615,
+            "character": 43
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "No overloads for \"__setitem__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 341,
+            "character": 4
+          },
+          "end": {
+            "line": 341,
+            "character": 22
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | Any | Array\" cannot be assigned to parameter \"value\" of type \"Iterable[None]\" in function \"__setitem__\"\n  Type \"Unknown | Any | Array\" is not assignable to type \"Iterable[None]\"\n    \"Array\" is incompatible with protocol \"Iterable[None]\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[Array]\" is not assignable to type \"() -> Iterator[None]\"",
+        "range": {
+          "start": {
+            "line": 341,
+            "character": 4
+          },
+          "end": {
+            "line": 341,
+            "character": 22
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "\"NoReturn\" is not iterable",
+        "range": {
+          "start": {
+            "line": 1100,
+            "character": 15
+          },
+          "end": {
+            "line": 1100,
+            "character": 24
+          }
+        },
+        "rule": "reportGeneralTypeIssues"
+      }
+    ]
+  },
+  "jax-protocol-detail|2981f9f1c": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+      "--pythonpath",
+      "Q:\\src\\primer-cmp\\base\\projects\\_jax_venv\\Scripts\\python.exe",
+      "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+      "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 2,
+      "errorCount": 9,
+      "warningCount": 1,
+      "informationCount": 0,
+      "timeInSec": 7.917
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Import \"opt_einsum\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 21,
+            "character": 7
+          },
+          "end": {
+            "line": 21,
+            "character": 17
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "warning",
+        "message": "Import \"scipy.special\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 22,
+            "character": 7
+          },
+          "end": {
+            "line": 22,
+            "character": 20
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "No overloads for \"einsum\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 515,
+            "character": 8
+          },
+          "end": {
+            "line": 517,
+            "character": 3
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"list[int | None]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"list[int | None]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"list[int | None]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(i: SupportsIndex, /) -> (int | None), (s: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> list[int | None]]\" is not assignable to type \"(index: int, /) -> (_SupportsArray[dtype[object_]] | _NestedSequence[_SupportsArray[dtype[object_]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[int | None]\" is not assignable to type \"() -> Iterator[_SupportsArray[dtype[object_]] | _NestedSequence[_SupportsArray[dtype[object_]]]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 11
+          },
+          "end": {
+            "line": 516,
+            "character": 23
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"list[int | None]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"list[int | None]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"list[int | None]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(i: SupportsIndex, /) -> (int | None), (s: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> list[int | None]]\" is not assignable to type \"(index: int, /) -> (_SupportsArray[dtype[object_]] | _NestedSequence[_SupportsArray[dtype[object_]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[int | None]\" is not assignable to type \"() -> Iterator[_SupportsArray[dtype[object_]] | _NestedSequence[_SupportsArray[dtype[object_]]]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 30
+          },
+          "end": {
+            "line": 516,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"filter[Unknown]\" cannot be assigned to parameter \"operands\" of type \"_ArrayLikeObject_co\" in function \"einsum\"\n  Type \"filter[Unknown]\" is not assignable to type \"_ArrayLikeObject_co\"\n    \"filter[Unknown]\" is incompatible with protocol \"_SupportsArray[dtype[object_]]\"\n      \"__array__\" is not present\n    \"filter[Unknown]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[object_]]]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present\n      \"__contains__\" is not present\n      \"__reversed__\" is not present\n  ...",
+        "range": {
+          "start": {
+            "line": 516,
+            "character": 44
+          },
+          "end": {
+            "line": 516,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\lax_reference.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Unknown, ...]\" cannot be assigned to parameter \"axis\" of type \"int\" in function \"reducer\"\n  \"tuple[Unknown, ...]\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 615,
+            "character": 26
+          },
+          "end": {
+            "line": 615,
+            "character": 43
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "No overloads for \"__setitem__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 341,
+            "character": 4
+          },
+          "end": {
+            "line": 341,
+            "character": 22
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | Any | Array\" cannot be assigned to parameter \"value\" of type \"Iterable[None]\" in function \"__setitem__\"\n  Type \"Unknown | Any | Array\" is not assignable to type \"Iterable[None]\"\n    \"Array\" is incompatible with protocol \"Iterable[None]\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[Array]\" is not assignable to type \"() -> Iterator[None]\"",
+        "range": {
+          "start": {
+            "line": 341,
+            "character": 4
+          },
+          "end": {
+            "line": 341,
+            "character": 22
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\_src\\pallas\\mpmd.py",
+        "severity": "error",
+        "message": "\"NoReturn\" is not iterable",
+        "range": {
+          "start": {
+            "line": 1100,
+            "character": 15
+          },
+          "end": {
+            "line": 1100,
+            "character": 24
+          }
+        },
+        "rule": "reportGeneralTypeIssues"
+      }
+    ]
+  }
+}

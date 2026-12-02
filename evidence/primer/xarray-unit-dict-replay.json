@@ -1,0 +1,2952 @@
+{
+ "a28cce407": {
+  "cmd": [
+   "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+   "-e",
+   "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+   "--",
+   "--outputjson",
+   "--typeshedpath",
+   "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+   "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py"
+  ],
+  "cwd": "Q:\\src\\primer-cmp\\base\\projects\\xarray",
+  "venv": "Q:\\src\\primer-cmp\\base\\projects\\_xarray_venv",
+  "exit": 1,
+  "stderr": "",
+  "summary": {
+   "filesAnalyzed": 1,
+   "errorCount": 74,
+   "warningCount": 0,
+   "informationCount": 0,
+   "timeInSec": 5.74
+  },
+  "all": [
+   [
+    26,
+    12,
+    26,
+    29,
+    "error",
+    "reportMissingImports",
+    "Import \"matplotlib.pyplot\" could not be resolved"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"arrayfunction[Any, Any]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"arrayapi[Any, Any]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    171,
+    18,
+    171,
+    39,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    544,
+    30,
+    548,
+    6,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    555,
+    26,
+    555,
+    56,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    648,
+    30,
+    652,
+    6,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    659,
+    26,
+    659,
+    40,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    677,
+    30,
+    677,
+    74,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"broadcast\" match the provided arguments"
+   ],
+   [
+    677,
+    43,
+    677,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"args\" of type \"T_Alignable@broadcast\" in function \"broadcast\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n      \"Variable[Unknown, Unknown, Unknown]\" is incompatible with protocol \"Alignable\"\n        \"xindexes\" is not present\n        \"_reindex_callback\" is not present\n        \"_overwrite_indexes\" is not present\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\"\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\""
+   ],
+   [
+    677,
+    59,
+    677,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"args\" of type \"T_Alignable@broadcast\" in function \"broadcast\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n      \"Variable[Unknown, Unknown, Unknown]\" is incompatible with protocol \"Alignable\"\n        \"xindexes\" is not present\n        \"_reindex_callback\" is not present\n        \"_overwrite_indexes\" is not present\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\"\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\""
+   ],
+   [
+    795,
+    31,
+    795,
+    71,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"data_objects\" of type \"Iterable[Dataset | DataArray]\" in function \"combine_by_coords\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset | DataArray\"\n    Type \"Variable[Unknown, Unknown, Unknown]\" is not assignable to type \"Dataset | DataArray\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Dataset\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"DataArray\""
+   ],
+   [
+    974,
+    9,
+    976,
+    10,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"concat\" match the provided arguments"
+   ],
+   [
+    975,
+    13,
+    975,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1042,
+    9,
+    1042,
+    87,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"concat\" match the provided arguments"
+   ],
+   [
+    1042,
+    19,
+    1042,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1278,
+    15,
+    1278,
+    30,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"pop\"\n  Type \"Hashable | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    1364,
+    5,
+    1364,
+    27,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  Type \"Hashable | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    1366,
+    9,
+    1366,
+    82,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"full_like\" match the provided arguments"
+   ],
+   [
+    1366,
+    22,
+    1366,
+    45,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\" in function \"full_like\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\"\n    Type \"list[Unknown]\" is not assignable to type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\"\n      \"list[Unknown]\" is not assignable to \"Dataset\"\n      \"list[Unknown]\" is not assignable to \"DataArray\"\n      \"list[Unknown]\" is not assignable to \"Variable[Unknown, Unknown, Hashable]\""
+   ],
+   [
+    1412,
+    9,
+    1412,
+    28,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    1861,
+    13,
+    1861,
+    34,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    1865,
+    13,
+    1865,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1865,
+    13,
+    1865,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    2096,
+    42,
+    2096,
+    54,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"searchsorted\" for class \"Variable[Shape, Any, str]\"\n  Attribute \"searchsorted\" is unknown"
+   ],
+   [
+    2122,
+    43,
+    2122,
+    44,
+    "error",
+    "reportCallIssue",
+    "No parameter named \"z\""
+   ],
+   [
+    2188,
+    45,
+    2188,
+    63,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" cannot be assigned to parameter \"data\" of type \"DataVars | None\" in function \"copy\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" is not assignable to type \"DataVars | None\"\n    Type \"DataArray\" is not assignable to type \"DataVars | None\"\n      \"DataArray\" is not assignable to \"Mapping[Any, Any]\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    2188,
+    45,
+    2188,
+    63,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" cannot be assigned to parameter \"data\" of type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\" in function \"copy\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n    Type \"DataArray\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n      \"DataArray\" is incompatible with protocol \"arrayfunction[Shape, Any]\"\n        \"__array_function__\" is not present\n          \"__getitem__\" is an incompatible type\n          \"__array__\" is an incompatible type\n          \"__array_ufunc__\" is an incompatible type\n          \"imag\" is an incompatible type\n  ..."
+   ],
+   [
+    2589,
+    13,
+    2592,
+    14,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"__call__\" match the provided arguments"
+   ],
+   [
+    2590,
+    17,
+    2590,
+    40,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Dataset | DataArray\" cannot be assigned to parameter \"x1\" of type \"ArrayLike\" in function \"__call__\"\n  Type \"Dataset | DataArray\" is not assignable to type \"ArrayLike\"\n    Type \"Dataset\" is not assignable to type \"ArrayLike\"\n      \"Dataset\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"Dataset\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> ndarray[Any, _DTypeT_co@_SupportsArray]\"\n      \"Dataset\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n  ..."
+   ],
+   [
+    2591,
+    17,
+    2591,
+    69,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"x2\" of type \"ArrayLike\" in function \"__call__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"Dataset\" is not assignable to type \"ArrayLike\"\n      \"Dataset\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"Dataset\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> ndarray[Any, _DTypeT_co@_SupportsArray]\"\n      \"Dataset\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n  ..."
+   ],
+   [
+    2943,
+    45,
+    2943,
+    65,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"drop\" of type \"bool\" in function \"where\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"bool\"\n    \"DataArray\" is not assignable to \"bool\""
+   ],
+   [
+    3007,
+    17,
+    3007,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3007,
+    17,
+    3007,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3053,
+    39,
+    3053,
+    44,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"check\" for class \"ndarray[tuple[int], dtype[int_]]\"\n  Attribute \"check\" is unknown"
+   ],
+   [
+    3080,
+    27,
+    3080,
+    38,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | Unknown | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__getitem__\"\n  Type \"Hashable | Unknown | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    3080,
+    40,
+    3080,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | Unknown | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__getitem__\"\n  Type \"Hashable | Unknown | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    3083,
+    17,
+    3083,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3083,
+    17,
+    3083,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3171,
+    13,
+    3171,
+    34,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    3175,
+    13,
+    3175,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3175,
+    13,
+    3175,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3254,
+    9,
+    3254,
+    19,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Literal['u']\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  \"Literal['u']\" is not assignable to \"None\""
+   ],
+   [
+    3255,
+    9,
+    3255,
+    19,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Literal['v']\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  \"Literal['v']\" is not assignable to \"None\""
+   ],
+   [
+    3278,
+    47,
+    3278,
+    55,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"_Array1D[int_]\" cannot be assigned to parameter \"data\" of type \"DataVars | None\" in function \"copy\"\n  Type \"_Array1D[int_]\" is not assignable to type \"DataVars | None\"\n    \"ndarray[tuple[int], dtype[int_]]\" is not assignable to \"Mapping[Any, Any]\"\n    \"ndarray[tuple[int], dtype[int_]]\" is not assignable to \"None\""
+   ],
+   [
+    3782,
+    9,
+    3790,
+    10,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Unknown]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[str, Unknown]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[str, Unknown]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[str, Unknown]\"\n        \"Hashable\" is not assignable to \"tuple[str, Unknown]\""
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, Unknown | Any | None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, Unknown | Any | None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, Unknown | Any | None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, Unknown | Any | None]\"\n        \"Hashable\" is not assignable to \"tuple[None, Unknown | Any | None]\""
+   ],
+   [
+    3845,
+    13,
+    3845,
+    65,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Unknown]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[str, Unknown]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[str, Unknown]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[str, Unknown]\"\n        \"Hashable\" is not assignable to \"tuple[str, Unknown]\""
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, Unknown | Any | None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, Unknown | Any | None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, Unknown | Any | None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, Unknown | Any | None]\"\n        \"Hashable\" is not assignable to \"tuple[None, Unknown | Any | None]\""
+   ],
+   [
+    3920,
+    63,
+    3920,
+    67,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    3921,
+    35,
+    3921,
+    39,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    3966,
+    18,
+    3966,
+    45,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    4456,
+    37,
+    4456,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"drop\" of type \"bool\" in function \"where\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"bool\"\n    \"DataArray\" is not assignable to \"bool\""
+   ],
+   [
+    4543,
+    43,
+    4543,
+    83,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4543,
+    43,
+    4543,
+    83,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4632,
+    39,
+    4632,
+    79,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4632,
+    39,
+    4632,
+    79,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4722,
+    28,
+    4722,
+    68,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4722,
+    28,
+    4722,
+    68,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4804,
+    27,
+    4804,
+    33,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"rename\" for class \"object\"\n  Attribute \"rename\" is unknown"
+   ],
+   [
+    4806,
+    35,
+    4806,
+    41,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"rename\" for class \"object\"\n  Attribute \"rename\" is unknown"
+   ],
+   [
+    5432,
+    55,
+    5432,
+    59,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    5433,
+    27,
+    5433,
+    31,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    5651,
+    37,
+    5651,
+    59,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"CoercibleMapping | DataArray\" in function \"merge\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"CoercibleMapping | DataArray\"\n    Type \"Variable[Unknown, Unknown, Unknown]\" is not assignable to type \"CoercibleMapping | DataArray\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Dataset\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Mapping[Any, CoercibleValue]\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"DataArray\""
+   ],
+   [
+    5662,
+    16,
+    5662,
+    26,
+    "error",
+    "reportMissingImports",
+    "Import \"dask.array\" could not be resolved"
+   ],
+   [
+    5698,
+    14,
+    5698,
+    17,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5725,
+    16,
+    5725,
+    19,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5749,
+    16,
+    5749,
+    19,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5755,
+    27,
+    5755,
+    30,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5764,
+    29,
+    5764,
+    32,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5779,
+    42,
+    5779,
+    45,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ]
+  ],
+  "cached_path": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\xarray.json",
+  "cached_total": 74,
+  "cached_equal_full_file": true,
+  "removed_vs_release": [],
+  "added_vs_release": []
+ },
+ "bd343ad2a": {
+  "cmd": [
+   "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+   "-e",
+   "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+   "--",
+   "--outputjson",
+   "--typeshedpath",
+   "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+   "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py"
+  ],
+  "cwd": "Q:\\src\\primer-cmp\\base\\projects\\xarray",
+  "venv": "Q:\\src\\primer-cmp\\base\\projects\\_xarray_venv",
+  "exit": 1,
+  "stderr": "",
+  "summary": {
+   "filesAnalyzed": 1,
+   "errorCount": 74,
+   "warningCount": 0,
+   "informationCount": 0,
+   "timeInSec": 5.328
+  },
+  "all": [
+   [
+    26,
+    12,
+    26,
+    29,
+    "error",
+    "reportMissingImports",
+    "Import \"matplotlib.pyplot\" could not be resolved"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"arrayfunction[Any, Any]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"arrayapi[Any, Any]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    171,
+    18,
+    171,
+    39,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    544,
+    30,
+    548,
+    6,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    555,
+    26,
+    555,
+    56,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    648,
+    30,
+    652,
+    6,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    659,
+    26,
+    659,
+    40,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    677,
+    30,
+    677,
+    74,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"broadcast\" match the provided arguments"
+   ],
+   [
+    677,
+    43,
+    677,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"args\" of type \"T_Alignable@broadcast\" in function \"broadcast\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n      \"Variable[Unknown, Unknown, Unknown]\" is incompatible with protocol \"Alignable\"\n        \"xindexes\" is not present\n        \"_reindex_callback\" is not present\n        \"_overwrite_indexes\" is not present\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\"\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\""
+   ],
+   [
+    677,
+    59,
+    677,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"args\" of type \"T_Alignable@broadcast\" in function \"broadcast\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n      \"Variable[Unknown, Unknown, Unknown]\" is incompatible with protocol \"Alignable\"\n        \"xindexes\" is not present\n        \"_reindex_callback\" is not present\n        \"_overwrite_indexes\" is not present\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\"\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\""
+   ],
+   [
+    795,
+    31,
+    795,
+    71,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"data_objects\" of type \"Iterable[Dataset | DataArray]\" in function \"combine_by_coords\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset | DataArray\"\n    Type \"Variable[Unknown, Unknown, Unknown]\" is not assignable to type \"Dataset | DataArray\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Dataset\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"DataArray\""
+   ],
+   [
+    974,
+    9,
+    976,
+    10,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"concat\" match the provided arguments"
+   ],
+   [
+    975,
+    13,
+    975,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1042,
+    9,
+    1042,
+    87,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"concat\" match the provided arguments"
+   ],
+   [
+    1042,
+    19,
+    1042,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1278,
+    15,
+    1278,
+    30,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"pop\"\n  Type \"Hashable | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    1364,
+    5,
+    1364,
+    27,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  Type \"Hashable | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    1366,
+    9,
+    1366,
+    82,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"full_like\" match the provided arguments"
+   ],
+   [
+    1366,
+    22,
+    1366,
+    45,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\" in function \"full_like\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\"\n    Type \"list[Unknown]\" is not assignable to type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\"\n      \"list[Unknown]\" is not assignable to \"Dataset\"\n      \"list[Unknown]\" is not assignable to \"DataArray\"\n      \"list[Unknown]\" is not assignable to \"Variable[Unknown, Unknown, Hashable]\""
+   ],
+   [
+    1412,
+    9,
+    1412,
+    28,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    1861,
+    13,
+    1861,
+    34,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    1865,
+    13,
+    1865,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1865,
+    13,
+    1865,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    2096,
+    42,
+    2096,
+    54,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"searchsorted\" for class \"Variable[Shape, Any, str]\"\n  Attribute \"searchsorted\" is unknown"
+   ],
+   [
+    2122,
+    43,
+    2122,
+    44,
+    "error",
+    "reportCallIssue",
+    "No parameter named \"z\""
+   ],
+   [
+    2188,
+    45,
+    2188,
+    63,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" cannot be assigned to parameter \"data\" of type \"DataVars | None\" in function \"copy\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" is not assignable to type \"DataVars | None\"\n    Type \"DataArray\" is not assignable to type \"DataVars | None\"\n      \"DataArray\" is not assignable to \"Mapping[Any, Any]\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    2188,
+    45,
+    2188,
+    63,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" cannot be assigned to parameter \"data\" of type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\" in function \"copy\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n    Type \"DataArray\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n      \"DataArray\" is incompatible with protocol \"arrayfunction[Shape, Any]\"\n        \"__array_function__\" is not present\n          \"__getitem__\" is an incompatible type\n          \"__array__\" is an incompatible type\n          \"__array_ufunc__\" is an incompatible type\n          \"imag\" is an incompatible type\n  ..."
+   ],
+   [
+    2589,
+    13,
+    2592,
+    14,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"__call__\" match the provided arguments"
+   ],
+   [
+    2590,
+    17,
+    2590,
+    40,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Dataset | DataArray\" cannot be assigned to parameter \"x1\" of type \"ArrayLike\" in function \"__call__\"\n  Type \"Dataset | DataArray\" is not assignable to type \"ArrayLike\"\n    Type \"Dataset\" is not assignable to type \"ArrayLike\"\n      \"Dataset\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"Dataset\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> ndarray[Any, _DTypeT_co@_SupportsArray]\"\n      \"Dataset\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n  ..."
+   ],
+   [
+    2591,
+    17,
+    2591,
+    69,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"x2\" of type \"ArrayLike\" in function \"__call__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"Dataset\" is not assignable to type \"ArrayLike\"\n      \"Dataset\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"Dataset\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> ndarray[Any, _DTypeT_co@_SupportsArray]\"\n      \"Dataset\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n  ..."
+   ],
+   [
+    2943,
+    45,
+    2943,
+    65,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"drop\" of type \"bool\" in function \"where\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"bool\"\n    \"DataArray\" is not assignable to \"bool\""
+   ],
+   [
+    3007,
+    17,
+    3007,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3007,
+    17,
+    3007,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3053,
+    39,
+    3053,
+    44,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"check\" for class \"ndarray[tuple[int], dtype[int_]]\"\n  Attribute \"check\" is unknown"
+   ],
+   [
+    3080,
+    27,
+    3080,
+    38,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | Unknown | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__getitem__\"\n  Type \"Hashable | Unknown | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    3080,
+    40,
+    3080,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | Unknown | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__getitem__\"\n  Type \"Hashable | Unknown | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    3083,
+    17,
+    3083,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3083,
+    17,
+    3083,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3171,
+    13,
+    3171,
+    34,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    3175,
+    13,
+    3175,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3175,
+    13,
+    3175,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3254,
+    9,
+    3254,
+    19,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Literal['u']\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  \"Literal['u']\" is not assignable to \"None\""
+   ],
+   [
+    3255,
+    9,
+    3255,
+    19,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Literal['v']\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  \"Literal['v']\" is not assignable to \"None\""
+   ],
+   [
+    3278,
+    47,
+    3278,
+    55,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"_Array1D[int_]\" cannot be assigned to parameter \"data\" of type \"DataVars | None\" in function \"copy\"\n  Type \"_Array1D[int_]\" is not assignable to type \"DataVars | None\"\n    \"ndarray[tuple[int], dtype[int_]]\" is not assignable to \"Mapping[Any, Any]\"\n    \"ndarray[tuple[int], dtype[int_]]\" is not assignable to \"None\""
+   ],
+   [
+    3782,
+    9,
+    3790,
+    10,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Unknown]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[str, Unknown]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[str, Unknown]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[str, Unknown]\"\n        \"Hashable\" is not assignable to \"tuple[str, Unknown]\""
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, Unknown | Any | None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, Unknown | Any | None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, Unknown | Any | None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, Unknown | Any | None]\"\n        \"Hashable\" is not assignable to \"tuple[None, Unknown | Any | None]\""
+   ],
+   [
+    3845,
+    13,
+    3845,
+    65,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Unknown]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[str, Unknown]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[str, Unknown]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[str, Unknown]\"\n        \"Hashable\" is not assignable to \"tuple[str, Unknown]\""
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, Unknown | Any | None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, Unknown | Any | None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, Unknown | Any | None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, Unknown | Any | None]\"\n        \"Hashable\" is not assignable to \"tuple[None, Unknown | Any | None]\""
+   ],
+   [
+    3920,
+    63,
+    3920,
+    67,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    3921,
+    35,
+    3921,
+    39,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    3966,
+    18,
+    3966,
+    45,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    4456,
+    37,
+    4456,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"drop\" of type \"bool\" in function \"where\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"bool\"\n    \"DataArray\" is not assignable to \"bool\""
+   ],
+   [
+    4543,
+    43,
+    4543,
+    83,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4543,
+    43,
+    4543,
+    83,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4632,
+    39,
+    4632,
+    79,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4632,
+    39,
+    4632,
+    79,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4722,
+    28,
+    4722,
+    68,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4722,
+    28,
+    4722,
+    68,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4804,
+    27,
+    4804,
+    33,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"rename\" for class \"object\"\n  Attribute \"rename\" is unknown"
+   ],
+   [
+    4806,
+    35,
+    4806,
+    41,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"rename\" for class \"object\"\n  Attribute \"rename\" is unknown"
+   ],
+   [
+    5432,
+    55,
+    5432,
+    59,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    5433,
+    27,
+    5433,
+    31,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    5651,
+    37,
+    5651,
+    59,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"CoercibleMapping | DataArray\" in function \"merge\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"CoercibleMapping | DataArray\"\n    Type \"Variable[Unknown, Unknown, Unknown]\" is not assignable to type \"CoercibleMapping | DataArray\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Dataset\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Mapping[Any, CoercibleValue]\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"DataArray\""
+   ],
+   [
+    5662,
+    16,
+    5662,
+    26,
+    "error",
+    "reportMissingImports",
+    "Import \"dask.array\" could not be resolved"
+   ],
+   [
+    5698,
+    14,
+    5698,
+    17,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5725,
+    16,
+    5725,
+    19,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5749,
+    16,
+    5749,
+    19,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5755,
+    27,
+    5755,
+    30,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5764,
+    29,
+    5764,
+    32,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5779,
+    42,
+    5779,
+    45,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ]
+  ],
+  "cached_path": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\xarray.json",
+  "cached_total": 74,
+  "cached_equal_full_file": true,
+  "removed_vs_release": [],
+  "added_vs_release": []
+ },
+ "b57fefae2": {
+  "cmd": [
+   "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+   "-e",
+   "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+   "--",
+   "--outputjson",
+   "--typeshedpath",
+   "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+   "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py"
+  ],
+  "cwd": "Q:\\src\\primer-cmp\\base\\projects\\xarray",
+  "venv": "Q:\\src\\primer-cmp\\base\\projects\\_xarray_venv",
+  "exit": 1,
+  "stderr": "",
+  "summary": {
+   "filesAnalyzed": 1,
+   "errorCount": 69,
+   "warningCount": 0,
+   "informationCount": 0,
+   "timeInSec": 11.635
+  },
+  "all": [
+   [
+    26,
+    12,
+    26,
+    29,
+    "error",
+    "reportMissingImports",
+    "Import \"matplotlib.pyplot\" could not be resolved"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"arrayfunction[Any, Any]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"arrayapi[Any, Any]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    171,
+    18,
+    171,
+    39,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    544,
+    30,
+    548,
+    6,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    555,
+    26,
+    555,
+    56,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    648,
+    30,
+    652,
+    6,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    659,
+    26,
+    659,
+    40,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    795,
+    31,
+    795,
+    71,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"data_objects\" of type \"Iterable[Dataset | DataArray]\" in function \"combine_by_coords\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset | DataArray\"\n    Type \"Variable[Unknown, Unknown, Unknown]\" is not assignable to type \"Dataset | DataArray\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Dataset\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"DataArray\""
+   ],
+   [
+    974,
+    9,
+    976,
+    10,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"concat\" match the provided arguments"
+   ],
+   [
+    975,
+    13,
+    975,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1042,
+    9,
+    1042,
+    87,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"concat\" match the provided arguments"
+   ],
+   [
+    1042,
+    19,
+    1042,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1278,
+    15,
+    1278,
+    30,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"pop\"\n  Type \"Hashable | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    1364,
+    5,
+    1364,
+    27,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  Type \"Hashable | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    1412,
+    9,
+    1412,
+    28,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    1861,
+    13,
+    1861,
+    34,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    1865,
+    13,
+    1865,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1865,
+    13,
+    1865,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    2096,
+    42,
+    2096,
+    54,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"searchsorted\" for class \"Variable[Shape, Any, str]\"\n  Attribute \"searchsorted\" is unknown"
+   ],
+   [
+    2122,
+    43,
+    2122,
+    44,
+    "error",
+    "reportCallIssue",
+    "No parameter named \"z\""
+   ],
+   [
+    2188,
+    45,
+    2188,
+    63,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" cannot be assigned to parameter \"data\" of type \"DataVars | None\" in function \"copy\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" is not assignable to type \"DataVars | None\"\n    Type \"DataArray\" is not assignable to type \"DataVars | None\"\n      \"DataArray\" is not assignable to \"Mapping[Any, Any]\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    2188,
+    45,
+    2188,
+    63,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" cannot be assigned to parameter \"data\" of type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\" in function \"copy\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n    Type \"DataArray\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n      \"DataArray\" is incompatible with protocol \"arrayfunction[Shape, Any]\"\n        \"__array_function__\" is not present\n          \"__getitem__\" is an incompatible type\n          \"__array__\" is an incompatible type\n          \"__array_ufunc__\" is an incompatible type\n          \"imag\" is an incompatible type\n  ..."
+   ],
+   [
+    2589,
+    13,
+    2592,
+    14,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"__call__\" match the provided arguments"
+   ],
+   [
+    2590,
+    17,
+    2590,
+    40,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Dataset | DataArray\" cannot be assigned to parameter \"x1\" of type \"ArrayLike\" in function \"__call__\"\n  Type \"Dataset | DataArray\" is not assignable to type \"ArrayLike\"\n    Type \"Dataset\" is not assignable to type \"ArrayLike\"\n      \"Dataset\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"Dataset\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> ndarray[Any, _DTypeT_co@_SupportsArray]\"\n      \"Dataset\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n  ..."
+   ],
+   [
+    2591,
+    17,
+    2591,
+    69,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"x2\" of type \"ArrayLike\" in function \"__call__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"Dataset\" is not assignable to type \"ArrayLike\"\n      \"Dataset\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"Dataset\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> ndarray[Any, _DTypeT_co@_SupportsArray]\"\n      \"Dataset\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n  ..."
+   ],
+   [
+    2943,
+    45,
+    2943,
+    65,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"drop\" of type \"bool\" in function \"where\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"bool\"\n    \"DataArray\" is not assignable to \"bool\""
+   ],
+   [
+    3007,
+    17,
+    3007,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3007,
+    17,
+    3007,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3053,
+    39,
+    3053,
+    44,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"check\" for class \"ndarray[tuple[int], dtype[int_]]\"\n  Attribute \"check\" is unknown"
+   ],
+   [
+    3080,
+    27,
+    3080,
+    38,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | Unknown | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__getitem__\"\n  Type \"Hashable | Unknown | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    3080,
+    40,
+    3080,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | Unknown | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__getitem__\"\n  Type \"Hashable | Unknown | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    3083,
+    17,
+    3083,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3083,
+    17,
+    3083,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3171,
+    13,
+    3171,
+    34,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    3175,
+    13,
+    3175,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3175,
+    13,
+    3175,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3254,
+    9,
+    3254,
+    19,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Literal['u']\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  \"Literal['u']\" is not assignable to \"None\""
+   ],
+   [
+    3255,
+    9,
+    3255,
+    19,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Literal['v']\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  \"Literal['v']\" is not assignable to \"None\""
+   ],
+   [
+    3278,
+    47,
+    3278,
+    55,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"_Array1D[int_]\" cannot be assigned to parameter \"data\" of type \"DataVars | None\" in function \"copy\"\n  Type \"_Array1D[int_]\" is not assignable to type \"DataVars | None\"\n    \"ndarray[tuple[int], dtype[int_]]\" is not assignable to \"Mapping[Any, Any]\"\n    \"ndarray[tuple[int], dtype[int_]]\" is not assignable to \"None\""
+   ],
+   [
+    3782,
+    9,
+    3790,
+    10,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Unknown]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[str, Unknown]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[str, Unknown]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[str, Unknown]\"\n        \"Hashable\" is not assignable to \"tuple[str, Unknown]\""
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, None]\"\n        \"Hashable\" is not assignable to \"tuple[None, None]\""
+   ],
+   [
+    3845,
+    13,
+    3845,
+    65,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Unknown]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[str, Unknown]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[str, Unknown]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[str, Unknown]\"\n        \"Hashable\" is not assignable to \"tuple[str, Unknown]\""
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, None]\"\n        \"Hashable\" is not assignable to \"tuple[None, None]\""
+   ],
+   [
+    3920,
+    63,
+    3920,
+    67,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    3921,
+    35,
+    3921,
+    39,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    3966,
+    18,
+    3966,
+    45,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    4456,
+    37,
+    4456,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"drop\" of type \"bool\" in function \"where\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"bool\"\n    \"DataArray\" is not assignable to \"bool\""
+   ],
+   [
+    4543,
+    43,
+    4543,
+    83,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4543,
+    43,
+    4543,
+    83,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4632,
+    39,
+    4632,
+    79,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4632,
+    39,
+    4632,
+    79,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4722,
+    28,
+    4722,
+    68,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4722,
+    28,
+    4722,
+    68,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4804,
+    27,
+    4804,
+    33,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"rename\" for class \"object\"\n  Attribute \"rename\" is unknown"
+   ],
+   [
+    4806,
+    35,
+    4806,
+    41,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"rename\" for class \"object\"\n  Attribute \"rename\" is unknown"
+   ],
+   [
+    5432,
+    55,
+    5432,
+    59,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    5433,
+    27,
+    5433,
+    31,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    5651,
+    37,
+    5651,
+    59,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"CoercibleMapping | DataArray\" in function \"merge\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"CoercibleMapping | DataArray\"\n    Type \"Variable[Unknown, Unknown, Unknown]\" is not assignable to type \"CoercibleMapping | DataArray\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Dataset\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Mapping[Any, CoercibleValue]\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"DataArray\""
+   ],
+   [
+    5662,
+    16,
+    5662,
+    26,
+    "error",
+    "reportMissingImports",
+    "Import \"dask.array\" could not be resolved"
+   ],
+   [
+    5698,
+    14,
+    5698,
+    17,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5725,
+    16,
+    5725,
+    19,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5749,
+    16,
+    5749,
+    19,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5755,
+    27,
+    5755,
+    30,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5764,
+    29,
+    5764,
+    32,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5779,
+    42,
+    5779,
+    45,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ]
+  ],
+  "cached_path": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\xarray.json",
+  "cached_total": 69,
+  "cached_equal_full_file": true,
+  "removed_vs_release": [
+   [
+    171,
+    18,
+    171,
+    39,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    677,
+    30,
+    677,
+    74,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"broadcast\" match the provided arguments"
+   ],
+   [
+    677,
+    43,
+    677,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"args\" of type \"T_Alignable@broadcast\" in function \"broadcast\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n      \"Variable[Unknown, Unknown, Unknown]\" is incompatible with protocol \"Alignable\"\n        \"xindexes\" is not present\n        \"_reindex_callback\" is not present\n        \"_overwrite_indexes\" is not present\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\"\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\""
+   ],
+   [
+    677,
+    59,
+    677,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"args\" of type \"T_Alignable@broadcast\" in function \"broadcast\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n      \"Variable[Unknown, Unknown, Unknown]\" is incompatible with protocol \"Alignable\"\n        \"xindexes\" is not present\n        \"_reindex_callback\" is not present\n        \"_overwrite_indexes\" is not present\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\"\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\""
+   ],
+   [
+    975,
+    13,
+    975,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1366,
+    9,
+    1366,
+    82,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"full_like\" match the provided arguments"
+   ],
+   [
+    1366,
+    22,
+    1366,
+    45,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\" in function \"full_like\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\"\n    Type \"list[Unknown]\" is not assignable to type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\"\n      \"list[Unknown]\" is not assignable to \"Dataset\"\n      \"list[Unknown]\" is not assignable to \"DataArray\"\n      \"list[Unknown]\" is not assignable to \"Variable[Unknown, Unknown, Hashable]\""
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, Unknown | Any | None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, Unknown | Any | None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, Unknown | Any | None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, Unknown | Any | None]\"\n        \"Hashable\" is not assignable to \"tuple[None, Unknown | Any | None]\""
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, Unknown | Any | None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, Unknown | Any | None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, Unknown | Any | None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, Unknown | Any | None]\"\n        \"Hashable\" is not assignable to \"tuple[None, Unknown | Any | None]\""
+   ]
+  ],
+  "added_vs_release": [
+   [
+    171,
+    18,
+    171,
+    39,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    975,
+    13,
+    975,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, None]\"\n        \"Hashable\" is not assignable to \"tuple[None, None]\""
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, None]\"\n        \"Hashable\" is not assignable to \"tuple[None, None]\""
+   ]
+  ]
+ },
+ "2981f9f1c": {
+  "cmd": [
+   "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+   "-e",
+   "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+   "--",
+   "--outputjson",
+   "--typeshedpath",
+   "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+   "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_units.py"
+  ],
+  "cwd": "Q:\\src\\primer-cmp\\base\\projects\\xarray",
+  "venv": "Q:\\src\\primer-cmp\\base\\projects\\_xarray_venv",
+  "exit": 1,
+  "stderr": "",
+  "summary": {
+   "filesAnalyzed": 1,
+   "errorCount": 69,
+   "warningCount": 0,
+   "informationCount": 0,
+   "timeInSec": 6.159
+  },
+  "all": [
+   [
+    26,
+    12,
+    26,
+    29,
+    "error",
+    "reportMissingImports",
+    "Import \"matplotlib.pyplot\" could not be resolved"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"arrayfunction[Any, Any]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"arrayapi[Any, Any]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    94,
+    20,
+    94,
+    25,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"units\" for class \"ndarray[_AnyShape, dtype[Any]]\"\n  Attribute \"units\" is unknown"
+   ],
+   [
+    171,
+    18,
+    171,
+    39,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    544,
+    30,
+    548,
+    6,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    555,
+    26,
+    555,
+    56,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    648,
+    30,
+    652,
+    6,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    659,
+    26,
+    659,
+    40,
+    "error",
+    "reportGeneralTypeIssues",
+    "\"object\" is not iterable\n  \"__iter__\" method not defined"
+   ],
+   [
+    795,
+    31,
+    795,
+    71,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"data_objects\" of type \"Iterable[Dataset | DataArray]\" in function \"combine_by_coords\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset | DataArray\"\n    Type \"Variable[Unknown, Unknown, Unknown]\" is not assignable to type \"Dataset | DataArray\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Dataset\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"DataArray\""
+   ],
+   [
+    974,
+    9,
+    976,
+    10,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"concat\" match the provided arguments"
+   ],
+   [
+    975,
+    13,
+    975,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1042,
+    9,
+    1042,
+    87,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"concat\" match the provided arguments"
+   ],
+   [
+    1042,
+    19,
+    1042,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1278,
+    15,
+    1278,
+    30,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"pop\"\n  Type \"Hashable | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    1364,
+    5,
+    1364,
+    27,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  Type \"Hashable | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    1412,
+    9,
+    1412,
+    28,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    1861,
+    13,
+    1861,
+    34,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    1865,
+    13,
+    1865,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1865,
+    13,
+    1865,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    2096,
+    42,
+    2096,
+    54,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"searchsorted\" for class \"Variable[Shape, Any, str]\"\n  Attribute \"searchsorted\" is unknown"
+   ],
+   [
+    2122,
+    43,
+    2122,
+    44,
+    "error",
+    "reportCallIssue",
+    "No parameter named \"z\""
+   ],
+   [
+    2188,
+    45,
+    2188,
+    63,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" cannot be assigned to parameter \"data\" of type \"DataVars | None\" in function \"copy\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" is not assignable to type \"DataVars | None\"\n    Type \"DataArray\" is not assignable to type \"DataVars | None\"\n      \"DataArray\" is not assignable to \"Mapping[Any, Any]\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    2188,
+    45,
+    2188,
+    63,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" cannot be assigned to parameter \"data\" of type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\" in function \"copy\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n    Type \"DataArray\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n      \"DataArray\" is incompatible with protocol \"arrayfunction[Shape, Any]\"\n        \"__array_function__\" is not present\n          \"__getitem__\" is an incompatible type\n          Type \"(key: Any) -> DataArray\" is not assignable to type \"Overload[(key: arrayfunction[Any, Any] | tuple[arrayfunction[Any, Any], ...], /) -> arrayfunction[Any, Any], (key: IndexKeyLike, /) -> Any]\"\n          \"__array__\" is an incompatible type\n          \"__array_ufunc__\" is an incompatible type\n  ..."
+   ],
+   [
+    2589,
+    13,
+    2592,
+    14,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"__call__\" match the provided arguments"
+   ],
+   [
+    2590,
+    17,
+    2590,
+    40,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Dataset | DataArray\" cannot be assigned to parameter \"x1\" of type \"ArrayLike\" in function \"__call__\"\n  Type \"Dataset | DataArray\" is not assignable to type \"ArrayLike\"\n    Type \"Dataset\" is not assignable to type \"ArrayLike\"\n      \"Dataset\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"Dataset\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> ndarray[Any, _DTypeT_co@_SupportsArray]\"\n      \"Dataset\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n  ..."
+   ],
+   [
+    2591,
+    17,
+    2591,
+    69,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"x2\" of type \"ArrayLike\" in function \"__call__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"ArrayLike\"\n    Type \"Dataset\" is not assignable to type \"ArrayLike\"\n      \"Dataset\" is incompatible with protocol \"_Buffer\"\n        \"__buffer__\" is not present\n      \"Dataset\" is incompatible with protocol \"_SupportsArray[dtype[Any]]\"\n        \"__array__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> ndarray[Any, _DTypeT_co@_SupportsArray]\"\n      \"Dataset\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[Any]]]\"\n  ..."
+   ],
+   [
+    2943,
+    45,
+    2943,
+    65,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"drop\" of type \"bool\" in function \"where\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"bool\"\n    \"DataArray\" is not assignable to \"bool\""
+   ],
+   [
+    3007,
+    17,
+    3007,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3007,
+    17,
+    3007,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3053,
+    39,
+    3053,
+    44,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"check\" for class \"ndarray[tuple[int], dtype[int_]]\"\n  Attribute \"check\" is unknown"
+   ],
+   [
+    3080,
+    27,
+    3080,
+    38,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | Unknown | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__getitem__\"\n  Type \"Hashable | Unknown | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    3080,
+    40,
+    3080,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Hashable | Unknown | None\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__getitem__\"\n  Type \"Hashable | Unknown | None\" is not assignable to type \"None\"\n    \"Hashable\" is not assignable to \"None\""
+   ],
+   [
+    3083,
+    17,
+    3083,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3083,
+    17,
+    3083,
+    77,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3171,
+    13,
+    3171,
+    34,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    3175,
+    13,
+    3175,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    3175,
+    13,
+    3175,
+    53,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    3254,
+    9,
+    3254,
+    19,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Literal['u']\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  \"Literal['u']\" is not assignable to \"None\""
+   ],
+   [
+    3255,
+    9,
+    3255,
+    19,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"Literal['v']\" cannot be assigned to parameter \"key\" of type \"None\" in function \"__setitem__\"\n  \"Literal['v']\" is not assignable to \"None\""
+   ],
+   [
+    3278,
+    47,
+    3278,
+    55,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"_Array1D[int_]\" cannot be assigned to parameter \"data\" of type \"DataVars | None\" in function \"copy\"\n  Type \"_Array1D[int_]\" is not assignable to type \"DataVars | None\"\n    \"ndarray[tuple[int], dtype[int_]]\" is not assignable to \"Mapping[Any, Any]\"\n    \"ndarray[tuple[int], dtype[int_]]\" is not assignable to \"None\""
+   ],
+   [
+    3782,
+    9,
+    3790,
+    10,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Unknown]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[str, Unknown]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[str, Unknown]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[str, Unknown]\"\n        \"Hashable\" is not assignable to \"tuple[str, Unknown]\""
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, None]\"\n        \"Hashable\" is not assignable to \"tuple[None, None]\""
+   ],
+   [
+    3845,
+    13,
+    3845,
+    65,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Unknown]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[str, Unknown]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[str, Unknown]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[str, Unknown]\"\n        \"Hashable\" is not assignable to \"tuple[str, Unknown]\""
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, None]\"\n        \"Hashable\" is not assignable to \"tuple[None, None]\""
+   ],
+   [
+    3920,
+    63,
+    3920,
+    67,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    3921,
+    35,
+    3921,
+    39,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    3966,
+    18,
+    3966,
+    45,
+    "error",
+    "reportGeneralTypeIssues",
+    "Expected mapping for dictionary unpack operator"
+   ],
+   [
+    4456,
+    37,
+    4456,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"drop\" of type \"bool\" in function \"where\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"bool\"\n    \"DataArray\" is not assignable to \"bool\""
+   ],
+   [
+    4543,
+    43,
+    4543,
+    83,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4543,
+    43,
+    4543,
+    83,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"combine_first\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4632,
+    39,
+    4632,
+    79,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4632,
+    39,
+    4632,
+    79,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4722,
+    28,
+    4722,
+    68,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"DataArray\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    4722,
+    28,
+    4722,
+    68,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset\" in function \"broadcast_equals\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset\"\n    \"DataArray\" is not assignable to \"Dataset\""
+   ],
+   [
+    4804,
+    27,
+    4804,
+    33,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"rename\" for class \"object\"\n  Attribute \"rename\" is unknown"
+   ],
+   [
+    4806,
+    35,
+    4806,
+    41,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"rename\" for class \"object\"\n  Attribute \"rename\" is unknown"
+   ],
+   [
+    5432,
+    55,
+    5432,
+    59,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    5433,
+    27,
+    5433,
+    31,
+    "error",
+    "reportAttributeAccessIssue",
+    "Cannot access attribute \"mean\" for class \"object\"\n  Attribute \"mean\" is unknown"
+   ],
+   [
+    5651,
+    37,
+    5651,
+    59,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"CoercibleMapping | DataArray\" in function \"merge\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"CoercibleMapping | DataArray\"\n    Type \"Variable[Unknown, Unknown, Unknown]\" is not assignable to type \"CoercibleMapping | DataArray\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Dataset\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"Mapping[Any, CoercibleValue]\"\n      \"Variable[Unknown, Unknown, Unknown]\" is not assignable to \"DataArray\""
+   ],
+   [
+    5662,
+    16,
+    5662,
+    26,
+    "error",
+    "reportMissingImports",
+    "Import \"dask.array\" could not be resolved"
+   ],
+   [
+    5698,
+    14,
+    5698,
+    17,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5725,
+    16,
+    5725,
+    19,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5749,
+    16,
+    5749,
+    19,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5755,
+    27,
+    5755,
+    30,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5764,
+    29,
+    5764,
+    32,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ],
+   [
+    5779,
+    42,
+    5779,
+    45,
+    "error",
+    "reportPossiblyUnboundVariable",
+    "\"plt\" is possibly unbound"
+   ]
+  ],
+  "cached_path": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\xarray.json",
+  "cached_total": 69,
+  "cached_equal_full_file": true,
+  "removed_vs_release": [
+   [
+    171,
+    18,
+    171,
+    39,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    677,
+    30,
+    677,
+    74,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"broadcast\" match the provided arguments"
+   ],
+   [
+    677,
+    43,
+    677,
+    57,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"args\" of type \"T_Alignable@broadcast\" in function \"broadcast\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n      \"Variable[Unknown, Unknown, Unknown]\" is incompatible with protocol \"Alignable\"\n        \"xindexes\" is not present\n        \"_reindex_callback\" is not present\n        \"_overwrite_indexes\" is not present\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\"\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\""
+   ],
+   [
+    677,
+    59,
+    677,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"args\" of type \"T_Alignable@broadcast\" in function \"broadcast\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Alignable\"\n      \"Variable[Unknown, Unknown, Unknown]\" is incompatible with protocol \"Alignable\"\n        \"xindexes\" is not present\n        \"_reindex_callback\" is not present\n        \"_overwrite_indexes\" is not present\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\"\n          \"Alignable\" is not assignable to \"Variable[Unknown, Unknown, Unknown]\""
+   ],
+   [
+    975,
+    13,
+    975,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    1366,
+    9,
+    1366,
+    82,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"full_like\" match the provided arguments"
+   ],
+   [
+    1366,
+    22,
+    1366,
+    45,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" cannot be assigned to parameter \"other\" of type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\" in function \"full_like\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\"\n    Type \"list[Unknown]\" is not assignable to type \"Dataset | DataArray | Variable[Unknown, Unknown, Hashable]\"\n      \"list[Unknown]\" is not assignable to \"Dataset\"\n      \"list[Unknown]\" is not assignable to \"DataArray\"\n      \"list[Unknown]\" is not assignable to \"Variable[Unknown, Unknown, Hashable]\""
+   ],
+   [
+    2188,
+    45,
+    2188,
+    63,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" cannot be assigned to parameter \"data\" of type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\" in function \"copy\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n    Type \"DataArray\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n      \"DataArray\" is incompatible with protocol \"arrayfunction[Shape, Any]\"\n        \"__array_function__\" is not present\n          \"__getitem__\" is an incompatible type\n          \"__array__\" is an incompatible type\n          \"__array_ufunc__\" is an incompatible type\n          \"imag\" is an incompatible type\n  ..."
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, Unknown | Any | None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, Unknown | Any | None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, Unknown | Any | None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, Unknown | Any | None]\"\n        \"Hashable\" is not assignable to \"tuple[None, Unknown | Any | None]\""
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, Unknown | Any | None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, Unknown | Any | None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, Unknown | Any | None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, Unknown | Any | None]\"\n        \"Hashable\" is not assignable to \"tuple[None, Unknown | Any | None]\""
+   ]
+  ],
+  "added_vs_release": [
+   [
+    171,
+    18,
+    171,
+    39,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" cannot be assigned to parameter \"name\" of type \"Hashable | None\" in function \"__init__\"\n  Type \"tuple[Unknown, ...] | Dataset | DataArray | <subclass of Hashable and Variable> | Unknown | Hashable | None\" is not assignable to type \"Hashable | None\"\n    Type \"DataArray\" is not assignable to type \"Hashable | None\"\n      \"DataArray\" is incompatible with protocol \"Hashable\"\n        \"__hash__\" is an incompatible type\n          Type \"None\" is not assignable to type \"() -> int\"\n      \"DataArray\" is not assignable to \"None\""
+   ],
+   [
+    975,
+    13,
+    975,
+    73,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Dataset | DataArray | list[Unknown] | tuple[Unknown, ...] | Variable[Unknown, Unknown, Unknown] | Unknown]\" cannot be assigned to parameter \"objs\" of type \"Iterable[T_DataArray(1)@concat]\" in function \"concat\"\n  Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n    Type \"Dataset | DataArray\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n    Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Unknown\" is not assignable to type \"DataArray\"\n      \"Dataset\" is not assignable to \"DataArray\""
+   ],
+   [
+    2188,
+    45,
+    2188,
+    63,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" cannot be assigned to parameter \"data\" of type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\" in function \"copy\"\n  Type \"list[Unknown] | tuple[Unknown, ...] | Dataset | DataArray | Variable[Unknown, Unknown, Unknown] | Any\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n    Type \"DataArray\" is not assignable to type \"arrayfunction[Shape, Any] | arrayapi[Shape, Any] | None\"\n      \"DataArray\" is incompatible with protocol \"arrayfunction[Shape, Any]\"\n        \"__array_function__\" is not present\n          \"__getitem__\" is an incompatible type\n          Type \"(key: Any) -> DataArray\" is not assignable to type \"Overload[(key: arrayfunction[Any, Any] | tuple[arrayfunction[Any, Any], ...], /) -> arrayfunction[Any, Any], (key: IndexKeyLike, /) -> Any]\"\n          \"__array__\" is an incompatible type\n          \"__array_ufunc__\" is an incompatible type\n  ..."
+   ],
+   [
+    3783,
+    13,
+    3789,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, None]\"\n        \"Hashable\" is not assignable to \"tuple[None, None]\""
+   ],
+   [
+    3845,
+    26,
+    3845,
+    64,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[None, None]]\" in function \"update\"\n  Type \"dict[Hashable, Unknown] | dict[Unknown, Unknown] | dict[None, Unknown | Any | None]\" is not assignable to type \"Iterable[tuple[None, None]]\"\n    \"dict[Hashable, Unknown]\" is not assignable to \"Iterable[tuple[None, None]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"tuple[None, None]\"\n        \"Hashable\" is not assignable to \"tuple[None, None]\""
+   ]
+  ]
+ }
+}

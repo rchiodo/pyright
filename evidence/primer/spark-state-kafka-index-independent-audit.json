@@ -1,0 +1,55 @@
+{
+  "expected_ids": [
+    3483,
+    3500
+  ],
+  "bounded_compatibility_regression_ids": [
+    3557
+  ],
+  "unverified_ids": [
+    3499
+  ],
+  "checks": {
+    "all_original_file_replays_match_available_cached_sweeps": true,
+    "target_parent_or_source_equivalent_predecessor_deltas_exact": true,
+    "exact_parent_identity_and_predecessor_non_analyzer_diffs_recorded": true,
+    "index_and_client_changes_only_existing_message_details": true,
+    "kafka_minimal_and_invalid_keyword_control_match_four_builds": true,
+    "datetime_branch_and_static_invalid_input_controls_executed": true,
+    "client_null_and_nondefault_bytes_runtime_cases_executed": true,
+    "real_kafka_constructor_and_bounded_index_boundary_executed": true
+  },
+  "non_analyzer_predecessor_diffs": {
+    "state": [
+      ".github/aw/actions-lock.json",
+      ".github/dependabot.yml",
+      ".github/workflows/build.yml",
+      ".github/workflows/mypy-primer-analysis.lock.yml",
+      ".github/workflows/mypy-primer-analysis.md",
+      ".github/workflows/mypy_primer_comment.yaml",
+      ".github/workflows/mypy_primer_pr.yaml",
+      ".github/workflows/mypy_primer_push.yaml",
+      ".github/workflows/numpy_canary.yml",
+      ".github/workflows/publish_pages.yml",
+      ".github/workflows/typecheck_benchmark_history.yml",
+      ".github/workflows/typecheck_benchmark_pr.yml",
+      ".github/workflows/typecheck_benchmark_weekly.yml",
+      ".github/workflows/validation.yml",
+      "build/benchmark/test_compare_benchmarks.py",
+      "docs/mypy-primer-analysis.md"
+    ],
+    "index": [
+      "build/azuredevops/azure-pipelines-release.yml",
+      "build/azuredevops/azure-pipelines.yml"
+    ]
+  },
+  "qualifications": [
+    "ID 3499 remains undetermined: datetime reaches a float-producing branch but violates the declared int input; an int subclass spoofing __class__ also reaches it but is itself diagnosed on all builds.",
+    "No sweep was available for the exact client parent, whose direct replay nevertheless reproduced the old complete selected-file multiset.",
+    "ID 3483's original from_tuples warning remains; conditional starred Index alternatives reflect the narrowed declared Self, not a new rejected use.",
+    "ID 3500's original warning remains valid for None with the default deserializer; bytes requires switching the public deserializer to use_unicode=False.",
+    "Kafka 2.2.3 ng accepts the original keyword, but transport and controller were faked and no broker ran.",
+    "Index cases use original operands and a patched pre-JVM boundary; no distributed Spark test ran.",
+    "Runtime Python 3.12.13, pandas 2.3.3, NumPy 2.5.5 and Arrow 18.1.0; static primer Python 3.11."
+  ]
+}

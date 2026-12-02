@@ -1,0 +1,27 @@
+{
+  "expected_ids": [
+    1620,
+    1621,
+    1682,
+    1685
+  ],
+  "qualified_lost_check_ids": [
+    1561
+  ],
+  "exact_parent_and_candidate_target_snapshots_verified": true,
+  "full_scope_targets_match_sweep_where_available": true,
+  "original_site_overlays_preserve_all_ordinary_diagnostics": true,
+  "selected_integral_replay_omits_two_unchanged_unrelated_sweep_diagnostics": [
+    1199,
+    1311
+  ],
+  "invalid_zip_and_tuple_controls_remain_rejected": true,
+  "runtime_source_hashes_verified": true,
+  "limitations": [
+    "The dynamic Expr override is a qualified lost check, not an ordinary SymPy input or unconditional specification violation.",
+    "The standalone _sympify probe reveals Expr on every tested build; it does not demonstrate a new general defect.",
+    "The retained Counter warning uses bytes in its explanation although the exercised original case uses Symbol and One.",
+    "The two exact 1620 parent/candidate snapshots cover 187 files, not the full project.",
+    "The shallow SymPy fixture uses an in-memory version module; runtime examples are bounded."
+  ]
+}

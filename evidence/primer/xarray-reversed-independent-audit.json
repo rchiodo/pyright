@@ -1,0 +1,18 @@
+{
+ "ids": [
+  179,
+  180,
+  181
+ ],
+ "record": "xarray/tests/test_dataset.py:623:57-623:73 error reportArgumentType x3 (labels/indexers/index overloads of DataFrame.reindex)",
+ "parent_edge": "361c8ffc3 -> 81d8253e1 (#11727, typeshed update 910ddc8a; git-verified direct parent)",
+ "stub_change": "builtins.reversed: Generic[_T] -> Generic[_T_co]; overload1 Reversible[_T] -> Iterator[_T] becomes _SupportsReversed[_T] -> _T; overload2 SupportsLenAndGetItem[_T] -> Iterator[_T] becomes -> Self",
+ "replay": "xarray_reversed_independent_replay.py -> xarray-reversed-independent-replay.json",
+ "findings": [
+  "Selected-file test_dataset.py replay equals cached 16-file sweep at 623:57 on all four builds; the 3 diagnostics match coordinator old text on release/parent and new text on commit/main (NBSP normalized)",
+  "Reciprocal in-memory builtins.pyi swap (overlay read verified): parent+commit builtins gives exactly the 3 new messages and the commit probe output; commit+parent builtins gives exactly the 3 old messages and the parent probe output",
+  "Probe: reversed(pd.Index) Iterator[Any] -> reversed[Any]; reversed(SequenceWithoutReverse) Iterator[int] -> reversed[int] (precise: reversed[int] assignment error removed); reversed(CustomReverse) No-overloads error + reversed[Unknown] -> Iterator[int] (old Reversible requires __iter__, runtime reversed needs only __reversed__); NonIteratorReverse -> str (matches runtime __reversed__ dispatch); frame.reindex(reversed(index)) error retained with reversed[Any]",
+  "Signature challenge: builtin reversed object lacks __getitem__/__contains__, so not SequenceNotStr/Index/ndarray/ExtensionArray/Series/Mapping; error correct under pandas-stubs annotation; runtime pandas acceptance (coordinator, not rerun) is broader than the stub contract"
+ ],
+ "verdict": "expected (precision improvement in type name; same errors retained)"
+}

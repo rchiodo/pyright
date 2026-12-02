@@ -1,0 +1,195 @@
+{
+  "record_checks": {
+    "368": {
+      "a28cce407-a28cce407": [
+        1,
+        0
+      ],
+      "361c8ffc3-361c8ffc3": [
+        1,
+        0
+      ],
+      "81d8253e1-81d8253e1": [
+        0,
+        0
+      ],
+      "2981f9f1c-2981f9f1c": [
+        0,
+        0
+      ]
+    },
+    "369": {
+      "a28cce407-a28cce407": [
+        1,
+        0
+      ],
+      "361c8ffc3-361c8ffc3": [
+        1,
+        0
+      ],
+      "81d8253e1-81d8253e1": [
+        0,
+        0
+      ],
+      "2981f9f1c-2981f9f1c": [
+        0,
+        0
+      ]
+    },
+    "370": {
+      "a28cce407-a28cce407": [
+        1,
+        0
+      ],
+      "361c8ffc3-361c8ffc3": [
+        1,
+        0
+      ],
+      "81d8253e1-81d8253e1": [
+        0,
+        0
+      ],
+      "2981f9f1c-2981f9f1c": [
+        0,
+        0
+      ]
+    },
+    "1247": {
+      "a28cce407-a28cce407": [
+        0,
+        0
+      ],
+      "361c8ffc3-361c8ffc3": [
+        0,
+        0
+      ],
+      "81d8253e1-81d8253e1": [
+        0,
+        1
+      ],
+      "2981f9f1c-2981f9f1c": [
+        0,
+        1
+      ]
+    },
+    "1248": {
+      "a28cce407-a28cce407": [
+        0,
+        0
+      ],
+      "361c8ffc3-361c8ffc3": [
+        0,
+        0
+      ],
+      "81d8253e1-81d8253e1": [
+        0,
+        1
+      ],
+      "2981f9f1c-2981f9f1c": [
+        0,
+        1
+      ]
+    },
+    "1252": {
+      "a28cce407-a28cce407": [
+        1,
+        0
+      ],
+      "361c8ffc3-361c8ffc3": [
+        1,
+        0
+      ],
+      "81d8253e1-81d8253e1": [
+        0,
+        1
+      ],
+      "2981f9f1c-2981f9f1c": [
+        0,
+        1
+      ]
+    }
+  },
+  "full_selected_file_replays_match_cached_sweeps": true,
+  "probe_cross_swaps_follow_typeshed": true,
+  "safe_copy_passes_both": true,
+  "mutable_alias_and_invalid_family_controls_fail_both": true,
+  "trio_default_kind_consumer_typechecks_in_all_versions": true,
+  "trio_default_kind_runtime": {
+    "127.0.0.1": [
+      {
+        "kind": 0,
+        "kind_type": "int",
+        "name_access": "AttributeError: 'int' object has no attribute 'name'"
+      }
+    ],
+    "localhost": [
+      {
+        "kind": 0,
+        "kind_type": "int",
+        "name_access": "AttributeError: 'int' object has no attribute 'name'"
+      },
+      {
+        "kind": 0,
+        "kind_type": "int",
+        "name_access": "AttributeError: 'int' object has no attribute 'name'"
+      }
+    ]
+  },
+  "trio_original_fixture_default_kind": {
+    "kind": 0,
+    "kind_type": "int",
+    "name_access": "AttributeError: 'int' object has no attribute 'name'"
+  },
+  "mongo_real_paths": {
+    "sync": [
+      {
+        "family": "2",
+        "kind": "1",
+        "kind_type": "SocketKind",
+        "protocol": 0,
+        "canonical": "",
+        "address": [
+          "127.0.0.1",
+          27017
+        ]
+      }
+    ],
+    "async": [
+      {
+        "family": "2",
+        "kind": "1",
+        "kind_type": "SocketKind",
+        "protocol": 0,
+        "canonical": "",
+        "address": [
+          "127.0.0.1",
+          27017
+        ]
+      }
+    ]
+  },
+  "mongo_constructed_alias_failure": "IndexError: tuple index out of range",
+  "pyodide_runtime": {
+    "entries": [
+      {
+        "family": "2",
+        "kind": "1",
+        "kind_type": "SocketKind",
+        "protocol": 0,
+        "canonical": "",
+        "address": [
+          "127.0.0.1",
+          27017
+        ]
+      }
+    ],
+    "bad_arity": "TypeError: getaddrinfo() missing 2 required positional arguments: 'host' and 'port'"
+  },
+  "limits": [
+    "Windows CPython 3.11.15 returns an int zero for the observed default socket kind; behavior may vary by platform.",
+    "The old SocketKind stub was already inaccurate and all four checkers accept the failing Trio consumer; the removed diagnostic was about family/address list compatibility, not the zero socket kind.",
+    "The MongoDB mutable-alias failure is constructed to explain list invariance, not an observed driver failure.",
+    "Pyodide methods were exercised under CPython using a host Future, not in a browser.",
+    "The initial Trio pytest command omitted the project's async plugin and failed; the plugin-enabled retry passed."
+  ]
+}

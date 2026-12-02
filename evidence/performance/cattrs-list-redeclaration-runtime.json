@@ -1,0 +1,103 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "Q:\\src\\primer-cmp\\base\\projects\\_cattrs_venv\\Scripts\\python.exe",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+  "source_sha256": "2229e200f4e6cfed634a5b1e630fd4a04acfbcd39500d47533798be332f4dd60",
+  "attrs": {
+    "version": "26.1.0",
+    "path": "Q:\\src\\primer-cmp\\base\\projects\\_cattrs_venv\\Lib\\site-packages\\attrs\\__init__.py"
+  },
+  "typing_extensions": {
+    "version": "4.16.0",
+    "path": "Q:\\src\\primer-cmp\\base\\projects\\_altair_venv\\Lib\\site-packages\\typing_extensions.py"
+  },
+  "fallback_note": "typing_extensions was unavailable in the cattrs environment; an existing altair environment was appended.",
+  "observations": [
+    {
+      "result": [
+        1,
+        "x"
+      ],
+      "name": "bare-list",
+      "detailed_validation": true,
+      "function_lines": [
+        108
+      ]
+    },
+    {
+      "result": [
+        1,
+        "x"
+      ],
+      "name": "any-list",
+      "detailed_validation": false,
+      "function_lines": [
+        108
+      ]
+    },
+    {
+      "result": [
+        1,
+        2
+      ],
+      "name": "typed-list-detailed",
+      "detailed_validation": true,
+      "function_lines": [
+        123
+      ]
+    },
+    {
+      "result": [
+        1,
+        2
+      ],
+      "name": "typed-list-simple",
+      "detailed_validation": false,
+      "function_lines": [
+        149
+      ]
+    },
+    {
+      "error_type": "IterableValidationError",
+      "error": "While structuring list[int] (2 sub-exceptions)",
+      "inner": [
+        "invalid literal for int() with base 10: 'a'",
+        "invalid literal for int() with base 10: 'c'"
+      ],
+      "name": "invalid-detailed",
+      "detailed_validation": true,
+      "function_lines": [
+        123
+      ]
+    },
+    {
+      "error_type": "ValueError",
+      "error": "invalid literal for int() with base 10: 'a'",
+      "inner": [],
+      "name": "invalid-simple",
+      "detailed_validation": false,
+      "function_lines": [
+        149
+      ]
+    }
+  ],
+  "original_tests": {
+    "command": [
+      "Q:\\src\\primer-cmp\\base\\projects\\_cattrs_venv\\Scripts\\python.exe",
+      "-c",
+      "import sys; sys.path.insert(0, 'Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\cattrs\\\\src'); sys.path.append('Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\_altair_venv\\\\Lib\\\\site-packages'); import attrs, hypothesis, pytest, typing_extensions; print('Test dependencies:', attrs.__file__, hypothesis.__file__, pytest.__file__, typing_extensions.__file__, flush=True); raise SystemExit(pytest.main(sys.argv[1:]))",
+      "-q",
+      "-o",
+      "addopts=",
+      "-p",
+      "no:cacheprovider",
+      "tests\\test_structure.py::test_structuring_lists_of_opt",
+      "tests\\test_validation.py::test_list_validation"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+    "FAST": "1",
+    "exit_code": 0,
+    "stdout": "Test dependencies: Q:\\src\\primer-cmp\\base\\projects\\_cattrs_venv\\Lib\\site-packages\\attrs\\__init__.py Q:\\src\\primer-cmp\\base\\projects\\_cattrs_venv\\Lib\\site-packages\\hypothesis\\__init__.py Q:\\src\\primer-cmp\\base\\projects\\_cattrs_venv\\Lib\\site-packages\\pytest\\__init__.py Q:\\src\\primer-cmp\\base\\projects\\_altair_venv\\Lib\\site-packages\\typing_extensions.py\n..                                                                       [100%]\n============================== warnings summary ===============================\n..\\_cattrs_venv\\Lib\\site-packages\\_pytest\\config\\__init__.py:1636\n  Q:\\src\\primer-cmp\\base\\projects\\_cattrs_venv\\Lib\\site-packages\\_pytest\\config\\__init__.py:1636: PytestConfigWarning: Unknown config option: typing_checkers\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n..\\_cattrs_venv\\Lib\\site-packages\\_pytest\\config\\__init__.py:1636\n  Q:\\src\\primer-cmp\\base\\projects\\_cattrs_venv\\Lib\\site-packages\\_pytest\\config\\__init__.py:1636: PytestConfigWarning: Unknown config option: typing_pyrefly_preset\n  \n    self._warn_or_fail_if_strict(f\"Unknown config option: {key}\\n\")\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n2 passed, 2 warnings in 0.75s\n",
+    "stderr": ""
+  }
+}

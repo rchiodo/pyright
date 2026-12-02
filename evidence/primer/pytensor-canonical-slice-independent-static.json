@@ -1,0 +1,4434 @@
+{
+  "ids": [
+    3459,
+    3460,
+    3461
+  ],
+  "project": "pytensor",
+  "revision": "d9cea2908b5d87b16adfd4de9b7e20bcf3a30be7",
+  "status": "",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+  "source_sha256": "07e4dd426b9dd48e82909184e1e050c2cee04ae0caacc7133d1df2c478f217c5",
+  "runs": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+        "Q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 67,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 4.179
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function type parameter syntax requires Python 3.12 or newer",
+          "range": {
+            "start": {
+              "line": 73,
+              "character": 27
+            },
+            "end": {
+              "line": 73,
+              "character": 30
+            }
+          }
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function type parameter syntax requires Python 3.12 or newer",
+          "range": {
+            "start": {
+              "line": 101,
+              "character": 29
+            },
+            "end": {
+              "line": 101,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"startswith\" is not a known attribute of \"None\"",
+          "range": {
+            "start": {
+              "line": 326,
+              "character": 25
+            },
+            "end": {
+              "line": 326,
+              "character": 35
+            }
+          },
+          "rule": "reportOptionalMemberAccess"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[int | integer[Any] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown], Literal[1]]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"int | integer[Any] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n    Type \"int\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n      \"int\" is not assignable to \"slice[Any, Any, Any]\"\n      \"int\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 446,
+              "character": 23
+            },
+            "end": {
+              "line": 446,
+              "character": 26
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[None, Literal[1]]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"None\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n    \"None\" is not assignable to \"slice[Any, Any, Any]\"\n    \"None\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 450,
+              "character": 19
+            },
+            "end": {
+              "line": 450,
+              "character": 56
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\"\n  Operator \"+\" not supported for types \"None\" and \"int\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 499,
+              "character": 28
+            },
+            "end": {
+              "line": 499,
+              "character": 41
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \">=\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 516,
+              "character": 37
+            },
+            "end": {
+              "line": 516,
+              "character": 42
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | Unknown | Literal[0] | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\"\n  Operator \"+\" not supported for types \"None\" and \"int\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 518,
+              "character": 29
+            },
+            "end": {
+              "line": 518,
+              "character": 43
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function declaration \"switch_neg_step\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 541,
+              "character": 16
+            },
+            "end": {
+              "line": 541,
+              "character": 31
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function declaration \"switch_neg_step\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 548,
+              "character": 16
+            },
+            "end": {
+              "line": 548,
+              "character": 31
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 580,
+              "character": 30
+            },
+            "end": {
+              "line": 580,
+              "character": 35
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Literal[0] | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | None\"\n  Operator \"-\" not supported for types \"None\" and \"None\"\n  Operator \"-\" not supported for types \"None\" and \"int\"\n  Operator \"-\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"-\" not supported for types \"None\" and \"integer[Unknown]\"\n  Operator \"-\" not supported for types \"Literal[0]\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 581,
+              "character": 17
+            },
+            "end": {
+              "line": 581,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 583,
+              "character": 26
+            },
+            "end": {
+              "line": 583,
+              "character": 41
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 584,
+              "character": 42
+            },
+            "end": {
+              "line": 584,
+              "character": 49
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[slice[Any, Any, TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | Unknown | int], Literal[1, -1] | None]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"Literal[1, -1] | None\" is not assignable to type \"int | TensorVariable[Unknown, Unknown]\"\n    Type \"None\" is not assignable to type \"int | TensorVariable[Unknown, Unknown]\"\n      \"None\" is not assignable to \"int\"\n      \"None\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 594,
+              "character": 50
+            },
+            "end": {
+              "line": 594,
+              "character": 57
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Variable[Unknown, Unknown] | slice[Any, Any, Any] | None\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"Variable[Unknown, Unknown]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"slice[Any, Any, Any]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 625,
+              "character": 13
+            },
+            "end": {
+              "line": 625,
+              "character": 21
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Variable[Unknown, Unknown] | slice[Any, Any, Any] | None\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"Variable[Unknown, Unknown]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"slice[Any, Any, Any]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 17
+            },
+            "end": {
+              "line": 628,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for type \"Variable[Unknown, Unknown] | slice[Any, Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 38
+            },
+            "end": {
+              "line": 628,
+              "character": 45
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 40
+            },
+            "end": {
+              "line": 628,
+              "character": 44
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"basic\" is not a known attribute of module \"pytensor.tensor\"",
+          "range": {
+            "start": {
+              "line": 714,
+              "character": 43
+            },
+            "end": {
+              "line": 714,
+              "character": 48
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"slice[Any, Any, Any] | Unknown | None\" cannot be assigned to parameter \"start\" of type \"None\" in function \"__new__\"\n  Type \"slice[Any, Any, Any] | Unknown | None\" is not assignable to type \"None\"\n    \"slice[Any, Any, Any]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 838,
+              "character": 25
+            },
+            "end": {
+              "line": 838,
+              "character": 40
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"item\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"item\" is unknown",
+          "range": {
+            "start": {
+              "line": 845,
+              "character": 18
+            },
+            "end": {
+              "line": 845,
+              "character": 22
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 873,
+              "character": 12
+            },
+            "end": {
+              "line": 873,
+              "character": 22
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" cannot be assigned to parameter \"value\" of type \"None\" in function \"__setitem__\"\n  Type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" is not assignable to type \"None\"\n    \"Variable[Unknown, Unknown]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 873,
+              "character": 12
+            },
+            "end": {
+              "line": 873,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3",
+          "range": {
+            "start": {
+              "line": 925,
+              "character": 8
+            },
+            "end": {
+              "line": 925,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"shape\" of type \"tuple[ST, ...] | None\" in function \"tensor\"\n  Type \"list[int | None]\" is not assignable to type \"tuple[ST, ...] | None\"\n    \"list[int | None]\" is not assignable to \"tuple[ST, ...]\"\n    \"list[int | None]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 961,
+              "character": 46
+            },
+            "end": {
+              "line": 961,
+              "character": 55
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 8
+            },
+            "end": {
+              "line": 964,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 1015,
+              "character": 8
+            },
+            "end": {
+              "line": 1015,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1331,
+              "character": 30
+            },
+            "end": {
+              "line": 1331,
+              "character": 34
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1332,
+              "character": 36
+            },
+            "end": {
+              "line": 1332,
+              "character": 40
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"\n  Return type mismatch: base method returns type \"list[Variable[Unknown, Unknown]]\", override returns type \"list[variable_type] | Variable[Unknown, Unknown]\"\n    Type \"list[variable_type] | Variable[Unknown, Unknown]\" is not assignable to type \"list[Variable[Unknown, Unknown]]\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"list[Variable[Unknown, Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 1387,
+              "character": 8
+            },
+            "end": {
+              "line": 1387,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"start\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"start\" is unknown",
+          "range": {
+            "start": {
+              "line": 1410,
+              "character": 26
+            },
+            "end": {
+              "line": 1410,
+              "character": 31
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"start\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"start\" is unknown",
+          "range": {
+            "start": {
+              "line": 1411,
+              "character": 54
+            },
+            "end": {
+              "line": 1411,
+              "character": 59
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"stop\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"stop\" is unknown",
+          "range": {
+            "start": {
+              "line": 1415,
+              "character": 26
+            },
+            "end": {
+              "line": 1415,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"stop\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"stop\" is unknown",
+          "range": {
+            "start": {
+              "line": 1416,
+              "character": 54
+            },
+            "end": {
+              "line": 1416,
+              "character": 58
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"step\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"step\" is unknown",
+          "range": {
+            "start": {
+              "line": 1420,
+              "character": 26
+            },
+            "end": {
+              "line": 1420,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"step\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"step\" is unknown",
+          "range": {
+            "start": {
+              "line": 1421,
+              "character": 54
+            },
+            "end": {
+              "line": 1421,
+              "character": 58
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"process\" overrides class \"Printer\" in an incompatible manner\n  Parameter 2 name mismatch: base parameter is named \"var\", override parameter is named \"r\"",
+          "range": {
+            "start": {
+              "line": 1448,
+              "character": 8
+            },
+            "end": {
+              "line": 1448,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 4",
+          "range": {
+            "start": {
+              "line": 1536,
+              "character": 8
+            },
+            "end": {
+              "line": 1536,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1619,
+              "character": 35
+            },
+            "end": {
+              "line": 1619,
+              "character": 39
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"\n  Return type mismatch: base method returns type \"list[Variable[Unknown, Unknown]]\", override returns type \"list[variable_type] | Variable[Unknown, Unknown]\"\n    Type \"list[variable_type] | Variable[Unknown, Unknown]\" is not assignable to type \"list[Variable[Unknown, Unknown]]\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"list[Variable[Unknown, Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 1821,
+              "character": 8
+            },
+            "end": {
+              "line": 1821,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 1837,
+              "character": 8
+            },
+            "end": {
+              "line": 1837,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"c_code\" overrides class \"CLinkerOp\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"inputs\", override parameter is named \"input_names\"\n  Parameter 5 name mismatch: base parameter is named \"outputs\", override parameter is named \"output_names\"",
+          "range": {
+            "start": {
+              "line": 2009,
+              "character": 8
+            },
+            "end": {
+              "line": 2009,
+              "character": 14
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3",
+          "range": {
+            "start": {
+              "line": 2058,
+              "character": 8
+            },
+            "end": {
+              "line": 2058,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"list[TensorConstant[Unknown]] | TensorVariable[Unknown, Unknown] | Variable[Unknown, Unknown] | list[Variable[Unknown, Unknown]] | Unknown | tuple[Variable[Unknown, Unknown], ...] | tuple[Variable[Unknown, Unknown]] | None\" cannot be assigned to parameter \"iterable\" of type \"Iterable[Unknown]\" in function \"extend\"\n  Type \"list[TensorConstant[Unknown]] | TensorVariable[Unknown, Unknown] | Variable[Unknown, Unknown] | list[Variable[Unknown, Unknown]] | Unknown | tuple[Variable[Unknown, Unknown], ...] | tuple[Variable[Unknown, Unknown]] | None\" is not assignable to type \"Iterable[Unknown]\"\n    \"Variable[Unknown, Unknown]\" is incompatible with protocol \"Iterable[Unknown]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 2102,
+              "character": 40
+            },
+            "end": {
+              "line": 2102,
+              "character": 55
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"type\" for class \"None\"\n  Attribute \"type\" is unknown",
+          "range": {
+            "start": {
+              "line": 2137,
+              "character": 69
+            },
+            "end": {
+              "line": 2137,
+              "character": 73
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"",
+          "range": {
+            "start": {
+              "line": 2160,
+              "character": 8
+            },
+            "end": {
+              "line": 2160,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Object of type \"None\" cannot be used as iterable value",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 75
+            },
+            "end": {
+              "line": 2183,
+              "character": 87
+            }
+          },
+          "rule": "reportOptionalIterable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"Variable[Unknown, Unknown]\" is not iterable\n  \"__iter__\" method not defined",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 75
+            },
+            "end": {
+              "line": 2183,
+              "character": 87
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 2215,
+              "character": 8
+            },
+            "end": {
+              "line": 2215,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 2239,
+              "character": 8
+            },
+            "end": {
+              "line": 2239,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"c_code\" overrides class \"CLinkerOp\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"inputs\", override parameter is named \"input_names\"\n  Parameter 5 name mismatch: base parameter is named \"outputs\", override parameter is named \"output_names\"",
+          "range": {
+            "start": {
+              "line": 2349,
+              "character": 8
+            },
+            "end": {
+              "line": 2349,
+              "character": 14
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 4",
+          "range": {
+            "start": {
+              "line": 2547,
+              "character": 8
+            },
+            "end": {
+              "line": 2547,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 2584,
+              "character": 8
+            },
+            "end": {
+              "line": 2584,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any] | Unknown, ...]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | Unknown]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 2602,
+              "character": 30
+            },
+            "end": {
+              "line": 2602,
+              "character": 49
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"",
+          "range": {
+            "start": {
+              "line": 2613,
+              "character": 8
+            },
+            "end": {
+              "line": 2613,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 2619,
+              "character": 8
+            },
+            "end": {
+              "line": 2619,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"broadcastable\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"broadcastable\" is unknown",
+          "range": {
+            "start": {
+              "line": 2806,
+              "character": 59
+            },
+            "end": {
+              "line": 2806,
+              "character": 72
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"broadcastable\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"broadcastable\" is unknown",
+          "range": {
+            "start": {
+              "line": 2806,
+              "character": 59
+            },
+            "end": {
+              "line": 2806,
+              "character": 72
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 2846,
+              "character": 16
+            },
+            "end": {
+              "line": 2846,
+              "character": 39
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"int\" cannot be assigned to parameter \"value\" of type \"str\" in function \"__setitem__\"\n  \"int\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 2846,
+              "character": 16
+            },
+            "end": {
+              "line": 2846,
+              "character": 39
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dimshuffle\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"dimshuffle\" is unknown",
+          "range": {
+            "start": {
+              "line": 2850,
+              "character": 14
+            },
+            "end": {
+              "line": 2850,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dimshuffle\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"dimshuffle\" is unknown",
+          "range": {
+            "start": {
+              "line": 2850,
+              "character": 14
+            },
+            "end": {
+              "line": 2850,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 2873,
+              "character": 13
+            },
+            "end": {
+              "line": 2873,
+              "character": 17
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 2873,
+              "character": 13
+            },
+            "end": {
+              "line": 2873,
+              "character": 17
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"reshape\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"reshape\" is unknown",
+          "range": {
+            "start": {
+              "line": 2877,
+              "character": 37
+            },
+            "end": {
+              "line": 2877,
+              "character": 44
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"reshape\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"reshape\" is unknown",
+          "range": {
+            "start": {
+              "line": 2877,
+              "character": 37
+            },
+            "end": {
+              "line": 2877,
+              "character": 44
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ],
+      "target_matches": {
+        "3459": 1,
+        "3460": 1,
+        "3461": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+        "Q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 67,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.519
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function type parameter syntax requires Python 3.12 or newer",
+          "range": {
+            "start": {
+              "line": 73,
+              "character": 27
+            },
+            "end": {
+              "line": 73,
+              "character": 30
+            }
+          }
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function type parameter syntax requires Python 3.12 or newer",
+          "range": {
+            "start": {
+              "line": 101,
+              "character": 29
+            },
+            "end": {
+              "line": 101,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"startswith\" is not a known attribute of \"None\"",
+          "range": {
+            "start": {
+              "line": 326,
+              "character": 25
+            },
+            "end": {
+              "line": 326,
+              "character": 35
+            }
+          },
+          "rule": "reportOptionalMemberAccess"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[int | integer[Any] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown], Literal[1]]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"int | integer[Any] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n    Type \"int\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n      \"int\" is not assignable to \"slice[Any, Any, Any]\"\n      \"int\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 446,
+              "character": 23
+            },
+            "end": {
+              "line": 446,
+              "character": 26
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[None, Literal[1]]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"None\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n    \"None\" is not assignable to \"slice[Any, Any, Any]\"\n    \"None\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 450,
+              "character": 19
+            },
+            "end": {
+              "line": 450,
+              "character": 56
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\"\n  Operator \"+\" not supported for types \"None\" and \"int\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 499,
+              "character": 28
+            },
+            "end": {
+              "line": 499,
+              "character": 41
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \">=\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 516,
+              "character": 37
+            },
+            "end": {
+              "line": 516,
+              "character": 42
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | Unknown | Literal[0] | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\"\n  Operator \"+\" not supported for types \"None\" and \"int\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 518,
+              "character": 29
+            },
+            "end": {
+              "line": 518,
+              "character": 43
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function declaration \"switch_neg_step\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 541,
+              "character": 16
+            },
+            "end": {
+              "line": 541,
+              "character": 31
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function declaration \"switch_neg_step\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 548,
+              "character": 16
+            },
+            "end": {
+              "line": 548,
+              "character": 31
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 580,
+              "character": 30
+            },
+            "end": {
+              "line": 580,
+              "character": 35
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Literal[0] | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | None\"\n  Operator \"-\" not supported for types \"None\" and \"None\"\n  Operator \"-\" not supported for types \"None\" and \"int\"\n  Operator \"-\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"-\" not supported for types \"None\" and \"integer[Unknown]\"\n  Operator \"-\" not supported for types \"Literal[0]\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 581,
+              "character": 17
+            },
+            "end": {
+              "line": 581,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 583,
+              "character": 26
+            },
+            "end": {
+              "line": 583,
+              "character": 41
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 584,
+              "character": 42
+            },
+            "end": {
+              "line": 584,
+              "character": 49
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[slice[Any, Any, TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | Unknown | int], Literal[1, -1] | None]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"Literal[1, -1] | None\" is not assignable to type \"int | TensorVariable[Unknown, Unknown]\"\n    Type \"None\" is not assignable to type \"int | TensorVariable[Unknown, Unknown]\"\n      \"None\" is not assignable to \"int\"\n      \"None\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 594,
+              "character": 50
+            },
+            "end": {
+              "line": 594,
+              "character": 57
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Variable[Unknown, Unknown] | slice[Any, Any, Any] | None\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"Variable[Unknown, Unknown]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"slice[Any, Any, Any]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 625,
+              "character": 13
+            },
+            "end": {
+              "line": 625,
+              "character": 21
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Variable[Unknown, Unknown] | slice[Any, Any, Any] | None\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"Variable[Unknown, Unknown]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"slice[Any, Any, Any]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 17
+            },
+            "end": {
+              "line": 628,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for type \"Variable[Unknown, Unknown] | slice[Any, Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 38
+            },
+            "end": {
+              "line": 628,
+              "character": 45
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 40
+            },
+            "end": {
+              "line": 628,
+              "character": 44
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"basic\" is not a known attribute of module \"pytensor.tensor\"",
+          "range": {
+            "start": {
+              "line": 714,
+              "character": 43
+            },
+            "end": {
+              "line": 714,
+              "character": 48
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"slice[Any, Any, Any] | Unknown | None\" cannot be assigned to parameter \"start\" of type \"None\" in function \"__new__\"\n  Type \"slice[Any, Any, Any] | Unknown | None\" is not assignable to type \"None\"\n    \"slice[Any, Any, Any]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 838,
+              "character": 25
+            },
+            "end": {
+              "line": 838,
+              "character": 40
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"item\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"item\" is unknown",
+          "range": {
+            "start": {
+              "line": 845,
+              "character": 18
+            },
+            "end": {
+              "line": 845,
+              "character": 22
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 873,
+              "character": 12
+            },
+            "end": {
+              "line": 873,
+              "character": 22
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" cannot be assigned to parameter \"value\" of type \"None\" in function \"__setitem__\"\n  Type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" is not assignable to type \"None\"\n    \"Variable[Unknown, Unknown]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 873,
+              "character": 12
+            },
+            "end": {
+              "line": 873,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3",
+          "range": {
+            "start": {
+              "line": 925,
+              "character": 8
+            },
+            "end": {
+              "line": 925,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"shape\" of type \"tuple[ST, ...] | None\" in function \"tensor\"\n  Type \"list[int | None]\" is not assignable to type \"tuple[ST, ...] | None\"\n    \"list[int | None]\" is not assignable to \"tuple[ST, ...]\"\n    \"list[int | None]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 961,
+              "character": 46
+            },
+            "end": {
+              "line": 961,
+              "character": 55
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 8
+            },
+            "end": {
+              "line": 964,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 1015,
+              "character": 8
+            },
+            "end": {
+              "line": 1015,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1331,
+              "character": 30
+            },
+            "end": {
+              "line": 1331,
+              "character": 34
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1332,
+              "character": 36
+            },
+            "end": {
+              "line": 1332,
+              "character": 40
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"\n  Return type mismatch: base method returns type \"list[Variable[Unknown, Unknown]]\", override returns type \"list[variable_type] | Variable[Unknown, Unknown]\"\n    Type \"list[variable_type] | Variable[Unknown, Unknown]\" is not assignable to type \"list[Variable[Unknown, Unknown]]\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"list[Variable[Unknown, Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 1387,
+              "character": 8
+            },
+            "end": {
+              "line": 1387,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"start\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"start\" is unknown",
+          "range": {
+            "start": {
+              "line": 1410,
+              "character": 26
+            },
+            "end": {
+              "line": 1410,
+              "character": 31
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"start\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"start\" is unknown",
+          "range": {
+            "start": {
+              "line": 1411,
+              "character": 54
+            },
+            "end": {
+              "line": 1411,
+              "character": 59
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"stop\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"stop\" is unknown",
+          "range": {
+            "start": {
+              "line": 1415,
+              "character": 26
+            },
+            "end": {
+              "line": 1415,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"stop\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"stop\" is unknown",
+          "range": {
+            "start": {
+              "line": 1416,
+              "character": 54
+            },
+            "end": {
+              "line": 1416,
+              "character": 58
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"step\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"step\" is unknown",
+          "range": {
+            "start": {
+              "line": 1420,
+              "character": 26
+            },
+            "end": {
+              "line": 1420,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"step\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"step\" is unknown",
+          "range": {
+            "start": {
+              "line": 1421,
+              "character": 54
+            },
+            "end": {
+              "line": 1421,
+              "character": 58
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"process\" overrides class \"Printer\" in an incompatible manner\n  Parameter 2 name mismatch: base parameter is named \"var\", override parameter is named \"r\"",
+          "range": {
+            "start": {
+              "line": 1448,
+              "character": 8
+            },
+            "end": {
+              "line": 1448,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 4",
+          "range": {
+            "start": {
+              "line": 1536,
+              "character": 8
+            },
+            "end": {
+              "line": 1536,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1619,
+              "character": 35
+            },
+            "end": {
+              "line": 1619,
+              "character": 39
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"\n  Return type mismatch: base method returns type \"list[Variable[Unknown, Unknown]]\", override returns type \"list[variable_type] | Variable[Unknown, Unknown]\"\n    Type \"list[variable_type] | Variable[Unknown, Unknown]\" is not assignable to type \"list[Variable[Unknown, Unknown]]\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"list[Variable[Unknown, Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 1821,
+              "character": 8
+            },
+            "end": {
+              "line": 1821,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 1837,
+              "character": 8
+            },
+            "end": {
+              "line": 1837,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"c_code\" overrides class \"CLinkerOp\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"inputs\", override parameter is named \"input_names\"\n  Parameter 5 name mismatch: base parameter is named \"outputs\", override parameter is named \"output_names\"",
+          "range": {
+            "start": {
+              "line": 2009,
+              "character": 8
+            },
+            "end": {
+              "line": 2009,
+              "character": 14
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3",
+          "range": {
+            "start": {
+              "line": 2058,
+              "character": 8
+            },
+            "end": {
+              "line": 2058,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"list[TensorConstant[Unknown]] | TensorVariable[Unknown, Unknown] | Variable[Unknown, Unknown] | list[Variable[Unknown, Unknown]] | Unknown | tuple[Variable[Unknown, Unknown], ...] | tuple[Variable[Unknown, Unknown]] | None\" cannot be assigned to parameter \"iterable\" of type \"Iterable[Unknown]\" in function \"extend\"\n  Type \"list[TensorConstant[Unknown]] | TensorVariable[Unknown, Unknown] | Variable[Unknown, Unknown] | list[Variable[Unknown, Unknown]] | Unknown | tuple[Variable[Unknown, Unknown], ...] | tuple[Variable[Unknown, Unknown]] | None\" is not assignable to type \"Iterable[Unknown]\"\n    \"Variable[Unknown, Unknown]\" is incompatible with protocol \"Iterable[Unknown]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 2102,
+              "character": 40
+            },
+            "end": {
+              "line": 2102,
+              "character": 55
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"type\" for class \"None\"\n  Attribute \"type\" is unknown",
+          "range": {
+            "start": {
+              "line": 2137,
+              "character": 69
+            },
+            "end": {
+              "line": 2137,
+              "character": 73
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"",
+          "range": {
+            "start": {
+              "line": 2160,
+              "character": 8
+            },
+            "end": {
+              "line": 2160,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Object of type \"None\" cannot be used as iterable value",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 75
+            },
+            "end": {
+              "line": 2183,
+              "character": 87
+            }
+          },
+          "rule": "reportOptionalIterable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"Variable[Unknown, Unknown]\" is not iterable\n  \"__iter__\" method not defined",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 75
+            },
+            "end": {
+              "line": 2183,
+              "character": 87
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 2215,
+              "character": 8
+            },
+            "end": {
+              "line": 2215,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 2239,
+              "character": 8
+            },
+            "end": {
+              "line": 2239,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"c_code\" overrides class \"CLinkerOp\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"inputs\", override parameter is named \"input_names\"\n  Parameter 5 name mismatch: base parameter is named \"outputs\", override parameter is named \"output_names\"",
+          "range": {
+            "start": {
+              "line": 2349,
+              "character": 8
+            },
+            "end": {
+              "line": 2349,
+              "character": 14
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 4",
+          "range": {
+            "start": {
+              "line": 2547,
+              "character": 8
+            },
+            "end": {
+              "line": 2547,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 2584,
+              "character": 8
+            },
+            "end": {
+              "line": 2584,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any] | Unknown, ...]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | Unknown]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 2602,
+              "character": 30
+            },
+            "end": {
+              "line": 2602,
+              "character": 49
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"",
+          "range": {
+            "start": {
+              "line": 2613,
+              "character": 8
+            },
+            "end": {
+              "line": 2613,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 2619,
+              "character": 8
+            },
+            "end": {
+              "line": 2619,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"broadcastable\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"broadcastable\" is unknown",
+          "range": {
+            "start": {
+              "line": 2806,
+              "character": 59
+            },
+            "end": {
+              "line": 2806,
+              "character": 72
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"broadcastable\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"broadcastable\" is unknown",
+          "range": {
+            "start": {
+              "line": 2806,
+              "character": 59
+            },
+            "end": {
+              "line": 2806,
+              "character": 72
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 2846,
+              "character": 16
+            },
+            "end": {
+              "line": 2846,
+              "character": 39
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"int\" cannot be assigned to parameter \"value\" of type \"str\" in function \"__setitem__\"\n  \"int\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 2846,
+              "character": 16
+            },
+            "end": {
+              "line": 2846,
+              "character": 39
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dimshuffle\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"dimshuffle\" is unknown",
+          "range": {
+            "start": {
+              "line": 2850,
+              "character": 14
+            },
+            "end": {
+              "line": 2850,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dimshuffle\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"dimshuffle\" is unknown",
+          "range": {
+            "start": {
+              "line": 2850,
+              "character": 14
+            },
+            "end": {
+              "line": 2850,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 2873,
+              "character": 13
+            },
+            "end": {
+              "line": 2873,
+              "character": 17
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 2873,
+              "character": 13
+            },
+            "end": {
+              "line": 2873,
+              "character": 17
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"reshape\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"reshape\" is unknown",
+          "range": {
+            "start": {
+              "line": 2877,
+              "character": 37
+            },
+            "end": {
+              "line": 2877,
+              "character": 44
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"reshape\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"reshape\" is unknown",
+          "range": {
+            "start": {
+              "line": 2877,
+              "character": 37
+            },
+            "end": {
+              "line": 2877,
+              "character": 44
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ],
+      "target_matches": {
+        "3459": 1,
+        "3460": 1,
+        "3461": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+        "Q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 67,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.353
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function type parameter syntax requires Python 3.12 or newer",
+          "range": {
+            "start": {
+              "line": 73,
+              "character": 27
+            },
+            "end": {
+              "line": 73,
+              "character": 30
+            }
+          }
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function type parameter syntax requires Python 3.12 or newer",
+          "range": {
+            "start": {
+              "line": 101,
+              "character": 29
+            },
+            "end": {
+              "line": 101,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"startswith\" is not a known attribute of \"None\"",
+          "range": {
+            "start": {
+              "line": 326,
+              "character": 25
+            },
+            "end": {
+              "line": 326,
+              "character": 35
+            }
+          },
+          "rule": "reportOptionalMemberAccess"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[int | integer[Any] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown], Literal[1]]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"int | integer[Any] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n    Type \"int\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n      \"int\" is not assignable to \"slice[Any, Any, Any]\"\n      \"int\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 446,
+              "character": 23
+            },
+            "end": {
+              "line": 446,
+              "character": 26
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[None, Literal[1]]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"None\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n    \"None\" is not assignable to \"slice[Any, Any, Any]\"\n    \"None\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 450,
+              "character": 19
+            },
+            "end": {
+              "line": 450,
+              "character": 56
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | Any | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\"\n  Operator \"+\" not supported for types \"None\" and \"int\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 499,
+              "character": 28
+            },
+            "end": {
+              "line": 499,
+              "character": 41
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \">=\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 516,
+              "character": 37
+            },
+            "end": {
+              "line": 516,
+              "character": 42
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | Unknown | Any | Literal[0] | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\"\n  Operator \"+\" not supported for types \"None\" and \"int\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 518,
+              "character": 29
+            },
+            "end": {
+              "line": 518,
+              "character": 43
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function declaration \"switch_neg_step\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 541,
+              "character": 16
+            },
+            "end": {
+              "line": 541,
+              "character": 31
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function declaration \"switch_neg_step\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 548,
+              "character": 16
+            },
+            "end": {
+              "line": 548,
+              "character": 31
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 580,
+              "character": 30
+            },
+            "end": {
+              "line": 580,
+              "character": 35
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Literal[0] | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | None\"\n  Operator \"-\" not supported for types \"None\" and \"None\"\n  Operator \"-\" not supported for types \"None\" and \"int\"\n  Operator \"-\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"-\" not supported for types \"None\" and \"integer[Unknown]\"\n  Operator \"-\" not supported for types \"Literal[0]\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 581,
+              "character": 17
+            },
+            "end": {
+              "line": 581,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 583,
+              "character": 26
+            },
+            "end": {
+              "line": 583,
+              "character": 41
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 584,
+              "character": 42
+            },
+            "end": {
+              "line": 584,
+              "character": 49
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[slice[Any, Any, TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | Unknown | Any | int], Literal[1, -1] | None]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"Literal[1, -1] | None\" is not assignable to type \"int | TensorVariable[Unknown, Unknown]\"\n    Type \"None\" is not assignable to type \"int | TensorVariable[Unknown, Unknown]\"\n      \"None\" is not assignable to \"int\"\n      \"None\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 594,
+              "character": 50
+            },
+            "end": {
+              "line": 594,
+              "character": 57
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Variable[Unknown, Unknown] | slice[Any, Any, Any] | None\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"Variable[Unknown, Unknown]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"slice[Any, Any, Any]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 625,
+              "character": 13
+            },
+            "end": {
+              "line": 625,
+              "character": 21
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Variable[Unknown, Unknown] | slice[Any, Any, Any] | None\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"Variable[Unknown, Unknown]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"slice[Any, Any, Any]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 17
+            },
+            "end": {
+              "line": 628,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for type \"Variable[Unknown, Unknown] | slice[Any, Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 38
+            },
+            "end": {
+              "line": 628,
+              "character": 45
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 40
+            },
+            "end": {
+              "line": 628,
+              "character": 44
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"basic\" is not a known attribute of module \"pytensor.tensor\"",
+          "range": {
+            "start": {
+              "line": 714,
+              "character": 43
+            },
+            "end": {
+              "line": 714,
+              "character": 48
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"slice[Any, Any, Any] | Unknown | None\" cannot be assigned to parameter \"start\" of type \"None\" in function \"__new__\"\n  Type \"slice[Any, Any, Any] | Unknown | None\" is not assignable to type \"None\"\n    \"slice[Any, Any, Any]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 838,
+              "character": 25
+            },
+            "end": {
+              "line": 838,
+              "character": 40
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"item\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"item\" is unknown",
+          "range": {
+            "start": {
+              "line": 845,
+              "character": 18
+            },
+            "end": {
+              "line": 845,
+              "character": 22
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 873,
+              "character": 12
+            },
+            "end": {
+              "line": 873,
+              "character": 22
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" cannot be assigned to parameter \"value\" of type \"None\" in function \"__setitem__\"\n  Type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" is not assignable to type \"None\"\n    \"Variable[Unknown, Unknown]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 873,
+              "character": 12
+            },
+            "end": {
+              "line": 873,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3",
+          "range": {
+            "start": {
+              "line": 925,
+              "character": 8
+            },
+            "end": {
+              "line": 925,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"shape\" of type \"tuple[ST, ...] | None\" in function \"tensor\"\n  Type \"list[int | None]\" is not assignable to type \"tuple[ST, ...] | None\"\n    \"list[int | None]\" is not assignable to \"tuple[ST, ...]\"\n    \"list[int | None]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 961,
+              "character": 46
+            },
+            "end": {
+              "line": 961,
+              "character": 55
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 8
+            },
+            "end": {
+              "line": 964,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 1015,
+              "character": 8
+            },
+            "end": {
+              "line": 1015,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1331,
+              "character": 30
+            },
+            "end": {
+              "line": 1331,
+              "character": 34
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1332,
+              "character": 36
+            },
+            "end": {
+              "line": 1332,
+              "character": 40
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"\n  Return type mismatch: base method returns type \"list[Variable[Unknown, Unknown]]\", override returns type \"list[variable_type] | Variable[Unknown, Unknown]\"\n    Type \"list[variable_type] | Variable[Unknown, Unknown]\" is not assignable to type \"list[Variable[Unknown, Unknown]]\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"list[Variable[Unknown, Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 1387,
+              "character": 8
+            },
+            "end": {
+              "line": 1387,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"start\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"start\" is unknown",
+          "range": {
+            "start": {
+              "line": 1410,
+              "character": 26
+            },
+            "end": {
+              "line": 1410,
+              "character": 31
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"start\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"start\" is unknown",
+          "range": {
+            "start": {
+              "line": 1411,
+              "character": 54
+            },
+            "end": {
+              "line": 1411,
+              "character": 59
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"stop\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"stop\" is unknown",
+          "range": {
+            "start": {
+              "line": 1415,
+              "character": 26
+            },
+            "end": {
+              "line": 1415,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"stop\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"stop\" is unknown",
+          "range": {
+            "start": {
+              "line": 1416,
+              "character": 54
+            },
+            "end": {
+              "line": 1416,
+              "character": 58
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"step\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"step\" is unknown",
+          "range": {
+            "start": {
+              "line": 1420,
+              "character": 26
+            },
+            "end": {
+              "line": 1420,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"step\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"step\" is unknown",
+          "range": {
+            "start": {
+              "line": 1421,
+              "character": 54
+            },
+            "end": {
+              "line": 1421,
+              "character": 58
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"process\" overrides class \"Printer\" in an incompatible manner\n  Parameter 2 name mismatch: base parameter is named \"var\", override parameter is named \"r\"",
+          "range": {
+            "start": {
+              "line": 1448,
+              "character": 8
+            },
+            "end": {
+              "line": 1448,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 4",
+          "range": {
+            "start": {
+              "line": 1536,
+              "character": 8
+            },
+            "end": {
+              "line": 1536,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1619,
+              "character": 35
+            },
+            "end": {
+              "line": 1619,
+              "character": 39
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"\n  Return type mismatch: base method returns type \"list[Variable[Unknown, Unknown]]\", override returns type \"list[variable_type] | Variable[Unknown, Unknown]\"\n    Type \"list[variable_type] | Variable[Unknown, Unknown]\" is not assignable to type \"list[Variable[Unknown, Unknown]]\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"list[Variable[Unknown, Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 1821,
+              "character": 8
+            },
+            "end": {
+              "line": 1821,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 1837,
+              "character": 8
+            },
+            "end": {
+              "line": 1837,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"c_code\" overrides class \"CLinkerOp\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"inputs\", override parameter is named \"input_names\"\n  Parameter 5 name mismatch: base parameter is named \"outputs\", override parameter is named \"output_names\"",
+          "range": {
+            "start": {
+              "line": 2009,
+              "character": 8
+            },
+            "end": {
+              "line": 2009,
+              "character": 14
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3",
+          "range": {
+            "start": {
+              "line": 2058,
+              "character": 8
+            },
+            "end": {
+              "line": 2058,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"list[TensorConstant[Unknown]] | TensorVariable[Unknown, Unknown] | Variable[Unknown, Unknown] | list[Variable[Unknown, Unknown]] | Unknown | tuple[Variable[Unknown, Unknown], ...] | tuple[Variable[Unknown, Unknown]] | None\" cannot be assigned to parameter \"iterable\" of type \"Iterable[Unknown]\" in function \"extend\"\n  Type \"list[TensorConstant[Unknown]] | TensorVariable[Unknown, Unknown] | Variable[Unknown, Unknown] | list[Variable[Unknown, Unknown]] | Unknown | tuple[Variable[Unknown, Unknown], ...] | tuple[Variable[Unknown, Unknown]] | None\" is not assignable to type \"Iterable[Unknown]\"\n    \"Variable[Unknown, Unknown]\" is incompatible with protocol \"Iterable[Unknown]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 2102,
+              "character": 40
+            },
+            "end": {
+              "line": 2102,
+              "character": 55
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"type\" for class \"None\"\n  Attribute \"type\" is unknown",
+          "range": {
+            "start": {
+              "line": 2137,
+              "character": 69
+            },
+            "end": {
+              "line": 2137,
+              "character": 73
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"",
+          "range": {
+            "start": {
+              "line": 2160,
+              "character": 8
+            },
+            "end": {
+              "line": 2160,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Object of type \"None\" cannot be used as iterable value",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 75
+            },
+            "end": {
+              "line": 2183,
+              "character": 87
+            }
+          },
+          "rule": "reportOptionalIterable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"Variable[Unknown, Unknown]\" is not iterable\n  \"__iter__\" method not defined",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 75
+            },
+            "end": {
+              "line": 2183,
+              "character": 87
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 2215,
+              "character": 8
+            },
+            "end": {
+              "line": 2215,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 2239,
+              "character": 8
+            },
+            "end": {
+              "line": 2239,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"c_code\" overrides class \"CLinkerOp\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"inputs\", override parameter is named \"input_names\"\n  Parameter 5 name mismatch: base parameter is named \"outputs\", override parameter is named \"output_names\"",
+          "range": {
+            "start": {
+              "line": 2349,
+              "character": 8
+            },
+            "end": {
+              "line": 2349,
+              "character": 14
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 4",
+          "range": {
+            "start": {
+              "line": 2547,
+              "character": 8
+            },
+            "end": {
+              "line": 2547,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 2584,
+              "character": 8
+            },
+            "end": {
+              "line": 2584,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any] | Unknown, ...]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[slice[Any, Any, Any] | Unknown]\" is not assignable to type \"() -> Iterator[_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 2602,
+              "character": 30
+            },
+            "end": {
+              "line": 2602,
+              "character": 49
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"",
+          "range": {
+            "start": {
+              "line": 2613,
+              "character": 8
+            },
+            "end": {
+              "line": 2613,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 2619,
+              "character": 8
+            },
+            "end": {
+              "line": 2619,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"broadcastable\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"broadcastable\" is unknown",
+          "range": {
+            "start": {
+              "line": 2806,
+              "character": 59
+            },
+            "end": {
+              "line": 2806,
+              "character": 72
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"broadcastable\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"broadcastable\" is unknown",
+          "range": {
+            "start": {
+              "line": 2806,
+              "character": 59
+            },
+            "end": {
+              "line": 2806,
+              "character": 72
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 2846,
+              "character": 16
+            },
+            "end": {
+              "line": 2846,
+              "character": 39
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"int\" cannot be assigned to parameter \"value\" of type \"str\" in function \"__setitem__\"\n  \"int\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 2846,
+              "character": 16
+            },
+            "end": {
+              "line": 2846,
+              "character": 39
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dimshuffle\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"dimshuffle\" is unknown",
+          "range": {
+            "start": {
+              "line": 2850,
+              "character": 14
+            },
+            "end": {
+              "line": 2850,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dimshuffle\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"dimshuffle\" is unknown",
+          "range": {
+            "start": {
+              "line": 2850,
+              "character": 14
+            },
+            "end": {
+              "line": 2850,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 2873,
+              "character": 13
+            },
+            "end": {
+              "line": 2873,
+              "character": 17
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 2873,
+              "character": 13
+            },
+            "end": {
+              "line": 2873,
+              "character": 17
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"reshape\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"reshape\" is unknown",
+          "range": {
+            "start": {
+              "line": 2877,
+              "character": 37
+            },
+            "end": {
+              "line": 2877,
+              "character": 44
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"reshape\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"reshape\" is unknown",
+          "range": {
+            "start": {
+              "line": 2877,
+              "character": 37
+            },
+            "end": {
+              "line": 2877,
+              "character": 44
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ],
+      "target_matches": {
+        "3459": 1,
+        "3460": 1,
+        "3461": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+        "Q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 67,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 3.762
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function type parameter syntax requires Python 3.12 or newer",
+          "range": {
+            "start": {
+              "line": 73,
+              "character": 27
+            },
+            "end": {
+              "line": 73,
+              "character": 30
+            }
+          }
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function type parameter syntax requires Python 3.12 or newer",
+          "range": {
+            "start": {
+              "line": 101,
+              "character": 29
+            },
+            "end": {
+              "line": 101,
+              "character": 32
+            }
+          }
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"startswith\" is not a known attribute of \"None\"",
+          "range": {
+            "start": {
+              "line": 326,
+              "character": 25
+            },
+            "end": {
+              "line": 326,
+              "character": 35
+            }
+          },
+          "rule": "reportOptionalMemberAccess"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[int | integer[Any] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown], Literal[1]]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"int | integer[Any] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n    Type \"int\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n      \"int\" is not assignable to \"slice[Any, Any, Any]\"\n      \"int\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 446,
+              "character": 23
+            },
+            "end": {
+              "line": 446,
+              "character": 26
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[None, Literal[1]]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"None\" is not assignable to type \"slice[Any, Any, Any] | TensorVariable[Unknown, Unknown]\"\n    \"None\" is not assignable to \"slice[Any, Any, Any]\"\n    \"None\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 450,
+              "character": 19
+            },
+            "end": {
+              "line": 450,
+              "character": 56
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | Any | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\"\n  Operator \"+\" not supported for types \"None\" and \"int\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 499,
+              "character": 28
+            },
+            "end": {
+              "line": 499,
+              "character": 41
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \">=\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 516,
+              "character": 37
+            },
+            "end": {
+              "line": 516,
+              "character": 42
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | Unknown | Any | Literal[0] | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown]\"\n  Operator \"+\" not supported for types \"None\" and \"int\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"+\" not supported for types \"None\" and \"integer[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 518,
+              "character": 29
+            },
+            "end": {
+              "line": 518,
+              "character": 43
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function declaration \"switch_neg_step\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 541,
+              "character": 16
+            },
+            "end": {
+              "line": 541,
+              "character": 31
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Function declaration \"switch_neg_step\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 548,
+              "character": 16
+            },
+            "end": {
+              "line": 548,
+              "character": 31
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 580,
+              "character": 30
+            },
+            "end": {
+              "line": 580,
+              "character": 35
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Literal[0] | None\" and \"int | integer[Any] | integer[Unknown] | Unknown | TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | None\"\n  Operator \"-\" not supported for types \"None\" and \"None\"\n  Operator \"-\" not supported for types \"None\" and \"int\"\n  Operator \"-\" not supported for types \"None\" and \"integer[Any]\"\n  Operator \"-\" not supported for types \"None\" and \"integer[Unknown]\"\n  Operator \"-\" not supported for types \"Literal[0]\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 581,
+              "character": 17
+            },
+            "end": {
+              "line": 581,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 583,
+              "character": 26
+            },
+            "end": {
+              "line": 583,
+              "character": 41
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 584,
+              "character": 42
+            },
+            "end": {
+              "line": 584,
+              "character": 49
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Type \"tuple[slice[Any, Any, TensorConstant[Unknown] | TensorVariable[Unknown, Unknown] | Unknown | Any | int], Literal[1, -1] | None]\" is not assignable to return type \"tuple[slice[Any, Any, Any] | TensorVariable[Unknown, Unknown], int | TensorVariable[Unknown, Unknown]]\"\n  Type \"Literal[1, -1] | None\" is not assignable to type \"int | TensorVariable[Unknown, Unknown]\"\n    Type \"None\" is not assignable to type \"int | TensorVariable[Unknown, Unknown]\"\n      \"None\" is not assignable to \"int\"\n      \"None\" is not assignable to \"TensorVariable[Unknown, Unknown]\"",
+          "range": {
+            "start": {
+              "line": 594,
+              "character": 50
+            },
+            "end": {
+              "line": 594,
+              "character": 57
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Variable[Unknown, Unknown] | slice[Any, Any, Any] | None\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"Variable[Unknown, Unknown]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"slice[Any, Any, Any]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 625,
+              "character": 13
+            },
+            "end": {
+              "line": 625,
+              "character": 21
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for types \"Variable[Unknown, Unknown] | slice[Any, Any, Any] | None\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"Variable[Unknown, Unknown]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"slice[Any, Any, Any]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"None\" and \"Literal[1]\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 17
+            },
+            "end": {
+              "line": 628,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for type \"Variable[Unknown, Unknown] | slice[Any, Any, Any]\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 38
+            },
+            "end": {
+              "line": 628,
+              "character": 45
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Operator \"-\" not supported for \"None\"",
+          "range": {
+            "start": {
+              "line": 628,
+              "character": 40
+            },
+            "end": {
+              "line": 628,
+              "character": 44
+            }
+          },
+          "rule": "reportOptionalOperand"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"basic\" is not a known attribute of module \"pytensor.tensor\"",
+          "range": {
+            "start": {
+              "line": 714,
+              "character": 43
+            },
+            "end": {
+              "line": 714,
+              "character": 48
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"slice[Any, Any, Any] | Unknown | None\" cannot be assigned to parameter \"start\" of type \"None\" in function \"__new__\"\n  Type \"slice[Any, Any, Any] | Unknown | None\" is not assignable to type \"None\"\n    \"slice[Any, Any, Any]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 838,
+              "character": 25
+            },
+            "end": {
+              "line": 838,
+              "character": 40
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"item\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"item\" is unknown",
+          "range": {
+            "start": {
+              "line": 845,
+              "character": 18
+            },
+            "end": {
+              "line": 845,
+              "character": 22
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 873,
+              "character": 12
+            },
+            "end": {
+              "line": 873,
+              "character": 22
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" cannot be assigned to parameter \"value\" of type \"None\" in function \"__setitem__\"\n  Type \"Unknown | Variable[Unknown, Unknown] | ndarray[Unknown, Unknown]\" is not assignable to type \"None\"\n    \"Variable[Unknown, Unknown]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 873,
+              "character": 12
+            },
+            "end": {
+              "line": 873,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3",
+          "range": {
+            "start": {
+              "line": 925,
+              "character": 8
+            },
+            "end": {
+              "line": 925,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"list[int | None]\" cannot be assigned to parameter \"shape\" of type \"tuple[ST, ...] | None\" in function \"tensor\"\n  Type \"list[int | None]\" is not assignable to type \"tuple[ST, ...] | None\"\n    \"list[int | None]\" is not assignable to \"tuple[ST, ...]\"\n    \"list[int | None]\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 961,
+              "character": 46
+            },
+            "end": {
+              "line": 961,
+              "character": 55
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 8
+            },
+            "end": {
+              "line": 964,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 1015,
+              "character": 8
+            },
+            "end": {
+              "line": 1015,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1331,
+              "character": 30
+            },
+            "end": {
+              "line": 1331,
+              "character": 34
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1332,
+              "character": 36
+            },
+            "end": {
+              "line": 1332,
+              "character": 40
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"\n  Return type mismatch: base method returns type \"list[Variable[Unknown, Unknown]]\", override returns type \"list[variable_type] | Variable[Unknown, Unknown]\"\n    Type \"list[variable_type] | Variable[Unknown, Unknown]\" is not assignable to type \"list[Variable[Unknown, Unknown]]\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"list[Variable[Unknown, Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 1387,
+              "character": 8
+            },
+            "end": {
+              "line": 1387,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"start\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"start\" is unknown",
+          "range": {
+            "start": {
+              "line": 1410,
+              "character": 26
+            },
+            "end": {
+              "line": 1410,
+              "character": 31
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"start\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"start\" is unknown",
+          "range": {
+            "start": {
+              "line": 1411,
+              "character": 54
+            },
+            "end": {
+              "line": 1411,
+              "character": 59
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"stop\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"stop\" is unknown",
+          "range": {
+            "start": {
+              "line": 1415,
+              "character": 26
+            },
+            "end": {
+              "line": 1415,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"stop\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"stop\" is unknown",
+          "range": {
+            "start": {
+              "line": 1416,
+              "character": 54
+            },
+            "end": {
+              "line": 1416,
+              "character": 58
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"step\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"step\" is unknown",
+          "range": {
+            "start": {
+              "line": 1420,
+              "character": 26
+            },
+            "end": {
+              "line": 1420,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"step\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"step\" is unknown",
+          "range": {
+            "start": {
+              "line": 1421,
+              "character": 54
+            },
+            "end": {
+              "line": 1421,
+              "character": 58
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"process\" overrides class \"Printer\" in an incompatible manner\n  Parameter 2 name mismatch: base parameter is named \"var\", override parameter is named \"r\"",
+          "range": {
+            "start": {
+              "line": 1448,
+              "character": 8
+            },
+            "end": {
+              "line": 1448,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 4",
+          "range": {
+            "start": {
+              "line": 1536,
+              "character": 8
+            },
+            "end": {
+              "line": 1536,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 1619,
+              "character": 35
+            },
+            "end": {
+              "line": 1619,
+              "character": 39
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"\n  Return type mismatch: base method returns type \"list[Variable[Unknown, Unknown]]\", override returns type \"list[variable_type] | Variable[Unknown, Unknown]\"\n    Type \"list[variable_type] | Variable[Unknown, Unknown]\" is not assignable to type \"list[Variable[Unknown, Unknown]]\"\n      \"Variable[Unknown, Unknown]\" is not assignable to \"list[Variable[Unknown, Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 1821,
+              "character": 8
+            },
+            "end": {
+              "line": 1821,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 1837,
+              "character": 8
+            },
+            "end": {
+              "line": 1837,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"c_code\" overrides class \"CLinkerOp\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"inputs\", override parameter is named \"input_names\"\n  Parameter 5 name mismatch: base parameter is named \"outputs\", override parameter is named \"output_names\"",
+          "range": {
+            "start": {
+              "line": 2009,
+              "character": 8
+            },
+            "end": {
+              "line": 2009,
+              "character": 14
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 3",
+          "range": {
+            "start": {
+              "line": 2058,
+              "character": 8
+            },
+            "end": {
+              "line": 2058,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"list[TensorConstant[Unknown]] | TensorVariable[Unknown, Unknown] | Variable[Unknown, Unknown] | list[Variable[Unknown, Unknown]] | Unknown | tuple[Variable[Unknown, Unknown], ...] | tuple[Variable[Unknown, Unknown]] | None\" cannot be assigned to parameter \"iterable\" of type \"Iterable[Unknown]\" in function \"extend\"\n  Type \"list[TensorConstant[Unknown]] | TensorVariable[Unknown, Unknown] | Variable[Unknown, Unknown] | list[Variable[Unknown, Unknown]] | Unknown | tuple[Variable[Unknown, Unknown], ...] | tuple[Variable[Unknown, Unknown]] | None\" is not assignable to type \"Iterable[Unknown]\"\n    \"Variable[Unknown, Unknown]\" is incompatible with protocol \"Iterable[Unknown]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 2102,
+              "character": 40
+            },
+            "end": {
+              "line": 2102,
+              "character": 55
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"type\" for class \"None\"\n  Attribute \"type\" is unknown",
+          "range": {
+            "start": {
+              "line": 2137,
+              "character": 69
+            },
+            "end": {
+              "line": 2137,
+              "character": 73
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"",
+          "range": {
+            "start": {
+              "line": 2160,
+              "character": 8
+            },
+            "end": {
+              "line": 2160,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Object of type \"None\" cannot be used as iterable value",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 75
+            },
+            "end": {
+              "line": 2183,
+              "character": 87
+            }
+          },
+          "rule": "reportOptionalIterable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "\"Variable[Unknown, Unknown]\" is not iterable\n  \"__iter__\" method not defined",
+          "range": {
+            "start": {
+              "line": 2183,
+              "character": 75
+            },
+            "end": {
+              "line": 2183,
+              "character": 87
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 2215,
+              "character": 8
+            },
+            "end": {
+              "line": 2215,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 2239,
+              "character": 8
+            },
+            "end": {
+              "line": 2239,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"c_code\" overrides class \"CLinkerOp\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"inputs\", override parameter is named \"input_names\"\n  Parameter 5 name mismatch: base parameter is named \"outputs\", override parameter is named \"output_names\"",
+          "range": {
+            "start": {
+              "line": 2349,
+              "character": 8
+            },
+            "end": {
+              "line": 2349,
+              "character": 14
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"make_node\" overrides class \"Op\" in an incompatible manner\n  Positional parameter count mismatch; base method has 2, but override has 4",
+          "range": {
+            "start": {
+              "line": 2547,
+              "character": 8
+            },
+            "end": {
+              "line": 2547,
+              "character": 17
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"perform\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"output_storage\", override parameter is named \"out_\"",
+          "range": {
+            "start": {
+              "line": 2584,
+              "character": 8
+            },
+            "end": {
+              "line": 2584,
+              "character": 15
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[slice[Any, Any, Any] | Unknown, ...]\" cannot be assigned to parameter \"indices\" of type \"_ArrayLikeInt_co\" in function \"at\"\n  Type \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is not assignable to type \"_ArrayLikeInt_co\"\n    \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is incompatible with protocol \"_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]\"\n      \"__array__\" is not present\n    \"tuple[slice[Any, Any, Any] | Unknown, ...]\" is incompatible with protocol \"_NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (slice[Any, Any, Any] | Unknown), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[slice[Any, Any, Any] | Unknown, ...]]\" is not assignable to type \"(index: int, /) -> (_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[slice[Any, Any, Any] | Unknown]\" is not assignable to type \"() -> Iterator[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]] | _NestedSequence[_SupportsArray[dtype[numpy.bool[builtins.bool] | integer[Any]]]]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 2602,
+              "character": 30
+            },
+            "end": {
+              "line": 2602,
+              "character": 49
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pushforward\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"tangents\", override parameter is named \"eval_points\"",
+          "range": {
+            "start": {
+              "line": 2613,
+              "character": 8
+            },
+            "end": {
+              "line": 2613,
+              "character": 19
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Method \"pullback\" overrides class \"Op\" in an incompatible manner\n  Parameter 4 name mismatch: base parameter is named \"cotangents\", override parameter is named \"output_grads\"",
+          "range": {
+            "start": {
+              "line": 2619,
+              "character": 8
+            },
+            "end": {
+              "line": 2619,
+              "character": 16
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"broadcastable\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"broadcastable\" is unknown",
+          "range": {
+            "start": {
+              "line": 2806,
+              "character": 59
+            },
+            "end": {
+              "line": 2806,
+              "character": 72
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"broadcastable\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"broadcastable\" is unknown",
+          "range": {
+            "start": {
+              "line": 2806,
+              "character": 59
+            },
+            "end": {
+              "line": 2806,
+              "character": 72
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 2846,
+              "character": 16
+            },
+            "end": {
+              "line": 2846,
+              "character": 39
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Argument of type \"int\" cannot be assigned to parameter \"value\" of type \"str\" in function \"__setitem__\"\n  \"int\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 2846,
+              "character": 16
+            },
+            "end": {
+              "line": 2846,
+              "character": 39
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dimshuffle\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"dimshuffle\" is unknown",
+          "range": {
+            "start": {
+              "line": 2850,
+              "character": 14
+            },
+            "end": {
+              "line": 2850,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dimshuffle\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"dimshuffle\" is unknown",
+          "range": {
+            "start": {
+              "line": 2850,
+              "character": 14
+            },
+            "end": {
+              "line": 2850,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 2873,
+              "character": 13
+            },
+            "end": {
+              "line": 2873,
+              "character": 17
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"ndim\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"ndim\" is unknown",
+          "range": {
+            "start": {
+              "line": 2873,
+              "character": 13
+            },
+            "end": {
+              "line": 2873,
+              "character": 17
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"reshape\" for class \"Variable[Unknown, Unknown]\"\n  Attribute \"reshape\" is unknown",
+          "range": {
+            "start": {
+              "line": 2877,
+              "character": 37
+            },
+            "end": {
+              "line": 2877,
+              "character": 44
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\pytensor\\pytensor\\tensor\\subtensor.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"reshape\" for class \"list[Variable[Unknown, Unknown]]\"\n  Attribute \"reshape\" is unknown",
+          "range": {
+            "start": {
+              "line": 2877,
+              "character": 37
+            },
+            "end": {
+              "line": 2877,
+              "character": 44
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ],
+      "target_matches": {
+        "3459": 1,
+        "3460": 1,
+        "3461": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    }
+  },
+  "parent_to_change": {
+    "removed": 3,
+    "added": 3
+  }
+}

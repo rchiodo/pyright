@@ -1,0 +1,723 @@
+{
+  "description": "Original densetools messages specialize recursive-alias details.",
+  "source_revision": "9b056230e0dba5ba4b2ce3dd4f8bea513a0963dc",
+  "source_sha256": {
+    "sympy\\polys\\tests\\test_densetools.py": "f0fbde9790c9b0ae3e98714d4283fd52776474cdb43949acde785081188c3976",
+    "sympy\\polys\\densetools.py": "e0d5e87d3d71edd3d54a5eebe4f6c4f5c7e911d51adc1a5e6b78d836a7e977ef",
+    "sympy\\polys\\densebasic.py": "be390b9d8a3a6a6b152ebbdebb31baa7f9a4e2cf1b86a0a052740ef78b74db32",
+    "sympy\\polys\\domains\\integerring.py": "52945680a1813950f82f2885f1f28248d9a0faaaea98e54b9ef9702f7a9d77fb"
+  },
+  "snapshots_sha256": {
+    "release": "3b2a4497aac6a4161ab3ae18984a65555c680a5d1b372283fa113d646b4b8416",
+    "parent": "a36dd2fba7b954535f0d1901c96cd8e173eb712830e1218754976daabddd99a0",
+    "commit": "e0dd89a42ff18c7a3893114955064f447dd3f7b0e85a291e0ef463c6bd9480d0",
+    "main": "561d02019d0c7e45ad93b3a572a4f3437570c0cb9a63d52888a001c2d9e983c1"
+  },
+  "probe_sha256": "4d28ddb30bd182f1dc5acf5a989a0aaeb4d90ee013212204bfcec4b18ee3c5f1",
+  "probe_results": {
+    "a28cce407": {
+      "representatives_matched": {
+        "DIFF": 2176,
+        "COMPOSE": 2224,
+        "EVAL_LITERAL": 2179,
+        "EVAL_MIXED": 2184
+      },
+      "same_call_domain_types": {
+        "EVAL_LITERAL": "Domain[int]",
+        "EVAL_MIXED": "Domain[MPZ | int]"
+      },
+      "valid_evaluation_errors": 0,
+      "invalid_string_rule": "reportArgumentType"
+    },
+    "fbaf3ddc8": {
+      "representatives_matched": {
+        "DIFF": 2176,
+        "COMPOSE": 2224,
+        "EVAL_LITERAL": 2179,
+        "EVAL_MIXED": 2184
+      },
+      "same_call_domain_types": {
+        "EVAL_LITERAL": "Domain[int]",
+        "EVAL_MIXED": "Domain[MPZ | int]"
+      },
+      "valid_evaluation_errors": 0,
+      "invalid_string_rule": "reportArgumentType"
+    },
+    "02c7b9480": {
+      "representatives_matched": {
+        "DIFF": 2176,
+        "COMPOSE": 2224,
+        "EVAL_LITERAL": 2179,
+        "EVAL_MIXED": 2184
+      },
+      "same_call_domain_types": {
+        "EVAL_LITERAL": "Domain[int]",
+        "EVAL_MIXED": "Domain[MPZ | int]"
+      },
+      "valid_evaluation_errors": 0,
+      "invalid_string_rule": "reportArgumentType"
+    },
+    "2981f9f1c": {
+      "representatives_matched": {
+        "DIFF": 2176,
+        "COMPOSE": 2224,
+        "EVAL_LITERAL": 2179,
+        "EVAL_MIXED": 2184
+      },
+      "same_call_domain_types": {
+        "EVAL_LITERAL": "Domain[int]",
+        "EVAL_MIXED": "Domain[MPZ | int]"
+      },
+      "valid_evaluation_errors": 0,
+      "invalid_string_rule": "reportArgumentType"
+    }
+  },
+  "tests_passed_without_and_with_trace": [
+    "test_dmp_compose",
+    "test_dmp_diff",
+    "test_dmp_diff_eval_in",
+    "test_dmp_eval",
+    "test_dmp_eval_in"
+  ],
+  "expected_ids": [
+    2176,
+    2177,
+    2179,
+    2180,
+    2181,
+    2182,
+    2183,
+    2184,
+    2185,
+    2186,
+    2187,
+    2188,
+    2189,
+    2224
+  ],
+  "first_line_added": 3,
+  "first_line_removed": 3,
+  "records": [
+    {
+      "id": 2176,
+      "group": "domain_MPZ",
+      "function": "dmp_diff",
+      "test": "test_dmp_diff",
+      "statement_line": 158,
+      "statement": "assert dmp_diff([[[1]], [[]]], 1, 2, ZZ) == [[[1]]]",
+      "call": "dmp_diff([[[1]], [[]]], 1, 2, ZZ)",
+      "domain_position": {
+        "line": 157,
+        "character": 41
+      },
+      "evaluation_value": null,
+      "range": {
+        "start": {
+          "line": 157,
+          "character": 23
+        },
+        "end": {
+          "line": 157,
+          "character": 24
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {},
+      "runtime_line_hits": 1
+    },
+    {
+      "id": 2177,
+      "group": "domain_MPZ",
+      "function": "dmp_diff",
+      "test": "test_dmp_diff",
+      "statement_line": 159,
+      "statement": "assert dmp_diff([[[3]], [[1]], [[]]], 1, 2, ZZ) == [[[6]], [[1]]]",
+      "call": "dmp_diff([[[3]], [[1]], [[]]], 1, 2, ZZ)",
+      "domain_position": {
+        "line": 158,
+        "character": 48
+      },
+      "evaluation_value": null,
+      "range": {
+        "start": {
+          "line": 158,
+          "character": 20
+        },
+        "end": {
+          "line": 158,
+          "character": 40
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {},
+      "runtime_line_hits": 1
+    },
+    {
+      "id": 2179,
+      "group": "evaluation_int",
+      "function": "dmp_eval",
+      "test": "test_dmp_eval",
+      "statement_line": 209,
+      "statement": "assert dmp_eval([[1, 2]], 0, 1, ZZ) == [1, 2]",
+      "call": "dmp_eval([[1, 2]], 0, 1, ZZ)",
+      "domain_position": {
+        "line": 208,
+        "character": 36
+      },
+      "evaluation_value": 0,
+      "range": {
+        "start": {
+          "line": 208,
+          "character": 20
+        },
+        "end": {
+          "line": 208,
+          "character": 28
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {
+        "release": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "parent": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "commit": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "main": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\""
+      },
+      "runtime_line_hits": 1
+    },
+    {
+      "id": 2180,
+      "group": "evaluation_int",
+      "function": "dmp_eval",
+      "test": "test_dmp_eval",
+      "statement_line": 211,
+      "statement": "assert dmp_eval([[[1]]], 3, 2, ZZ) == [[1]]",
+      "call": "dmp_eval([[[1]]], 3, 2, ZZ)",
+      "domain_position": {
+        "line": 210,
+        "character": 35
+      },
+      "evaluation_value": 3,
+      "range": {
+        "start": {
+          "line": 210,
+          "character": 23
+        },
+        "end": {
+          "line": 210,
+          "character": 24
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {
+        "release": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "parent": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "commit": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "main": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\""
+      },
+      "runtime_line_hits": 1
+    },
+    {
+      "id": 2181,
+      "group": "evaluation_int",
+      "function": "dmp_eval",
+      "test": "test_dmp_eval",
+      "statement_line": 212,
+      "statement": "assert dmp_eval([[[1, 2]]], 3, 2, ZZ) == [[1, 2]]",
+      "call": "dmp_eval([[[1, 2]]], 3, 2, ZZ)",
+      "domain_position": {
+        "line": 211,
+        "character": 38
+      },
+      "evaluation_value": 3,
+      "range": {
+        "start": {
+          "line": 211,
+          "character": 20
+        },
+        "end": {
+          "line": 211,
+          "character": 30
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {
+        "release": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "parent": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "commit": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "main": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\""
+      },
+      "runtime_line_hits": 1
+    },
+    {
+      "id": 2182,
+      "group": "evaluation_int",
+      "function": "dmp_eval",
+      "test": "test_dmp_eval",
+      "statement_line": 214,
+      "statement": "assert dmp_eval([[3, 2], [1, 2]], 3, 1, ZZ) == [10, 8]",
+      "call": "dmp_eval([[3, 2], [1, 2]], 3, 1, ZZ)",
+      "domain_position": {
+        "line": 213,
+        "character": 44
+      },
+      "evaluation_value": 3,
+      "range": {
+        "start": {
+          "line": 213,
+          "character": 20
+        },
+        "end": {
+          "line": 213,
+          "character": 36
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {
+        "release": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "parent": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "commit": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "main": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\""
+      },
+      "runtime_line_hits": 1
+    },
+    {
+      "id": 2183,
+      "group": "evaluation_int",
+      "function": "dmp_eval",
+      "test": "test_dmp_eval",
+      "statement_line": 215,
+      "statement": "assert dmp_eval([[[3, 2]], [[1, 2]]], 3, 2, ZZ) == [[10, 8]]",
+      "call": "dmp_eval([[[3, 2]], [[1, 2]]], 3, 2, ZZ)",
+      "domain_position": {
+        "line": 214,
+        "character": 48
+      },
+      "evaluation_value": 3,
+      "range": {
+        "start": {
+          "line": 214,
+          "character": 20
+        },
+        "end": {
+          "line": 214,
+          "character": 40
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {
+        "release": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "parent": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "commit": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\"",
+        "main": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"int\""
+      },
+      "runtime_line_hits": 1
+    },
+    {
+      "id": 2184,
+      "group": "mixed_MPZ_int",
+      "function": "dmp_eval",
+      "test": "test_dmp_eval_in",
+      "statement_line": 219,
+      "statement": "assert dmp_eval_in(f_6, -2, 1, 3, ZZ) == dmp_eval(dmp_swap(f_6, 0, 1, 3, ZZ), -2, 3, ZZ)",
+      "call": "dmp_eval(dmp_swap(f_6, 0, 1, 3, ZZ), -2, 3, ZZ)",
+      "domain_position": {
+        "line": 219,
+        "character": 74
+      },
+      "evaluation_value": -2,
+      "range": {
+        "start": {
+          "line": 219,
+          "character": 39
+        },
+        "end": {
+          "line": 219,
+          "character": 65
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {
+        "release": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "parent": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "commit": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "main": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\""
+      },
+      "runtime_line_hits": 2
+    },
+    {
+      "id": 2185,
+      "group": "mixed_MPZ_int",
+      "function": "dmp_eval",
+      "test": "test_dmp_eval_in",
+      "statement_line": 221,
+      "statement": "assert dmp_eval_in(f_6, 7, 1, 3, ZZ) == dmp_eval(dmp_swap(f_6, 0, 1, 3, ZZ), 7, 3, ZZ)",
+      "call": "dmp_eval(dmp_swap(f_6, 0, 1, 3, ZZ), 7, 3, ZZ)",
+      "domain_position": {
+        "line": 221,
+        "character": 72
+      },
+      "evaluation_value": 7,
+      "range": {
+        "start": {
+          "line": 221,
+          "character": 38
+        },
+        "end": {
+          "line": 221,
+          "character": 64
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {
+        "release": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "parent": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "commit": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "main": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\""
+      },
+      "runtime_line_hits": 2
+    },
+    {
+      "id": 2186,
+      "group": "mixed_MPZ_int",
+      "function": "dmp_eval",
+      "test": "test_dmp_eval_in",
+      "statement_line": 223,
+      "statement": "assert dmp_eval_in(f_6, -2, 2, 3, ZZ) == dmp_swap(dmp_eval(dmp_swap(f_6, 0, 2, 3, ZZ), -2, 3, ZZ), 0, 1, 2, ZZ)",
+      "call": "dmp_eval(dmp_swap(f_6, 0, 2, 3, ZZ), -2, 3, ZZ)",
+      "domain_position": {
+        "line": 223,
+        "character": 52
+      },
+      "evaluation_value": -2,
+      "range": {
+        "start": {
+          "line": 223,
+          "character": 17
+        },
+        "end": {
+          "line": 223,
+          "character": 43
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {
+        "release": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "parent": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "commit": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "main": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\""
+      },
+      "runtime_line_hits": 1
+    },
+    {
+      "id": 2187,
+      "group": "mixed_MPZ_int",
+      "function": "dmp_eval",
+      "test": "test_dmp_eval_in",
+      "statement_line": 225,
+      "statement": "assert dmp_eval_in(f_6, 7, 2, 3, ZZ) == dmp_swap(dmp_eval(dmp_swap(f_6, 0, 2, 3, ZZ), 7, 3, ZZ), 0, 1, 2, ZZ)",
+      "call": "dmp_eval(dmp_swap(f_6, 0, 2, 3, ZZ), 7, 3, ZZ)",
+      "domain_position": {
+        "line": 225,
+        "character": 51
+      },
+      "evaluation_value": 7,
+      "range": {
+        "start": {
+          "line": 225,
+          "character": 17
+        },
+        "end": {
+          "line": 225,
+          "character": 43
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {
+        "release": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "parent": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "commit": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "main": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\""
+      },
+      "runtime_line_hits": 1
+    },
+    {
+      "id": 2188,
+      "group": "mixed_MPZ_int",
+      "function": "dmp_eval",
+      "test": "test_dmp_diff_eval_in",
+      "statement_line": 264,
+      "statement": "assert dmp_diff_eval_in(f_6, 2, 7, 1, 3, ZZ) == dmp_eval(dmp_diff(dmp_swap(f_6, 0, 1, 3, ZZ), 2, 3, ZZ), 7, 3, ZZ)",
+      "call": "dmp_eval(dmp_diff(dmp_swap(f_6, 0, 1, 3, ZZ), 2, 3, ZZ), 7, 3, ZZ)",
+      "domain_position": {
+        "line": 264,
+        "character": 71
+      },
+      "evaluation_value": 7,
+      "range": {
+        "start": {
+          "line": 264,
+          "character": 17
+        },
+        "end": {
+          "line": 264,
+          "character": 63
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {
+        "release": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "parent": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "commit": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "main": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\""
+      },
+      "runtime_line_hits": 1
+    },
+    {
+      "id": 2189,
+      "group": "mixed_MPZ_int",
+      "function": "dmp_eval",
+      "test": "test_dmp_diff_eval_in",
+      "statement_line": 267,
+      "statement": "assert dmp_diff_eval_in(f_6, 2, 7, 0, 3, ZZ) == dmp_eval(dmp_diff(f_6, 2, 3, ZZ), 7, 3, ZZ)",
+      "call": "dmp_eval(dmp_diff(f_6, 2, 3, ZZ), 7, 3, ZZ)",
+      "domain_position": {
+        "line": 267,
+        "character": 48
+      },
+      "evaluation_value": 7,
+      "range": {
+        "start": {
+          "line": 267,
+          "character": 17
+        },
+        "end": {
+          "line": 267,
+          "character": 40
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {
+        "release": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "parent": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "commit": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\"",
+        "main": "Argument of type \"IntegerRing\" cannot be assigned to parameter \"K\" of type \"Domain[Er@dmp_eval]\" in function \"dmp_eval\"\n  \"IntegerRing\" is not assignable to \"Domain[MPZ | int]\"\n    Type parameter \"Er@Domain\" is invariant, but \"MPZ\" is not the same as \"MPZ | int\""
+      },
+      "runtime_line_hits": 1
+    },
+    {
+      "id": 2224,
+      "group": "domain_MPZ",
+      "function": "dmp_compose",
+      "test": "test_dmp_compose",
+      "statement_line": 600,
+      "statement": "assert dmp_compose([[1], [2], []], [[]], 1, ZZ) == [[]]",
+      "call": "dmp_compose([[1], [2], []], [[]], 1, ZZ)",
+      "domain_position": {
+        "line": 599,
+        "character": 49
+      },
+      "evaluation_value": null,
+      "range": {
+        "start": {
+          "line": 599,
+          "character": 23
+        },
+        "end": {
+          "line": 599,
+          "character": 38
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_call_domain_diagnostics": {},
+      "runtime_line_hits": 1
+    }
+  ],
+  "limitations": [
+    "The original errors persist; only their specialized type details are assessed, not their underlying validity.",
+    "The printed int and MPZ | int agree with same-call generic constraints; the separate domain errors remain.",
+    "Recursive aliases describe list recursion without finite coefficient leaves; runtime shapes differ from that declaration.",
+    "The exact parent/commit captures analyze three selected original files, not the full project."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "ids": [
+    714,
+    715,
+    716,
+    717,
+    718,
+    719,
+    720,
+    721,
+    722
+  ],
+  "verdict": "bounded compatibility regression",
+  "attribution": "bd343ad2a -> b57fefae2 (#11953)",
+  "primer_change": {
+    "added": 9,
+    "removed": 0
+  },
+  "original_68_file_parent_candidate_multisets_match": true,
+  "minimal_valid_caller_errors": {
+    "a28cce407": 0,
+    "bd343ad2a": 0,
+    "b57fefae2": 9,
+    "2981f9f1c": 9
+  },
+  "minimal_valid_runtime": "passed",
+  "minimal_invalid_runtime": {
+    "exception": "AttributeError",
+    "line": 30
+  },
+  "invalid_callbacks_accepted_at_untyped_api_on_all_four_builds": true,
+  "invalid_callback_outcomes": {
+    "string": {
+      "exception": "AttributeError",
+      "message": "'str' object has no attribute 'ndim'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "string_tuple": {
+      "exception": "AttributeError",
+      "message": "'tuple' object has no attribute 'ndim'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "array_tuple": {
+      "exception": "AttributeError",
+      "message": "'tuple' object has no attribute 'ndim'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "ndim_string": {
+      "exception": "AttributeError",
+      "message": "'NdimString' object has no attribute 'shape'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "ndim_string_tuple": {
+      "exception": "AttributeError",
+      "message": "'NdimTuple' object has no attribute 'shape'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "ndim_array_tuple": {
+      "exception": "AttributeError",
+      "message": "'NdimArrayTuple' object has no attribute 'shape'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 282
+    },
+    "shaped_string": {
+      "exception": "AttributeError",
+      "message": "'ShapedString' object has no attribute 'squeeze'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 283
+    },
+    "shaped_string_tuple": {
+      "exception": "AttributeError",
+      "message": "'ShapedTuple' object has no attribute 'squeeze'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 283
+    },
+    "shaped_array_tuple": {
+      "exception": "AttributeError",
+      "message": "'ShapedArrayTuple' object has no attribute 'squeeze'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py",
+      "line": 283
+    }
+  },
+  "validator_check_array_branch_visits": 24,
+  "limitations": [
+    "These are false positives for the witnessed documented valid identity/ndarray paths, not all callbacks.",
+    "String and tuple callbacks violate the documented two-dimensional-array return contract but are accepted by the untyped API and can fail at the reported sites.",
+    "The cast experiment establishes dependence on the widened transformer input, not a particular Pyright cache mechanism or a valid general fix.",
+    "Original validation, transformer and target methods were source-extracted, with class bases and decorators altered.",
+    "check_array uses np.asarray; feature-name checks, tags, routing, fitted-state and regression use substitutes.",
+    "The nine bad callbacks deliberately violate the documented two-dimensional-array return contract.",
+    "No full scikit-learn import or pytest ran; only selected valid and deliberately invalid callers were exercised."
+  ],
+  "evidence": [
+    "sklearn_target_transform_independent_replay.py",
+    "sklearn-target-transform-independent-replay.json",
+    "sklearn_target_transform_minimal_probe.py",
+    "sklearn_target_transform_minimal_replay.py",
+    "sklearn-target-transform-minimal-replay.json",
+    "sklearn_target_transform_independent_runtime.py",
+    "sklearn-target-transform-independent-runtime.json",
+    "sklearn-target-transform-audit.json",
+    "sklearn-squeeze-audit.json"
+  ]
+}

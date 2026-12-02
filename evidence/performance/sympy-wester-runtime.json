@@ -1,0 +1,140 @@
+{
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+  "tests": {
+    "test_X21": {
+      "untraced": "passed",
+      "traced": "passed"
+    },
+    "test_FourierSeries": {
+      "untraced": "passed"
+    }
+  },
+  "events": [
+    {
+      "line": 2856,
+      "series_type": "sympy.series.fourier.FourierSeries",
+      "is_fourier_series": true,
+      "an": {
+        "type": "sympy.series.sequences.SeqFormula",
+        "repr": "SeqFormula(0, (_k, 1, oo))"
+      },
+      "bn": {
+        "type": "sympy.series.sequences.SeqFormula",
+        "repr": "SeqFormula(Piecewise((2*p**2*sin(_n*pi)/(_n**2*pi**2) - 2*p**2*cos(_n*pi)/(_n*pi), (_n > -oo) & (_n < oo) & Ne(_n, 0)), (0, True))*sin(_n*pi*x/p)/p, (_n, 1, oo))"
+      },
+      "an_formula": "0",
+      "bn_formula": "Piecewise((2*p**2*sin(_n*pi)/(_n**2*pi**2) - 2*p**2*cos(_n*pi)/(_n*pi), (_n > -oo) & (_n < oo) & Ne(_n, 0)), (0, True))*sin(_n*pi*x/p)/p",
+      "bn_variables": [
+        "_n"
+      ]
+    },
+    {
+      "line": 2859,
+      "series_type": "sympy.series.fourier.FourierSeries",
+      "is_fourier_series": true,
+      "an": {
+        "type": "sympy.series.sequences.SeqFormula",
+        "repr": "SeqFormula(0, (_k, 1, oo))"
+      },
+      "bn": {
+        "type": "sympy.series.sequences.SeqFormula",
+        "repr": "SeqFormula(Piecewise((2*p**2*sin(_n*pi)/(_n**2*pi**2) - 2*p**2*cos(_n*pi)/(_n*pi), (_n > -oo) & (_n < oo) & Ne(_n, 0)), (0, True))*sin(_n*pi*x/p)/p, (_n, 1, oo))"
+      },
+      "an_formula": "0",
+      "bn_formula": "Piecewise((2*p**2*sin(_n*pi)/(_n**2*pi**2) - 2*p**2*cos(_n*pi)/(_n*pi), (_n > -oo) & (_n < oo) & Ne(_n, 0)), (0, True))*sin(_n*pi*x/p)/p",
+      "bn_variables": [
+        "_n"
+      ]
+    },
+    {
+      "line": 2860,
+      "series_type": "sympy.series.fourier.FourierSeries",
+      "is_fourier_series": true,
+      "an": {
+        "type": "sympy.series.sequences.SeqFormula",
+        "repr": "SeqFormula(0, (_k, 1, oo))"
+      },
+      "bn": {
+        "type": "sympy.series.sequences.SeqFormula",
+        "repr": "SeqFormula(Piecewise((2*p**2*sin(_n*pi)/(_n**2*pi**2) - 2*p**2*cos(_n*pi)/(_n*pi), (_n > -oo) & (_n < oo) & Ne(_n, 0)), (0, True))*sin(_n*pi*x/p)/p, (_n, 1, oo))"
+      },
+      "an_formula": "0",
+      "bn_formula": "Piecewise((2*p**2*sin(_n*pi)/(_n**2*pi**2) - 2*p**2*cos(_n*pi)/(_n*pi), (_n > -oo) & (_n < oo) & Ne(_n, 0)), (0, True))*sin(_n*pi*x/p)/p",
+      "bn_variables": [
+        "_n"
+      ]
+    },
+    {
+      "line": 2860,
+      "series_type": "sympy.series.fourier.FourierSeries",
+      "is_fourier_series": true,
+      "an": {
+        "type": "sympy.series.sequences.SeqFormula",
+        "repr": "SeqFormula(0, (_k, 1, oo))"
+      },
+      "bn": {
+        "type": "sympy.series.sequences.SeqFormula",
+        "repr": "SeqFormula(Piecewise((2*p**2*sin(_n*pi)/(_n**2*pi**2) - 2*p**2*cos(_n*pi)/(_n*pi), (_n > -oo) & (_n < oo) & Ne(_n, 0)), (0, True))*sin(_n*pi*x/p)/p, (_n, 1, oo))"
+      },
+      "an_formula": "0",
+      "bn_formula": "Piecewise((2*p**2*sin(_n*pi)/(_n**2*pi**2) - 2*p**2*cos(_n*pi)/(_n*pi), (_n > -oo) & (_n < oo) & Ne(_n, 0)), (0, True))*sin(_n*pi*x/p)/p",
+      "bn_variables": [
+        "_n"
+      ]
+    }
+  ],
+  "controls": {
+    "zero": {
+      "result": {
+        "type": "sympy.core.numbers.Zero",
+        "repr": "0"
+      },
+      "errors": {
+        "an": "AttributeError: 'Zero' object has no attribute 'an'",
+        "bn": "AttributeError: 'Zero' object has no attribute 'bn'"
+      }
+    },
+    "one": {
+      "result": {
+        "type": "sympy.core.numbers.One",
+        "repr": "1"
+      },
+      "errors": {
+        "an": "AttributeError: 'One' object has no attribute 'an'",
+        "bn": "AttributeError: 'One' object has no attribute 'bn'"
+      }
+    },
+    "other_symbol": {
+      "result": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "audit_other"
+      },
+      "errors": {
+        "an": "AttributeError: 'Symbol' object has no attribute 'an'",
+        "bn": "AttributeError: 'Symbol' object has no attribute 'bn'"
+      }
+    },
+    "finite_sine": {
+      "result_type": "sympy.series.fourier.FiniteFourierSeries",
+      "an": {
+        "type": "sympy.core.containers.Dict",
+        "repr": "{}"
+      },
+      "bn": {
+        "type": "sympy.core.containers.Dict",
+        "repr": "{1: 1}"
+      },
+      "an_has_formula": false,
+      "bn_has_formula": false,
+      "formula_errors": {
+        "an": "AttributeError: 'Dict' object has no attribute 'formula'",
+        "bn": "AttributeError: 'Dict' object has no attribute 'formula'"
+      }
+    }
+  },
+  "limitations": [
+    "Constant-input controls exercise the same API with different inputs; they do not occur in the fixed Wester test.",
+    "The full Pyright return inference and its effect on constant-input consumers require a separate static replay.",
+    "The fixture lacks sympy._version; it is injected in memory."
+  ]
+}

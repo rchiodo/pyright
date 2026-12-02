@@ -1,0 +1,34 @@
+{
+  "expected_ids": [
+    3486,
+    3487,
+    3488,
+    3489,
+    3490
+  ],
+  "bounded_compatibility_regression_ids": [
+    3551,
+    3556
+  ],
+  "checks": {
+    "four_exact_revision_multisets_match_sweeps_for_each_target_file": true,
+    "parent_to_commit_deltas_equal_targets": true,
+    "all_overlays_preserve_existing_diagnostics": true,
+    "misuse_overlay_preserves_selected_file_diagnostics_despite_ten_cached_extras": true,
+    "minimal_where_and_timer_examples_compare_inference_and_controls": true,
+    "pandas_where_and_original_timer_test_execute": true,
+    "mismatched_timer_mode_fails_in_actual_tester": true,
+    "tuple_and_regex_original_operations_or_bounded_pre_jvm_paths_execute": true,
+    "literal_and_dollar_message_substitutions_checked": true
+  },
+  "qualifications": [
+    "3551 is a pandas-stub compatibility false positive; the annotation omits Series in other.",
+    "3556 is a bounded normal row-mode compatibility warning; the declared input union also covers a genuinely failing constructed mode mismatch, so the warning follows the declared contract.",
+    "The timer mode misuse is statically accepted, but violates Spark's documented mode pairing.",
+    "Tuple warnings already existed and the diagnostics become more precise; one Series regex call has conflicting arguments and intentionally raises at runtime.",
+    "No full pandas-on-Spark/distributed execution or JVM is established.",
+    "Runtime Python 3.12.13, pandas 2.3.3, NumPy 2.5.5 and Arrow 18.1.0; static primer Python 3.11."
+  ],
+  "minimal": "spark-where-timer-minimal-replay.json",
+  "runtime": "spark-released-independent-runtime.json"
+}

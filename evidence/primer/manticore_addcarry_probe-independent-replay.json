@@ -1,0 +1,644 @@
+{
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+  "probe_sha256": "bf7d29d619dd362edac1c612c527299d6401575f10f592aee37ffb9bb3001ffd",
+  "config": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\manticore_gdb_pyrightconfig.json",
+  "config_sha256": "91872f459e154c1418bec426ee07374fb1481eba6e616d73c16f1f0a0d3eacb8",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\manticore_gdb_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796219010926",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 6,
+                "character": 16
+              },
+              "end": {
+                "line": 6,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(y, size * 2)\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 16
+              },
+              "end": {
+                "line": 7,
+                "character": 33
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "error",
+            "message": "Operator \"+=\" not supported for types \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\" and \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"\n  Operator \"+\" not supported for types \"<subclass of int and BitVec>\" and \"None\"\n  Operator \"+\" not supported for types \"None\" and \"<subclass of int and BitVec>\"\n  Operator \"+\" not supported for types \"None\" and \"None\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 4
+              },
+              "end": {
+                "line": 8,
+                "character": 29
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecAdd | Unknown | int\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(carry_in, 1)\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 33
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "error",
+            "message": "Operator \"+=\" not supported for types \"BitVecAdd | Unknown | int\" and \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"\n  Operator \"+\" not supported for types \"int\" and \"None\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 4
+              },
+              "end": {
+                "line": 11,
+                "character": 29
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecAdd | Unknown | int\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(3, 1)\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 12
+              },
+              "end": {
+                "line": 14,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"GetNBits(3, 1)\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 12
+              },
+              "end": {
+                "line": 15,
+                "character": 26
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 7,
+          "timeInSec": 0.668
+        }
+      }
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\manticore_gdb_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796219012461",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 6,
+                "character": 16
+              },
+              "end": {
+                "line": 6,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(y, size * 2)\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 16
+              },
+              "end": {
+                "line": 7,
+                "character": 33
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "error",
+            "message": "Operator \"+=\" not supported for types \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\" and \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"\n  Operator \"+\" not supported for types \"<subclass of int and BitVec>\" and \"None\"\n  Operator \"+\" not supported for types \"None\" and \"<subclass of int and BitVec>\"\n  Operator \"+\" not supported for types \"None\" and \"None\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 4
+              },
+              "end": {
+                "line": 8,
+                "character": 29
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecAdd | Unknown | int\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(carry_in, 1)\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 33
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "error",
+            "message": "Operator \"+=\" not supported for types \"BitVecAdd | Unknown | int\" and \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"\n  Operator \"+\" not supported for types \"int\" and \"None\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 4
+              },
+              "end": {
+                "line": 11,
+                "character": 29
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecAdd | Unknown | int\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(3, 1)\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 12
+              },
+              "end": {
+                "line": 14,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"GetNBits(3, 1)\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 12
+              },
+              "end": {
+                "line": 15,
+                "character": 26
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 7,
+          "timeInSec": 0.507
+        }
+      }
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\manticore_gdb_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796219014007",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 6,
+                "character": 16
+              },
+              "end": {
+                "line": 6,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(y, size * 2)\" is \"BitVecExtract | BitVec | Unknown | BitVecZeroExtend | None\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 16
+              },
+              "end": {
+                "line": 7,
+                "character": 33
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "error",
+            "message": "Operator \"+=\" not supported for types \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\" and \"BitVecExtract | BitVec | Unknown | BitVecZeroExtend | None\"\n  Operator \"+\" not supported for types \"<subclass of int and BitVec>\" and \"None\"\n  Operator \"+\" not supported for types \"None\" and \"None\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 4
+              },
+              "end": {
+                "line": 8,
+                "character": 29
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecAdd | Unknown\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(carry_in, 1)\" is \"BitVecExtract | BitVec | Unknown | BitVecZeroExtend | None\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 33
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecAdd | Unknown\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(3, 1)\" is \"BitVecExtract | BitVec | Unknown | BitVecZeroExtend | None\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 12
+              },
+              "end": {
+                "line": 14,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"GetNBits(3, 1)\" is \"BitVecExtract | BitVec | Unknown | BitVecZeroExtend | None\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 12
+              },
+              "end": {
+                "line": 15,
+                "character": 26
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 1,
+          "warningCount": 0,
+          "informationCount": 7,
+          "timeInSec": 0.541
+        }
+      }
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\manticore_gdb_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\manticore",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.415",
+        "time": "1796219015640",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\"",
+            "range": {
+              "start": {
+                "line": 6,
+                "character": 16
+              },
+              "end": {
+                "line": 6,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(y, size * 2)\" is \"BitVecExtract | BitVec | Unknown | BitVecZeroExtend | None\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 16
+              },
+              "end": {
+                "line": 7,
+                "character": 33
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "error",
+            "message": "Operator \"+=\" not supported for types \"BitVecExtract | <subclass of int and BitVec> | Unknown | BitVecZeroExtend | BitVec | None\" and \"BitVecExtract | BitVec | Unknown | BitVecZeroExtend | None\"\n  Operator \"+\" not supported for types \"<subclass of int and BitVec>\" and \"None\"\n  Operator \"+\" not supported for types \"None\" and \"None\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 4
+              },
+              "end": {
+                "line": 8,
+                "character": 29
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecAdd | Unknown\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(carry_in, 1)\" is \"BitVecExtract | BitVec | Unknown | BitVecZeroExtend | None\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 33
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"usum\" is \"BitVecAdd | Unknown\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"UInt(3, 1)\" is \"BitVecExtract | BitVec | Unknown | BitVecZeroExtend | None\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 12
+              },
+              "end": {
+                "line": 14,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\manticore_addcarry_probe.py",
+            "severity": "information",
+            "message": "Type of \"GetNBits(3, 1)\" is \"BitVecExtract | BitVec | Unknown | BitVecZeroExtend | None\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 12
+              },
+              "end": {
+                "line": 15,
+                "character": 26
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 1,
+          "warningCount": 0,
+          "informationCount": 7,
+          "timeInSec": 0.506
+        }
+      }
+    }
+  }
+}

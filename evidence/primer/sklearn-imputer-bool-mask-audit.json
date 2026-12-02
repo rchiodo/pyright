@@ -1,0 +1,275 @@
+{
+  "records": [
+    {
+      "id": 744,
+      "proj": "scikit-learn",
+      "file": "sklearn/impute/_base.py",
+      "line": 669,
+      "col": 39,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "\"__getitem__\" method not defined on type \"bool\"",
+      "category": "verified-expected",
+      "reason": "a constructed float marker passes the source-extracted original decorator, parameter constraints and numeric validation, then reaches this operation with a bool mask and raises; some class plumbing remains synthetic and no full sklearn import ran (sklearn-imputer-validated-audit.json)",
+      "attribution": "exact",
+      "runtime_and_replay_evidence": {
+        "audit": "sklearn-message-mlp-search-audit.json",
+        "validated_runtime": "sklearn-imputer-validated-audit.json",
+        "full_project": "sklearn-imputer-bool-mask-audit.json"
+      }
+    },
+    {
+      "id": 745,
+      "proj": "scikit-learn",
+      "file": "sklearn/impute/_base.py",
+      "line": 672,
+      "col": 56,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"transpose\" for class \"bool\"\n  Attribute \"transpose\" is unknown",
+      "category": "verified-expected",
+      "reason": "a constructed float marker passes the source-extracted original decorator, parameter constraints and numeric validation, then reaches this operation with a bool mask and raises; some class plumbing remains synthetic and no full sklearn import ran (sklearn-imputer-validated-audit.json)",
+      "attribution": "exact",
+      "runtime_and_replay_evidence": {
+        "audit": "sklearn-message-mlp-search-audit.json",
+        "validated_runtime": "sklearn-imputer-validated-audit.json",
+        "full_project": "sklearn-imputer-bool-mask-audit.json"
+      }
+    },
+    {
+      "id": 746,
+      "proj": "scikit-learn",
+      "file": "sklearn/impute/_iterative.py",
+      "line": 627,
+      "col": 46,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"copy\" for class \"bool\"\n  Attribute \"copy\" is unknown",
+      "category": "verified-expected",
+      "reason": "a constructed float marker passes the source-extracted original decorator, parameter constraints and numeric validation, then reaches this operation with a bool mask and raises; some class plumbing remains synthetic and no full sklearn import ran (sklearn-imputer-validated-audit.json)",
+      "attribution": "exact",
+      "runtime_and_replay_evidence": {
+        "audit": "sklearn-message-mlp-search-audit.json",
+        "validated_runtime": "sklearn-imputer-validated-audit.json",
+        "full_project": "sklearn-imputer-bool-mask-audit.json"
+      }
+    }
+  ],
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "source_sha256": {
+    "base": "d79c3e15da4867b9df162ad75096e49b5eb61e32574b4c4b719ec0245e18a4e1",
+    "iterative": "299f2f0e70b43586c46bb56c01c8a2029b48682a5350210d9163bd38ab539c9a",
+    "mask": "309b061022f43a3c9b0b01ea44b2db479ceb796e3262f1ddc01e7740fa483bf0",
+    "missing": "5e8201cd3f576e35b82e024f5de7d18dd55000ee4525ddd2d07f85017a40e5a1",
+    "fixes": "c8760d388dac2a546a47e555f1a3804f33083193b81e200431dd3e95bc907f8e",
+    "validation": "212be9ea0c9b5bbf69ffa17b3832c828624b9821484ebcf4abcd5a14ce1553d8",
+    "constraints": "c7750d4f33b2536c10aa5280c006173822b48b4bd6dd2c3065f06a16bd53bbb4"
+  },
+  "replay_sha256": {
+    "a28cce407": "c9ecd3aad01b2f920df4c9597ed8286e8fb00241cc0db90d276bc6ca4c8d184e",
+    "bd343ad2a": "8085528b7da7dc0c971f9cae6e35c6d111e4a4ad930668c0ae4cfb47ebe2f0be",
+    "b57fefae2": "04cd8e22b00167663db6e9c6547ce4e6e4000c0a3461cbf7a8fc8fa8e4eaa480",
+    "2981f9f1c": "fe8cd38e5256a86cd9fa9d422b34a50ac03c04e5adecb9e8bb143df958ba92fb"
+  },
+  "replay_matches": {
+    "a28cce407": [],
+    "bd343ad2a": [],
+    "b57fefae2": [
+      {
+        "id": 744,
+        "range": {
+          "start": {
+            "line": 668,
+            "character": 38
+          },
+          "end": {
+            "line": 668,
+            "character": 50
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "id": 745,
+        "range": {
+          "start": {
+            "line": 671,
+            "character": 55
+          },
+          "end": {
+            "line": 671,
+            "character": 64
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "id": 746,
+        "range": {
+          "start": {
+            "line": 626,
+            "character": 45
+          },
+          "end": {
+            "line": 626,
+            "character": 49
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      }
+    ],
+    "2981f9f1c": [
+      {
+        "id": 744,
+        "range": {
+          "start": {
+            "line": 668,
+            "character": 38
+          },
+          "end": {
+            "line": 668,
+            "character": 50
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "id": 745,
+        "range": {
+          "start": {
+            "line": 671,
+            "character": 55
+          },
+          "end": {
+            "line": 671,
+            "character": 64
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "id": 746,
+        "range": {
+          "start": {
+            "line": 626,
+            "character": 45
+          },
+          "end": {
+            "line": 626,
+            "character": 49
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      }
+    ]
+  },
+  "marker_is_float": true,
+  "missing_values_constraint_accepted": true,
+  "cases": {
+    "simple-normal-keep-False": {
+      "result": [
+        [
+          1.0,
+          4.0
+        ],
+        [
+          3.0,
+          4.0
+        ]
+      ]
+    },
+    "simple-marker-keep-False": {
+      "error_type": "TypeError",
+      "error": "'bool' object is not subscriptable",
+      "warnings": [
+        "Skipping features without any observed values: [0 1]. At least one non-missing value is needed for imputation with strategy='mean'."
+      ]
+    },
+    "simple-normal-keep-True": {
+      "result": [
+        [
+          1.0,
+          4.0
+        ],
+        [
+          3.0,
+          4.0
+        ]
+      ]
+    },
+    "simple-marker-keep-True": {
+      "error_type": "AttributeError",
+      "error": "'bool' object has no attribute 'transpose'",
+      "warnings": []
+    },
+    "iterative-normal": {
+      "result": [
+        [
+          1.0,
+          4.0
+        ],
+        [
+          3.0,
+          4.0
+        ]
+      ]
+    },
+    "iterative-marker": {
+      "error_type": "AttributeError",
+      "error": "'bool' object has no attribute 'copy'"
+    }
+  },
+  "visits": [
+    {
+      "case": "simple-normal-keep-False",
+      "line": 669,
+      "mask_type": "ndarray"
+    },
+    {
+      "case": "simple-normal-keep-False",
+      "line": 672,
+      "mask_type": "ndarray"
+    },
+    {
+      "case": "simple-marker-keep-False",
+      "line": 669,
+      "mask_type": "bool"
+    },
+    {
+      "case": "simple-normal-keep-True",
+      "line": 672,
+      "mask_type": "ndarray"
+    },
+    {
+      "case": "simple-marker-keep-True",
+      "line": 672,
+      "mask_type": "bool"
+    },
+    {
+      "case": "iterative-normal",
+      "line": 627,
+      "mask_type": "ndarray"
+    },
+    {
+      "case": "iterative-normal",
+      "line": 672,
+      "mask_type": "ndarray"
+    },
+    {
+      "case": "iterative-marker",
+      "line": 627,
+      "mask_type": "bool"
+    }
+  ],
+  "limitations": [
+    "The float subclass deliberately overrides NumPy equality to return a scalar bool; this is a constructed edge case, not an observed ordinary user workflow.",
+    "Original imputer, mask, constraint, and validation-check methods were source-extracted; decorators, data validation, metadata routing, the BayesianRidge import, fitted-state checking, and set_output were replaced or omitted.",
+    "No full scikit-learn import or original pytest execution ran.",
+    "The constraint was called separately, so the probe does not establish that the real decorated public call reaches these lines unchanged."
+  ]
+}

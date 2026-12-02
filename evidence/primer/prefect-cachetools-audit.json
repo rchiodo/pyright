@@ -1,0 +1,838 @@
+{
+  "records": [
+    {
+      "id": 860,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-kubernetes\\prefect_kubernetes\\observer.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[str, Event, float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, Event, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"Event\"",
+            "range": {
+              "start": {
+                "line": 53,
+                "character": 42
+              },
+              "end": {
+                "line": 55,
+                "character": 1
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-kubernetes\\prefect_kubernetes\\observer.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[str, Event, float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, Event, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"Event\"",
+            "range": {
+              "start": {
+                "line": 53,
+                "character": 42
+              },
+              "end": {
+                "line": 55,
+                "character": 1
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/integrations/prefect-kubernetes/prefect_kubernetes/observer.py",
+        "line": 54,
+        "extracted_expression": "TTLCache(maxsize=1000, ttl=60 * 5)",
+        "key_type": "str",
+        "value_type": "Event",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 1000,
+        "ttl": 300
+      }
+    },
+    {
+      "id": 869,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\waiters.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_observed_completed_flow_runs\" for class \"FlowRunWaiter*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[UUID, bool, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 82,
+                "character": 72
+              },
+              "end": {
+                "line": 84,
+                "character": 9
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\waiters.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_observed_completed_flow_runs\" for class \"FlowRunWaiter*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[UUID, bool, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 82,
+                "character": 72
+              },
+              "end": {
+                "line": 84,
+                "character": 9
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/_internal/waiters.py",
+        "line": 83,
+        "extracted_expression": "TTLCache(maxsize=10000, ttl=600)",
+        "key_type": "UUID",
+        "value_type": "bool",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 10000,
+        "ttl": 600
+      }
+    },
+    {
+      "id": 873,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\concurrency\\services.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[frozenset[str], bool, float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[frozenset[str], bool, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"frozenset[str]\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 26,
+                "character": 62
+              },
+              "end": {
+                "line": 28,
+                "character": 1
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\concurrency\\services.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[frozenset[str], bool, float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[frozenset[str], bool, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"frozenset[str]\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 26,
+                "character": 62
+              },
+              "end": {
+                "line": 28,
+                "character": 1
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/concurrency/services.py",
+        "line": 27,
+        "extracted_expression": "cachetools.TTLCache(maxsize=1000, ttl=5.0)",
+        "key_type": "frozenset",
+        "value_type": "bool",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 1000,
+        "ttl": 5.0
+      }
+    },
+    {
+      "id": 875,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\events\\clients.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_seen_events\" for class \"PrefectEventSubscriber*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 750,
+                "character": 28
+              },
+              "end": {
+                "line": 750,
+                "character": 83
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\events\\clients.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_seen_events\" for class \"PrefectEventSubscriber*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 750,
+                "character": 28
+              },
+              "end": {
+                "line": 750,
+                "character": 83
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/events/clients.py",
+        "line": 751,
+        "extracted_expression": "TTLCache(maxsize=SEEN_EVENTS_SIZE, ttl=SEEN_EVENTS_TTL)",
+        "key_type": "UUID",
+        "value_type": "bool",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 100,
+        "ttl": 60
+      }
+    },
+    {
+      "id": 881,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\logging\\clients.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_seen_logs\" for class \"PrefectLogsSubscriber*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 196,
+                "character": 26
+              },
+              "end": {
+                "line": 196,
+                "character": 77
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\logging\\clients.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_seen_logs\" for class \"PrefectLogsSubscriber*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 196,
+                "character": 26
+              },
+              "end": {
+                "line": 196,
+                "character": 77
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/logging/clients.py",
+        "line": 197,
+        "extracted_expression": "TTLCache(maxsize=SEEN_LOGS_SIZE, ttl=SEEN_LOGS_TTL)",
+        "key_type": "UUID",
+        "value_type": "bool",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 100,
+        "ttl": 60
+      }
+    },
+    {
+      "id": 885,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\runner\\_event_emitter.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_cache\" for class \"EventEmitter*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, Any, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"",
+            "range": {
+              "start": {
+                "line": 61,
+                "character": 42
+              },
+              "end": {
+                "line": 61,
+                "character": 78
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\runner\\_event_emitter.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_cache\" for class \"EventEmitter*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, Any, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"",
+            "range": {
+              "start": {
+                "line": 61,
+                "character": 42
+              },
+              "end": {
+                "line": 61,
+                "character": 78
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/runner/_event_emitter.py",
+        "line": 62,
+        "extracted_expression": "TTLCache(maxsize=200, ttl=cache_ttl)",
+        "key_type": "str",
+        "value_type": "object",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 200,
+        "ttl": 60
+      }
+    },
+    {
+      "id": 887,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\api\\collections.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[str, dict[str, Any], float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, dict[str, Any], float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"dict[str, Any]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 63
+              },
+              "end": {
+                "line": 14,
+                "character": 1
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\api\\collections.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[str, dict[str, Any], float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, dict[str, Any], float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"dict[str, Any]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 63
+              },
+              "end": {
+                "line": 14,
+                "character": 1
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/server/api/collections.py",
+        "line": 13,
+        "extracted_expression": "TTLCache(maxsize=200, ttl=60 * 10)",
+        "key_type": "str",
+        "value_type": "dict",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 200,
+        "ttl": 600
+      }
+    },
+    {
+      "id": 889,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\database\\query_components.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"Cache[str, dict[str, Any]]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"Cache[str, dict[str, Any]]\"\n    Type parameter \"_KT@Cache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@Cache\" is invariant, but \"_VT2@__init__\" is not the same as \"dict[str, Any]\"",
+            "range": {
+              "start": {
+                "line": 71,
+                "character": 65
+              },
+              "end": {
+                "line": 73,
+                "character": 5
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\database\\query_components.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"Cache[str, dict[str, Any]]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"Cache[str, dict[str, Any]]\"\n    Type parameter \"_KT@Cache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@Cache\" is invariant, but \"_VT2@__init__\" is not the same as \"dict[str, Any]\"",
+            "range": {
+              "start": {
+                "line": 71,
+                "character": 65
+              },
+              "end": {
+                "line": 73,
+                "character": 5
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/server/database/query_components.py",
+        "line": 72,
+        "extracted_expression": "TTLCache(maxsize=100, ttl=ONE_HOUR)",
+        "key_type": "str",
+        "value_type": "dict",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 100,
+        "ttl": 3600
+      }
+    },
+    {
+      "id": 891,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\events\\actions.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"MutableMapping[UUID, bool]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 1883,
+                "character": 46
+              },
+              "end": {
+                "line": 1883,
+                "character": 79
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\events\\actions.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"MutableMapping[UUID, bool]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 1883,
+                "character": 46
+              },
+              "end": {
+                "line": 1883,
+                "character": 79
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/server/events/actions.py",
+        "line": 1884,
+        "extracted_expression": "TTLCache(maxsize=10000, ttl=3600)",
+        "key_type": "UUID",
+        "value_type": "bool",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 10000,
+        "ttl": 3600
+      }
+    },
+    {
+      "id": 893,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\events\\ordering\\db.py",
+            "severity": "error",
+            "message": "Type \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to declared type \"Mapping[str, MutableMapping[UUID, bool]]\"\n  \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to \"Mapping[str, MutableMapping[UUID, bool]]\"\n    Type parameter \"_VT_co@Mapping\" is covariant, but \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not a subtype of \"MutableMapping[UUID, bool]\"\n      \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n        Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 35,
+                "character": 61
+              },
+              "end": {
+                "line": 37,
+                "character": 5
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\events\\ordering\\db.py",
+            "severity": "error",
+            "message": "Type \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to declared type \"Mapping[str, MutableMapping[UUID, bool]]\"\n  \"defaultdict[Unknown, TTLCache[_KT2@__init__, _VT2@__init__, float]]\" is not assignable to \"Mapping[str, MutableMapping[UUID, bool]]\"\n    Type parameter \"_VT_co@Mapping\" is covariant, but \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not a subtype of \"MutableMapping[UUID, bool]\"\n      \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, bool]\"\n        Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 35,
+                "character": 61
+              },
+              "end": {
+                "line": 37,
+                "character": 5
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/server/events/ordering/db.py",
+        "line": 36,
+        "extracted_expression": "defaultdict(lambda: TTLCache(maxsize=10000, ttl=SEEN_EXPIRATION.total_seconds()))",
+        "key_type": "UUID",
+        "value_type": "bool",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 10000,
+        "ttl": 60.0
+      }
+    },
+    {
+      "id": 895,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\events\\ordering\\memory.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_seen_events\" for class \"CausalOrdering*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[UUID, bool, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 56,
+                "character": 50
+              },
+              "end": {
+                "line": 58,
+                "character": 9
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\events\\ordering\\memory.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_seen_events\" for class \"CausalOrdering*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[UUID, bool, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 56,
+                "character": 50
+              },
+              "end": {
+                "line": 58,
+                "character": 9
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/server/events/ordering/memory.py",
+        "line": 57,
+        "extracted_expression": "TTLCache(maxsize=10000, ttl=SEEN_EXPIRATION.total_seconds())",
+        "key_type": "UUID",
+        "value_type": "bool",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 10000,
+        "ttl": 60.0
+      }
+    },
+    {
+      "id": 897,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\models\\events.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"MutableMapping[UUID, ResourceData]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, ResourceData]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"ResourceData\"",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 68
+              },
+              "end": {
+                "line": 45,
+                "character": 1
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\models\\events.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"MutableMapping[UUID, ResourceData]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[UUID, ResourceData]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"ResourceData\"",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 68
+              },
+              "end": {
+                "line": 45,
+                "character": 1
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/server/models/events.py",
+        "line": 43,
+        "extracted_expression": "TTLCache(maxsize=1000, ttl=PREFECT_API_EVENTS_RELATED_RESOURCE_CACHE_TTL.value().total_seconds())",
+        "key_type": "UUID",
+        "value_type": "ResourceData",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 1000,
+        "ttl": 60.0
+      }
+    },
+    {
+      "id": 899,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\utilities\\messaging\\memory.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"MutableMapping[str, bool]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[str, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 256,
+                "character": 57
+              },
+              "end": {
+                "line": 259,
+                "character": 5
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\server\\utilities\\messaging\\memory.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"MutableMapping[str, bool]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"MutableMapping[str, bool]\"\n    Type parameter \"_KT@MutableMapping\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"\n    Type parameter \"_VT@MutableMapping\" is invariant, but \"_VT2@__init__\" is not the same as \"bool\"",
+            "range": {
+              "start": {
+                "line": 256,
+                "character": 57
+              },
+              "end": {
+                "line": 259,
+                "character": 5
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/server/utilities/messaging/memory.py",
+        "line": 257,
+        "extracted_expression": "TTLCache(maxsize=1000, ttl=timedelta(minutes=5).total_seconds())",
+        "key_type": "str",
+        "value_type": "bool",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 1000,
+        "ttl": 300.0
+      }
+    },
+    {
+      "id": 902,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\settings\\sources.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[str, Any, float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, Any, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 34
+              },
+              "end": {
+                "line": 31,
+                "character": 63
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\settings\\sources.py",
+            "severity": "error",
+            "message": "Type \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to declared type \"TTLCache[str, Any, float]\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[str, Any, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"str\"",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 34
+              },
+              "end": {
+                "line": 31,
+                "character": 63
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/settings/sources.py",
+        "line": 32,
+        "extracted_expression": "TTLCache(maxsize=100, ttl=60)",
+        "key_type": "str",
+        "value_type": "object",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 100,
+        "ttl": 60
+      }
+    },
+    {
+      "id": 907,
+      "same_start": {
+        "release": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\task_runs.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_observed_completed_task_runs\" for class \"TaskRunWaiter*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[UUID, State[Any] | None, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"State[Any] | None\"",
+            "range": {
+              "start": {
+                "line": 98,
+                "character": 85
+              },
+              "end": {
+                "line": 100,
+                "character": 9
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "parent": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\task_runs.py",
+            "severity": "error",
+            "message": "Cannot assign to attribute \"_observed_completed_task_runs\" for class \"TaskRunWaiter*\"\n  \"TTLCache[_KT2@__init__, _VT2@__init__, float]\" is not assignable to \"TTLCache[UUID, State[Any] | None, float]\"\n    Type parameter \"_KT@TTLCache\" is invariant, but \"_KT2@__init__\" is not the same as \"UUID\"\n    Type parameter \"_VT@TTLCache\" is invariant, but \"_VT2@__init__\" is not the same as \"State[Any] | None\"",
+            "range": {
+              "start": {
+                "line": 98,
+                "character": 85
+              },
+              "end": {
+                "line": 100,
+                "character": 9
+              }
+            },
+            "rule": "reportAttributeAccessIssue"
+          }
+        ],
+        "commit": [],
+        "commit_sweep": [],
+        "main": []
+      },
+      "constructor": {
+        "file": "src/prefect/task_runs.py",
+        "line": 99,
+        "extracted_expression": "TTLCache(maxsize=10000, ttl=600)",
+        "key_type": "UUID",
+        "value_type": "NoneType",
+        "initial_size": 0,
+        "final_size": 1,
+        "maxsize": 10000,
+        "ttl": 600
+      }
+    }
+  ],
+  "probe": "prefect-cachetools-probe-replay.json",
+  "runtime": "prefect-cachetools-runtime-audit.json",
+  "parent_commit_source_replay": "prefect-cachetools-selected-replay.json",
+  "conclusion": "The removed assignments construct empty compatible caches; the prior unresolved constructor type-variable explanations are false positives. In the unchanged primer environment, the warnings disappear because the stub was removed and cachetools is missing, so invalid cache operations also lose checking after a missing-import diagnostic. Separately installing the project's locked cachetools 8.0.0 restores types on all four builds.",
+  "limitations": [
+    "The runtime replay extracts only constructor expressions and uses stand-in Prefect constants and classes.",
+    "No full Prefect project or real integration test runs; the isolated 8.0.0 installation is not in the primer venv.",
+    "Loss of checks after an explicitly reported missing import is not by itself a Pyright typing-spec violation."
+  ]
+}

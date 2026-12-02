@@ -1,0 +1,1068 @@
+{
+  "description": "Original densebasic messages differ only by concrete recursive-alias type arguments.",
+  "source_revision": "9b056230e0dba5ba4b2ce3dd4f8bea513a0963dc",
+  "source_sha256": {
+    "sympy\\polys\\tests\\test_densebasic.py": "a2c42ed74f933b3a195a3e189bbeb1aa1661df5c68c4ea99343ef34f5154ff7e",
+    "sympy\\polys\\densebasic.py": "be390b9d8a3a6a6b152ebbdebb31baa7f9a4e2cf1b86a0a052740ef78b74db32",
+    "sympy\\polys\\domains\\polynomialring.py": "93bd8e59f773b478730cb0b0767509ecc84528d9dfe28be3a75422ed38319378"
+  },
+  "snapshots_sha256": {
+    "release": "3b2a4497aac6a4161ab3ae18984a65555c680a5d1b372283fa113d646b4b8416",
+    "parent": "a36dd2fba7b954535f0d1901c96cd8e173eb712830e1218754976daabddd99a0",
+    "commit": "e0dd89a42ff18c7a3893114955064f447dd3f7b0e85a291e0ef463c6bd9480d0",
+    "main": "561d02019d0c7e45ad93b3a572a4f3437570c0cb9a63d52888a001c2d9e983c1"
+  },
+  "probe_sha256": "e84057c97730e5c493b7f083cc0ff306b7f79f82c1a9c2373faf2a98d45d0436",
+  "probe_results": {
+    "a28cce407": {
+      "representatives_matched": {
+        "TRUE_LT": 2057,
+        "STRIP": 2068,
+        "COPY_ASSIGN": 2074,
+        "GROUND_INT": 2095,
+        "GROUND_NONE": 2101,
+        "INJECT": 2142,
+        "EJECT": 2146
+      },
+      "reveals": {
+        "INTEGER": "Type of \"integer\" is \"MPZ\"",
+        "INTEGER_POLY": "Type of \"integer_poly\" is \"list[dmp]\"",
+        "COPY_TYPE": "Type of \"copied\" is \"list[dmp]\"",
+        "RING_DOMAIN": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+        "POLYELEMENT": "Type of \"R(1)\" is \"PolyElement[Unknown]\""
+      },
+      "invalid_assignment_rule": "reportAssignmentType",
+      "valid_ground_errors": 0
+    },
+    "fbaf3ddc8": {
+      "representatives_matched": {
+        "TRUE_LT": 2057,
+        "STRIP": 2068,
+        "COPY_ASSIGN": 2074,
+        "GROUND_INT": 2095,
+        "GROUND_NONE": 2101,
+        "INJECT": 2142,
+        "EJECT": 2146
+      },
+      "reveals": {
+        "INTEGER": "Type of \"integer\" is \"MPZ\"",
+        "INTEGER_POLY": "Type of \"integer_poly\" is \"list[dmp]\"",
+        "COPY_TYPE": "Type of \"copied\" is \"list[dmp]\"",
+        "RING_DOMAIN": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+        "POLYELEMENT": "Type of \"R(1)\" is \"PolyElement[Unknown]\""
+      },
+      "invalid_assignment_rule": "reportAssignmentType",
+      "valid_ground_errors": 0
+    },
+    "02c7b9480": {
+      "representatives_matched": {
+        "TRUE_LT": 2057,
+        "STRIP": 2068,
+        "COPY_ASSIGN": 2074,
+        "GROUND_INT": 2095,
+        "GROUND_NONE": 2101,
+        "INJECT": 2142,
+        "EJECT": 2146
+      },
+      "reveals": {
+        "INTEGER": "Type of \"integer\" is \"MPZ\"",
+        "INTEGER_POLY": "Type of \"integer_poly\" is \"list[dmp[MPZ]]\"",
+        "COPY_TYPE": "Type of \"copied\" is \"list[dmp[Unknown]]\"",
+        "RING_DOMAIN": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+        "POLYELEMENT": "Type of \"R(1)\" is \"PolyElement[Unknown]\""
+      },
+      "invalid_assignment_rule": "reportAssignmentType",
+      "valid_ground_errors": 0
+    },
+    "2981f9f1c": {
+      "representatives_matched": {
+        "TRUE_LT": 2057,
+        "STRIP": 2068,
+        "COPY_ASSIGN": 2074,
+        "GROUND_INT": 2095,
+        "GROUND_NONE": 2101,
+        "INJECT": 2142,
+        "EJECT": 2146
+      },
+      "reveals": {
+        "INTEGER": "Type of \"integer\" is \"MPZ\"",
+        "INTEGER_POLY": "Type of \"integer_poly\" is \"list[dmp[MPZ]]\"",
+        "COPY_TYPE": "Type of \"copied\" is \"list[dmp[Unknown]]\"",
+        "RING_DOMAIN": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+        "POLYELEMENT": "Type of \"R(1)\" is \"PolyElement[Unknown]\""
+      },
+      "invalid_assignment_rule": "reportAssignmentType",
+      "valid_ground_errors": 0
+    }
+  },
+  "tests_passed": [
+    "test_dmp_copy",
+    "test_dmp_eject",
+    "test_dmp_ground_p",
+    "test_dmp_inject",
+    "test_dmp_multi_deflate",
+    "test_dmp_raise",
+    "test_dmp_strip",
+    "test_dmp_terms_gcd",
+    "test_dmp_true_LT",
+    "test_dmp_validate"
+  ],
+  "expected_ids": [
+    2057,
+    2058,
+    2068,
+    2069,
+    2071,
+    2074,
+    2075,
+    2095,
+    2096,
+    2097,
+    2098,
+    2101,
+    2115,
+    2117,
+    2142,
+    2143,
+    2144,
+    2145,
+    2146,
+    2147,
+    2148,
+    2150,
+    2151,
+    2152
+  ],
+  "first_line_added": 14,
+  "first_line_removed": 14,
+  "records": [
+    {
+      "id": 2057,
+      "group": "domain_MPZ",
+      "inserted_arguments": [
+        "MPZ",
+        "MPZ"
+      ],
+      "function": "dmp_true_LT",
+      "test": "test_dmp_true_LT",
+      "statement_line": 94,
+      "statement": "assert dmp_true_LT([[1], []], 1, ZZ) == ((1, 0), 1)",
+      "call": "dmp_true_LT([[1], []], 1, ZZ)",
+      "range": {
+        "start": {
+          "line": 93,
+          "character": 25
+        },
+        "end": {
+          "line": 93,
+          "character": 26
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2058,
+      "group": "domain_MPZ",
+      "inserted_arguments": [
+        "MPZ",
+        "MPZ",
+        "MPZ"
+      ],
+      "function": "dmp_true_LT",
+      "test": "test_dmp_true_LT",
+      "statement_line": 95,
+      "statement": "assert dmp_true_LT([[1, 0], []], 1, ZZ) == ((1, 1), 1)",
+      "call": "dmp_true_LT([[1, 0], []], 1, ZZ)",
+      "range": {
+        "start": {
+          "line": 94,
+          "character": 23
+        },
+        "end": {
+          "line": 94,
+          "character": 35
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2068,
+      "group": "domain_MPZ",
+      "inserted_arguments": [
+        "MPZ",
+        "MPZ"
+      ],
+      "function": "dmp_strip",
+      "test": "test_dmp_strip",
+      "statement_line": 173,
+      "statement": "assert dmp_strip([[[]], [[1]]], 2, ZZ) == [[[1]]]",
+      "call": "dmp_strip([[[]], [[1]]], 2, ZZ)",
+      "range": {
+        "start": {
+          "line": 172,
+          "character": 30
+        },
+        "end": {
+          "line": 172,
+          "character": 31
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2069,
+      "group": "domain_MPZ",
+      "inserted_arguments": [
+        "MPZ",
+        "MPZ"
+      ],
+      "function": "dmp_strip",
+      "test": "test_dmp_strip",
+      "statement_line": 174,
+      "statement": "assert dmp_strip([[[]], [[1]], [[]]], 2, ZZ) == [[[1]], [[]]]",
+      "call": "dmp_strip([[[]], [[1]], [[]]], 2, ZZ)",
+      "range": {
+        "start": {
+          "line": 173,
+          "character": 30
+        },
+        "end": {
+          "line": 173,
+          "character": 31
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2071,
+      "group": "domain_MPZ",
+      "inserted_arguments": [
+        "MPZ",
+        "MPZ",
+        "MPZ",
+        "MPZ",
+        "MPZ"
+      ],
+      "function": "dmp_validate",
+      "test": "test_dmp_validate",
+      "statement_line": 182,
+      "statement": "assert dmp_validate([[0], [], [0], [1], [0]], ZZ) == ([[1], []], 1)",
+      "call": "dmp_validate([[0], [], [0], [1], [0]], ZZ)",
+      "range": {
+        "start": {
+          "line": 181,
+          "character": 24
+        },
+        "end": {
+          "line": 181,
+          "character": 48
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2074,
+      "group": "unresolved",
+      "inserted_arguments": [
+        "Unknown",
+        "Unknown"
+      ],
+      "function": "dmp_copy",
+      "test": "test_dmp_copy",
+      "statement_line": 205,
+      "statement": "g[0][0], g[1][1] = (ZZ(7), ZZ(1))",
+      "call": null,
+      "range": {
+        "start": {
+          "line": 204,
+          "character": 4
+        },
+        "end": {
+          "line": 204,
+          "character": 11
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2075,
+      "group": "unresolved",
+      "inserted_arguments": [
+        "Unknown",
+        "Unknown"
+      ],
+      "function": "dmp_copy",
+      "test": "test_dmp_copy",
+      "statement_line": 205,
+      "statement": "g[0][0], g[1][1] = (ZZ(7), ZZ(1))",
+      "call": null,
+      "range": {
+        "start": {
+          "line": 204,
+          "character": 13
+        },
+        "end": {
+          "line": 204,
+          "character": 20
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2095,
+      "group": "ground_int",
+      "inserted_arguments": [
+        "int"
+      ],
+      "function": "dmp_ground_p",
+      "test": "test_dmp_ground_p",
+      "statement_line": 314,
+      "statement": "assert dmp_ground_p([[ZZ(1)]], 1, 1) is True",
+      "call": "dmp_ground_p([[ZZ(1)]], 1, 1)",
+      "range": {
+        "start": {
+          "line": 313,
+          "character": 26
+        },
+        "end": {
+          "line": 313,
+          "character": 31
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2096,
+      "group": "ground_int",
+      "inserted_arguments": [
+        "int"
+      ],
+      "function": "dmp_ground_p",
+      "test": "test_dmp_ground_p",
+      "statement_line": 315,
+      "statement": "assert dmp_ground_p([[[ZZ(2)]]], 2, 2) is True",
+      "call": "dmp_ground_p([[[ZZ(2)]]], 2, 2)",
+      "range": {
+        "start": {
+          "line": 314,
+          "character": 27
+        },
+        "end": {
+          "line": 314,
+          "character": 32
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2097,
+      "group": "ground_int",
+      "inserted_arguments": [
+        "int"
+      ],
+      "function": "dmp_ground_p",
+      "test": "test_dmp_ground_p",
+      "statement_line": 317,
+      "statement": "assert dmp_ground_p([[[ZZ(2)]]], 3, 2) is False",
+      "call": "dmp_ground_p([[[ZZ(2)]]], 3, 2)",
+      "range": {
+        "start": {
+          "line": 316,
+          "character": 27
+        },
+        "end": {
+          "line": 316,
+          "character": 32
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2098,
+      "group": "ground_int",
+      "inserted_arguments": [
+        "int",
+        "int"
+      ],
+      "function": "dmp_ground_p",
+      "test": "test_dmp_ground_p",
+      "statement_line": 318,
+      "statement": "assert dmp_ground_p([[[ZZ(3)], []]], 3, 2) is False",
+      "call": "dmp_ground_p([[[ZZ(3)], []]], 3, 2)",
+      "range": {
+        "start": {
+          "line": 317,
+          "character": 27
+        },
+        "end": {
+          "line": 317,
+          "character": 32
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2101,
+      "group": "unresolved",
+      "inserted_arguments": [
+        "Unknown",
+        "Unknown"
+      ],
+      "function": "dmp_ground_p",
+      "test": "test_dmp_ground_p",
+      "statement_line": 326,
+      "statement": "assert dmp_ground_p([[[ZZ(3)], []]], None, 2) is False",
+      "call": "dmp_ground_p([[[ZZ(3)], []]], None, 2)",
+      "range": {
+        "start": {
+          "line": 325,
+          "character": 27
+        },
+        "end": {
+          "line": 325,
+          "character": 32
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2115,
+      "group": "domain_MPZ",
+      "inserted_arguments": [
+        "MPZ",
+        "MPZ",
+        "MPZ",
+        "MPZ",
+        "MPZ",
+        "MPZ"
+      ],
+      "function": "dmp_raise",
+      "test": "test_dmp_raise",
+      "statement_line": 447,
+      "statement": "assert dmp_raise([[1, 2, 3], [], [2, 3]], 2, 1, ZZ) == [[[[1]], [[2]], [[3]]], [[[]]], [[[2]], [[3]]]]",
+      "call": "dmp_raise([[1, 2, 3], [], [2, 3]], 2, 1, ZZ)",
+      "range": {
+        "start": {
+          "line": 446,
+          "character": 21
+        },
+        "end": {
+          "line": 446,
+          "character": 44
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 2
+    },
+    {
+      "id": 2117,
+      "group": "domain_MPZ",
+      "inserted_arguments": [
+        "MPZ",
+        "MPZ"
+      ],
+      "function": "dmp_multi_deflate",
+      "test": "test_dmp_multi_deflate",
+      "statement_line": 505,
+      "statement": "assert dmp_multi_deflate(([[1]], [[]]), 1, ZZ) == ((1, 1), ([[1]], [[]]))",
+      "call": "dmp_multi_deflate(([[1]], [[]]), 1, ZZ)",
+      "range": {
+        "start": {
+          "line": 504,
+          "character": 32
+        },
+        "end": {
+          "line": 504,
+          "character": 33
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 2
+    },
+    {
+      "id": 2142,
+      "group": "polynomial_element",
+      "inserted_arguments": [
+        "PolyElement[Unknown]"
+      ],
+      "function": "dmp_inject",
+      "test": "test_dmp_inject",
+      "statement_line": 592,
+      "statement": "assert dmp_inject([R(1)], 0, K) == ([[[1]]], 2)",
+      "call": "dmp_inject([R(1)], 0, K)",
+      "range": {
+        "start": {
+          "line": 591,
+          "character": 23
+        },
+        "end": {
+          "line": 591,
+          "character": 27
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2143,
+      "group": "polynomial_element",
+      "inserted_arguments": [
+        "PolyElement[Unknown]"
+      ],
+      "function": "dmp_inject",
+      "test": "test_dmp_inject",
+      "statement_line": 593,
+      "statement": "assert dmp_inject([[R(1)]], 1, K) == ([[[[1]]]], 3)",
+      "call": "dmp_inject([[R(1)]], 1, K)",
+      "range": {
+        "start": {
+          "line": 592,
+          "character": 24
+        },
+        "end": {
+          "line": 592,
+          "character": 28
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2144,
+      "group": "polynomial_element",
+      "inserted_arguments": [
+        "PolyElement[Unknown]",
+        "PolyElement[Unknown]"
+      ],
+      "function": "dmp_inject",
+      "test": "test_dmp_inject",
+      "statement_line": 595,
+      "statement": "assert dmp_inject([R(1), 2 * x + 3 * y + 4], 0, K) == ([[[1]], [[2], [3, 4]]], 2)",
+      "call": "dmp_inject([R(1), 2 * x + 3 * y + 4], 0, K)",
+      "range": {
+        "start": {
+          "line": 594,
+          "character": 22
+        },
+        "end": {
+          "line": 594,
+          "character": 43
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2145,
+      "group": "polynomial_element",
+      "inserted_arguments": [
+        "PolyElement[Unknown]",
+        "PolyElement[Unknown]"
+      ],
+      "function": "dmp_inject",
+      "test": "test_dmp_inject",
+      "statement_line": 600,
+      "statement": "assert dmp_inject(f, 0, K) == (g, 2)",
+      "call": "dmp_inject(f, 0, K)",
+      "range": {
+        "start": {
+          "line": 599,
+          "character": 22
+        },
+        "end": {
+          "line": 599,
+          "character": 23
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2146,
+      "group": "unresolved",
+      "inserted_arguments": [
+        "Unknown"
+      ],
+      "function": "dmp_eject",
+      "test": "test_dmp_eject",
+      "statement_line": 610,
+      "statement": "assert dmp_eject([[[1]]], 2, K) == [R(1)]",
+      "call": "dmp_eject([[[1]]], 2, K)",
+      "range": {
+        "start": {
+          "line": 609,
+          "character": 24
+        },
+        "end": {
+          "line": 609,
+          "character": 25
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2147,
+      "group": "unresolved",
+      "inserted_arguments": [
+        "Unknown"
+      ],
+      "function": "dmp_eject",
+      "test": "test_dmp_eject",
+      "statement_line": 611,
+      "statement": "assert dmp_eject([[[[1]]]], 3, K) == [[R(1)]]",
+      "call": "dmp_eject([[[[1]]]], 3, K)",
+      "range": {
+        "start": {
+          "line": 610,
+          "character": 25
+        },
+        "end": {
+          "line": 610,
+          "character": 26
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2148,
+      "group": "unresolved",
+      "inserted_arguments": [
+        "Unknown",
+        "Unknown",
+        "Unknown",
+        "Unknown"
+      ],
+      "function": "dmp_eject",
+      "test": "test_dmp_eject",
+      "statement_line": 613,
+      "statement": "assert dmp_eject([[[1]], [[2], [3, 4]]], 2, K) == [R(1), 2 * x + 3 * y + 4]",
+      "call": "dmp_eject([[[1]], [[2], [3, 4]]], 2, K)",
+      "range": {
+        "start": {
+          "line": 612,
+          "character": 21
+        },
+        "end": {
+          "line": 612,
+          "character": 43
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2150,
+      "group": "domain_MPZ",
+      "inserted_arguments": [
+        "MPZ",
+        "MPZ",
+        "MPZ"
+      ],
+      "function": "dmp_terms_gcd",
+      "test": "test_dmp_terms_gcd",
+      "statement_line": 631,
+      "statement": "assert dmp_terms_gcd([[1], [], [1], []], 1, ZZ) == ((1, 0), [[1], [], [1]])",
+      "call": "dmp_terms_gcd([[1], [], [1], []], 1, ZZ)",
+      "range": {
+        "start": {
+          "line": 630,
+          "character": 25
+        },
+        "end": {
+          "line": 630,
+          "character": 43
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 1
+    },
+    {
+      "id": 2151,
+      "group": "domain_MPZ",
+      "inserted_arguments": [
+        "MPZ",
+        "MPZ",
+        "MPZ",
+        "MPZ"
+      ],
+      "function": "dmp_terms_gcd",
+      "test": "test_dmp_terms_gcd",
+      "statement_line": 633,
+      "statement": "assert dmp_terms_gcd([[1, 0], [], [1]], 1, ZZ) == ((0, 0), [[1, 0], [], [1]])",
+      "call": "dmp_terms_gcd([[1, 0], [], [1]], 1, ZZ)",
+      "range": {
+        "start": {
+          "line": 633,
+          "character": 8
+        },
+        "end": {
+          "line": 633,
+          "character": 25
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 3
+    },
+    {
+      "id": 2152,
+      "group": "domain_MPZ",
+      "inserted_arguments": [
+        "MPZ",
+        "MPZ",
+        "MPZ",
+        "MPZ",
+        "MPZ",
+        "MPZ"
+      ],
+      "function": "dmp_terms_gcd",
+      "test": "test_dmp_terms_gcd",
+      "statement_line": 635,
+      "statement": "assert dmp_terms_gcd([[1, 0], [1, 0, 0], [], []], 1, ZZ) == ((2, 1), [[1], [1, 0]])",
+      "call": "dmp_terms_gcd([[1, 0], [1, 0, 0], [], []], 1, ZZ)",
+      "range": {
+        "start": {
+          "line": 635,
+          "character": 8
+        },
+        "end": {
+          "line": 635,
+          "character": 35
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "matching_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "parent": 1,
+        "commit": 1,
+        "main": 1
+      },
+      "runtime_statement_hits": 3
+    }
+  ],
+  "limitations": [
+    "The original errors persist; only their inserted type arguments are assessed, not their underlying validity.",
+    "Recursive aliases describe list recursion without finite coefficient leaves; runtime shapes differ from that declaration.",
+    "The exact parent/commit captures analyze three selected original files, not the full project.",
+    "Unknown reflects an unresolved static argument, not proof of any runtime coefficient type."
+  ]
+}

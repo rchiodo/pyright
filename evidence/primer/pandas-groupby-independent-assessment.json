@@ -1,0 +1,1277 @@
+{
+  "ids": [
+    1525,
+    1526,
+    1527,
+    1528,
+    1529,
+    1530
+  ],
+  "versions": {
+    "a28cce407": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 0,
+        "diagnostics": [],
+        "matches_coordinator_complete_multiset": true
+      },
+      "unsuppressed": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-static\\\\frame-with-six-ignores-removed.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1,
+        "diagnostics": [
+          [
+            1327,
+            9,
+            1327,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"groupby\" overlaps overload 2 and returns an incompatible type"
+          ],
+          [
+            1375,
+            9,
+            1375,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 5 for \"groupby\" overlaps overload 6 and returns an incompatible type"
+          ],
+          [
+            1399,
+            9,
+            1399,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 7 for \"groupby\" overlaps overload 8 and returns an incompatible type"
+          ],
+          [
+            1423,
+            9,
+            1423,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 9 for \"groupby\" overlaps overload 10 and returns an incompatible type"
+          ],
+          [
+            1447,
+            9,
+            1447,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 11 for \"groupby\" overlaps overload 12 and returns an incompatible type"
+          ],
+          [
+            1471,
+            9,
+            1471,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 13 for \"groupby\" overlaps overload 14 and returns an incompatible type"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "controls": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_overload_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1,
+        "diagnostics": [
+          [
+            8,
+            5,
+            8,
+            25,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"incompatible_default\" overlaps overload 2 and returns an incompatible type"
+          ],
+          [
+            24,
+            5,
+            24,
+            20,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"grouped_default\" overlaps overload 2 and returns an incompatible type"
+          ],
+          [
+            52,
+            17,
+            52,
+            35,
+            "information",
+            null,
+            "Type of \"frame.groupby(\"a\")\" is \"DataFrameGroupBy[str | bytes | date | datetime | timedelta | datetime64[date | int | None] | timedelta64[timedelta | int | None] | bool | int | float | Timestamp | Timedelta | integer[Any] | floating[Any] | complex | complexfloating[Any, Any], Literal[True]]\""
+          ],
+          [
+            53,
+            17,
+            53,
+            41,
+            "information",
+            null,
+            "Type of \"frame.groupby(datetimes)\" is \"DataFrameGroupBy[Timestamp, Literal[True]]\""
+          ],
+          [
+            54,
+            17,
+            54,
+            57,
+            "information",
+            null,
+            "Type of \"frame.groupby(datetimes, as_index=False)\" is \"DataFrameGroupBy[Timestamp, Literal[False]]\""
+          ],
+          [
+            55,
+            17,
+            55,
+            42,
+            "information",
+            null,
+            "Type of \"frame.groupby(timedeltas)\" is \"DataFrameGroupBy[Timedelta, Literal[True]]\""
+          ],
+          [
+            56,
+            17,
+            56,
+            39,
+            "information",
+            null,
+            "Type of \"frame.groupby(periods)\" is \"DataFrameGroupBy[Period, Literal[True]]\""
+          ],
+          [
+            57,
+            17,
+            57,
+            41,
+            "information",
+            null,
+            "Type of \"frame.groupby(intervals)\" is \"DataFrameGroupBy[Interval[Any], Literal[True]]\""
+          ],
+          [
+            58,
+            17,
+            58,
+            38,
+            "information",
+            null,
+            "Type of \"frame.groupby(series)\" is \"DataFrameGroupBy[int, Literal[True]]\""
+          ],
+          [
+            59,
+            17,
+            59,
+            40,
+            "information",
+            null,
+            "Type of \"frame.groupby(multiple)\" is \"DataFrameGroupBy[tuple[Hashable, ...], Literal[True]]\""
+          ],
+          [
+            60,
+            17,
+            60,
+            56,
+            "information",
+            null,
+            "Type of \"frame.groupby(multiple, as_index=False)\" is \"DataFrameGroupBy[tuple[Hashable, ...], Literal[False]]\""
+          ],
+          [
+            61,
+            60,
+            61,
+            100,
+            "error",
+            "reportAssignmentType",
+            "Type \"DataFrameGroupBy[Timestamp, Literal[False]]\" is not assignable to declared type \"DataFrameGroupBy[Timestamp, Literal[True]]\"\n  \"DataFrameGroupBy[Timestamp, Literal[False]]\" is not assignable to \"DataFrameGroupBy[Timestamp, Literal[True]]\"\n    Type parameter \"_TT@DataFrameGroupBy\" is invariant, but \"Literal[False]\" is not the same as \"Literal[True]\""
+          ],
+          [
+            62,
+            17,
+            62,
+            22,
+            "information",
+            null,
+            "Type of \"wrong\" is \"DataFrameGroupBy[Timestamp, Literal[True]]\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "alias_witness": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_alias_witness.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1,
+        "diagnostics": [
+          [
+            12,
+            5,
+            12,
+            25,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"incompatible_default\" overlaps overload 2 and returns an incompatible type"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      }
+    },
+    "74f48de21": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 0,
+        "diagnostics": [],
+        "matches_coordinator_complete_multiset": true
+      },
+      "unsuppressed": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-static\\\\frame-with-six-ignores-removed.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1,
+        "diagnostics": [
+          [
+            1327,
+            9,
+            1327,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"groupby\" overlaps overload 2 and returns an incompatible type"
+          ],
+          [
+            1375,
+            9,
+            1375,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 5 for \"groupby\" overlaps overload 6 and returns an incompatible type"
+          ],
+          [
+            1399,
+            9,
+            1399,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 7 for \"groupby\" overlaps overload 8 and returns an incompatible type"
+          ],
+          [
+            1423,
+            9,
+            1423,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 9 for \"groupby\" overlaps overload 10 and returns an incompatible type"
+          ],
+          [
+            1447,
+            9,
+            1447,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 11 for \"groupby\" overlaps overload 12 and returns an incompatible type"
+          ],
+          [
+            1471,
+            9,
+            1471,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 13 for \"groupby\" overlaps overload 14 and returns an incompatible type"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "controls": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_overload_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1,
+        "diagnostics": [
+          [
+            8,
+            5,
+            8,
+            25,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"incompatible_default\" overlaps overload 2 and returns an incompatible type"
+          ],
+          [
+            24,
+            5,
+            24,
+            20,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"grouped_default\" overlaps overload 2 and returns an incompatible type"
+          ],
+          [
+            52,
+            17,
+            52,
+            35,
+            "information",
+            null,
+            "Type of \"frame.groupby(\"a\")\" is \"DataFrameGroupBy[str | bytes | date | datetime | timedelta | datetime64[date | int | None] | timedelta64[timedelta | int | None] | bool | int | float | Timestamp | Timedelta | integer[Any] | floating[Any] | complex | complexfloating[Any, Any], Literal[True]]\""
+          ],
+          [
+            53,
+            17,
+            53,
+            41,
+            "information",
+            null,
+            "Type of \"frame.groupby(datetimes)\" is \"DataFrameGroupBy[Timestamp, Literal[True]]\""
+          ],
+          [
+            54,
+            17,
+            54,
+            57,
+            "information",
+            null,
+            "Type of \"frame.groupby(datetimes, as_index=False)\" is \"DataFrameGroupBy[Timestamp, Literal[False]]\""
+          ],
+          [
+            55,
+            17,
+            55,
+            42,
+            "information",
+            null,
+            "Type of \"frame.groupby(timedeltas)\" is \"DataFrameGroupBy[Timedelta, Literal[True]]\""
+          ],
+          [
+            56,
+            17,
+            56,
+            39,
+            "information",
+            null,
+            "Type of \"frame.groupby(periods)\" is \"DataFrameGroupBy[Period, Literal[True]]\""
+          ],
+          [
+            57,
+            17,
+            57,
+            41,
+            "information",
+            null,
+            "Type of \"frame.groupby(intervals)\" is \"DataFrameGroupBy[Interval[Any], Literal[True]]\""
+          ],
+          [
+            58,
+            17,
+            58,
+            38,
+            "information",
+            null,
+            "Type of \"frame.groupby(series)\" is \"DataFrameGroupBy[int, Literal[True]]\""
+          ],
+          [
+            59,
+            17,
+            59,
+            40,
+            "information",
+            null,
+            "Type of \"frame.groupby(multiple)\" is \"DataFrameGroupBy[tuple[Hashable, ...], Literal[True]]\""
+          ],
+          [
+            60,
+            17,
+            60,
+            56,
+            "information",
+            null,
+            "Type of \"frame.groupby(multiple, as_index=False)\" is \"DataFrameGroupBy[tuple[Hashable, ...], Literal[False]]\""
+          ],
+          [
+            61,
+            60,
+            61,
+            100,
+            "error",
+            "reportAssignmentType",
+            "Type \"DataFrameGroupBy[Timestamp, Literal[False]]\" is not assignable to declared type \"DataFrameGroupBy[Timestamp, Literal[True]]\"\n  \"DataFrameGroupBy[Timestamp, Literal[False]]\" is not assignable to \"DataFrameGroupBy[Timestamp, Literal[True]]\"\n    Type parameter \"_TT@DataFrameGroupBy\" is invariant, but \"Literal[False]\" is not the same as \"Literal[True]\""
+          ],
+          [
+            62,
+            17,
+            62,
+            22,
+            "information",
+            null,
+            "Type of \"wrong\" is \"DataFrameGroupBy[Timestamp, Literal[True]]\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "alias_witness": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_alias_witness.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1,
+        "diagnostics": [
+          [
+            12,
+            5,
+            12,
+            25,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"incompatible_default\" overlaps overload 2 and returns an incompatible type"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      }
+    },
+    "fbaf3ddc8": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1,
+        "diagnostics": [
+          [
+            1327,
+            37,
+            1327,
+            62,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\""
+          ],
+          [
+            1375,
+            37,
+            1375,
+            62,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\""
+          ],
+          [
+            1399,
+            37,
+            1399,
+            62,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\""
+          ],
+          [
+            1423,
+            37,
+            1423,
+            62,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\""
+          ],
+          [
+            1447,
+            54,
+            1447,
+            70,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# type: ignore\" comment"
+          ],
+          [
+            1471,
+            37,
+            1471,
+            62,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "unsuppressed": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-static\\\\frame-with-six-ignores-removed.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 0,
+        "diagnostics": [],
+        "matches_coordinator_complete_multiset": true
+      },
+      "controls": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_overload_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1,
+        "diagnostics": [
+          [
+            52,
+            17,
+            52,
+            35,
+            "information",
+            null,
+            "Type of \"frame.groupby(\"a\")\" is \"DataFrameGroupBy[str | bytes | date | datetime | timedelta | datetime64[date | int | None] | timedelta64[timedelta | int | None] | bool | int | float | Timestamp | Timedelta | integer[Any] | floating[Any] | complex | complexfloating[Any, Any], Literal[True]]\""
+          ],
+          [
+            53,
+            17,
+            53,
+            41,
+            "information",
+            null,
+            "Type of \"frame.groupby(datetimes)\" is \"DataFrameGroupBy[Timestamp, Literal[True]]\""
+          ],
+          [
+            54,
+            17,
+            54,
+            57,
+            "information",
+            null,
+            "Type of \"frame.groupby(datetimes, as_index=False)\" is \"DataFrameGroupBy[Timestamp, Literal[False]]\""
+          ],
+          [
+            55,
+            17,
+            55,
+            42,
+            "information",
+            null,
+            "Type of \"frame.groupby(timedeltas)\" is \"DataFrameGroupBy[Timedelta, Literal[True]]\""
+          ],
+          [
+            56,
+            17,
+            56,
+            39,
+            "information",
+            null,
+            "Type of \"frame.groupby(periods)\" is \"DataFrameGroupBy[Period, Literal[True]]\""
+          ],
+          [
+            57,
+            17,
+            57,
+            41,
+            "information",
+            null,
+            "Type of \"frame.groupby(intervals)\" is \"DataFrameGroupBy[Interval[Any], Literal[True]]\""
+          ],
+          [
+            58,
+            17,
+            58,
+            38,
+            "information",
+            null,
+            "Type of \"frame.groupby(series)\" is \"DataFrameGroupBy[int, Literal[True]]\""
+          ],
+          [
+            59,
+            17,
+            59,
+            40,
+            "information",
+            null,
+            "Type of \"frame.groupby(multiple)\" is \"DataFrameGroupBy[tuple[Hashable, ...], Literal[True]]\""
+          ],
+          [
+            60,
+            17,
+            60,
+            56,
+            "information",
+            null,
+            "Type of \"frame.groupby(multiple, as_index=False)\" is \"DataFrameGroupBy[tuple[Hashable, ...], Literal[False]]\""
+          ],
+          [
+            61,
+            60,
+            61,
+            100,
+            "error",
+            "reportAssignmentType",
+            "Type \"DataFrameGroupBy[Timestamp, Literal[False]]\" is not assignable to declared type \"DataFrameGroupBy[Timestamp, Literal[True]]\"\n  \"DataFrameGroupBy[Timestamp, Literal[False]]\" is not assignable to \"DataFrameGroupBy[Timestamp, Literal[True]]\"\n    Type parameter \"_TT@DataFrameGroupBy\" is invariant, but \"Literal[False]\" is not the same as \"Literal[True]\""
+          ],
+          [
+            62,
+            17,
+            62,
+            22,
+            "information",
+            null,
+            "Type of \"wrong\" is \"DataFrameGroupBy[Timestamp, Literal[True]]\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "alias_witness": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_alias_witness.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 0,
+        "diagnostics": [],
+        "matches_coordinator_complete_multiset": true
+      }
+    },
+    "2981f9f1c": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1,
+        "diagnostics": [
+          [
+            1327,
+            37,
+            1327,
+            62,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\""
+          ],
+          [
+            1375,
+            37,
+            1375,
+            62,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\""
+          ],
+          [
+            1399,
+            37,
+            1399,
+            62,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\""
+          ],
+          [
+            1423,
+            37,
+            1423,
+            62,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\""
+          ],
+          [
+            1447,
+            54,
+            1447,
+            70,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# type: ignore\" comment"
+          ],
+          [
+            1471,
+            37,
+            1471,
+            62,
+            "error",
+            "reportUnnecessaryTypeIgnoreComment",
+            "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "unsuppressed": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-static\\\\frame-with-six-ignores-removed.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 0,
+        "diagnostics": [],
+        "matches_coordinator_complete_multiset": true
+      },
+      "controls": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_overload_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1,
+        "diagnostics": [
+          [
+            52,
+            17,
+            52,
+            35,
+            "information",
+            null,
+            "Type of \"frame.groupby(\"a\")\" is \"DataFrameGroupBy[str | bytes | date | datetime | timedelta | datetime64[date | int | None] | timedelta64[timedelta | int | None] | bool | int | float | Timestamp | Timedelta | integer[Any] | floating[Any] | complex | complexfloating[Any, Any], Literal[True]]\""
+          ],
+          [
+            53,
+            17,
+            53,
+            41,
+            "information",
+            null,
+            "Type of \"frame.groupby(datetimes)\" is \"DataFrameGroupBy[Timestamp, Literal[True]]\""
+          ],
+          [
+            54,
+            17,
+            54,
+            57,
+            "information",
+            null,
+            "Type of \"frame.groupby(datetimes, as_index=False)\" is \"DataFrameGroupBy[Timestamp, Literal[False]]\""
+          ],
+          [
+            55,
+            17,
+            55,
+            42,
+            "information",
+            null,
+            "Type of \"frame.groupby(timedeltas)\" is \"DataFrameGroupBy[Timedelta, Literal[True]]\""
+          ],
+          [
+            56,
+            17,
+            56,
+            39,
+            "information",
+            null,
+            "Type of \"frame.groupby(periods)\" is \"DataFrameGroupBy[Period, Literal[True]]\""
+          ],
+          [
+            57,
+            17,
+            57,
+            41,
+            "information",
+            null,
+            "Type of \"frame.groupby(intervals)\" is \"DataFrameGroupBy[Interval[Any], Literal[True]]\""
+          ],
+          [
+            58,
+            17,
+            58,
+            38,
+            "information",
+            null,
+            "Type of \"frame.groupby(series)\" is \"DataFrameGroupBy[int, Literal[True]]\""
+          ],
+          [
+            59,
+            17,
+            59,
+            40,
+            "information",
+            null,
+            "Type of \"frame.groupby(multiple)\" is \"DataFrameGroupBy[tuple[Hashable, ...], Literal[True]]\""
+          ],
+          [
+            60,
+            17,
+            60,
+            56,
+            "information",
+            null,
+            "Type of \"frame.groupby(multiple, as_index=False)\" is \"DataFrameGroupBy[tuple[Hashable, ...], Literal[False]]\""
+          ],
+          [
+            61,
+            60,
+            61,
+            100,
+            "error",
+            "reportAssignmentType",
+            "Type \"DataFrameGroupBy[Timestamp, Literal[False]]\" is not assignable to declared type \"DataFrameGroupBy[Timestamp, Literal[True]]\"\n  \"DataFrameGroupBy[Timestamp, Literal[False]]\" is not assignable to \"DataFrameGroupBy[Timestamp, Literal[True]]\"\n    Type parameter \"_TT@DataFrameGroupBy\" is invariant, but \"Literal[False]\" is not the same as \"Literal[True]\""
+          ],
+          [
+            62,
+            17,
+            62,
+            22,
+            "information",
+            null,
+            "Type of \"wrong\" is \"DataFrameGroupBy[Timestamp, Literal[True]]\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "alias_witness": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_alias_witness.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 0,
+        "diagnostics": [],
+        "matches_coordinator_complete_multiset": true
+      }
+    }
+  },
+  "individual_overlays": {
+    "1327": {
+      "74f48de21": {
+        "diagnostics_at_site": [
+          [
+            1327,
+            9,
+            1327,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 1 for \"groupby\" overlaps overload 2 and returns an incompatible type"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1327.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      },
+      "fbaf3ddc8": {
+        "diagnostics_at_site": [],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1327.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      }
+    },
+    "1375": {
+      "74f48de21": {
+        "diagnostics_at_site": [
+          [
+            1375,
+            9,
+            1375,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 5 for \"groupby\" overlaps overload 6 and returns an incompatible type"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1375.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      },
+      "fbaf3ddc8": {
+        "diagnostics_at_site": [],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1375.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      }
+    },
+    "1399": {
+      "74f48de21": {
+        "diagnostics_at_site": [
+          [
+            1399,
+            9,
+            1399,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 7 for \"groupby\" overlaps overload 8 and returns an incompatible type"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1399.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      },
+      "fbaf3ddc8": {
+        "diagnostics_at_site": [],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1399.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      }
+    },
+    "1423": {
+      "74f48de21": {
+        "diagnostics_at_site": [
+          [
+            1423,
+            9,
+            1423,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 9 for \"groupby\" overlaps overload 10 and returns an incompatible type"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1423.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      },
+      "fbaf3ddc8": {
+        "diagnostics_at_site": [],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1423.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      }
+    },
+    "1447": {
+      "74f48de21": {
+        "diagnostics_at_site": [
+          [
+            1447,
+            9,
+            1447,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 11 for \"groupby\" overlaps overload 12 and returns an incompatible type"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1447.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      },
+      "fbaf3ddc8": {
+        "diagnostics_at_site": [],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1447.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      }
+    },
+    "1471": {
+      "74f48de21": {
+        "diagnostics_at_site": [
+          [
+            1471,
+            9,
+            1471,
+            16,
+            "error",
+            "reportOverlappingOverload",
+            "Overload 13 for \"groupby\" overlaps overload 14 and returns an incompatible type"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1471.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      },
+      "fbaf3ddc8": {
+        "diagnostics_at_site": [],
+        "matches_coordinator_complete_multiset": true,
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\",{\"original\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\pandas-stubs\\\\pandas-stubs\\\\core\\\\frame.pyi\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\pandas-groupby-individual\\\\without-ignore-1471.pyi\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+          "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs\\pandas-stubs\\core\\frame.pyi"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+        "exit": 1
+      }
+    }
+  },
+  "original_suppressions_make_callable_acceptance_preexisting": true,
+  "parent_commit_delta_exactly_six_new_ignore_warnings": true,
+  "coordinator_runtime_reused": true
+}

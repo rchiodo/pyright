@@ -1,0 +1,112 @@
+{
+  "expected_ids": [
+    1175,
+    1176,
+    1179,
+    1180,
+    1236,
+    1241
+  ],
+  "identities": {
+    "1175": {
+      "proj": "ibis",
+      "file": "ibis/backends/sql/compilers/clickhouse.py",
+      "line": 816,
+      "col": 9,
+      "attr": "3c6d80ab9",
+      "kind": "changed",
+      "old": "Method \"_cleanup_names\" overrides class \"SQLGlotCompiler\" in an incompatible manner\n  Return type mismatch: base method returns type \"Generator[Unknown, Any, None]\", override returns type \"Iterator[Unknown]\"\n    \"Iterator[Unknown]\" is incompatible with protocol \"Generator[Unknown, Any, None]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[Unknown]\" is not assignable to type \"() -> Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"",
+      "new": "Method \"_cleanup_names\" overrides class \"SQLGlotCompiler\" in an incompatible manner\n  Return type mismatch: base method returns type \"Generator[Unknown, Any, None]\", override returns type \"Iterator[Unknown]\"\n    \"Iterator[Unknown]\" is incompatible with protocol \"Generator[Unknown, Any, None]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Unknown]\" is not assignable to type \"() -> Generator[Unknown, Any, None]\""
+    },
+    "1176": {
+      "proj": "ibis",
+      "file": "ibis/backends/sqlite/__init__.py",
+      "line": 328,
+      "col": 16,
+      "attr": "3c6d80ab9",
+      "kind": "changed",
+      "old": "Type \"Schema\" is not assignable to return type \"Iterator[tuple[str, DataType]]\"\n  \"Schema\" is incompatible with protocol \"Iterator[tuple[str, DataType]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"Iterator[str]\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Type \"Schema\" is not assignable to return type \"Iterator[tuple[str, DataType]]\"\n  \"Schema\" is incompatible with protocol \"Iterator[tuple[str, DataType]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[tuple[str, DataType]]\""
+    },
+    "1179": {
+      "proj": "ibis",
+      "file": "ibis/common/annotations.py",
+      "line": 450,
+      "col": 29,
+      "attr": "3c6d80ab9",
+      "kind": "changed",
+      "old": "Argument of type \"Any\" cannot be assigned to parameter \"iterable\" of type \"Iterable[Unknown]\" in function \"extend\"\n  \"Any\" is incompatible with protocol \"Iterable[Unknown]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> SomeOf\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"SomeOf\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"SomeOf\" is incompatible with protocol \"Iterator[_T_co@Iterable]\"",
+      "new": "Argument of type \"Any\" cannot be assigned to parameter \"iterable\" of type \"Iterable[Unknown]\" in function \"extend\"\n  \"Any\" is incompatible with protocol \"Iterable[Unknown]\"\n    \"__iter__\" is an incompatible type\n    Type \"() -> SomeOf\" is not assignable to type \"() -> Iterator[Unknown]\""
+    },
+    "1180": {
+      "proj": "ibis",
+      "file": "ibis/common/annotations.py",
+      "line": 452,
+      "col": 31,
+      "attr": "3c6d80ab9",
+      "kind": "changed",
+      "old": "Argument of type \"Any\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Unknown]]\" in function \"update\"\n  \"Any\" is incompatible with protocol \"Iterable[tuple[str, Unknown]]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> SomeOf\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"SomeOf\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"SomeOf\" is incompatible with protocol \"Iterator[_T_co@Iterable]\"",
+      "new": "Argument of type \"Any\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Unknown]]\" in function \"update\"\n  \"Any\" is incompatible with protocol \"Iterable[tuple[str, Unknown]]\"\n    \"__iter__\" is an incompatible type\n    Type \"() -> SomeOf\" is not assignable to type \"() -> Iterator[tuple[str, Unknown]]\""
+    },
+    "1236": {
+      "proj": "ibis",
+      "file": "ibis/expr/types/relations.py",
+      "line": 4957,
+      "col": 21,
+      "attr": "3c6d80ab9",
+      "kind": "changed",
+      "old": "Type \"DataFrame | Series[Any] | Any\" is not assignable to declared type \"Iterable[str] | None\"\n  Type \"DataFrame | Series[Any] | Any\" is not assignable to type \"Iterable[str] | None\"\n    Type \"DataFrame\" is not assignable to type \"Iterable[str] | None\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[str]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n      \"DataFrame\" is not assignable to \"None\"",
+      "new": "Type \"DataFrame | Series[Any] | Any\" is not assignable to declared type \"Iterable[str] | None\"\n  Type \"DataFrame | Series[Any] | Any\" is not assignable to type \"Iterable[str] | None\"\n    Type \"DataFrame\" is not assignable to type \"Iterable[str] | None\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[str]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[str]\"\n      \"DataFrame\" is not assignable to \"None\""
+    },
+    "1241": {
+      "proj": "ibis",
+      "file": "ibis/selectors.py",
+      "line": 542,
+      "col": 41,
+      "attr": "3c6d80ab9",
+      "kind": "changed",
+      "old": "Argument of type \"map[BooleanValue | None]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T@reduce]\" in function \"reduce\"\n  \"map[BooleanValue | None]\" is incompatible with protocol \"Iterable[BooleanValue]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> map[BooleanValue | None]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"map[BooleanValue | None]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"map[BooleanValue | None]\" is incompatible with protocol \"Iterator[_T_co@Iterable]\"",
+      "new": "Argument of type \"map[BooleanValue | None]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_T@reduce]\" in function \"reduce\"\n  \"map[BooleanValue | None]\" is incompatible with protocol \"Iterable[BooleanValue]\"\n    \"__iter__\" is an incompatible type\n    Type \"() -> map[BooleanValue | None]\" is not assignable to type \"() -> Iterator[BooleanValue]\""
+    }
+  },
+  "first_line_added": 0,
+  "first_line_removed": 0,
+  "fixture_revision": "6d40f963fee940063e09956c7e60d073f4302259",
+  "versions": [
+    "a28cce407",
+    "bcdd89225",
+    "3c6d80ab9",
+    "2981f9f1c"
+  ],
+  "selected_file_count": 5,
+  "probe": "ibis_protocol_extra_probe.py",
+  "replay": "ibis-protocol-extra-replay.json",
+  "runtime_script": "ibis_protocol_extra_runtime.py",
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "iterator_has_no_send": {
+      "type": "AttributeError",
+      "message": "'tuple_iterator' object has no attribute 'send'"
+    },
+    "non_string_label": {
+      "type": "AttributeError",
+      "message": "'int' object has no attribute 'upper'"
+    },
+    "optional_boolean": {
+      "type": "AttributeError",
+      "message": "'NoneType' object has no attribute 'bit_count'"
+    },
+    "non_pair_update": {
+      "type": "ValueError",
+      "message": "dictionary update sequence element #0 has length 1; 2 is required"
+    },
+    "valid_controls": true
+  },
+  "limitations": [
+    "Only the new continuation details are classified; the continuing warnings are not adjudicated for all real inputs.",
+    "The Any class in annotations.py is an Ibis Pattern, not typing.Any; Pattern.__iter__ has an inaccurate SomeOf annotation despite being a generator.",
+    "Actual Ibis runtime tests could not import the pinned fixture because its existing virtual environment lacks toolz.",
+    "Runtime controls are minimal stand-alone examples, not executions of Ibis's original methods.",
+    "Original diagnostics were replayed on the five selected files, not a full-project run."
+  ]
+}

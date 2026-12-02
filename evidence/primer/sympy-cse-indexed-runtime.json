@@ -1,0 +1,106 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_cse.py": "be221221c6073a9fe33c4eda3908d0117bf022d9611f3d2ea1b42b6d18168330",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\tensor\\indexed.py": "16df676446d947998e988cf1857204774284ac176d0504797b947297dad12145"
+  },
+  "original_test": {
+    "name": "test_cse_Indexed",
+    "untraced": "passed",
+    "traced": "passed",
+    "events": [
+      {
+        "line": 429,
+        "operands": {
+          "x[i+1]": {
+            "type": "sympy.tensor.indexed.Indexed",
+            "value": "x[i + 1]"
+          },
+          "x[i]": {
+            "type": "sympy.tensor.indexed.Indexed",
+            "value": "x[i]"
+          },
+          "y[i+1]": {
+            "type": "sympy.tensor.indexed.Indexed",
+            "value": "y[i + 1]"
+          },
+          "y[i]": {
+            "type": "sympy.tensor.indexed.Indexed",
+            "value": "y[i]"
+          }
+        }
+      },
+      {
+        "line": 430,
+        "operands": {
+          "x[i+1]": {
+            "type": "sympy.tensor.indexed.Indexed",
+            "value": "x[i + 1]"
+          },
+          "x[i]": {
+            "type": "sympy.tensor.indexed.Indexed",
+            "value": "x[i]"
+          }
+        }
+      }
+    ]
+  },
+  "controls": {
+    "symbolic_base": {
+      "type": "sympy.tensor.indexed.IndexedBase",
+      "value": "x"
+    },
+    "symbolic_index_results": [
+      {
+        "type": "sympy.tensor.indexed.Indexed",
+        "value": "x[i]"
+      },
+      {
+        "type": "sympy.tensor.indexed.Indexed",
+        "value": "x[i + 1]"
+      },
+      {
+        "type": "sympy.tensor.indexed.Indexed",
+        "value": "x[0]"
+      },
+      {
+        "type": "sympy.tensor.indexed.Indexed",
+        "value": "x[1]"
+      }
+    ],
+    "iterable_label_base": {
+      "type": "sympy.core.containers.Tuple",
+      "value": "((1, 2), (3, 4))"
+    },
+    "iterable_label_element": {
+      "type": "sympy.core.containers.Tuple",
+      "value": "(1, 2)"
+    },
+    "subtractions": {
+      "Tuple - Tuple": {
+        "outcome": "TypeError",
+        "message": "unsupported operand type(s) for -: 'Tuple' and 'Tuple'"
+      },
+      "Tuple - Indexed": {
+        "outcome": "TypeError",
+        "message": "unsupported operand type(s) for -: 'Tuple' and 'Indexed'"
+      },
+      "Indexed - Tuple": {
+        "outcome": "TypeError",
+        "message": "unsupported operand type(s) for -: 'Indexed' and 'Tuple'"
+      },
+      "Indexed - Indexed": {
+        "outcome": "success",
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "value": "0"
+        }
+      }
+    }
+  },
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test exercises string-labeled IndexedBase objects, not a tuple-labeled IndexedBase; the latter is a constructed control for the annotated alternative.",
+    "The existing warnings are not resolved by the candidate; the new message adds Indexed and describes mixed-type failures, while retaining the Tuple alternative."
+  ]
+}

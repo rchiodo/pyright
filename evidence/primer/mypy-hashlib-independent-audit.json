@@ -1,0 +1,100 @@
+{
+  "expected_removal_ids": [
+    71,
+    72,
+    73,
+    74,
+    75
+  ],
+  "first_line_added": 0,
+  "first_line_removed": 5,
+  "diagnostics": {
+    "71": {
+      "id": 71,
+      "proj": "mypy",
+      "file": "mypy/typeshed/stdlib/hashlib.pyi",
+      "line": 6,
+      "col": 5,
+      "attr": "824f8ab0b",
+      "kind": "removed",
+      "old": "\"_FixedDigestName\" is unknown import symbol",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    "72": {
+      "id": 72,
+      "proj": "mypy",
+      "file": "mypy/typeshed/stdlib/hashlib.pyi",
+      "line": 8,
+      "col": 5,
+      "attr": "824f8ab0b",
+      "kind": "removed",
+      "old": "\"_HashObjectWithOptionalLength\" is unknown import symbol",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    "73": {
+      "id": 73,
+      "proj": "mypy",
+      "file": "mypy/typeshed/stdlib/hashlib.pyi",
+      "line": 9,
+      "col": 5,
+      "attr": "824f8ab0b",
+      "kind": "removed",
+      "old": "\"_XofDigestName\" is unknown import symbol",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    "74": {
+      "id": 74,
+      "proj": "mypy",
+      "file": "mypy/typeshed/stdlib/hashlib.pyi",
+      "line": 101,
+      "col": 5,
+      "attr": "824f8ab0b",
+      "kind": "removed",
+      "old": "Overload 2 for \"new\" will never be used because its parameters overlap overload 1",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    "75": {
+      "id": 75,
+      "proj": "mypy",
+      "file": "mypy/typeshed/stdlib/hashlib.pyi",
+      "line": 103,
+      "col": 5,
+      "attr": "824f8ab0b",
+      "kind": "removed",
+      "old": "Overload 3 for \"new\" will never be used because its parameters overlap overload 1",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  },
+  "original_scope": "Exact cached eight-file mypy sweeps, not full-project replays.",
+  "independent_scope": "Single original vendored hashlib.pyi file. Parent/commit 2x2 in-memory _hashlib.pyi swap matches complete original messages, rules, severity and ranges, and records the actual stub reads.",
+  "literal_counts": {
+    "fixed": 24,
+    "xof": 10
+  },
+  "literal_sets_disjoint": true,
+  "consumer_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\mypy_hashlib_type_probe.py",
+  "independent_replay": "mypy-hashlib-independent-replay.json",
+  "runtime": "mypy-hashlib-independent-runtime.json",
+  "separate_precision_tradeoff": "Against the original bundled stdlib, the old HASH return rejected blake2b.digest(8), while the new optional-length protocol accepts it and Python 3.11.15 raises TypeError. The old HASH type was itself incorrect for the actual blake2b object, and the optional protocol deliberately approximates algorithm-dependent signatures. This is separate from the five vendored-stub diagnostic records.",
+  "vendored_consumer_control": "With identical vendored hashlib.pyi overlaid on both versions, unresolved old aliases select HASHXOF for all three probes, so this control must not be used as evidence that the old vendored fallback diagnosed the invalid blake2b length.",
+  "limitations": [
+    "These removals concern the static bundled stubs, not runtime attributes of _hashlib.",
+    "All 34 literal algorithms were exercised only in the coordinator's local Python/OpenSSL environment.",
+    "The optional-length fallback remains an intentional broad approximation and permits incorrect call shapes."
+  ]
+}

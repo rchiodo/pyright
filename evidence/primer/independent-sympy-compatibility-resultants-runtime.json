@@ -1,0 +1,321 @@
+{
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\compatibility.py",
+  "clear_denominators": [
+    {
+      "convert": false,
+      "output_domain": "QQ",
+      "result": "(6, 3*q + 2)",
+      "line_hits": {
+        "901": 1,
+        "1006": 0,
+        "1012": 0
+      },
+      "from_dense": [
+        {
+          "line": 901,
+          "argument": {
+            "type": "list",
+            "length": 2,
+            "leaf_types": [
+              "sympy.external.pythonmpq.PythonMPQ"
+            ]
+          },
+          "domain": "QQ"
+        }
+      ],
+      "low_level_returns": []
+    },
+    {
+      "convert": true,
+      "output_domain": "ZZ",
+      "result": "(6, 3*q + 2)",
+      "line_hits": {
+        "901": 1,
+        "1006": 0,
+        "1012": 0
+      },
+      "from_dense": [
+        {
+          "line": 901,
+          "argument": {
+            "type": "list",
+            "length": 2,
+            "leaf_types": [
+              "builtins.int"
+            ]
+          },
+          "domain": "ZZ"
+        }
+      ],
+      "low_level_returns": []
+    }
+  ],
+  "multivariate_modular": {
+    "result": "-2*y**2 + 1",
+    "line_hits": {
+      "901": 0,
+      "1006": 1,
+      "1012": 0
+    },
+    "from_dense": [
+      {
+        "line": 1006,
+        "argument": {
+          "type": "list",
+          "length": 3,
+          "leaf_types": [
+            "builtins.int"
+          ]
+        },
+        "domain": "ZZ"
+      }
+    ],
+    "low_level_returns": [
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "1"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "-1"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "-2"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 1,
+        "result": {
+          "type": "list",
+          "length": 3,
+          "leaf_types": [
+            "builtins.int"
+          ]
+        }
+      }
+    ]
+  },
+  "multivariate_collins": {
+    "result": "-2*y**2 - 5*y + 1",
+    "line_hits": {
+      "901": 0,
+      "1006": 0,
+      "1012": 1
+    },
+    "from_dense": [
+      {
+        "line": 1012,
+        "argument": {
+          "type": "list",
+          "length": 3,
+          "leaf_types": [
+            "builtins.int"
+          ]
+        },
+        "domain": "ZZ"
+      }
+    ],
+    "low_level_returns": [
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "1"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "1"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "1"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "-1"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "-2"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 1,
+        "result": {
+          "type": "list",
+          "length": 3,
+          "leaf_types": [
+            "builtins.int"
+          ]
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "1"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "1"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "-3"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 1,
+        "result": {
+          "type": "list",
+          "length": 3,
+          "leaf_types": [
+            "builtins.int"
+          ]
+        }
+      },
+      {
+        "function": "dmp_zz_collins_resultant",
+        "u": 1,
+        "result": {
+          "type": "list",
+          "length": 3,
+          "leaf_types": [
+            "builtins.int"
+          ]
+        }
+      }
+    ]
+  },
+  "univariate_modular": {
+    "error": "AttributeError: 'IntegerRing' object has no attribute 'from_dense'",
+    "traceback": [
+      {
+        "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_compatibility_resultants_runtime.py",
+        "line": 78,
+        "function": "record_case"
+      },
+      {
+        "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_compatibility_resultants_runtime.py",
+        "line": 126,
+        "function": "<lambda>"
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\compatibility.py",
+        "line": 1006,
+        "function": "dmp_zz_modular_resultant"
+      }
+    ],
+    "line_hits": {
+      "901": 0,
+      "1006": 1,
+      "1012": 0
+    },
+    "from_dense": [],
+    "low_level_returns": [
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "-1"
+        }
+      }
+    ]
+  },
+  "univariate_collins": {
+    "error": "TypeError: object of type 'int' has no len()",
+    "traceback": [
+      {
+        "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_compatibility_resultants_runtime.py",
+        "line": 78,
+        "function": "record_case"
+      },
+      {
+        "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_compatibility_resultants_runtime.py",
+        "line": 137,
+        "function": "<lambda>"
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\compatibility.py",
+        "line": 1009,
+        "function": "dmp_zz_collins_resultant"
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\euclidtools.py",
+        "line": 737,
+        "function": "dmp_zz_collins_resultant"
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\densebasic.py",
+        "line": 2014,
+        "function": "dmp_apply_pairs"
+      }
+    ],
+    "line_hits": {
+      "901": 0,
+      "1006": 0,
+      "1012": 0
+    },
+    "from_dense": [],
+    "low_level_returns": [
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "-1"
+        }
+      },
+      {
+        "function": "dmp_zz_modular_resultant",
+        "u": 0,
+        "result": {
+          "type": "int",
+          "value": "-1"
+        }
+      }
+    ]
+  }
+}

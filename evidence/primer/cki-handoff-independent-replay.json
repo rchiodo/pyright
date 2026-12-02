@@ -1,0 +1,5300 @@
+{
+  "cki|cki_lib\\messagequeue.py|a28cce407-a28cce407": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 32,
+      "warningCount": 2,
+      "informationCount": 0,
+      "timeInSec": 1.77
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 7
+          },
+          "end": {
+            "line": 18,
+            "character": 11
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika.adapters.blocking_connection\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 19,
+            "character": 7
+          },
+          "end": {
+            "line": 19,
+            "character": 40
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Import \"prometheus_client\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 7
+          },
+          "end": {
+            "line": 20,
+            "character": 24
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"credentials\" is not a known attribute of module \"pika\"",
+        "range": {
+          "start": {
+            "line": 174,
+            "character": 36
+          },
+          "end": {
+            "line": 174,
+            "character": 47
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"queue\" of type \"str\" in function \"queue_declare\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 294,
+            "character": 20
+          },
+          "end": {
+            "line": 294,
+            "character": 30
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"queue\" of type \"str\" in function \"queue_declare\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 317,
+            "character": 20
+          },
+          "end": {
+            "line": 317,
+            "character": 30
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Type \"str | None\" is not assignable to return type \"str\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 329,
+            "character": 15
+          },
+          "end": {
+            "line": 329,
+            "character": 25
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 37
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal[-1]\" cannot be assigned to parameter \"key\" of type \"_str\" in function \"__getitem__\"\n  \"Literal[-1]\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"key\" of type \"SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"Literal['routing-keys']\" is not assignable to type \"SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"Literal['routing-keys']\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present\n    \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "No overloads for \"__getitem__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal[0]\" cannot be assigned to parameter \"key\" of type \"_str\" in function \"__getitem__\"\n  \"Literal[0]\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Type \"_Value | Unknown\" is not assignable to return type \"str\"\n  Type \"_Value | Unknown\" is not assignable to type \"str\"\n    \"Decimal\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 71
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"BasicProperties | None\" cannot be assigned to parameter \"properties\" of type \"BasicProperties\" in function \"_get_routing_key\"\n  Type \"BasicProperties | None\" is not assignable to type \"BasicProperties\"\n    \"None\" is not assignable to \"BasicProperties\"",
+        "range": {
+          "start": {
+            "line": 406,
+            "character": 76
+          },
+          "end": {
+            "line": 406,
+            "character": 86
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"headers\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 415,
+            "character": 39
+          },
+          "end": {
+            "line": 415,
+            "character": 46
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"int | None\" cannot be assigned to parameter \"delivery_tag\" of type \"int\" in function \"basic_ack\"",
+        "range": {
+          "start": {
+            "line": 443,
+            "character": 58
+          },
+          "end": {
+            "line": 443,
+            "character": 70
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"int | None\" cannot be assigned to parameter \"delivery_tag\" of type \"int\" in function \"basic_nack\"",
+        "range": {
+          "start": {
+            "line": 447,
+            "character": 59
+          },
+          "end": {
+            "line": 447,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki|cki_lib\\messagequeue.py|361c8ffc3-361c8ffc3": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 32,
+      "warningCount": 2,
+      "informationCount": 0,
+      "timeInSec": 1.269
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 7
+          },
+          "end": {
+            "line": 18,
+            "character": 11
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika.adapters.blocking_connection\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 19,
+            "character": 7
+          },
+          "end": {
+            "line": 19,
+            "character": 40
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Import \"prometheus_client\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 7
+          },
+          "end": {
+            "line": 20,
+            "character": 24
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"credentials\" is not a known attribute of module \"pika\"",
+        "range": {
+          "start": {
+            "line": 174,
+            "character": 36
+          },
+          "end": {
+            "line": 174,
+            "character": 47
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"queue\" of type \"str\" in function \"queue_declare\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 294,
+            "character": 20
+          },
+          "end": {
+            "line": 294,
+            "character": 30
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"queue\" of type \"str\" in function \"queue_declare\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 317,
+            "character": 20
+          },
+          "end": {
+            "line": 317,
+            "character": 30
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Type \"str | None\" is not assignable to return type \"str\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 329,
+            "character": 15
+          },
+          "end": {
+            "line": 329,
+            "character": 25
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 37
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal[-1]\" cannot be assigned to parameter \"key\" of type \"_str\" in function \"__getitem__\"\n  \"Literal[-1]\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"key\" of type \"SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"Literal['routing-keys']\" is not assignable to type \"SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"Literal['routing-keys']\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present\n    \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "No overloads for \"__getitem__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal[0]\" cannot be assigned to parameter \"key\" of type \"_str\" in function \"__getitem__\"\n  \"Literal[0]\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Type \"_Value | Unknown\" is not assignable to return type \"str\"\n  Type \"_Value | Unknown\" is not assignable to type \"str\"\n    \"Decimal\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 71
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"BasicProperties | None\" cannot be assigned to parameter \"properties\" of type \"BasicProperties\" in function \"_get_routing_key\"\n  Type \"BasicProperties | None\" is not assignable to type \"BasicProperties\"\n    \"None\" is not assignable to \"BasicProperties\"",
+        "range": {
+          "start": {
+            "line": 406,
+            "character": 76
+          },
+          "end": {
+            "line": 406,
+            "character": 86
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"headers\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 415,
+            "character": 39
+          },
+          "end": {
+            "line": 415,
+            "character": 46
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"int | None\" cannot be assigned to parameter \"delivery_tag\" of type \"int\" in function \"basic_ack\"",
+        "range": {
+          "start": {
+            "line": 443,
+            "character": 58
+          },
+          "end": {
+            "line": 443,
+            "character": 70
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"int | None\" cannot be assigned to parameter \"delivery_tag\" of type \"int\" in function \"basic_nack\"",
+        "range": {
+          "start": {
+            "line": 447,
+            "character": 59
+          },
+          "end": {
+            "line": 447,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki|cki_lib\\messagequeue.py|81d8253e1-81d8253e1": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 33,
+      "warningCount": 2,
+      "informationCount": 0,
+      "timeInSec": 1.682
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 7
+          },
+          "end": {
+            "line": 18,
+            "character": 11
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika.adapters.blocking_connection\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 19,
+            "character": 7
+          },
+          "end": {
+            "line": 19,
+            "character": 40
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Import \"prometheus_client\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 7
+          },
+          "end": {
+            "line": 20,
+            "character": 24
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"credentials\" is not a known attribute of module \"pika\"",
+        "range": {
+          "start": {
+            "line": 174,
+            "character": 36
+          },
+          "end": {
+            "line": 174,
+            "character": 47
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"queue\" of type \"str\" in function \"queue_declare\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 294,
+            "character": 20
+          },
+          "end": {
+            "line": 294,
+            "character": 30
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"queue\" of type \"str\" in function \"queue_declare\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 317,
+            "character": 20
+          },
+          "end": {
+            "line": 317,
+            "character": 30
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Type \"str | None\" is not assignable to return type \"str\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 329,
+            "character": 15
+          },
+          "end": {
+            "line": 329,
+            "character": 25
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 37
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal[-1]\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Literal[-1]\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"key\" of type \"SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"Literal['routing-keys']\" is not assignable to type \"SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"Literal['routing-keys']\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present\n    \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "No overloads for \"__getitem__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal[0]\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Literal[0]\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Type \"_Value | Unknown\" is not assignable to return type \"str\"\n  Type \"_Value | Unknown\" is not assignable to type \"str\"\n    \"Decimal\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 71
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"routing_key\" of type \"str\" in function \"_get_routing_key\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 406,
+            "character": 56
+          },
+          "end": {
+            "line": 406,
+            "character": 74
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"BasicProperties | None\" cannot be assigned to parameter \"properties\" of type \"BasicProperties\" in function \"_get_routing_key\"\n  Type \"BasicProperties | None\" is not assignable to type \"BasicProperties\"\n    \"None\" is not assignable to \"BasicProperties\"",
+        "range": {
+          "start": {
+            "line": 406,
+            "character": 76
+          },
+          "end": {
+            "line": 406,
+            "character": 86
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"headers\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 415,
+            "character": 39
+          },
+          "end": {
+            "line": 415,
+            "character": 46
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"int | None\" cannot be assigned to parameter \"delivery_tag\" of type \"int\" in function \"basic_ack\"",
+        "range": {
+          "start": {
+            "line": 443,
+            "character": 58
+          },
+          "end": {
+            "line": 443,
+            "character": 70
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"int | None\" cannot be assigned to parameter \"delivery_tag\" of type \"int\" in function \"basic_nack\"",
+        "range": {
+          "start": {
+            "line": 447,
+            "character": 59
+          },
+          "end": {
+            "line": 447,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki|cki_lib\\messagequeue.py|2981f9f1c-2981f9f1c": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 33,
+      "warningCount": 2,
+      "informationCount": 0,
+      "timeInSec": 1.635
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 7
+          },
+          "end": {
+            "line": 18,
+            "character": 11
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika.adapters.blocking_connection\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 19,
+            "character": 7
+          },
+          "end": {
+            "line": 19,
+            "character": 40
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Import \"prometheus_client\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 20,
+            "character": 7
+          },
+          "end": {
+            "line": 20,
+            "character": 24
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"credentials\" is not a known attribute of module \"pika\"",
+        "range": {
+          "start": {
+            "line": 174,
+            "character": 36
+          },
+          "end": {
+            "line": 174,
+            "character": 47
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"queue\" of type \"str\" in function \"queue_declare\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 294,
+            "character": 20
+          },
+          "end": {
+            "line": 294,
+            "character": 30
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"queue\" of type \"str\" in function \"queue_declare\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 317,
+            "character": 20
+          },
+          "end": {
+            "line": 317,
+            "character": 30
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Type \"str | None\" is not assignable to return type \"str\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 329,
+            "character": 15
+          },
+          "end": {
+            "line": 329,
+            "character": 25
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 37
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal[-1]\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Literal[-1]\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 48
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"key\" of type \"SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"Literal['routing-keys']\" is not assignable to type \"SupportsIndex | slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"Literal['routing-keys']\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present\n    \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "No overloads for \"__getitem__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing-keys']\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['routing-keys']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 52
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"bool\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"int\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Decimal\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"datetime\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal[0]\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Literal[0]\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Object of type \"None\" is not subscriptable",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 68
+          }
+        },
+        "rule": "reportOptionalSubscript"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Type \"_Value | Unknown\" is not assignable to return type \"str\"\n  Type \"_Value | Unknown\" is not assignable to type \"str\"\n    \"Decimal\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 367,
+            "character": 19
+          },
+          "end": {
+            "line": 367,
+            "character": 71
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"routing_key\" of type \"str\" in function \"_get_routing_key\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 406,
+            "character": 56
+          },
+          "end": {
+            "line": 406,
+            "character": 74
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"BasicProperties | None\" cannot be assigned to parameter \"properties\" of type \"BasicProperties\" in function \"_get_routing_key\"\n  Type \"BasicProperties | None\" is not assignable to type \"BasicProperties\"\n    \"None\" is not assignable to \"BasicProperties\"",
+        "range": {
+          "start": {
+            "line": 406,
+            "character": 76
+          },
+          "end": {
+            "line": 406,
+            "character": 86
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "\"headers\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 415,
+            "character": 39
+          },
+          "end": {
+            "line": 415,
+            "character": 46
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"int | None\" cannot be assigned to parameter \"delivery_tag\" of type \"int\" in function \"basic_ack\"",
+        "range": {
+          "start": {
+            "line": 443,
+            "character": 58
+          },
+          "end": {
+            "line": 443,
+            "character": 70
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\cki_lib\\messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"int | None\" cannot be assigned to parameter \"delivery_tag\" of type \"int\" in function \"basic_nack\"",
+        "range": {
+          "start": {
+            "line": 447,
+            "character": 59
+          },
+          "end": {
+            "line": 447,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki|tests\\test_misc.py|a28cce407-a28cce407": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 15,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 1.36
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Import \"freezegun\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 5
+          },
+          "end": {
+            "line": 17,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 161,
+            "character": 25
+          },
+          "end": {
+            "line": 161,
+            "character": 40
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"env_key\" of type \"str\" in function \"get_env_var_or_raise\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 161,
+            "character": 68
+          },
+          "end": {
+            "line": 161,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"communicate\" for class \"FunctionType\"\n  Attribute \"communicate\" is unknown",
+        "range": {
+          "start": {
+            "line": 184,
+            "character": 23
+          },
+          "end": {
+            "line": 184,
+            "character": 34
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"returncode\" for class \"FunctionType\"\n  Attribute \"returncode\" is unknown",
+        "range": {
+          "start": {
+            "line": 185,
+            "character": 23
+          },
+          "end": {
+            "line": 185,
+            "character": 33
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"called\" for class \"FunctionType\"\n  Attribute \"called\" is unknown",
+        "range": {
+          "start": {
+            "line": 186,
+            "character": 23
+          },
+          "end": {
+            "line": 186,
+            "character": 29
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"called\" for class \"object\"\n  Attribute \"called\" is unknown",
+        "range": {
+          "start": {
+            "line": 196,
+            "character": 35
+          },
+          "end": {
+            "line": 196,
+            "character": 41
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Operator \"in\" not supported for types \"Literal['HOLLY BULL']\" and \"object\"",
+        "range": {
+          "start": {
+            "line": 205,
+            "character": 20
+          },
+          "end": {
+            "line": 205,
+            "character": 39
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Operator \"in\" not supported for types \"Literal['RETRY']\" and \"object\"",
+        "range": {
+          "start": {
+            "line": 205,
+            "character": 43
+          },
+          "end": {
+            "line": 205,
+            "character": 57
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"IO[Any] | None\" cannot be assigned to parameter \"stream\" of type \"RawIOBase\" in function \"read_stream\"\n  Type \"IO[Any] | None\" is not assignable to type \"RawIOBase\"\n    \"IO[Any]\" is not assignable to \"RawIOBase\"",
+        "range": {
+          "start": {
+            "line": 228,
+            "character": 38
+          },
+          "end": {
+            "line": 228,
+            "character": 49
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"None\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"None\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 331,
+            "character": 40
+          },
+          "end": {
+            "line": 331,
+            "character": 44
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['']\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"Literal['']\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 332,
+            "character": 40
+          },
+          "end": {
+            "line": 332,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Any]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"list[Any]\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 333,
+            "character": 40
+          },
+          "end": {
+            "line": 333,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['str']\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"Literal['str']\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 335,
+            "character": 40
+          },
+          "end": {
+            "line": 335,
+            "character": 45
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"list[str]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"list[str]\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 336,
+            "character": 40
+          },
+          "end": {
+            "line": 336,
+            "character": 49
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki|tests\\test_misc.py|361c8ffc3-361c8ffc3": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 15,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 1.333
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Import \"freezegun\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 5
+          },
+          "end": {
+            "line": 17,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 161,
+            "character": 25
+          },
+          "end": {
+            "line": 161,
+            "character": 40
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"env_key\" of type \"str\" in function \"get_env_var_or_raise\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 161,
+            "character": 68
+          },
+          "end": {
+            "line": 161,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"communicate\" for class \"FunctionType\"\n  Attribute \"communicate\" is unknown",
+        "range": {
+          "start": {
+            "line": 184,
+            "character": 23
+          },
+          "end": {
+            "line": 184,
+            "character": 34
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"returncode\" for class \"FunctionType\"\n  Attribute \"returncode\" is unknown",
+        "range": {
+          "start": {
+            "line": 185,
+            "character": 23
+          },
+          "end": {
+            "line": 185,
+            "character": 33
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"called\" for class \"FunctionType\"\n  Attribute \"called\" is unknown",
+        "range": {
+          "start": {
+            "line": 186,
+            "character": 23
+          },
+          "end": {
+            "line": 186,
+            "character": 29
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"called\" for class \"object\"\n  Attribute \"called\" is unknown",
+        "range": {
+          "start": {
+            "line": 196,
+            "character": 35
+          },
+          "end": {
+            "line": 196,
+            "character": 41
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Operator \"in\" not supported for types \"Literal['HOLLY BULL']\" and \"object\"",
+        "range": {
+          "start": {
+            "line": 205,
+            "character": 20
+          },
+          "end": {
+            "line": 205,
+            "character": 39
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Operator \"in\" not supported for types \"Literal['RETRY']\" and \"object\"",
+        "range": {
+          "start": {
+            "line": 205,
+            "character": 43
+          },
+          "end": {
+            "line": 205,
+            "character": 57
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"IO[Any] | None\" cannot be assigned to parameter \"stream\" of type \"RawIOBase\" in function \"read_stream\"\n  Type \"IO[Any] | None\" is not assignable to type \"RawIOBase\"\n    \"IO[Any]\" is not assignable to \"RawIOBase\"",
+        "range": {
+          "start": {
+            "line": 228,
+            "character": 38
+          },
+          "end": {
+            "line": 228,
+            "character": 49
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"None\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"None\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 331,
+            "character": 40
+          },
+          "end": {
+            "line": 331,
+            "character": 44
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['']\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"Literal['']\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 332,
+            "character": 40
+          },
+          "end": {
+            "line": 332,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Any]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"list[Any]\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 333,
+            "character": 40
+          },
+          "end": {
+            "line": 333,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['str']\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"Literal['str']\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 335,
+            "character": 40
+          },
+          "end": {
+            "line": 335,
+            "character": 45
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"list[str]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"list[str]\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 336,
+            "character": 40
+          },
+          "end": {
+            "line": 336,
+            "character": 49
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki|tests\\test_misc.py|81d8253e1-81d8253e1": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 15,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 1.464
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Import \"freezegun\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 5
+          },
+          "end": {
+            "line": 17,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 161,
+            "character": 25
+          },
+          "end": {
+            "line": 161,
+            "character": 40
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"env_key\" of type \"str\" in function \"get_env_var_or_raise\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 161,
+            "character": 68
+          },
+          "end": {
+            "line": 161,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"communicate\" for class \"FunctionType\"\n  Attribute \"communicate\" is unknown",
+        "range": {
+          "start": {
+            "line": 184,
+            "character": 23
+          },
+          "end": {
+            "line": 184,
+            "character": 34
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"returncode\" for class \"FunctionType\"\n  Attribute \"returncode\" is unknown",
+        "range": {
+          "start": {
+            "line": 185,
+            "character": 23
+          },
+          "end": {
+            "line": 185,
+            "character": 33
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"called\" for class \"FunctionType\"\n  Attribute \"called\" is unknown",
+        "range": {
+          "start": {
+            "line": 186,
+            "character": 23
+          },
+          "end": {
+            "line": 186,
+            "character": 29
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"called\" for class \"object\"\n  Attribute \"called\" is unknown",
+        "range": {
+          "start": {
+            "line": 196,
+            "character": 35
+          },
+          "end": {
+            "line": 196,
+            "character": 41
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Operator \"in\" not supported for types \"Literal['HOLLY BULL']\" and \"object\"",
+        "range": {
+          "start": {
+            "line": 205,
+            "character": 20
+          },
+          "end": {
+            "line": 205,
+            "character": 39
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Operator \"in\" not supported for types \"Literal['RETRY']\" and \"object\"",
+        "range": {
+          "start": {
+            "line": 205,
+            "character": 43
+          },
+          "end": {
+            "line": 205,
+            "character": 57
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"IO[bytes] | None\" cannot be assigned to parameter \"stream\" of type \"RawIOBase\" in function \"read_stream\"\n  Type \"IO[bytes] | None\" is not assignable to type \"RawIOBase\"\n    \"IO[bytes]\" is not assignable to \"RawIOBase\"",
+        "range": {
+          "start": {
+            "line": 228,
+            "character": 38
+          },
+          "end": {
+            "line": 228,
+            "character": 49
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"None\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"None\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 331,
+            "character": 40
+          },
+          "end": {
+            "line": 331,
+            "character": 44
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['']\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"Literal['']\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 332,
+            "character": 40
+          },
+          "end": {
+            "line": 332,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Any]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"list[Any]\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 333,
+            "character": 40
+          },
+          "end": {
+            "line": 333,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['str']\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"Literal['str']\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 335,
+            "character": 40
+          },
+          "end": {
+            "line": 335,
+            "character": 45
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"list[str]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"list[str]\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 336,
+            "character": 40
+          },
+          "end": {
+            "line": 336,
+            "character": 49
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki|tests\\test_misc.py|2981f9f1c-2981f9f1c": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 15,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 1.328
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Import \"freezegun\" could not be resolved",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 5
+          },
+          "end": {
+            "line": 17,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingImports"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 161,
+            "character": 25
+          },
+          "end": {
+            "line": 161,
+            "character": 40
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"env_key\" of type \"str\" in function \"get_env_var_or_raise\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 161,
+            "character": 68
+          },
+          "end": {
+            "line": 161,
+            "character": 71
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"communicate\" for class \"FunctionType\"\n  Attribute \"communicate\" is unknown",
+        "range": {
+          "start": {
+            "line": 184,
+            "character": 23
+          },
+          "end": {
+            "line": 184,
+            "character": 34
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"returncode\" for class \"FunctionType\"\n  Attribute \"returncode\" is unknown",
+        "range": {
+          "start": {
+            "line": 185,
+            "character": 23
+          },
+          "end": {
+            "line": 185,
+            "character": 33
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot assign to attribute \"called\" for class \"FunctionType\"\n  Attribute \"called\" is unknown",
+        "range": {
+          "start": {
+            "line": 186,
+            "character": 23
+          },
+          "end": {
+            "line": 186,
+            "character": 29
+          }
+        },
+        "rule": "reportFunctionMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Cannot access attribute \"called\" for class \"object\"\n  Attribute \"called\" is unknown",
+        "range": {
+          "start": {
+            "line": 196,
+            "character": 35
+          },
+          "end": {
+            "line": 196,
+            "character": 41
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Operator \"in\" not supported for types \"Literal['HOLLY BULL']\" and \"object\"",
+        "range": {
+          "start": {
+            "line": 205,
+            "character": 20
+          },
+          "end": {
+            "line": 205,
+            "character": 39
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Operator \"in\" not supported for types \"Literal['RETRY']\" and \"object\"",
+        "range": {
+          "start": {
+            "line": 205,
+            "character": 43
+          },
+          "end": {
+            "line": 205,
+            "character": 57
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"IO[bytes] | None\" cannot be assigned to parameter \"stream\" of type \"RawIOBase\" in function \"read_stream\"\n  Type \"IO[bytes] | None\" is not assignable to type \"RawIOBase\"\n    \"IO[bytes]\" is not assignable to \"RawIOBase\"",
+        "range": {
+          "start": {
+            "line": 228,
+            "character": 38
+          },
+          "end": {
+            "line": 228,
+            "character": 49
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"None\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"None\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 331,
+            "character": 40
+          },
+          "end": {
+            "line": 331,
+            "character": 44
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['']\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"Literal['']\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 332,
+            "character": 40
+          },
+          "end": {
+            "line": 332,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"list[Any]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"list[Any]\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 333,
+            "character": 40
+          },
+          "end": {
+            "line": 333,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['str']\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"Literal['str']\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 335,
+            "character": 40
+          },
+          "end": {
+            "line": 335,
+            "character": 45
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_misc.py",
+        "severity": "error",
+        "message": "Argument of type \"list[str]\" cannot be assigned to parameter \"value\" of type \"bool\" in function \"booltostr\"\n  \"list[str]\" is not assignable to \"bool\"",
+        "range": {
+          "start": {
+            "line": 336,
+            "character": 40
+          },
+          "end": {
+            "line": 336,
+            "character": 49
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki-probe|C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py|a28cce407-a28cce407": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 0,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 0,
+      "warningCount": 1,
+      "informationCount": 2,
+      "timeInSec": 0.458
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": null,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "warning",
+        "message": "Import \"pika.spec\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 2,
+            "character": 5
+          },
+          "end": {
+            "line": 2,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"method.routing_key\" is \"Any\"",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 16
+          },
+          "end": {
+            "line": 10,
+            "character": 34
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"routing_key\" is \"Any\"",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 16
+          },
+          "end": {
+            "line": 18,
+            "character": 27
+          }
+        }
+      }
+    ]
+  },
+  "cki-probe|C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py|361c8ffc3-361c8ffc3": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 0,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 0,
+      "warningCount": 1,
+      "informationCount": 2,
+      "timeInSec": 0.399
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": null,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "warning",
+        "message": "Import \"pika.spec\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 2,
+            "character": 5
+          },
+          "end": {
+            "line": 2,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"method.routing_key\" is \"Any\"",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 16
+          },
+          "end": {
+            "line": 10,
+            "character": 34
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"routing_key\" is \"Any\"",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 16
+          },
+          "end": {
+            "line": 18,
+            "character": 27
+          }
+        }
+      }
+    ]
+  },
+  "cki-probe|C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py|81d8253e1-81d8253e1": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 1,
+      "warningCount": 1,
+      "informationCount": 2,
+      "timeInSec": 0.484
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": null,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "warning",
+        "message": "Import \"pika.spec\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 2,
+            "character": 5
+          },
+          "end": {
+            "line": 2,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"method.routing_key\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 16
+          },
+          "end": {
+            "line": 10,
+            "character": 34
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"routing_key\" of type \"str\" in function \"require_key\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 23
+          },
+          "end": {
+            "line": 11,
+            "character": 41
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"routing_key\" is \"str\"",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 16
+          },
+          "end": {
+            "line": 18,
+            "character": 27
+          }
+        }
+      }
+    ]
+  },
+  "cki-probe|C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py|2981f9f1c-2981f9f1c": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 1,
+      "warningCount": 1,
+      "informationCount": 2,
+      "timeInSec": 0.375
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": null,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "warning",
+        "message": "Import \"pika.spec\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 2,
+            "character": 5
+          },
+          "end": {
+            "line": 2,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"method.routing_key\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 16
+          },
+          "end": {
+            "line": 10,
+            "character": 34
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"routing_key\" of type \"str\" in function \"require_key\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 23
+          },
+          "end": {
+            "line": 11,
+            "character": 41
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"routing_key\" is \"str\"",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 16
+          },
+          "end": {
+            "line": 18,
+            "character": 27
+          }
+        }
+      }
+    ]
+  },
+  "cki-probe|C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py|361c8ffc3-81d8253e1": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 1,
+      "warningCount": 1,
+      "informationCount": 2,
+      "timeInSec": 0.423
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": null,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "warning",
+        "message": "Import \"pika.spec\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 2,
+            "character": 5
+          },
+          "end": {
+            "line": 2,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"method.routing_key\" is \"str | None\"",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 16
+          },
+          "end": {
+            "line": 10,
+            "character": 34
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"str | None\" cannot be assigned to parameter \"routing_key\" of type \"str\" in function \"require_key\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 23
+          },
+          "end": {
+            "line": 11,
+            "character": 41
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"routing_key\" is \"str\"",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 16
+          },
+          "end": {
+            "line": 18,
+            "character": 27
+          }
+        }
+      }
+    ]
+  },
+  "cki-probe|C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py|81d8253e1-361c8ffc3": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 0,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 0,
+      "warningCount": 1,
+      "informationCount": 2,
+      "timeInSec": 0.448
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": null,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "warning",
+        "message": "Import \"pika.spec\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 2,
+            "character": 5
+          },
+          "end": {
+            "line": 2,
+            "character": 14
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"method.routing_key\" is \"Any\"",
+        "range": {
+          "start": {
+            "line": 10,
+            "character": 16
+          },
+          "end": {
+            "line": 10,
+            "character": 34
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_route_probe.py",
+        "severity": "information",
+        "message": "Type of \"routing_key\" is \"Any\"",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 16
+          },
+          "end": {
+            "line": 18,
+            "character": 27
+          }
+        }
+      }
+    ]
+  },
+  "cki-literals|tests\\test_messagequeue.py|a28cce407-a28cce407": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 16,
+      "warningCount": 1,
+      "informationCount": 0,
+      "timeInSec": 1.443
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 7
+          },
+          "end": {
+            "line": 17,
+            "character": 11
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "\"credentials\" is not a known attribute of module \"pika\"",
+        "range": {
+          "start": {
+            "line": 187,
+            "character": 27
+          },
+          "end": {
+            "line": 187,
+            "character": 38
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "\"context\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 232,
+            "character": 51
+          },
+          "end": {
+            "line": 232,
+            "character": 58
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 342,
+            "character": 24
+          },
+          "end": {
+            "line": 342,
+            "character": 29
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 358,
+            "character": 24
+          },
+          "end": {
+            "line": 358,
+            "character": 27
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 414,
+            "character": 24
+          },
+          "end": {
+            "line": 414,
+            "character": 27
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 529,
+            "character": 43
+          },
+          "end": {
+            "line": 529,
+            "character": 52
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"None\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"consume_messages\"\n  Type \"None\" is not assignable to type \"ConsumeCallback\"",
+        "range": {
+          "start": {
+            "line": 529,
+            "character": 54
+          },
+          "end": {
+            "line": 529,
+            "character": 58
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 560,
+            "character": 51
+          },
+          "end": {
+            "line": 560,
+            "character": 60
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 580,
+            "character": 47
+          },
+          "end": {
+            "line": 580,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 601,
+            "character": 47
+          },
+          "end": {
+            "line": 601,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 616,
+            "character": 47
+          },
+          "end": {
+            "line": 616,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 673,
+            "character": 12
+          },
+          "end": {
+            "line": 673,
+            "character": 21
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[str, None, str, str, str, str]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"_consume_one\"\n  \"tuple[str, None, str, str, str, str]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 962,
+            "character": 31
+          },
+          "end": {
+            "line": 962,
+            "character": 35
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"type[Exception]\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"_consume_one\"\n  Type \"type[Exception]\" is not assignable to type \"ConsumeCallback\"\n    Function return type \"Exception\" is incompatible with type \"None\"\n      \"Exception\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 962,
+            "character": 37
+          },
+          "end": {
+            "line": 962,
+            "character": 46
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[str, None, str, str, str, str]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"_consume_one\"\n  \"tuple[str, None, str, str, str, str]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 977,
+            "character": 31
+          },
+          "end": {
+            "line": 977,
+            "character": 35
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"type[Exception]\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"_consume_one\"\n  Type \"type[Exception]\" is not assignable to type \"ConsumeCallback\"\n    Function return type \"Exception\" is incompatible with type \"None\"\n      \"Exception\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 977,
+            "character": 37
+          },
+          "end": {
+            "line": 977,
+            "character": 46
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki-literals|tests\\test_messagequeue.py|e55d93481-e55d93481": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\e55d93481\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\e55d93481\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 16,
+      "warningCount": 1,
+      "informationCount": 0,
+      "timeInSec": 1.584
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 7
+          },
+          "end": {
+            "line": 17,
+            "character": 11
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "\"credentials\" is not a known attribute of module \"pika\"",
+        "range": {
+          "start": {
+            "line": 187,
+            "character": 27
+          },
+          "end": {
+            "line": 187,
+            "character": 38
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "\"context\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 232,
+            "character": 51
+          },
+          "end": {
+            "line": 232,
+            "character": 58
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 342,
+            "character": 24
+          },
+          "end": {
+            "line": 342,
+            "character": 29
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 358,
+            "character": 24
+          },
+          "end": {
+            "line": 358,
+            "character": 27
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 414,
+            "character": 24
+          },
+          "end": {
+            "line": 414,
+            "character": 27
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 529,
+            "character": 43
+          },
+          "end": {
+            "line": 529,
+            "character": 52
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"None\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"consume_messages\"\n  Type \"None\" is not assignable to type \"ConsumeCallback\"",
+        "range": {
+          "start": {
+            "line": 529,
+            "character": 54
+          },
+          "end": {
+            "line": 529,
+            "character": 58
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 560,
+            "character": 51
+          },
+          "end": {
+            "line": 560,
+            "character": 60
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 580,
+            "character": 47
+          },
+          "end": {
+            "line": 580,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 601,
+            "character": 47
+          },
+          "end": {
+            "line": 601,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 616,
+            "character": 47
+          },
+          "end": {
+            "line": 616,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 673,
+            "character": 12
+          },
+          "end": {
+            "line": 673,
+            "character": 21
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[str, None, str, str, str, str]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"_consume_one\"\n  \"tuple[str, None, str, str, str, str]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 962,
+            "character": 31
+          },
+          "end": {
+            "line": 962,
+            "character": 35
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"type[Exception]\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"_consume_one\"\n  Type \"type[Exception]\" is not assignable to type \"ConsumeCallback\"\n    Function return type \"Exception\" is incompatible with type \"None\"\n      \"Exception\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 962,
+            "character": 37
+          },
+          "end": {
+            "line": 962,
+            "character": 46
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[str, None, str, str, str, str]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"_consume_one\"\n  \"tuple[str, None, str, str, str, str]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 977,
+            "character": 31
+          },
+          "end": {
+            "line": 977,
+            "character": 35
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"type[Exception]\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"_consume_one\"\n  Type \"type[Exception]\" is not assignable to type \"ConsumeCallback\"\n    Function return type \"Exception\" is incompatible with type \"None\"\n      \"Exception\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 977,
+            "character": 37
+          },
+          "end": {
+            "line": 977,
+            "character": 46
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki-literals|tests\\test_messagequeue.py|e6d4bda98-e6d4bda98": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\e6d4bda98\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\e6d4bda98\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 16,
+      "warningCount": 1,
+      "informationCount": 0,
+      "timeInSec": 1.768
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 7
+          },
+          "end": {
+            "line": 17,
+            "character": 11
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "\"credentials\" is not a known attribute of module \"pika\"",
+        "range": {
+          "start": {
+            "line": 187,
+            "character": 27
+          },
+          "end": {
+            "line": 187,
+            "character": 38
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "\"context\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 232,
+            "character": 51
+          },
+          "end": {
+            "line": 232,
+            "character": 58
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 342,
+            "character": 24
+          },
+          "end": {
+            "line": 342,
+            "character": 29
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 358,
+            "character": 24
+          },
+          "end": {
+            "line": 358,
+            "character": 27
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 414,
+            "character": 24
+          },
+          "end": {
+            "line": 414,
+            "character": 27
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 529,
+            "character": 43
+          },
+          "end": {
+            "line": 529,
+            "character": 52
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"None\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"consume_messages\"\n  Type \"None\" is not assignable to type \"ConsumeCallback\"",
+        "range": {
+          "start": {
+            "line": 529,
+            "character": 54
+          },
+          "end": {
+            "line": 529,
+            "character": 58
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 560,
+            "character": 51
+          },
+          "end": {
+            "line": 560,
+            "character": 60
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 580,
+            "character": 47
+          },
+          "end": {
+            "line": 580,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 601,
+            "character": 47
+          },
+          "end": {
+            "line": 601,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 616,
+            "character": 47
+          },
+          "end": {
+            "line": 616,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 673,
+            "character": 12
+          },
+          "end": {
+            "line": 673,
+            "character": 21
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"_consume_one\"\n  \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 962,
+            "character": 31
+          },
+          "end": {
+            "line": 962,
+            "character": 35
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"type[Exception]\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"_consume_one\"\n  Type \"type[Exception]\" is not assignable to type \"ConsumeCallback\"\n    Function return type \"Exception\" is incompatible with type \"None\"\n      \"Exception\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 962,
+            "character": 37
+          },
+          "end": {
+            "line": 962,
+            "character": 46
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"_consume_one\"\n  \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 977,
+            "character": 31
+          },
+          "end": {
+            "line": 977,
+            "character": 35
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"type[Exception]\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"_consume_one\"\n  Type \"type[Exception]\" is not assignable to type \"ConsumeCallback\"\n    Function return type \"Exception\" is incompatible with type \"None\"\n      \"Exception\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 977,
+            "character": 37
+          },
+          "end": {
+            "line": 977,
+            "character": 46
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki-literals|tests\\test_messagequeue.py|2981f9f1c-2981f9f1c": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+      "Q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 16,
+      "warningCount": 1,
+      "informationCount": 0,
+      "timeInSec": 1.56
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": true,
+    "diagnostics": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "warning",
+        "message": "Import \"pika\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 17,
+            "character": 7
+          },
+          "end": {
+            "line": 17,
+            "character": 11
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "\"credentials\" is not a known attribute of module \"pika\"",
+        "range": {
+          "start": {
+            "line": 187,
+            "character": 27
+          },
+          "end": {
+            "line": 187,
+            "character": 38
+          }
+        },
+        "rule": "reportAttributeAccessIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "\"context\" is not a known attribute of \"None\"",
+        "range": {
+          "start": {
+            "line": 232,
+            "character": 51
+          },
+          "end": {
+            "line": 232,
+            "character": 58
+          }
+        },
+        "rule": "reportOptionalMemberAccess"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 342,
+            "character": 24
+          },
+          "end": {
+            "line": 342,
+            "character": 29
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 358,
+            "character": 24
+          },
+          "end": {
+            "line": 358,
+            "character": 27
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"float\" cannot be assigned to parameter \"keepalive_s\" of type \"int\" in function \"__init__\"\n  \"float\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 414,
+            "character": 24
+          },
+          "end": {
+            "line": 414,
+            "character": 27
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 529,
+            "character": 43
+          },
+          "end": {
+            "line": 529,
+            "character": 52
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"None\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"consume_messages\"\n  Type \"None\" is not assignable to type \"ConsumeCallback\"",
+        "range": {
+          "start": {
+            "line": 529,
+            "character": 54
+          },
+          "end": {
+            "line": 529,
+            "character": 58
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 560,
+            "character": 51
+          },
+          "end": {
+            "line": 560,
+            "character": 60
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 580,
+            "character": 47
+          },
+          "end": {
+            "line": 580,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 601,
+            "character": 47
+          },
+          "end": {
+            "line": 601,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 616,
+            "character": 47
+          },
+          "end": {
+            "line": 616,
+            "character": 56
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"Literal['routing']\" cannot be assigned to parameter \"routing_keys\" of type \"list[str]\" in function \"consume_messages\"\n  \"Literal['routing']\" is not assignable to \"list[str]\"",
+        "range": {
+          "start": {
+            "line": 673,
+            "character": 12
+          },
+          "end": {
+            "line": 673,
+            "character": 21
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"_consume_one\"\n  \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 962,
+            "character": 31
+          },
+          "end": {
+            "line": 962,
+            "character": 35
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"type[Exception]\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"_consume_one\"\n  Type \"type[Exception]\" is not assignable to type \"ConsumeCallback\"\n    Function return type \"Exception\" is incompatible with type \"None\"\n      \"Exception\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 962,
+            "character": 37
+          },
+          "end": {
+            "line": 962,
+            "character": 46
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"_consume_one\"\n  \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 977,
+            "character": 31
+          },
+          "end": {
+            "line": 977,
+            "character": 35
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\cki-lib\\tests\\test_messagequeue.py",
+        "severity": "error",
+        "message": "Argument of type \"type[Exception]\" cannot be assigned to parameter \"callback\" of type \"ConsumeCallback\" in function \"_consume_one\"\n  Type \"type[Exception]\" is not assignable to type \"ConsumeCallback\"\n    Function return type \"Exception\" is incompatible with type \"None\"\n      \"Exception\" is not assignable to \"None\"",
+        "range": {
+          "start": {
+            "line": 977,
+            "character": 37
+          },
+          "end": {
+            "line": 977,
+            "character": 46
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki-literals-probe|C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py|a28cce407-a28cce407": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 1,
+      "warningCount": 0,
+      "informationCount": 1,
+      "timeInSec": 0.604
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": null,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py",
+        "severity": "information",
+        "message": "Type of \"item\" is \"tuple[str, None, str, str, str, str]\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 16
+          },
+          "end": {
+            "line": 11,
+            "character": 20
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[str, None, str, str, str, str]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"accept_item\"\n  \"tuple[str, None, str, str, str, str]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 16
+          },
+          "end": {
+            "line": 12,
+            "character": 20
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki-literals-probe|C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py|e55d93481-e55d93481": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\e55d93481\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\e55d93481\\typeshed",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 1,
+      "warningCount": 0,
+      "informationCount": 1,
+      "timeInSec": 0.457
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": null,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py",
+        "severity": "information",
+        "message": "Type of \"item\" is \"tuple[str, None, str, str, str, str]\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 16
+          },
+          "end": {
+            "line": 11,
+            "character": 20
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[str, None, str, str, str, str]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"accept_item\"\n  \"tuple[str, None, str, str, str, str]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 16
+          },
+          "end": {
+            "line": 12,
+            "character": 20
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki-literals-probe|C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py|e6d4bda98-e6d4bda98": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\e6d4bda98\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\e6d4bda98\\typeshed",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 1,
+      "warningCount": 0,
+      "informationCount": 1,
+      "timeInSec": 0.403
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": null,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py",
+        "severity": "information",
+        "message": "Type of \"item\" is \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 16
+          },
+          "end": {
+            "line": 11,
+            "character": 20
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"accept_item\"\n  \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 16
+          },
+          "end": {
+            "line": 12,
+            "character": 20
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "cki-literals-probe|C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py|2981f9f1c-2981f9f1c": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+      "-e",
+      "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+      "--",
+      "--outputjson",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_config.json",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py"
+    ],
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cki-lib",
+    "exit_code": 1,
+    "summary": {
+      "filesAnalyzed": 1,
+      "errorCount": 1,
+      "warningCount": 0,
+      "informationCount": 1,
+      "timeInSec": 0.579
+    },
+    "matches_handoff_multiset": true,
+    "matches_cached_sweep": null,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py",
+        "severity": "information",
+        "message": "Type of \"item\" is \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 16
+          },
+          "end": {
+            "line": 11,
+            "character": 20
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\cki_tuple_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" cannot be assigned to parameter \"item\" of type \"Item\" in function \"accept_item\"\n  \"tuple[Literal[''], None, Literal[''], Literal['{}'], Literal[''], Literal['']]\" is not assignable to \"Item\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 16
+          },
+          "end": {
+            "line": 12,
+            "character": 20
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  }
+}

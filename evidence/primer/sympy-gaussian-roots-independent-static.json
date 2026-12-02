@@ -1,0 +1,2581 @@
+{
+  "ids": [
+    1899,
+    1900
+  ],
+  "project": "sympy",
+  "revision": "9b056230e0dba5ba4b2ce3dd4f8bea513a0963dc",
+  "status": "",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+  "source_sha256": "f299e5d79e3d030f4cba93d2f30a28133e6d346bbeff74e73e931f2d3b73d859",
+  "runs": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 38,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 13.29
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"is_number\" incorrectly overrides property of same name in class \"Expr\"",
+          "range": {
+            "start": {
+              "line": 310,
+              "character": 4
+            },
+            "end": {
+              "line": 310,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Type \"Literal[True]\" is not assignable to declared type \"property\"\n  \"Literal[True]\" is not assignable to \"property\"",
+          "range": {
+            "start": {
+              "line": 310,
+              "character": 16
+            },
+            "end": {
+              "line": 310,
+              "character": 20
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Basic\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Basic\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Basic\" is not assignable to type \"ConvertibleToInt\"\n      \"Basic\" is not assignable to \"str\"\n      \"Basic\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsIndex\"\n  ...",
+          "range": {
+            "start": {
+              "line": 330,
+              "character": 24
+            },
+            "end": {
+              "line": 330,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Basic\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Basic\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Basic\" is not assignable to type \"ConvertibleToInt\"\n      \"Basic\" is not assignable to \"str\"\n      \"Basic\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsIndex\"",
+          "range": {
+            "start": {
+              "line": 330,
+              "character": 24
+            },
+            "end": {
+              "line": 330,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 363,
+              "character": 19
+            },
+            "end": {
+              "line": 363,
+              "character": 31
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int | Expr\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"int | Expr\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"Expr\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 363,
+              "character": 19
+            },
+            "end": {
+              "line": 363,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int | NegativeInfinity\" cannot be assigned to parameter \"stop\" of type \"SupportsIndex\" in function \"__new__\"\n  Type \"int | NegativeInfinity\" is not assignable to type \"SupportsIndex\"\n    \"NegativeInfinity\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present",
+          "range": {
+            "start": {
+              "line": 720,
+              "character": 47
+            },
+            "end": {
+              "line": 720,
+              "character": 50
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"y\" for class \"dmp[_T@dmp]\"\n  Attribute \"y\" is unknown",
+          "range": {
+            "start": {
+              "line": 806,
+              "character": 21
+            },
+            "end": {
+              "line": 806,
+              "character": 22
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dom\" for class \"Domain[Unknown]\"\n  Attribute \"dom\" is unknown",
+          "range": {
+            "start": {
+              "line": 807,
+              "character": 43
+            },
+            "end": {
+              "line": 807,
+              "character": 46
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"x\" for class \"dmp[_T@dmp]\"\n  Attribute \"x\" is unknown",
+          "range": {
+            "start": {
+              "line": 809,
+              "character": 23
+            },
+            "end": {
+              "line": 809,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dom\" for class \"Domain[Unknown]\"\n  Attribute \"dom\" is unknown",
+          "range": {
+            "start": {
+              "line": 810,
+              "character": 47
+            },
+            "end": {
+              "line": 810,
+              "character": 50
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 952,
+              "character": 38
+            },
+            "end": {
+              "line": 952,
+              "character": 49
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 952,
+              "character": 51
+            },
+            "end": {
+              "line": 952,
+              "character": 52
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 962,
+              "character": 38
+            },
+            "end": {
+              "line": 962,
+              "character": 40
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 962,
+              "character": 42
+            },
+            "end": {
+              "line": 962,
+              "character": 44
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 33
+            },
+            "end": {
+              "line": 964,
+              "character": 58
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 33
+            },
+            "end": {
+              "line": 964,
+              "character": 58
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 965,
+              "character": 53
+            },
+            "end": {
+              "line": 965,
+              "character": 89
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 965,
+              "character": 53
+            },
+            "end": {
+              "line": 965,
+              "character": 89
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"findroot\" for class \"MPContext\"\n  Attribute \"findroot\" is unknown",
+          "range": {
+            "start": {
+              "line": 969,
+              "character": 30
+            },
+            "end": {
+              "line": 969,
+              "character": 38
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"a\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 986,
+              "character": 32
+            },
+            "end": {
+              "line": 986,
+              "character": 33
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"b\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 986,
+              "character": 45
+            },
+            "end": {
+              "line": 986,
+              "character": 46
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 988,
+              "character": 46
+            },
+            "end": {
+              "line": 988,
+              "character": 57
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"ax\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 26
+            },
+            "end": {
+              "line": 990,
+              "character": 28
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"bx\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 45
+            },
+            "end": {
+              "line": 990,
+              "character": 47
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"ay\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 52
+            },
+            "end": {
+              "line": 990,
+              "character": 54
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"by\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 71
+            },
+            "end": {
+              "line": 990,
+              "character": 73
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Function declaration \"_eval_is_eq\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 1096,
+              "character": 4
+            },
+            "end": {
+              "line": 1096,
+              "character": 15
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int | NegativeInfinity\" and \"Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 1168,
+              "character": 19
+            },
+            "end": {
+              "line": 1168,
+              "character": 27
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 1171,
+              "character": 35
+            },
+            "end": {
+              "line": 1171,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 1176,
+              "character": 35
+            },
+            "end": {
+              "line": 1176,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "No overloads for \"sum\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1189,
+              "character": 23
+            },
+            "end": {
+              "line": 1189,
+              "character": 60
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"map[Basic]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_SupportsSumNoDefaultT@sum]\" in function \"sum\"\n  \"map[Basic]\" is incompatible with protocol \"Iterable[_SupportsSumNoDefaultT@sum]\"\n    Type parameter \"_T_co@Iterable\" is covariant, but \"Basic\" is not a subtype of \"_SupportsSumNoDefaultT@sum\"\n      Type \"Basic\" is not assignable to type \"_SupportsSumWithNoDefaultGiven\"\n        \"Basic\" is incompatible with protocol \"_SupportsSumWithNoDefaultGiven\"\n          \"__add__\" is not present\n          \"__radd__\" is not present",
+          "range": {
+            "start": {
+              "line": 1189,
+              "character": 27
+            },
+            "end": {
+              "line": 1189,
+              "character": 59
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Basic | Unknown | Self@RootSum | Expr\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 1196,
+              "character": 25
+            },
+            "end": {
+              "line": 1196,
+              "character": 31
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int\" cannot be assigned to parameter \"expr\" of type \"Expr\" in function \"together\"\n  \"int\" is not assignable to \"Expr\"",
+          "range": {
+            "start": {
+              "line": 1243,
+              "character": 24
+            },
+            "end": {
+              "line": 1243,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"p_monom\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1279,
+              "character": 30
+            },
+            "end": {
+              "line": 1279,
+              "character": 37
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"q_monom\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1284,
+              "character": 30
+            },
+            "end": {
+              "line": 1284,
+              "character": 37
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"is_commutative\" overrides symbol of same name in class \"Basic\"\n  Type \"property\" is not assignable to type \"bool | None\"\n    \"property\" is not assignable to \"bool\"\n    \"property\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 1307,
+              "character": 8
+            },
+            "end": {
+              "line": 1307,
+              "character": 22
+            }
+          },
+          "rule": "reportIncompatibleVariableOverride"
+        }
+      ],
+      "target_matches": {
+        "1899": 1,
+        "1900": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "fbaf3ddc8": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 38,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 10.923
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"is_number\" incorrectly overrides property of same name in class \"Expr\"",
+          "range": {
+            "start": {
+              "line": 310,
+              "character": 4
+            },
+            "end": {
+              "line": 310,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Type \"Literal[True]\" is not assignable to declared type \"property\"\n  \"Literal[True]\" is not assignable to \"property\"",
+          "range": {
+            "start": {
+              "line": 310,
+              "character": 16
+            },
+            "end": {
+              "line": 310,
+              "character": 20
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Basic\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Basic\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Basic\" is not assignable to type \"ConvertibleToInt\"\n      \"Basic\" is not assignable to \"str\"\n      \"Basic\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsIndex\"\n  ...",
+          "range": {
+            "start": {
+              "line": 330,
+              "character": 24
+            },
+            "end": {
+              "line": 330,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Basic\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Basic\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Basic\" is not assignable to type \"ConvertibleToInt\"\n      \"Basic\" is not assignable to \"str\"\n      \"Basic\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsIndex\"",
+          "range": {
+            "start": {
+              "line": 330,
+              "character": 24
+            },
+            "end": {
+              "line": 330,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 363,
+              "character": 19
+            },
+            "end": {
+              "line": 363,
+              "character": 31
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int | NaN | NegativeInfinity | Number\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"int | NaN | NegativeInfinity | Number\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"Number\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 363,
+              "character": 19
+            },
+            "end": {
+              "line": 363,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int | NegativeInfinity\" cannot be assigned to parameter \"stop\" of type \"SupportsIndex\" in function \"__new__\"\n  Type \"int | NegativeInfinity\" is not assignable to type \"SupportsIndex\"\n    \"NegativeInfinity\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present",
+          "range": {
+            "start": {
+              "line": 720,
+              "character": 47
+            },
+            "end": {
+              "line": 720,
+              "character": 50
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"y\" for class \"dmp[_T@dmp]\"\n  Attribute \"y\" is unknown",
+          "range": {
+            "start": {
+              "line": 806,
+              "character": 21
+            },
+            "end": {
+              "line": 806,
+              "character": 22
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dom\" for class \"Domain[Unknown]\"\n  Attribute \"dom\" is unknown",
+          "range": {
+            "start": {
+              "line": 807,
+              "character": 43
+            },
+            "end": {
+              "line": 807,
+              "character": 46
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"x\" for class \"dmp[_T@dmp]\"\n  Attribute \"x\" is unknown",
+          "range": {
+            "start": {
+              "line": 809,
+              "character": 23
+            },
+            "end": {
+              "line": 809,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dom\" for class \"Domain[Unknown]\"\n  Attribute \"dom\" is unknown",
+          "range": {
+            "start": {
+              "line": 810,
+              "character": 47
+            },
+            "end": {
+              "line": 810,
+              "character": 50
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 952,
+              "character": 38
+            },
+            "end": {
+              "line": 952,
+              "character": 49
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 952,
+              "character": 51
+            },
+            "end": {
+              "line": 952,
+              "character": 52
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 962,
+              "character": 38
+            },
+            "end": {
+              "line": 962,
+              "character": 40
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 962,
+              "character": 42
+            },
+            "end": {
+              "line": 962,
+              "character": 44
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 33
+            },
+            "end": {
+              "line": 964,
+              "character": 58
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 33
+            },
+            "end": {
+              "line": 964,
+              "character": 58
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 965,
+              "character": 53
+            },
+            "end": {
+              "line": 965,
+              "character": 89
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 965,
+              "character": 53
+            },
+            "end": {
+              "line": 965,
+              "character": 89
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"findroot\" for class \"MPContext\"\n  Attribute \"findroot\" is unknown",
+          "range": {
+            "start": {
+              "line": 969,
+              "character": 30
+            },
+            "end": {
+              "line": 969,
+              "character": 38
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"a\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 986,
+              "character": 32
+            },
+            "end": {
+              "line": 986,
+              "character": 33
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"b\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 986,
+              "character": 45
+            },
+            "end": {
+              "line": 986,
+              "character": 46
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 988,
+              "character": 46
+            },
+            "end": {
+              "line": 988,
+              "character": 57
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"ax\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 26
+            },
+            "end": {
+              "line": 990,
+              "character": 28
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"bx\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 45
+            },
+            "end": {
+              "line": 990,
+              "character": 47
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"ay\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 52
+            },
+            "end": {
+              "line": 990,
+              "character": 54
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"by\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 71
+            },
+            "end": {
+              "line": 990,
+              "character": 73
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Function declaration \"_eval_is_eq\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 1096,
+              "character": 4
+            },
+            "end": {
+              "line": 1096,
+              "character": 15
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int | NegativeInfinity\" and \"Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 1168,
+              "character": 19
+            },
+            "end": {
+              "line": 1168,
+              "character": 27
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 1171,
+              "character": 35
+            },
+            "end": {
+              "line": 1171,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 1176,
+              "character": 35
+            },
+            "end": {
+              "line": 1176,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "No overloads for \"sum\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1189,
+              "character": 23
+            },
+            "end": {
+              "line": 1189,
+              "character": 60
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"map[Basic]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_SupportsSumNoDefaultT@sum]\" in function \"sum\"\n  \"map[Basic]\" is incompatible with protocol \"Iterable[_SupportsSumNoDefaultT@sum]\"\n    Type parameter \"_T_co@Iterable\" is covariant, but \"Basic\" is not a subtype of \"_SupportsSumNoDefaultT@sum\"\n      Type \"Basic\" is not assignable to type \"_SupportsSumWithNoDefaultGiven\"\n        \"Basic\" is incompatible with protocol \"_SupportsSumWithNoDefaultGiven\"\n          \"__add__\" is not present\n          \"__radd__\" is not present",
+          "range": {
+            "start": {
+              "line": 1189,
+              "character": 27
+            },
+            "end": {
+              "line": 1189,
+              "character": 59
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Basic | Unknown | Self@RootSum | Expr\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 1196,
+              "character": 25
+            },
+            "end": {
+              "line": 1196,
+              "character": 31
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int\" cannot be assigned to parameter \"expr\" of type \"Expr\" in function \"together\"\n  \"int\" is not assignable to \"Expr\"",
+          "range": {
+            "start": {
+              "line": 1243,
+              "character": 24
+            },
+            "end": {
+              "line": 1243,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"p_monom\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1279,
+              "character": 30
+            },
+            "end": {
+              "line": 1279,
+              "character": 37
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"q_monom\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1284,
+              "character": 30
+            },
+            "end": {
+              "line": 1284,
+              "character": 37
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"is_commutative\" overrides symbol of same name in class \"Basic\"\n  Type \"property\" is not assignable to type \"bool | None\"\n    \"property\" is not assignable to \"bool\"\n    \"property\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 1307,
+              "character": 8
+            },
+            "end": {
+              "line": 1307,
+              "character": 22
+            }
+          },
+          "rule": "reportIncompatibleVariableOverride"
+        }
+      ],
+      "target_matches": {
+        "1899": 1,
+        "1900": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "02c7b9480": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\02c7b9480\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\02c7b9480\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 38,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 12.161
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"is_number\" incorrectly overrides property of same name in class \"Expr\"",
+          "range": {
+            "start": {
+              "line": 310,
+              "character": 4
+            },
+            "end": {
+              "line": 310,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Type \"Literal[True]\" is not assignable to declared type \"property\"\n  \"Literal[True]\" is not assignable to \"property\"",
+          "range": {
+            "start": {
+              "line": 310,
+              "character": 16
+            },
+            "end": {
+              "line": 310,
+              "character": 20
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Basic\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Basic\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Basic\" is not assignable to type \"ConvertibleToInt\"\n      \"Basic\" is not assignable to \"str\"\n      \"Basic\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsIndex\"\n  ...",
+          "range": {
+            "start": {
+              "line": 330,
+              "character": 24
+            },
+            "end": {
+              "line": 330,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Basic\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Basic\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Basic\" is not assignable to type \"ConvertibleToInt\"\n      \"Basic\" is not assignable to \"str\"\n      \"Basic\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsIndex\"",
+          "range": {
+            "start": {
+              "line": 330,
+              "character": 24
+            },
+            "end": {
+              "line": 330,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 363,
+              "character": 19
+            },
+            "end": {
+              "line": 363,
+              "character": 31
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int | NaN | NegativeInfinity | Number\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"int | NaN | NegativeInfinity | Number\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"Number\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 363,
+              "character": 19
+            },
+            "end": {
+              "line": 363,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int | NegativeInfinity\" cannot be assigned to parameter \"stop\" of type \"SupportsIndex\" in function \"__new__\"\n  Type \"int | NegativeInfinity\" is not assignable to type \"SupportsIndex\"\n    \"NegativeInfinity\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present",
+          "range": {
+            "start": {
+              "line": 720,
+              "character": 47
+            },
+            "end": {
+              "line": 720,
+              "character": 50
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"y\" for class \"dmp[Unknown]\"\n  Attribute \"y\" is unknown",
+          "range": {
+            "start": {
+              "line": 806,
+              "character": 21
+            },
+            "end": {
+              "line": 806,
+              "character": 22
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dom\" for class \"Domain[Unknown]\"\n  Attribute \"dom\" is unknown",
+          "range": {
+            "start": {
+              "line": 807,
+              "character": 43
+            },
+            "end": {
+              "line": 807,
+              "character": 46
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"x\" for class \"dmp[Unknown]\"\n  Attribute \"x\" is unknown",
+          "range": {
+            "start": {
+              "line": 809,
+              "character": 23
+            },
+            "end": {
+              "line": 809,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dom\" for class \"Domain[Unknown]\"\n  Attribute \"dom\" is unknown",
+          "range": {
+            "start": {
+              "line": 810,
+              "character": 47
+            },
+            "end": {
+              "line": 810,
+              "character": 50
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 952,
+              "character": 38
+            },
+            "end": {
+              "line": 952,
+              "character": 49
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 952,
+              "character": 51
+            },
+            "end": {
+              "line": 952,
+              "character": 52
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 962,
+              "character": 38
+            },
+            "end": {
+              "line": 962,
+              "character": 40
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 962,
+              "character": 42
+            },
+            "end": {
+              "line": 962,
+              "character": 44
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 33
+            },
+            "end": {
+              "line": 964,
+              "character": 58
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 33
+            },
+            "end": {
+              "line": 964,
+              "character": 58
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 965,
+              "character": 53
+            },
+            "end": {
+              "line": 965,
+              "character": 89
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 965,
+              "character": 53
+            },
+            "end": {
+              "line": 965,
+              "character": 89
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"findroot\" for class \"MPContext\"\n  Attribute \"findroot\" is unknown",
+          "range": {
+            "start": {
+              "line": 969,
+              "character": 30
+            },
+            "end": {
+              "line": 969,
+              "character": 38
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"a\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 986,
+              "character": 32
+            },
+            "end": {
+              "line": 986,
+              "character": 33
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"b\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 986,
+              "character": 45
+            },
+            "end": {
+              "line": 986,
+              "character": 46
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 988,
+              "character": 46
+            },
+            "end": {
+              "line": 988,
+              "character": 57
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"ax\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 26
+            },
+            "end": {
+              "line": 990,
+              "character": 28
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"bx\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 45
+            },
+            "end": {
+              "line": 990,
+              "character": 47
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"ay\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 52
+            },
+            "end": {
+              "line": 990,
+              "character": 54
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"by\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 71
+            },
+            "end": {
+              "line": 990,
+              "character": 73
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Function declaration \"_eval_is_eq\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 1096,
+              "character": 4
+            },
+            "end": {
+              "line": 1096,
+              "character": 15
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int | NegativeInfinity\" and \"Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 1168,
+              "character": 19
+            },
+            "end": {
+              "line": 1168,
+              "character": 27
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 1171,
+              "character": 35
+            },
+            "end": {
+              "line": 1171,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 1176,
+              "character": 35
+            },
+            "end": {
+              "line": 1176,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "No overloads for \"sum\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1189,
+              "character": 23
+            },
+            "end": {
+              "line": 1189,
+              "character": 60
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"map[Basic]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_SupportsSumNoDefaultT@sum]\" in function \"sum\"\n  \"map[Basic]\" is incompatible with protocol \"Iterable[_SupportsSumNoDefaultT@sum]\"\n    Type parameter \"_T_co@Iterable\" is covariant, but \"Basic\" is not a subtype of \"_SupportsSumNoDefaultT@sum\"\n      Type \"Basic\" is not assignable to type \"_SupportsSumWithNoDefaultGiven\"\n        \"Basic\" is incompatible with protocol \"_SupportsSumWithNoDefaultGiven\"\n          \"__add__\" is not present\n          \"__radd__\" is not present",
+          "range": {
+            "start": {
+              "line": 1189,
+              "character": 27
+            },
+            "end": {
+              "line": 1189,
+              "character": 59
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Basic | Unknown | Self@RootSum | Expr\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 1196,
+              "character": 25
+            },
+            "end": {
+              "line": 1196,
+              "character": 31
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int\" cannot be assigned to parameter \"expr\" of type \"Expr\" in function \"together\"\n  \"int\" is not assignable to \"Expr\"",
+          "range": {
+            "start": {
+              "line": 1243,
+              "character": 24
+            },
+            "end": {
+              "line": 1243,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"p_monom\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1279,
+              "character": 30
+            },
+            "end": {
+              "line": 1279,
+              "character": 37
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"q_monom\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1284,
+              "character": 30
+            },
+            "end": {
+              "line": 1284,
+              "character": 37
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"is_commutative\" overrides symbol of same name in class \"Basic\"\n  Type \"property\" is not assignable to type \"bool | None\"\n    \"property\" is not assignable to \"bool\"\n    \"property\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 1307,
+              "character": 8
+            },
+            "end": {
+              "line": 1307,
+              "character": 22
+            }
+          },
+          "rule": "reportIncompatibleVariableOverride"
+        }
+      ],
+      "target_matches": {
+        "1899": 1,
+        "1900": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 38,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 11.883
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"is_number\" incorrectly overrides property of same name in class \"Expr\"",
+          "range": {
+            "start": {
+              "line": 310,
+              "character": 4
+            },
+            "end": {
+              "line": 310,
+              "character": 13
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Type \"Literal[True]\" is not assignable to declared type \"property\"\n  \"Literal[True]\" is not assignable to \"property\"",
+          "range": {
+            "start": {
+              "line": 310,
+              "character": 16
+            },
+            "end": {
+              "line": 310,
+              "character": 20
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Basic\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Basic\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Basic\" is not assignable to type \"ConvertibleToInt\"\n      \"Basic\" is not assignable to \"str\"\n      \"Basic\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsIndex\"\n  ...",
+          "range": {
+            "start": {
+              "line": 330,
+              "character": 24
+            },
+            "end": {
+              "line": 330,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"Unknown | Basic\" cannot be assigned to parameter \"x\" of type \"ConvertibleToInt\" in function \"__new__\"\n  Type \"Unknown | Basic\" is not assignable to type \"ConvertibleToInt\"\n    Type \"Basic\" is not assignable to type \"ConvertibleToInt\"\n      \"Basic\" is not assignable to \"str\"\n      \"Basic\" is incompatible with protocol \"Buffer\"\n        \"__buffer__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsInt\"\n        \"__int__\" is not present\n      \"Basic\" is incompatible with protocol \"SupportsIndex\"",
+          "range": {
+            "start": {
+              "line": 330,
+              "character": 24
+            },
+            "end": {
+              "line": 330,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 363,
+              "character": 19
+            },
+            "end": {
+              "line": 363,
+              "character": 31
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int | NaN | NegativeInfinity | Number\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  Type \"int | NaN | NegativeInfinity | Number\" is not assignable to type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"\n    \"Number\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 363,
+              "character": 19
+            },
+            "end": {
+              "line": 363,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int | NegativeInfinity\" cannot be assigned to parameter \"stop\" of type \"SupportsIndex\" in function \"__new__\"\n  Type \"int | NegativeInfinity\" is not assignable to type \"SupportsIndex\"\n    \"NegativeInfinity\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present",
+          "range": {
+            "start": {
+              "line": 720,
+              "character": 47
+            },
+            "end": {
+              "line": 720,
+              "character": 50
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"y\" for class \"dmp[Unknown]\"\n  Attribute \"y\" is unknown",
+          "range": {
+            "start": {
+              "line": 806,
+              "character": 21
+            },
+            "end": {
+              "line": 806,
+              "character": 22
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dom\" for class \"Domain[Unknown]\"\n  Attribute \"dom\" is unknown",
+          "range": {
+            "start": {
+              "line": 807,
+              "character": 43
+            },
+            "end": {
+              "line": 807,
+              "character": 46
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"x\" for class \"dmp[Unknown]\"\n  Attribute \"x\" is unknown",
+          "range": {
+            "start": {
+              "line": 809,
+              "character": 23
+            },
+            "end": {
+              "line": 809,
+              "character": 24
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"dom\" for class \"Domain[Unknown]\"\n  Attribute \"dom\" is unknown",
+          "range": {
+            "start": {
+              "line": 810,
+              "character": 47
+            },
+            "end": {
+              "line": 810,
+              "character": 50
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 952,
+              "character": 38
+            },
+            "end": {
+              "line": 952,
+              "character": 49
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 952,
+              "character": 51
+            },
+            "end": {
+              "line": 952,
+              "character": 52
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 962,
+              "character": 38
+            },
+            "end": {
+              "line": 962,
+              "character": 40
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 962,
+              "character": 42
+            },
+            "end": {
+              "line": 962,
+              "character": 44
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 33
+            },
+            "end": {
+              "line": 964,
+              "character": 58
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 964,
+              "character": 33
+            },
+            "end": {
+              "line": 964,
+              "character": 58
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 965,
+              "character": 53
+            },
+            "end": {
+              "line": 965,
+              "character": 89
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"imag\" of type \"int\" in function \"__new__\"\n  \"str\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 965,
+              "character": 53
+            },
+            "end": {
+              "line": 965,
+              "character": 89
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"findroot\" for class \"MPContext\"\n  Attribute \"findroot\" is unknown",
+          "range": {
+            "start": {
+              "line": 969,
+              "character": 30
+            },
+            "end": {
+              "line": 969,
+              "character": 38
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"a\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 986,
+              "character": 32
+            },
+            "end": {
+              "line": 986,
+              "character": 33
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"b\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 986,
+              "character": 45
+            },
+            "end": {
+              "line": 986,
+              "character": 46
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"mpf\" cannot be assigned to parameter \"real\" of type \"int\" in function \"__new__\"\n  \"mpf\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 988,
+              "character": 46
+            },
+            "end": {
+              "line": 988,
+              "character": 57
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"ax\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 26
+            },
+            "end": {
+              "line": 990,
+              "character": 28
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"bx\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 45
+            },
+            "end": {
+              "line": 990,
+              "character": 47
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"ay\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 52
+            },
+            "end": {
+              "line": 990,
+              "character": 54
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"by\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 990,
+              "character": 71
+            },
+            "end": {
+              "line": 990,
+              "character": 73
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Function declaration \"_eval_is_eq\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 1096,
+              "character": 4
+            },
+            "end": {
+              "line": 1096,
+              "character": 15
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int | NegativeInfinity\" and \"Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 1168,
+              "character": 19
+            },
+            "end": {
+              "line": 1168,
+              "character": 27
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 1171,
+              "character": 35
+            },
+            "end": {
+              "line": 1171,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"as_independent\" for class \"Basic\"\n  Attribute \"as_independent\" is unknown",
+          "range": {
+            "start": {
+              "line": 1176,
+              "character": 35
+            },
+            "end": {
+              "line": 1176,
+              "character": 49
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "No overloads for \"sum\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 1189,
+              "character": 23
+            },
+            "end": {
+              "line": 1189,
+              "character": 60
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"map[Basic]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[_SupportsSumNoDefaultT@sum]\" in function \"sum\"\n  \"map[Basic]\" is incompatible with protocol \"Iterable[_SupportsSumNoDefaultT@sum]\"\n    Type parameter \"_T_co@Iterable\" is covariant, but \"Basic\" is not a subtype of \"_SupportsSumNoDefaultT@sum\"\n      Type \"Basic\" is not assignable to type \"_SupportsSumWithNoDefaultGiven\"\n        \"Basic\" is incompatible with protocol \"_SupportsSumWithNoDefaultGiven\"\n          \"__add__\" is not present\n          \"__radd__\" is not present",
+          "range": {
+            "start": {
+              "line": 1189,
+              "character": 27
+            },
+            "end": {
+              "line": 1189,
+              "character": 59
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Basic | Unknown | Self@RootSum | Expr\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 1196,
+              "character": 25
+            },
+            "end": {
+              "line": 1196,
+              "character": 31
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "Argument of type \"int\" cannot be assigned to parameter \"expr\" of type \"Expr\" in function \"together\"\n  \"int\" is not assignable to \"Expr\"",
+          "range": {
+            "start": {
+              "line": 1243,
+              "character": 24
+            },
+            "end": {
+              "line": 1243,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"p_monom\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1279,
+              "character": 30
+            },
+            "end": {
+              "line": 1279,
+              "character": 37
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"q_monom\" is possibly unbound",
+          "range": {
+            "start": {
+              "line": 1284,
+              "character": 30
+            },
+            "end": {
+              "line": 1284,
+              "character": 37
+            }
+          },
+          "rule": "reportPossiblyUnboundVariable"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\rootoftools.py",
+          "severity": "error",
+          "message": "\"is_commutative\" overrides symbol of same name in class \"Basic\"\n  Type \"property\" is not assignable to type \"bool | None\"\n    \"property\" is not assignable to \"bool\"\n    \"property\" is not assignable to \"None\"",
+          "range": {
+            "start": {
+              "line": 1307,
+              "character": 8
+            },
+            "end": {
+              "line": 1307,
+              "character": 22
+            }
+          },
+          "rule": "reportIncompatibleVariableOverride"
+        }
+      ],
+      "target_matches": {
+        "1899": 1,
+        "1900": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    }
+  },
+  "parent_to_change": {
+    "removed": 2,
+    "added": 2
+  }
+}

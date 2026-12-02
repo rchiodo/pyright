@@ -1,0 +1,24 @@
+{
+  "ids": [
+    2594,
+    2595
+  ],
+  "verdict": "expected message refinement for witnessed tuple-producing expressions",
+  "all_187_file_overlay_diagnostics_match": true,
+  "full_endpoint_file_multisets_match_sweeps": true,
+  "selected_file_omits_second_target": true,
+  "runtime_observations": 72,
+  "standalone_gradual_precision_loss": "reversed-unknown-minimal-replay.json",
+  "evidence": [
+    "sympy-diophantine-reversed-static.json",
+    "sympy-diophantine-reversed-sweep-summary.json",
+    "sympy-diophantine-reversed-runtime.json",
+    "reversed-unknown-minimal-replay.json"
+  ],
+  "limitations": [
+    "The existing dict-overload and as_independent warnings are not adjudicated.",
+    "The tuple-specific probe reveals Iterator on all versions, so it does not reproduce the original unknown-input transition.",
+    "An untyped list consumer loses a check on the new stub; this is separate from the observed tuple paths and involves Unknown.",
+    "No full-project parent or commit output was saved; original selected-file output omits one target."
+  ]
+}

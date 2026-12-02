@@ -1,0 +1,126 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\diffgeom\\tests\\test_diffgeom.py": "1ce4a067c079f1c4802e80d0fd047443f0d0bedfd63f119062396878de887c33",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\functions\\elementary\\tests\\test_integers.py": "2247e92459f483beb6bc24cd46f05251dc8b9217c0d2a5a6b877799e1a017e13",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\sandbox\\tests\\test_indexed_integrals.py": "6d018d194fb2faa7238b656affd6cebc9f07c8019f2ac2840fd3a6f240e9e42d"
+  },
+  "original_tests": {
+    "test_lie_derivative": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.016,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.012
+    },
+    "test_ceiling": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.498,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.138
+    },
+    "test_indexed_integrals": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.027,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.024
+    }
+  },
+  "events": {
+    "lie_derivative": [
+      {
+        "line": 205,
+        "receiver": {
+          "type": "sympy.diffgeom.diffgeom.LieDerivative",
+          "is_expr": true,
+          "value": "LieDerivative(e_x, TensorProduct(dx, dy))"
+        },
+        "args": [
+          {
+            "type": "sympy.diffgeom.diffgeom.BaseVectorField",
+            "is_expr": true,
+            "value": "e_x"
+          },
+          {
+            "type": "sympy.diffgeom.diffgeom.BaseVectorField",
+            "is_expr": true,
+            "value": "e_y"
+          }
+        ],
+        "result": {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "value": "0"
+        }
+      }
+    ],
+    "intersection": [
+      {
+        "line": 431,
+        "receiver": {
+          "type": "sympy.sets.fancysets.ImageSet",
+          "is_expr": false,
+          "value": "ImageSet(Lambda(n, n + CRootOf(x**5 - x**2 + 1, 0)), Integers)"
+        },
+        "argument": {
+          "type": "sympy.sets.sets.Interval",
+          "is_expr": false,
+          "value": "Interval(-10, 10)"
+        },
+        "result": {
+          "type": "sympy.sets.sets.FiniteSet",
+          "is_expr": false,
+          "value": "{CRootOf(x**5 - x**2 + 1, 0) - 9, CRootOf(x**5 - x**2 + 1, 0) - 8, CRootOf(x**5 - x**2 + 1, 0) - 7, CRootOf(x**5 - x**2 + 1, 0) - 6, CRootOf(x**5 - x**2 + 1, 0) - 5, CRootOf(x**5 - x**2 + 1, 0) - 4, CRootOf(x**5 - x**2 + 1, 0) - 3, CRootOf(x**5 - x**2 + 1, 0) - 2, CRootOf(x**5 - x**2 + 1, 0) - 1, CR"
+        }
+      }
+    ],
+    "division": [
+      {
+        "line": 17,
+        "left": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "A[i]**2*A[j]"
+        },
+        "right": {
+          "type": "builtins.int",
+          "is_expr": false,
+          "value": "2"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "A[i]**2*A[j]/2"
+        }
+      },
+      {
+        "line": 24,
+        "left": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "A[a1]**2*A[a2]"
+        },
+        "right": {
+          "type": "builtins.int",
+          "is_expr": false,
+          "value": "2"
+        },
+        "result": {
+          "type": "sympy.core.mul.Mul",
+          "is_expr": true,
+          "value": "A[a1]**2*A[a2]/2"
+        }
+      }
+    ]
+  },
+  "constructed_controls": {
+    "tuple_division": "unsupported operand type(s) for /: 'Tuple' and 'int'",
+    "single_argument_vector": "BaseVectorField.__call__() takes 2 positional arguments but 3 were given",
+    "scalar_lie_derivative": "'One' object is not callable"
+  },
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test functions are called directly, not through the whole pytest suite.",
+    "Only the instrumented run wraps LieDerivative.__call__, Set.intersect, and Expr.__truediv__ in memory; each calls the original implementation once without reevaluating inputs.",
+    "Constructed controls do not occur at the warned fixed-fixture sites."
+  ]
+}

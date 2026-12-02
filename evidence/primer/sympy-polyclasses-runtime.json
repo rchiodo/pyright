@@ -1,0 +1,174 @@
+{
+  "passing_original_tests": [
+    "test_DMP_functionality"
+  ],
+  "line_hits": {
+    "1671": [
+      {
+        "case": "original_test_DMP_functionality",
+        "original_test_line": 268,
+        "input_level": 1,
+        "domain": "ZZ",
+        "representations": [
+          {
+            "repr": "[[-1], [], [], [5]]",
+            "level": 1,
+            "type": "list"
+          },
+          {
+            "repr": "[[3, 1], [], []]",
+            "level": 1,
+            "type": "list"
+          },
+          {
+            "repr": "[[45, 30, 5]]",
+            "level": 1,
+            "type": "list"
+          }
+        ]
+      },
+      {
+        "case": "constructed_univariate_subresultants",
+        "original_test_line": null,
+        "input_level": 0,
+        "domain": "ZZ",
+        "representations": [
+          {
+            "repr": "[1, 0, -1]",
+            "level": 0,
+            "type": "list"
+          },
+          {
+            "repr": "[1, -1]",
+            "level": 0,
+            "type": "list"
+          }
+        ]
+      },
+      {
+        "case": "constructed_multivariate_subresultants",
+        "original_test_line": null,
+        "input_level": 1,
+        "domain": "QQ",
+        "representations": [
+          {
+            "repr": "[[MPQ(1,1)], [MPQ(1,1), MPQ(0,1)], [MPQ(1,1)]]",
+            "level": 1,
+            "type": "list"
+          },
+          {
+            "repr": "[[MPQ(1,1)], [MPQ(1,1)]]",
+            "level": 1,
+            "type": "list"
+          },
+          {
+            "repr": "[[MPQ(-1,1), MPQ(2,1)]]",
+            "level": 1,
+            "type": "list"
+          }
+        ]
+      }
+    ],
+    "1691": [
+      {
+        "case": "constructed_bivariate_discriminant",
+        "original_test_line": null,
+        "input_level": 1,
+        "domain": "QQ",
+        "returned_representation": {
+          "repr": "[MPQ(1,1), MPQ(0,1), MPQ(-4,1)]",
+          "level": 0,
+          "type": "list"
+        }
+      },
+      {
+        "case": "constructed_trivariate_discriminant",
+        "original_test_line": null,
+        "input_level": 2,
+        "domain": "ZZ",
+        "returned_representation": {
+          "repr": "[[1], [], [-4, 0]]",
+          "level": 1,
+          "type": "list"
+        }
+      }
+    ]
+  },
+  "subresultant_output_representations": [
+    {
+      "case": "original_test_DMP_functionality",
+      "result_representations": [
+        {
+          "repr": "[[-1], [], [], [5]]",
+          "level": 1,
+          "type": "list"
+        },
+        {
+          "repr": "[[3, 1], [], []]",
+          "level": 1,
+          "type": "list"
+        },
+        {
+          "repr": "[[45, 30, 5]]",
+          "level": 1,
+          "type": "list"
+        }
+      ]
+    },
+    {
+      "case": "constructed_univariate_subresultants",
+      "result_representations": [
+        {
+          "repr": "[1, 0, -1]",
+          "level": 0,
+          "type": "list"
+        },
+        {
+          "repr": "[1, -1]",
+          "level": 0,
+          "type": "list"
+        }
+      ]
+    },
+    {
+      "case": "constructed_multivariate_subresultants",
+      "result_representations": [
+        {
+          "repr": "[[MPQ(1,1)], [MPQ(1,1), MPQ(0,1)], [MPQ(1,1)]]",
+          "level": 1,
+          "type": "list"
+        },
+        {
+          "repr": "[[MPQ(1,1)], [MPQ(1,1)]]",
+          "level": 1,
+          "type": "list"
+        },
+        {
+          "repr": "[[MPQ(-1,1), MPQ(2,1)]]",
+          "level": 1,
+          "type": "list"
+        }
+      ]
+    }
+  ],
+  "univariate_discriminant": {
+    "type": "int",
+    "repr": "4",
+    "new_call_reached": false
+  },
+  "valid_univariate_representation_control": {
+    "repr": "[1]",
+    "level": 0,
+    "type": "list"
+  },
+  "invalid_scalar_representation_control": {
+    "error": "TypeError: 'int' object is not iterable"
+  },
+  "scope_and_limits": [
+    "The original test_DMP_functionality runs unchanged and reaches line 1671. It only computes a univariate discriminant and does not reach line 1691.",
+    "Additional level-zero, level-one, and level-two controls are constructed separately. DMP._validate_args checks every recorded dense representation against its actual domain and level.",
+    "The dmp type alias models recursively nested lists and does not encode the scalar-leaf case or correlate level with return type. The runtime examples do not establish that every custom domain satisfies the same behavior.",
+    "_dmp is a runtime identity marker for the valid univariate representation. The scalar passed directly to DMP.new is an intentionally invalid control, not a result observed from the original discriminant branch.",
+    "A generated sympy._version module is injected in memory because the primer fixture checkout lacks it."
+  ]
+}

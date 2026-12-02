@@ -1,0 +1,61 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": "03129991cd6c684a674891426a763f456ee3422513ce09ea53662858fbcf1559",
+  "original_test": {
+    "name": "test_aux_dep",
+    "uninstrumented": "passed",
+    "uninstrumented_seconds": 1.628,
+    "instrumented": "passed",
+    "instrumented_seconds": 1.932
+  },
+  "events": [
+    {
+      "line": 56,
+      "input": {
+        "type": "builtins.zip",
+        "value": "<zip object at 0x000001F9B045BC00>"
+      },
+      "pairs": [
+        {
+          "key": {
+            "type": "None.ua0",
+            "value": "ua0(t)"
+          },
+          "value": {
+            "type": "builtins.float",
+            "value": "0.0"
+          }
+        },
+        {
+          "key": {
+            "type": "None.ua1",
+            "value": "ua1(t)"
+          },
+          "value": {
+            "type": "builtins.float",
+            "value": "0.0"
+          }
+        },
+        {
+          "key": {
+            "type": "None.ua2",
+            "value": "ua2(t)"
+          },
+          "value": {
+            "type": "builtins.float",
+            "value": "0.0"
+          }
+        }
+      ]
+    }
+  ],
+  "constructed_control": {
+    "unhashable_key": "unhashable type: 'list'"
+  },
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test function is called directly, not through the whole pytest suite.",
+    "The test module's dict name is wrapped only in memory for the instrumented run; the wrapper calls builtins.dict once and does not pre-consume the zip.",
+    "The invalid unhashable-key control is constructed, not the exact fixed fixture."
+  ]
+}

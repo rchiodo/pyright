@@ -1,0 +1,2670 @@
+{
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+  "fixture_revision": "0ff57981f78f9bc57f395cd727d258d7288c5411",
+  "versions": {
+    "a28cce407": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            25,
+            418,
+            85,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            675,
+            53,
+            675,
+            94,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to declared type \"DotDimensionNumbers\"\n  \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\"\n    Tuple size mismatch; expected 2 but received indeterminate"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            12,
+            737,
+            64,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to declared type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n  Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n    Type \"_Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            921,
+            53,
+            921,
+            74,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_dot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1189,
+            65,
+            1189,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[None, None, Literal[0], Literal[0]]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[None, None, Literal[0], Literal[0]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1190,
+            65,
+            1190,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal[0], Literal[0], None, None]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[Literal[0], Literal[0], None, None]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1273,
+            55,
+            1273,
+            72,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_spdot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            3,
+            1418,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            39,
+            1419,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1421,
+            53,
+            1421,
+            56,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"max\" for class \"Literal[1]\"\n  Attribute \"max\" is unknown"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            3,
+            1534,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            39,
+            1535,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1650,
+            9,
+            1650,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1669,
+            9,
+            1669,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1683,
+            9,
+            1683,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2623,
+            11,
+            2623,
+            25,
+            "error",
+            "reportAssignmentType",
+            "Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to declared type \"int\"\n  Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2703,
+            7,
+            2703,
+            16,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"transpose\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2719,
+            7,
+            2719,
+            19,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_flatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"tuple[tuple[Array, Array], dict[str, Any]]\"\n    \"tuple[tuple[Array, Array], dict[str, Any]]\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2723,
+            7,
+            2723,
+            21,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_unflatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2728,
+            18,
+            2728,
+            24,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"update\" for class \"MappingProxyType[str, Any]\"\n  Attribute \"update\" is unknown"
+          ]
+        ],
+        "reads": [],
+        "matches_coordinator_complete_multiset": true
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\",{\"bcoo\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\experimental\\\\sparse\\\\bcoo.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-sparse\\\\bcoo-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            25,
+            418,
+            85,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            99,
+            418,
+            106,
+            "information",
+            null,
+            "Type of \"indices\" is \"Unknown | Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            121,
+            418,
+            129,
+            "information",
+            null,
+            "Type of \"sort_ind\" is \"Unknown | Array | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            675,
+            53,
+            675,
+            94,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to declared type \"DotDimensionNumbers\"\n  \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\"\n    Tuple size mismatch; expected 2 but received indeterminate"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            12,
+            737,
+            64,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to declared type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n  Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n    Type \"_Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            78,
+            737,
+            84,
+            "information",
+            null,
+            "Type of \"result\" is \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            921,
+            53,
+            921,
+            74,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_dot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1189,
+            65,
+            1189,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[None, None, Literal[0], Literal[0]]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[None, None, Literal[0], Literal[0]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1190,
+            65,
+            1190,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal[0], Literal[0], None, None]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[Literal[0], Literal[0], None, None]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1273,
+            55,
+            1273,
+            72,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_spdot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            3,
+            1418,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            39,
+            1419,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            91,
+            1419,
+            102,
+            "information",
+            null,
+            "Type of \"indices_out\" is \"Unknown | Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            117,
+            1419,
+            124,
+            "information",
+            null,
+            "Type of \"mapping\" is \"Unknown | Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            139,
+            1419,
+            150,
+            "information",
+            null,
+            "Type of \"nse_batched\" is \"Unknown | Array | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1421,
+            53,
+            1421,
+            56,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"max\" for class \"Literal[1]\"\n  Attribute \"max\" is unknown"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            3,
+            1534,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            39,
+            1535,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            91,
+            1535,
+            102,
+            "information",
+            null,
+            "Type of \"indices_out\" is \"Unknown | Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            117,
+            1535,
+            124,
+            "information",
+            null,
+            "Type of \"mapping\" is \"Unknown | Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            139,
+            1535,
+            150,
+            "information",
+            null,
+            "Type of \"nse_batched\" is \"Unknown | Array | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1650,
+            9,
+            1650,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1669,
+            9,
+            1669,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1683,
+            9,
+            1683,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2623,
+            11,
+            2623,
+            25,
+            "error",
+            "reportAssignmentType",
+            "Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to declared type \"int\"\n  Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2703,
+            7,
+            2703,
+            16,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"transpose\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2719,
+            7,
+            2719,
+            19,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_flatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"tuple[tuple[Array, Array], dict[str, Any]]\"\n    \"tuple[tuple[Array, Array], dict[str, Any]]\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2723,
+            7,
+            2723,
+            21,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_unflatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2728,
+            18,
+            2728,
+            24,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"update\" for class \"MappingProxyType[str, Any]\"\n  Attribute \"update\" is unknown"
+          ]
+        ],
+        "reads": [
+          [
+            {
+              "name": "bcoo",
+              "filename": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+              "target": true,
+              "replaced": true
+            }
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-sparse\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            8,
+            17,
+            8,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            9,
+            31,
+            9,
+            37,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            10,
+            17,
+            10,
+            29,
+            "information",
+            null,
+            "Type of \"index_values\" is \"Unknown | Array\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            11,
+            17,
+            11,
+            26,
+            "information",
+            null,
+            "Type of \"positions\" is \"Unknown | Array | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            16,
+            17,
+            16,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            17,
+            5,
+            17,
+            33,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            17,
+            36,
+            17,
+            42,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            18,
+            17,
+            18,
+            29,
+            "information",
+            null,
+            "Type of \"index_values\" is \"Unknown | Array\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            19,
+            17,
+            19,
+            24,
+            "information",
+            null,
+            "Type of \"inverse\" is \"Unknown | Array\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            20,
+            17,
+            20,
+            22,
+            "information",
+            null,
+            "Type of \"count\" is \"Unknown | Array | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            27,
+            14,
+            27,
+            35,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to declared type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n  Type \"((out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n    Type \"_Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            28,
+            17,
+            28,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\""
+          ]
+        ],
+        "reads": [],
+        "matches_coordinator_complete_multiset": true
+      }
+    },
+    "bd343ad2a": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            25,
+            418,
+            85,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            675,
+            53,
+            675,
+            94,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to declared type \"DotDimensionNumbers\"\n  \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\"\n    Tuple size mismatch; expected 2 but received indeterminate"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            12,
+            737,
+            64,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to declared type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n  Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n    Type \"_Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            921,
+            53,
+            921,
+            74,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_dot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1189,
+            65,
+            1189,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[None, None, Literal[0], Literal[0]]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[None, None, Literal[0], Literal[0]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1190,
+            65,
+            1190,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal[0], Literal[0], None, None]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[Literal[0], Literal[0], None, None]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1273,
+            55,
+            1273,
+            72,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_spdot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            3,
+            1418,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            39,
+            1419,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1421,
+            53,
+            1421,
+            56,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"max\" for class \"Literal[1]\"\n  Attribute \"max\" is unknown"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            3,
+            1534,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            39,
+            1535,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1650,
+            9,
+            1650,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1669,
+            9,
+            1669,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1683,
+            9,
+            1683,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2623,
+            11,
+            2623,
+            25,
+            "error",
+            "reportAssignmentType",
+            "Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to declared type \"int\"\n  Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2703,
+            7,
+            2703,
+            16,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"transpose\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2719,
+            7,
+            2719,
+            19,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_flatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"tuple[tuple[Array, Array], dict[str, Any]]\"\n    \"tuple[tuple[Array, Array], dict[str, Any]]\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2723,
+            7,
+            2723,
+            21,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_unflatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ]
+        ],
+        "reads": [],
+        "matches_coordinator_complete_multiset": true
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\",{\"bcoo\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\experimental\\\\sparse\\\\bcoo.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-sparse\\\\bcoo-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            25,
+            418,
+            85,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            99,
+            418,
+            106,
+            "information",
+            null,
+            "Type of \"indices\" is \"Unknown | Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            121,
+            418,
+            129,
+            "information",
+            null,
+            "Type of \"sort_ind\" is \"Unknown | Array | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            675,
+            53,
+            675,
+            94,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to declared type \"DotDimensionNumbers\"\n  \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\"\n    Tuple size mismatch; expected 2 but received indeterminate"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            12,
+            737,
+            64,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to declared type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n  Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n    Type \"_Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            78,
+            737,
+            84,
+            "information",
+            null,
+            "Type of \"result\" is \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            921,
+            53,
+            921,
+            74,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_dot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1189,
+            65,
+            1189,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[None, None, Literal[0], Literal[0]]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[None, None, Literal[0], Literal[0]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1190,
+            65,
+            1190,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal[0], Literal[0], None, None]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[Literal[0], Literal[0], None, None]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1273,
+            55,
+            1273,
+            72,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_spdot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            3,
+            1418,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            39,
+            1419,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            91,
+            1419,
+            102,
+            "information",
+            null,
+            "Type of \"indices_out\" is \"Unknown | Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            117,
+            1419,
+            124,
+            "information",
+            null,
+            "Type of \"mapping\" is \"Unknown | Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            139,
+            1419,
+            150,
+            "information",
+            null,
+            "Type of \"nse_batched\" is \"Unknown | Array | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1421,
+            53,
+            1421,
+            56,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"max\" for class \"Literal[1]\"\n  Attribute \"max\" is unknown"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            3,
+            1534,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            39,
+            1535,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            91,
+            1535,
+            102,
+            "information",
+            null,
+            "Type of \"indices_out\" is \"Unknown | Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            117,
+            1535,
+            124,
+            "information",
+            null,
+            "Type of \"mapping\" is \"Unknown | Array\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            139,
+            1535,
+            150,
+            "information",
+            null,
+            "Type of \"nse_batched\" is \"Unknown | Array | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1650,
+            9,
+            1650,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1669,
+            9,
+            1669,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1683,
+            9,
+            1683,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2623,
+            11,
+            2623,
+            25,
+            "error",
+            "reportAssignmentType",
+            "Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to declared type \"int\"\n  Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2703,
+            7,
+            2703,
+            16,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"transpose\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2719,
+            7,
+            2719,
+            19,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_flatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"tuple[tuple[Array, Array], dict[str, Any]]\"\n    \"tuple[tuple[Array, Array], dict[str, Any]]\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2723,
+            7,
+            2723,
+            21,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_unflatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ]
+        ],
+        "reads": [
+          [
+            {
+              "name": "bcoo",
+              "filename": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+              "target": true,
+              "replaced": true
+            }
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-sparse\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            8,
+            17,
+            8,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            9,
+            31,
+            9,
+            37,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            10,
+            17,
+            10,
+            29,
+            "information",
+            null,
+            "Type of \"index_values\" is \"Unknown | Array\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            11,
+            17,
+            11,
+            26,
+            "information",
+            null,
+            "Type of \"positions\" is \"Unknown | Array | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            16,
+            17,
+            16,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            17,
+            5,
+            17,
+            33,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Unknown | Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | Literal[1]\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            17,
+            36,
+            17,
+            42,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"Literal[1]\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            18,
+            17,
+            18,
+            29,
+            "information",
+            null,
+            "Type of \"index_values\" is \"Unknown | Array\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            19,
+            17,
+            19,
+            24,
+            "information",
+            null,
+            "Type of \"inverse\" is \"Unknown | Array\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            20,
+            17,
+            20,
+            22,
+            "information",
+            null,
+            "Type of \"count\" is \"Unknown | Array | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            27,
+            14,
+            27,
+            35,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to declared type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n  Type \"((out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array) | _Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n    Type \"_Wrapped[(*args: Unknown), Unknown, (*args: Unknown), Unknown]\" is not assignable to type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            28,
+            17,
+            28,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\""
+          ]
+        ],
+        "reads": [],
+        "matches_coordinator_complete_multiset": true
+      }
+    },
+    "b57fefae2": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            25,
+            418,
+            85,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            675,
+            53,
+            675,
+            94,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to declared type \"DotDimensionNumbers\"\n  \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\"\n    Tuple size mismatch; expected 2 but received indeterminate"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            12,
+            737,
+            64,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to declared type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n  Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n    Type \"_Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            921,
+            53,
+            921,
+            74,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_dot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1189,
+            65,
+            1189,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[None, None, Literal[0], Literal[0]]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[None, None, Literal[0], Literal[0]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1190,
+            65,
+            1190,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal[0], Literal[0], None, None]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[Literal[0], Literal[0], None, None]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1273,
+            55,
+            1273,
+            72,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_spdot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            3,
+            1418,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            39,
+            1419,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1421,
+            53,
+            1421,
+            56,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"max\" for class \"Literal[1]\"\n  Attribute \"max\" is unknown"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            3,
+            1534,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            39,
+            1535,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1650,
+            9,
+            1650,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1669,
+            9,
+            1669,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1683,
+            9,
+            1683,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2623,
+            11,
+            2623,
+            25,
+            "error",
+            "reportAssignmentType",
+            "Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to declared type \"int\"\n  Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2703,
+            7,
+            2703,
+            16,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"transpose\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2719,
+            7,
+            2719,
+            19,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_flatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"tuple[tuple[Array, Array], dict[str, Any]]\"\n    \"tuple[tuple[Array, Array], dict[str, Any]]\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2723,
+            7,
+            2723,
+            21,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_unflatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ]
+        ],
+        "reads": [],
+        "matches_coordinator_complete_multiset": true
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\",{\"bcoo\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\experimental\\\\sparse\\\\bcoo.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-sparse\\\\bcoo-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            25,
+            418,
+            85,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            99,
+            418,
+            106,
+            "information",
+            null,
+            "Type of \"indices\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            121,
+            418,
+            129,
+            "information",
+            null,
+            "Type of \"sort_ind\" is \"Array | Unknown | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            675,
+            53,
+            675,
+            94,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to declared type \"DotDimensionNumbers\"\n  \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\"\n    Tuple size mismatch; expected 2 but received indeterminate"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            12,
+            737,
+            64,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to declared type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n  Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n    Type \"_Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            78,
+            737,
+            84,
+            "information",
+            null,
+            "Type of \"result\" is \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            921,
+            53,
+            921,
+            74,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_dot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1189,
+            65,
+            1189,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[None, None, Literal[0], Literal[0]]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[None, None, Literal[0], Literal[0]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1190,
+            65,
+            1190,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal[0], Literal[0], None, None]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[Literal[0], Literal[0], None, None]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1273,
+            55,
+            1273,
+            72,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_spdot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            3,
+            1418,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            39,
+            1419,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            91,
+            1419,
+            102,
+            "information",
+            null,
+            "Type of \"indices_out\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            117,
+            1419,
+            124,
+            "information",
+            null,
+            "Type of \"mapping\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            139,
+            1419,
+            150,
+            "information",
+            null,
+            "Type of \"nse_batched\" is \"Array | Unknown | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1421,
+            53,
+            1421,
+            56,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"max\" for class \"Literal[1]\"\n  Attribute \"max\" is unknown"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            3,
+            1534,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            39,
+            1535,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            91,
+            1535,
+            102,
+            "information",
+            null,
+            "Type of \"indices_out\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            117,
+            1535,
+            124,
+            "information",
+            null,
+            "Type of \"mapping\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            139,
+            1535,
+            150,
+            "information",
+            null,
+            "Type of \"nse_batched\" is \"Array | Unknown | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1650,
+            9,
+            1650,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1669,
+            9,
+            1669,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1683,
+            9,
+            1683,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2623,
+            11,
+            2623,
+            25,
+            "error",
+            "reportAssignmentType",
+            "Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to declared type \"int\"\n  Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2703,
+            7,
+            2703,
+            16,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"transpose\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2719,
+            7,
+            2719,
+            19,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_flatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"tuple[tuple[Array, Array], dict[str, Any]]\"\n    \"tuple[tuple[Array, Array], dict[str, Any]]\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2723,
+            7,
+            2723,
+            21,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_unflatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ]
+        ],
+        "reads": [
+          [
+            {
+              "name": "bcoo",
+              "filename": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+              "target": true,
+              "replaced": true
+            }
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-sparse\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            8,
+            17,
+            8,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            9,
+            31,
+            9,
+            37,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            10,
+            17,
+            10,
+            29,
+            "information",
+            null,
+            "Type of \"index_values\" is \"Array | Unknown\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            11,
+            17,
+            11,
+            26,
+            "information",
+            null,
+            "Type of \"positions\" is \"Array | Unknown | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            16,
+            17,
+            16,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            17,
+            5,
+            17,
+            33,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            17,
+            36,
+            17,
+            42,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            18,
+            17,
+            18,
+            29,
+            "information",
+            null,
+            "Type of \"index_values\" is \"Array | Unknown\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            19,
+            17,
+            19,
+            24,
+            "information",
+            null,
+            "Type of \"inverse\" is \"Array | Unknown\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            20,
+            17,
+            20,
+            22,
+            "information",
+            null,
+            "Type of \"count\" is \"Array | Unknown | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            27,
+            14,
+            27,
+            35,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array) | _Wrapped[(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array), Array, (*args: Unknown), Array]\" is not assignable to declared type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n  Type \"((out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array) | _Wrapped[(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array), Array, (*args: Unknown), Array]\" is not assignable to type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n    Type \"_Wrapped[(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array), Array, (*args: Unknown), Array]\" is not assignable to type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            28,
+            17,
+            28,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\""
+          ]
+        ],
+        "reads": [],
+        "matches_coordinator_complete_multiset": true
+      }
+    },
+    "2981f9f1c": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            25,
+            418,
+            85,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            675,
+            53,
+            675,
+            94,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to declared type \"DotDimensionNumbers\"\n  \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\"\n    Tuple size mismatch; expected 2 but received indeterminate"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            12,
+            737,
+            64,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to declared type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n  Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n    Type \"_Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            921,
+            53,
+            921,
+            74,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_dot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1189,
+            65,
+            1189,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[None, None, Literal[0], Literal[0]]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[None, None, Literal[0], Literal[0]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1190,
+            65,
+            1190,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal[0], Literal[0], None, None]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[Literal[0], Literal[0], None, None]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1273,
+            55,
+            1273,
+            72,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_spdot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            3,
+            1418,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            39,
+            1419,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1421,
+            53,
+            1421,
+            56,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"max\" for class \"Literal[1]\"\n  Attribute \"max\" is unknown"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            3,
+            1534,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            39,
+            1535,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1650,
+            9,
+            1650,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1669,
+            9,
+            1669,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1683,
+            9,
+            1683,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2623,
+            11,
+            2623,
+            25,
+            "error",
+            "reportAssignmentType",
+            "Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to declared type \"int\"\n  Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2703,
+            7,
+            2703,
+            16,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"transpose\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2719,
+            7,
+            2719,
+            19,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_flatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"tuple[tuple[Array, Array], dict[str, Any]]\"\n    \"tuple[tuple[Array, Array], dict[str, Any]]\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2723,
+            7,
+            2723,
+            21,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_unflatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ]
+        ],
+        "reads": [],
+        "matches_coordinator_complete_multiset": true
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\",{\"bcoo\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\jax\\\\jax\\\\experimental\\\\sparse\\\\bcoo.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\jax-sparse\\\\bcoo-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax",
+          "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            25,
+            418,
+            85,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            99,
+            418,
+            106,
+            "information",
+            null,
+            "Type of \"indices\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            418,
+            121,
+            418,
+            129,
+            "information",
+            null,
+            "Type of \"sort_ind\" is \"Array | Unknown | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            675,
+            53,
+            675,
+            94,
+            "error",
+            "reportAssignmentType",
+            "Type \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to declared type \"DotDimensionNumbers\"\n  \"tuple[tuple[Sequence[int], ...], ...]\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\"\n    Tuple size mismatch; expected 2 but received indeterminate"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            12,
+            737,
+            64,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to declared type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n  Type \"((out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)) | _Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n    Type \"_Wrapped[(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown), Unknown | Array, (*args: Unknown), Unknown | Array]\" is not assignable to type \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            737,
+            78,
+            737,
+            84,
+            "information",
+            null,
+            "Type of \"result\" is \"(out_array: Unknown, lhs_data: Unknown, lhs_indices: Unknown, rhs: Unknown) -> (Unknown | Array)\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            921,
+            53,
+            921,
+            74,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_dot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1189,
+            65,
+            1189,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[None, None, Literal[0], Literal[0]]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[None, None, Literal[0], Literal[0]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1190,
+            65,
+            1190,
+            83,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"tuple[Literal[0], Literal[0], None, None]\" cannot be assigned to parameter \"in_axes\" of type \"int\" in function \"nfold_vmap\"\n  \"tuple[Literal[0], Literal[0], None, None]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1273,
+            55,
+            1273,
+            72,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" cannot be assigned to parameter \"dimension_numbers\" of type \"DotDimensionNumbers\" in function \"_bcoo_spdot_general\"\n  Type \"RaggedDotDimensionNumbers | tuple[tuple[tuple[Any, ...] | Sequence[int], tuple[Any, ...] | Sequence[int]], tuple[tuple[Unknown | None, *tuple[Any, ...]] | tuple[Any, ...] | Sequence[int], tuple[Unknown, *tuple[Any, ...]] | Sequence[int] | tuple[Any, ...]]]\" is not assignable to type \"DotDimensionNumbers\"\n    \"RaggedDotDimensionNumbers\" is not assignable to \"tuple[tuple[Sequence[int], Sequence[int]], tuple[Sequence[int], Sequence[int]]]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            3,
+            1418,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1418,
+            39,
+            1419,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            91,
+            1419,
+            102,
+            "information",
+            null,
+            "Type of \"indices_out\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            117,
+            1419,
+            124,
+            "information",
+            null,
+            "Type of \"mapping\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1419,
+            139,
+            1419,
+            150,
+            "information",
+            null,
+            "Type of \"nse_batched\" is \"Array | Unknown | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1421,
+            53,
+            1421,
+            56,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"max\" for class \"Literal[1]\"\n  Attribute \"max\" is unknown"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            3,
+            1534,
+            36,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1534,
+            39,
+            1535,
+            77,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            91,
+            1535,
+            102,
+            "information",
+            null,
+            "Type of \"indices_out\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            117,
+            1535,
+            124,
+            "information",
+            null,
+            "Type of \"mapping\" is \"Array | Unknown\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1535,
+            139,
+            1535,
+            150,
+            "information",
+            null,
+            "Type of \"nse_batched\" is \"Array | Unknown | Literal[1]\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1650,
+            9,
+            1650,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1669,
+            9,
+            1669,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            1683,
+            9,
+            1683,
+            16,
+            "error",
+            "reportRedeclaration",
+            "Function declaration \"_update\" is obscured by a declaration of the same name"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2623,
+            11,
+            2623,
+            25,
+            "error",
+            "reportAssignmentType",
+            "Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to declared type \"int\"\n  Type \"Any | NDArray[Any] | TypedNdArray\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"int\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2703,
+            7,
+            2703,
+            16,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"transpose\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2719,
+            7,
+            2719,
+            19,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_flatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"tuple[tuple[Array, Array], dict[str, Any]]\"\n    \"tuple[tuple[Array, Array], dict[str, Any]]\" is not assignable to \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+            2723,
+            7,
+            2723,
+            21,
+            "error",
+            "reportIncompatibleMethodOverride",
+            "Method \"tree_unflatten\" overrides class \"JAXSparse\" in an incompatible manner\n  Return type mismatch: base method returns type \"None\", override returns type \"BCOO\"\n    \"BCOO\" is not assignable to \"None\""
+          ]
+        ],
+        "reads": [
+          [
+            {
+              "name": "bcoo",
+              "filename": "q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py",
+              "target": true,
+              "replaced": true
+            }
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-sparse\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            8,
+            17,
+            8,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            9,
+            31,
+            9,
+            37,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            10,
+            17,
+            10,
+            29,
+            "information",
+            null,
+            "Type of \"index_values\" is \"Array | Unknown\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            11,
+            17,
+            11,
+            26,
+            "information",
+            null,
+            "Type of \"positions\" is \"Array | Unknown | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            16,
+            17,
+            16,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            17,
+            5,
+            17,
+            33,
+            "error",
+            "reportAssignmentType",
+            "Expression with type \"Array | tuple[Array, *tuple[Array, ...], Literal[1]] | tuple[Array, *tuple[Array, ...], Array] | tuple[Array, Array] | tuple[*tuple[Array, ...], Array] | tuple[Array, ...] | int\" cannot be assigned to target tuple\n  Type \"tuple[Array, Array]\" is incompatible with target tuple\n    Tuple size mismatch; expected 3 but received 2"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            17,
+            36,
+            17,
+            42,
+            "error",
+            "reportGeneralTypeIssues",
+            "\"int\" is not iterable\n  \"__iter__\" method not defined"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            18,
+            17,
+            18,
+            29,
+            "information",
+            null,
+            "Type of \"index_values\" is \"Array | Unknown\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            19,
+            17,
+            19,
+            24,
+            "information",
+            null,
+            "Type of \"inverse\" is \"Array | Unknown\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            20,
+            17,
+            20,
+            22,
+            "information",
+            null,
+            "Type of \"count\" is \"Array | Unknown | Literal[1]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            27,
+            14,
+            27,
+            35,
+            "error",
+            "reportAssignmentType",
+            "Type \"((out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array) | _Wrapped[(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array), Array, (*args: Unknown), Array]\" is not assignable to declared type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n  Type \"((out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array) | _Wrapped[(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array), Array, (*args: Unknown), Array]\" is not assignable to type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n    Type \"_Wrapped[(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array), Array, (*args: Unknown), Array]\" is not assignable to type \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\"\n      Missing keyword parameter \"out_array\"\n      Missing keyword parameter \"lhs_data\"\n      Missing keyword parameter \"lhs_indices\"\n      Missing keyword parameter \"rhs\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax_sparse_probe.py",
+            28,
+            17,
+            28,
+            23,
+            "information",
+            null,
+            "Type of \"result\" is \"(out_array: Array, lhs_data: Array, lhs_indices: Array, rhs: Array) -> Array\""
+          ]
+        ],
+        "reads": [],
+        "matches_coordinator_complete_multiset": true
+      }
+    }
+  }
+}

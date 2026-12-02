@@ -1,0 +1,32 @@
+{
+  "expression_precision_ids": [
+    2560
+  ],
+  "dictionary_value_precision_ids": [
+    2573,
+    2575,
+    2577,
+    2579
+  ],
+  "dictionary_key_precision_ids": [
+    2574,
+    2576,
+    2578,
+    2580
+  ],
+  "first_line_delta": {
+    "added": 9,
+    "removed": 9
+  },
+  "original_fixture_return_types": {
+    "Pow": 4,
+    "Mul": 4
+  },
+  "recursive_assignment_witness_count": 64,
+  "limitations": [
+    "All eight dictionary-attribute warnings already existed and are false for these fixed calls; their regression classification is the changed inferred-type precision, not a new warning.",
+    "The assignment warning already existed; its message loses expression precision and selects a dictionary explanation although the recursive call leaves dict=False.",
+    "The non-Expr Basic assignment witness uses SymPy's deprecated non-Expr Mul argument.",
+    "The consumer false-negative probes use dict=True; they demonstrate the underlying inference loss but are not additional primer records or runtime paths of the eight fixed calls."
+  ]
+}

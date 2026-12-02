@@ -1,0 +1,97 @@
+{
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\openlibrary",
+  "revision": "95e21d7884d8498b233565426182c6811ae526b9",
+  "status": "",
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "C:\\Users\\rchiodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+  "fixture_required_python": ">=3.14.5,<3.14.6",
+  "utils_source": "Q:\\src\\primer-cmp\\base\\projects\\openlibrary\\openlibrary\\catalog\\utils\\__init__.py",
+  "pydantic_version": "2.13.4",
+  "stubbed_import": "web module; no tested function calls it",
+  "extracted_source": "Q:\\src\\primer-cmp\\base\\projects\\openlibrary\\openlibrary\\catalog\\add_book\\load_book.py",
+  "server_lookup": "find_entity returns None, matching new_import fixture",
+  "original_cases_untraced": 18,
+  "original_cases_traced": 18,
+  "visits": {
+    "load_book.py:251:name": 11,
+    "load_book.py:251:personal_name": 2,
+    "load_book.py:251:entity_type": 4,
+    "load_book.py:251:title": 1,
+    "__init__.py:113:birth_date": 16,
+    "__init__.py:115:birth_date": 10,
+    "__init__.py:113:death_date": 13,
+    "__init__.py:115:death_date": 7,
+    "__init__.py:113:date": 12
+  },
+  "optional_key_combinations": 256,
+  "mutating_dict_controls": {
+    "contains_mutates_author": {
+      "type": "KeyError",
+      "message": "'birth_date'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\openlibrary\\openlibrary\\catalog\\utils\\__init__.py",
+      "line": 115,
+      "column": 12,
+      "end_column": 16
+    },
+    "getitem_mutates_author": {
+      "type": "KeyError",
+      "message": "'birth_date'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\openlibrary\\openlibrary\\catalog\\utils\\__init__.py",
+      "line": 115,
+      "column": 28,
+      "end_column": 32
+    },
+    "contains_mutates_import": {
+      "type": "KeyError",
+      "message": "'title'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\openlibrary\\openlibrary\\catalog\\add_book\\load_book.py",
+      "line": 251,
+      "column": 20,
+      "end_column": 43
+    },
+    "contains_mutates_cast_author": {
+      "type": "KeyError",
+      "message": "'birth_date'",
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\openlibrary\\openlibrary\\catalog\\utils\\__init__.py",
+      "line": 113,
+      "column": 26,
+      "end_column": 30
+    }
+  },
+  "implicit_explicit_controls": {
+    "index_syntax": {
+      "type": "KeyError",
+      "message": "'birth_date'",
+      "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\openlibrary_typed_dict_probe.py",
+      "line": 28,
+      "column": 25,
+      "end_column": 36
+    },
+    "explicit_getitem": {
+      "type": "KeyError",
+      "message": "'birth_date'",
+      "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\openlibrary_typed_dict_probe.py",
+      "line": 41,
+      "column": 25,
+      "end_column": 36
+    },
+    "membership_syntax": {
+      "type": "KeyError",
+      "message": "'birth_date'",
+      "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\openlibrary_typed_dict_probe.py",
+      "line": 34,
+      "column": 25,
+      "end_column": 36
+    },
+    "explicit_contains": {
+      "type": "KeyError",
+      "message": "'birth_date'",
+      "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\openlibrary_typed_dict_probe.py",
+      "line": 48,
+      "column": 25,
+      "end_column": 36
+    }
+  },
+  "probe_sha256": "cd63db670c2476695ffab04bd5b8f4a09e9b913489d704e2e21779319daef01d",
+  "limitations": "Original utility functions run from the checked-out module, with its unrelated web import stubbed. Selected conversion functions and unchanged test bodies run as source-extracted ASTs with server lookup faked. Tests execute on Python 3.14.3, not the declared 3.14.5. Mutating dict subclasses are deliberately constructed adversarial controls, not evidence that normal Open Library database records mutate another input during membership or lookup."
+}

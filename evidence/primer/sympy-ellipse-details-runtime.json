@@ -1,0 +1,85 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "sympy_version": "0+local",
+  "original_test_outcomes": {
+    "test_ellipse_geom": "passed",
+    "test_reflect": "passed"
+  },
+  "test_durations_seconds": {
+    "test_ellipse_geom": 4.98399999999674,
+    "test_reflect": 0.6869999999762513
+  },
+  "observations": {
+    "1676": [
+      {
+        "type": "list",
+        "is_list": true,
+        "element_types": [
+          "Point2D"
+        ]
+      }
+    ],
+    "1677": [
+      {
+        "type": "list",
+        "is_list": true,
+        "element_types": [
+          "Point2D"
+        ]
+      }
+    ],
+    "1678": [
+      {
+        "type": "Triangle",
+        "has_area": true
+      }
+    ],
+    "1679": [
+      {
+        "type": "Ellipse",
+        "has_area": true
+      }
+    ],
+    "1680": [
+      {
+        "type": "Ellipse",
+        "has_area": true
+      }
+    ]
+  },
+  "controls": {
+    "same_ellipse": {
+      "type": "Ellipse",
+      "iteration": "TypeError: 'Ellipse' object is not iterable"
+    },
+    "same_circle": {
+      "type": "Circle",
+      "iteration": "TypeError: 'Circle' object is not iterable"
+    },
+    "ellipse_line_intersection": {
+      "type": "list",
+      "elements": 2
+    },
+    "degenerate_zero_radius_ellipse": "Point2D",
+    "degenerate_one_radius_ellipse": "Segment2D",
+    "point_reflection_area": "AttributeError: 'Point2D' object has no attribute 'area'",
+    "degenerate_reflections": {
+      "ellipse_horizontal": {
+        "type": "Point2D",
+        "area": "AttributeError: 'Point2D' object has no attribute 'area'"
+      },
+      "ellipse_vertical": {
+        "type": "Point2D",
+        "area": "AttributeError: 'Point2D' object has no attribute 'area'"
+      },
+      "triangle_horizontal": {
+        "type": "Point2D",
+        "area": "AttributeError: 'Point2D' object has no attribute 'area'"
+      }
+    },
+    "segment_reflection": {
+      "type": "Segment2D",
+      "area": "AttributeError: 'Segment2D' object has no attribute 'area'"
+    }
+  }
+}

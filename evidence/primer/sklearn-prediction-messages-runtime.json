@@ -1,0 +1,110 @@
+{
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jax-py313-runtime\\Scripts\\python.exe",
+  "numpy": "2.4.6",
+  "scipy": "1.18.1",
+  "project_revision": "abeaec0274dc2ed9a0a2dbd78a148613ce1fb413",
+  "project_status": "",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\neural_network\\tests\\test_mlp.py": "cafed3d698f76371dd2efd2deff96a2b6e421ceb598248f8166a4a3abced8b0f",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\svm\\tests\\test_svm.py": "4aa04c4f55983d9ecd4c2f0101dce1f632acde95371a8524ad6663f03a00a8cb",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\neural_network\\_multilayer_perceptron.py": "2e1bdb9c8b6a7f5161986103543103615220bd80c8400f5408733d4fc9da487d",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\neural_network\\_base.py": "6e9e19dd3c6716dcc7ed58a70e1f4602ecb00a1ab2cf736884898b2f2986f638",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\preprocessing\\_label.py": "3546da12ad0ce9cf5a4b28e70f771c332cc2752bc4bb11a560d9add570ad26f3",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\multiclass.py": "033fad9e4ce4abe7a25e007df5608102ab048198c4cf8c87d1bc9158656e1ee7",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\utils\\extmath.py": "69490b49d07743b5f14e151030a2f9fc926c6867f955574416a6899ab639bf14",
+    "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\datasets\\data\\digits.csv.gz": "09f66e6debdee2cd2b5ae59e0d6abbb73fc2b0e0185d2e1957e9ebb51e23aa22"
+  },
+  "events": [
+    {
+      "case": "test_sparse_matrices[csr_matrix]",
+      "line": 660,
+      "types": [
+        "numpy.ndarray",
+        "numpy.ndarray"
+      ],
+      "dtypes": [
+        "int64",
+        "int64"
+      ],
+      "shapes": [
+        [
+          50
+        ],
+        [
+          50
+        ]
+      ],
+      "equal": true
+    },
+    {
+      "case": "test_sparse_matrices[csr_array]",
+      "line": 660,
+      "types": [
+        "numpy.ndarray",
+        "numpy.ndarray"
+      ],
+      "dtypes": [
+        "int64",
+        "int64"
+      ],
+      "shapes": [
+        [
+          50
+        ],
+        [
+          50
+        ]
+      ],
+      "equal": true
+    },
+    {
+      "case": "test_decision_function_shape_two_class",
+      "line": 1203,
+      "classes": 2,
+      "type": "numpy.ndarray",
+      "dtype": "int64",
+      "shape": [
+        60
+      ]
+    },
+    {
+      "case": "test_decision_function_shape_two_class",
+      "line": 1203,
+      "classes": 2,
+      "type": "numpy.ndarray",
+      "dtype": "int64",
+      "shape": [
+        60
+      ]
+    },
+    {
+      "case": "test_decision_function_shape_two_class",
+      "line": 1203,
+      "classes": 3,
+      "type": "numpy.ndarray",
+      "dtype": "int64",
+      "shape": [
+        60
+      ]
+    },
+    {
+      "case": "test_decision_function_shape_two_class",
+      "line": 1203,
+      "classes": 3,
+      "type": "numpy.ndarray",
+      "dtype": "int64",
+      "shape": [
+        60
+      ]
+    }
+  ],
+  "limitations": [
+    "Original test bodies and prediction, conversion, activation and sparse-dot methods were extracted; decorators and the pytest harness were not run.",
+    "MLP fitting, SVC/NuSVC fitting and one-vs-rest fitting were replaced with deterministic synthetic model state; no original estimator fit ran.",
+    "The digits dataset is original, but its binary filtering and MinMax scaling are reproduced with NumPy rather than the original dataset loader and scaler.",
+    "make_blobs uses synthetic random data with the original shapes and class counts, not the original generator.",
+    "Namespace selection, input validation and fitted-state checks are substituted.",
+    "Python, NumPy and SciPy runtime versions differ from primer's static-analysis environment."
+  ]
+}

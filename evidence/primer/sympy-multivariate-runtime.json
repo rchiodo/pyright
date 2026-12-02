@@ -1,0 +1,94 @@
+{
+  "passing_original_test": "test_multivariate_expectation",
+  "line_hits": {
+    "65": 1,
+    "49": 1,
+    "50": 1,
+    "51": 1,
+    "61": 1
+  },
+  "observations": {
+    "65": [
+      {
+        "expr": {
+          "type": "ExpectationMatrix",
+          "value": "ExpectationMatrix(A2*Matrix([\n[     1, j*normal2],\n[normal,         0]])*B2*X2)",
+          "is_expectation_matrix": true
+        }
+      },
+      {
+        "rhs_expectation": {
+          "type": "ExpectationMatrix",
+          "value": "ExpectationMatrix(Matrix([\n[     1, j*normal2],\n[normal,         0]])*B2*X2)",
+          "is_expectation_matrix": true
+        }
+      }
+    ],
+    "49": [
+      {
+        "expr": {
+          "type": "ExpectationMatrix",
+          "value": "ExpectationMatrix(X)",
+          "is_expectation_matrix": true
+        }
+      }
+    ],
+    "50": [
+      {
+        "expr": {
+          "type": "ExpectationMatrix",
+          "value": "ExpectationMatrix(X)",
+          "is_expectation_matrix": true
+        }
+      }
+    ],
+    "51": [
+      {
+        "expr": {
+          "type": "ExpectationMatrix",
+          "value": "ExpectationMatrix(X)",
+          "is_expectation_matrix": true
+        }
+      }
+    ],
+    "61": [
+      {
+        "expr": {
+          "type": "ExpectationMatrix",
+          "value": "ExpectationMatrix(Matrix([\n[     1, j*normal2],\n[normal,         0]])*X2)",
+          "is_expectation_matrix": true
+        }
+      }
+    ]
+  },
+  "right_operand_consumer": {
+    "type": "ExpectationMatrix",
+    "shape": [
+      "2",
+      "1"
+    ],
+    "rows": "2",
+    "cols": "1",
+    "as_explicit_error": "NotImplementedError: Indexing not implemented for ExpectationMatrix"
+  },
+  "generic_factory_controls": {
+    "scalar_expectation_type": "Expectation",
+    "scalar_missing_shape_rows_cols": true,
+    "expectation_matrix_basic_type": "Basic",
+    "basic_missing_expand": true,
+    "matrix_times_basic": {
+      "type": "MatMul",
+      "render_error": "AttributeError: 'Basic' object has no attribute 'as_coeff_Mul'",
+      "warning_types": [
+        "SymPyDeprecationWarning",
+        "SymPyDeprecationWarning"
+      ]
+    }
+  },
+  "scope_and_limits": [
+    "The original matrix test's actual values are ExpectationMatrix instances and all six diagnostic expressions execute successfully. A scalar Expectation lacks matrix dimensions, while passing Basic() directly to ExpectationMatrix yields Basic() without expand. MatrixSymbol multiplication by that Basic returns MatMul with a SymPyDeprecationWarning, but rendering that result fails with AttributeError.",
+    "The Basic() input is not a documented random matrix expression, and the scalar Expectation is not an input used at the test's matrix sites. These generic controls explain possible broad alternatives but do not show they are reachable for the concrete test calls.",
+    "The additional matrix consumer's shape, rows, and cols work, but its as_explicit() call raises NotImplementedError and is not used as a passing consumer witness.",
+    "The generated sympy._version module is injected in memory because the primer fixture checkout lacks it."
+  ]
+}

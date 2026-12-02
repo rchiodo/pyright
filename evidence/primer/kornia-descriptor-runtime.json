@@ -1,0 +1,90 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "fixture_revision": "6650da51d96d7a2468be7d78e865e8bbba937b36",
+  "source_sha256": {
+    "kornia\\constants.py": "0ffe132ae6e38072de9f8a43642b12fda47b5ff2a2dfaf6a11ccd6c3c8f8b271",
+    "kornia\\augmentation\\container\\ops.py": "95f12c6e271a05ac3698b57e45ecb2a901e5f0522d9ec37570ab9cd3c4a4a9d2",
+    "kornia\\augmentation\\container\\augment.py": "d9d9cfc3ffb5ef9fd6df740985010e07c88d341e0cd22834b32a42ba1b08d6a1"
+  },
+  "stand_ins": "Source-extracted methods, enum and descriptor; fake torch.Tensor, module hierarchy, argument preprocessing, module lookup, matrix update and shape batching. No real torch or Kornia import.",
+  "forward_nonempty": {
+    "outcome": "returned",
+    "returned_tensor": true,
+    "events": [
+      {
+        "line": 897,
+        "keys": [
+          "IMAGE"
+        ]
+      }
+    ]
+  },
+  "inverse_nonempty": {
+    "outcome": "returned",
+    "returned_tensor": true,
+    "events": [
+      {
+        "line": 599,
+        "keys": [
+          "IMAGE"
+        ]
+      },
+      {
+        "line": 603,
+        "keys": [
+          "IMAGE"
+        ]
+      }
+    ]
+  },
+  "forward_empty": {
+    "outcome": "raised",
+    "error": "ValueError",
+    "message": "nn.Sequential ops needs data keys to be able to process.",
+    "events": []
+  },
+  "inverse_empty": {
+    "outcome": "raised",
+    "error": "TypeError",
+    "message": "object of type 'NoneType' has no len()",
+    "events": []
+  },
+  "forward_mutating_module": {
+    "outcome": "raised",
+    "error": "TypeError",
+    "message": "object of type 'NoneType' has no len()",
+    "events": [
+      {
+        "line": 897,
+        "keys": null
+      }
+    ]
+  },
+  "inverse_mutating_module": {
+    "outcome": "raised",
+    "error": "TypeError",
+    "message": "object of type 'NoneType' has no len()",
+    "events": [
+      {
+        "line": 599,
+        "keys": null
+      }
+    ]
+  },
+  "inverse_mutating_parameter_list": {
+    "outcome": "raised",
+    "error": "TypeError",
+    "message": "'NoneType' object is not iterable",
+    "events": [
+      {
+        "line": 603,
+        "keys": null
+      }
+    ]
+  },
+  "minimal_empty": {
+    "error": "TypeError",
+    "line": 61,
+    "message": "object of type 'NoneType' has no len()"
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "source_sha256": "5e14763e7fb6b37e679253686d001ad25f87f38d73138e56731c1a354ed4985c",
+  "test_sha256": "62fc84521d8bea2b3c6b2426f011371f4ce5c0c75fc97aa8a968dc34919a9b7f",
+  "tests": [
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\tests\\test_solveset.py::test_nonlinsolve_radical",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\tests\\test_solveset.py::test_nonlinsolve_using_substitution",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\tests\\test_solveset.py::test_nonlinsolve_complex"
+  ],
+  "pytest_exit_code": 0,
+  "events": [
+    {
+      "case": "original_tests",
+      "keys_type": "builtins.list",
+      "solution_set_type": "sympy.sets.sets.FiniteSet",
+      "keys": [
+        "x",
+        "y",
+        "z"
+      ],
+      "solutions": [
+        {
+          "type": "sympy.core.containers.Tuple",
+          "is_sympy_tuple": true,
+          "elements": [
+            "-z - 1",
+            "1",
+            "z"
+          ],
+          "pairs": [
+            [
+              "x",
+              "-z - 1"
+            ],
+            [
+              "y",
+              "1"
+            ],
+            [
+              "z",
+              "z"
+            ]
+          ]
+        },
+        {
+          "type": "sympy.core.containers.Tuple",
+          "is_sympy_tuple": true,
+          "elements": [
+            "1 - z",
+            "1",
+            "z"
+          ],
+          "pairs": [
+            [
+              "x",
+              "1 - z"
+            ],
+            [
+              "y",
+              "1"
+            ],
+            [
+              "z",
+              "z"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "radical_and_free",
+      "keys_type": "builtins.list",
+      "solution_set_type": "sympy.sets.sets.FiniteSet",
+      "keys": [
+        "x",
+        "y",
+        "z"
+      ],
+      "solutions": [
+        {
+          "type": "sympy.core.containers.Tuple",
+          "is_sympy_tuple": true,
+          "elements": [
+            "-z - 1",
+            "1",
+            "z"
+          ],
+          "pairs": [
+            [
+              "x",
+              "-z - 1"
+            ],
+            [
+              "y",
+              "1"
+            ],
+            [
+              "z",
+              "z"
+            ]
+          ]
+        },
+        {
+          "type": "sympy.core.containers.Tuple",
+          "is_sympy_tuple": true,
+          "elements": [
+            "1 - z",
+            "1",
+            "z"
+          ],
+          "pairs": [
+            [
+              "x",
+              "1 - z"
+            ],
+            [
+              "y",
+              "1"
+            ],
+            [
+              "z",
+              "z"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "case": "radical_and_exponential",
+      "keys_type": "builtins.list",
+      "solution_set_type": "sympy.sets.sets.FiniteSet",
+      "keys": [
+        "x",
+        "y"
+      ],
+      "solutions": [
+        {
+          "type": "sympy.core.containers.Tuple",
+          "is_sympy_tuple": true,
+          "elements": [
+            "0",
+            "0"
+          ],
+          "pairs": [
+            [
+              "x",
+              "0"
+            ],
+            [
+              "y",
+              "0"
+            ]
+          ]
+        },
+        {
+          "type": "sympy.core.containers.Tuple",
+          "is_sympy_tuple": true,
+          "elements": [
+            "ImageSet(Lambda(_n, sqrt(2)*sqrt(pi)*sqrt(_n*I)), Integers)",
+            "ImageSet(Lambda(_n, 2*_n*I*pi), Integers)"
+          ],
+          "pairs": [
+            [
+              "x",
+              "ImageSet(Lambda(_n, sqrt(2)*sqrt(pi)*sqrt(_n*I)), Integers)"
+            ],
+            [
+              "y",
+              "ImageSet(Lambda(_n, 2*_n*I*pi), Integers)"
+            ]
+          ]
+        },
+        {
+          "type": "sympy.core.containers.Tuple",
+          "is_sympy_tuple": true,
+          "elements": [
+            "ImageSet(Lambda(_n, -sqrt(2)*sqrt(pi)*sqrt(_n*I)), Integers)",
+            "ImageSet(Lambda(_n, 2*_n*I*pi), Integers)"
+          ],
+          "pairs": [
+            [
+              "x",
+              "ImageSet(Lambda(_n, -sqrt(2)*sqrt(pi)*sqrt(_n*I)), Integers)"
+            ],
+            [
+              "y",
+              "ImageSet(Lambda(_n, 2*_n*I*pi), Integers)"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "constructed": {
+    "radical_and_free": {
+      "type": "sympy.sets.sets.FiniteSet",
+      "value": "{(1 - z, 1, z)}"
+    },
+    "radical_and_exponential": {
+      "exception": "builtins.AttributeError",
+      "message": "'ImageSet' object has no attribute 'as_coeff_Mul'"
+    }
+  },
+  "limits": [
+    "Only selected original tests and constructed examples ran.",
+    "A synthetic version module supplies missing generated metadata.",
+    "Successful witnessed solutions do not establish all custom-input behavior."
+  ]
+}

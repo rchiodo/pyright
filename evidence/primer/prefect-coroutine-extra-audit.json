@@ -1,0 +1,129 @@
+{
+  "expected_ids": [
+    850,
+    852,
+    876,
+    877,
+    878,
+    879,
+    903,
+    904
+  ],
+  "diagnostic_detail_regression_ids": [
+    908
+  ],
+  "identities": {
+    "850": {
+      "proj": "prefect",
+      "file": "src/integrations/prefect-dbt/prefect_dbt/core/_hooks.py",
+      "line": 177,
+      "col": 38,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Argument of type \"Awaitable[Any]\" cannot be assigned to parameter \"coroutine\" of type \"Coroutine[Any, Any, R@run_coro_as_sync]\" in function \"run_coro_as_sync\"\n  \"Awaitable[Any]\" is not assignable to \"Coroutine[Any, Any, R@run_coro_as_sync]\"",
+      "new": "Argument of type \"Awaitable[Any]\" cannot be assigned to parameter \"coroutine\" of type \"Coroutine[Any, Any, R@run_coro_as_sync]\" in function \"run_coro_as_sync\"\n  \"Awaitable[Any]\" is incompatible with protocol \"Coroutine[Any, Any, R@run_coro_as_sync]\"\n    \"send\" is not present\n    \"throw\" is not present\n    \"close\" is not present"
+    },
+    "852": {
+      "proj": "prefect",
+      "file": "src/integrations/prefect-dbt/prefect_dbt/core/_orchestrator.py",
+      "line": 1528,
+      "col": 37,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Argument of type \"Awaitable[Any]\" cannot be assigned to parameter \"coroutine\" of type \"Coroutine[Any, Any, R@run_coro_as_sync]\" in function \"run_coro_as_sync\"\n  \"Awaitable[Any]\" is not assignable to \"Coroutine[Any, Any, R@run_coro_as_sync]\"",
+      "new": "Argument of type \"Awaitable[Any]\" cannot be assigned to parameter \"coroutine\" of type \"Coroutine[Any, Any, R@run_coro_as_sync]\" in function \"run_coro_as_sync\"\n  \"Awaitable[Any]\" is incompatible with protocol \"Coroutine[Any, Any, R@run_coro_as_sync]\"\n    \"send\" is not present\n    \"throw\" is not present\n    \"close\" is not present"
+    },
+    "876": {
+      "proj": "prefect",
+      "file": "src/prefect/flow_engine.py",
+      "line": 1458,
+      "col": 31,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Function with declared return type \"R@FlowRunEngine | Coroutine[Any, Any, R@FlowRunEngine]\" must return value on all code paths\n  Type \"None\" is not assignable to type \"R@FlowRunEngine | Coroutine[Any, Any, R@FlowRunEngine]\"\n    Type \"None\" is not assignable to type \"R@FlowRunEngine\"\n    \"None\" is not assignable to \"Coroutine[Any, Any, R@FlowRunEngine]\"",
+      "new": "Function with declared return type \"R@FlowRunEngine | Coroutine[Any, Any, R@FlowRunEngine]\" must return value on all code paths\n  Type \"None\" is not assignable to type \"R@FlowRunEngine | Coroutine[Any, Any, R@FlowRunEngine]\"\n    Type \"None\" is not assignable to type \"R@FlowRunEngine\"\n    \"None\" is incompatible with protocol \"Coroutine[Any, Any, R@FlowRunEngine]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n      \"__await__\" is not present"
+    },
+    "877": {
+      "proj": "prefect",
+      "file": "src/prefect/flow_engine.py",
+      "line": 2315,
+      "col": 16,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Type \"R@AsyncFlowRunEngine | Unknown\" is not assignable to return type \"Coroutine[Any, Any, R@AsyncFlowRunEngine]\"\n  Type \"object* | Unknown\" is not assignable to type \"Coroutine[Any, Any, R@AsyncFlowRunEngine]\"\n    \"object*\" is not assignable to \"Coroutine[Any, Any, R@AsyncFlowRunEngine]\"",
+      "new": "Type \"R@AsyncFlowRunEngine | Unknown\" is not assignable to return type \"Coroutine[Any, Any, R@AsyncFlowRunEngine]\"\n  Type \"object* | Unknown\" is not assignable to type \"Coroutine[Any, Any, R@AsyncFlowRunEngine]\"\n    \"object*\" is incompatible with protocol \"Coroutine[Any, Any, R@AsyncFlowRunEngine]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n      \"__await__\" is not present"
+    },
+    "878": {
+      "proj": "prefect",
+      "file": "src/prefect/flows.py",
+      "line": 2011,
+      "col": 38,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Argument of type \"R@Flow\" cannot be assigned to parameter \"coroutine\" of type \"Coroutine[Any, Any, R@run_coro_as_sync]\" in function \"run_coro_as_sync\"\n  \"object*\" is not assignable to \"Coroutine[Any, Any, R@run_coro_as_sync]\"",
+      "new": "Argument of type \"R@Flow\" cannot be assigned to parameter \"coroutine\" of type \"Coroutine[Any, Any, R@run_coro_as_sync]\" in function \"run_coro_as_sync\"\n  \"object*\" is incompatible with protocol \"Coroutine[Any, Any, R@run_coro_as_sync]\"\n    \"send\" is not present\n    \"throw\" is not present\n    \"close\" is not present\n    \"__await__\" is not present"
+    },
+    "879": {
+      "proj": "prefect",
+      "file": "src/prefect/flows.py",
+      "line": 2123,
+      "col": 38,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Argument of type \"R@Flow\" cannot be assigned to parameter \"coroutine\" of type \"Coroutine[Any, Any, R@run_coro_as_sync]\" in function \"run_coro_as_sync\"\n  \"object*\" is not assignable to \"Coroutine[Any, Any, R@run_coro_as_sync]\"",
+      "new": "Argument of type \"R@Flow\" cannot be assigned to parameter \"coroutine\" of type \"Coroutine[Any, Any, R@run_coro_as_sync]\" in function \"run_coro_as_sync\"\n  \"object*\" is incompatible with protocol \"Coroutine[Any, Any, R@run_coro_as_sync]\"\n    \"send\" is not present\n    \"throw\" is not present\n    \"close\" is not present\n    \"__await__\" is not present"
+    },
+    "903": {
+      "proj": "prefect",
+      "file": "src/prefect/task_engine.py",
+      "line": 2040,
+      "col": 16,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Type \"AsyncGenerator[Any, None]\" is not assignable to return type \"R@run_task | State[Any] | Coroutine[Any, Any, R@run_task | State[Any] | None] | None\"\n  Type \"AsyncGenerator[Any, None]\" is not assignable to type \"R@run_task | State[Any] | Coroutine[Any, Any, R@run_task | State[Any] | None] | None\"\n    Type \"AsyncGenerator[Any, None]\" is not assignable to type \"R@run_task\"\n    \"AsyncGenerator[Any, None]\" is not assignable to \"Coroutine[Any, Any, R@run_task | State[Any] | None]\"\n    \"AsyncGenerator[Any, None]\" is not assignable to \"State[Any]\"\n    \"AsyncGenerator[Any, None]\" is not assignable to \"None\"",
+      "new": "Type \"AsyncGenerator[Any, None]\" is not assignable to return type \"R@run_task | State[Any] | Coroutine[Any, Any, R@run_task | State[Any] | None] | None\"\n  Type \"AsyncGenerator[Any, None]\" is not assignable to type \"R@run_task | State[Any] | Coroutine[Any, Any, R@run_task | State[Any] | None] | None\"\n    Type \"AsyncGenerator[Any, None]\" is not assignable to type \"R@run_task\"\n    \"AsyncGenerator[Any, None]\" is incompatible with protocol \"Coroutine[Any, Any, R@run_task | State[Any] | None]\"\n      \"send\" is not present\n      \"throw\" is not present\n      \"close\" is not present\n      \"__await__\" is not present\n    \"AsyncGenerator[Any, None]\" is not assignable to \"State[Any]\"\n  ..."
+    },
+    "904": {
+      "proj": "prefect",
+      "file": "src/prefect/task_engine.py",
+      "line": 2042,
+      "col": 16,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Type \"Generator[Any, None, None]\" is not assignable to return type \"R@run_task | State[Any] | Coroutine[Any, Any, R@run_task | State[Any] | None] | None\"\n  Type \"Generator[Any, None, None]\" is not assignable to type \"R@run_task | State[Any] | Coroutine[Any, Any, R@run_task | State[Any] | None] | None\"\n    Type \"Generator[Any, None, None]\" is not assignable to type \"R@run_task\"\n    \"Generator[Any, None, None]\" is not assignable to \"Coroutine[Any, Any, R@run_task | State[Any] | None]\"\n    \"Generator[Any, None, None]\" is not assignable to \"State[Any]\"\n    \"Generator[Any, None, None]\" is not assignable to \"None\"",
+      "new": "Type \"Generator[Any, None, None]\" is not assignable to return type \"R@run_task | State[Any] | Coroutine[Any, Any, R@run_task | State[Any] | None] | None\"\n  Type \"Generator[Any, None, None]\" is not assignable to type \"R@run_task | State[Any] | Coroutine[Any, Any, R@run_task | State[Any] | None] | None\"\n    Type \"Generator[Any, None, None]\" is not assignable to type \"R@run_task\"\n    \"Generator[Any, None, None]\" is incompatible with protocol \"Coroutine[Any, Any, R@run_task | State[Any] | None]\"\n      \"__await__\" is not present\n    \"Generator[Any, None, None]\" is not assignable to \"State[Any]\"\n    \"Generator[Any, None, None]\" is not assignable to \"None\""
+    },
+    "908": {
+      "proj": "prefect",
+      "file": "src/prefect/tasks.py",
+      "line": 1211,
+      "col": 9,
+      "attr": "1d83ed0d0",
+      "kind": "changed",
+      "old": "Overloaded implementation is not consistent with signature of overload 5\n  Function return type \"State[T@__call__]\" is incompatible with type \"Coroutine[Any, Any, T@__call__] | State[Coroutine[Any, Any, T@__call__]] | None\"\n    Type \"State[T@__call__]\" is not assignable to type \"Coroutine[Any, Any, T@__call__] | State[Coroutine[Any, Any, T@__call__]] | None\"\n      \"State[T@__call__]\" is not assignable to \"Coroutine[Any, Any, T@__call__]\"\n      \"State[T@__call__]\" is not assignable to \"State[Coroutine[Any, Any, T@__call__]]\"\n        Type parameter \"R@State\" is invariant, but \"T@__call__\" is not the same as \"Coroutine[Any, Any, T@__call__]\"\n      \"State[T@__call__]\" is not assignable to \"None\"",
+      "new": "Overloaded implementation is not consistent with signature of overload 5\n  Function return type \"State[T@__call__]\" is incompatible with type \"Coroutine[Any, Any, T@__call__] | State[Coroutine[Any, Any, T@__call__]] | None\"\n    Type \"State[T@__call__]\" is not assignable to type \"Coroutine[Any, Any, T@__call__] | State[Coroutine[Any, Any, T@__call__]] | None\"\n      \"State[T@__call__]\" is incompatible with protocol \"Coroutine[Any, Any, T@__call__]\"\n        \"send\" is not present\n        \"throw\" is not present\n        \"close\" is not present\n        \"__await__\" is not present\n      \"State[T@__call__]\" is not assignable to \"State[Coroutine[Any, Any, T@__call__]]\""
+    }
+  },
+  "first_line_added": 0,
+  "first_line_removed": 0,
+  "versions": [
+    "a28cce407",
+    "fe14a8e05",
+    "1d83ed0d0",
+    "2981f9f1c"
+  ],
+  "fixture_revision": "6bc6ba28868ca67d99d42329361fbda60cdbe85a",
+  "selected_file_count": 6,
+  "replay": "prefect-coroutine-extra-replay.json",
+  "probe": "prefect_coroutine_extra_probe.py",
+  "runtime_script": "prefect_coroutine_extra_runtime.py",
+  "minimal_repro": "prefect_overload_detail_repro.py",
+  "limit_replay": "prefect-coroutine-extra-limit-replay.json",
+  "limitations": [
+    "The eight expected verdicts judge the changed Coroutine explanations, not every pre-existing project warning.",
+    "ID 903's extra protocol details replace a None-branch detail and the diagnostic signals truncation with an ellipsis.",
+    "ID 908 is a diagnostic-explanation regression only: the top-level overload error remains correct.",
+    "The selected-file replays cover six source files, not all of Prefect.",
+    "Runtime controls are standard-library examples, not executions of the original Prefect methods."
+  ]
+}

@@ -1,0 +1,671 @@
+{
+  "records": [
+    {
+      "proj": "sympy",
+      "kind": "changed",
+      "file": "sympy/polys/numberfields/tests/test_utilities.py",
+      "line": 38,
+      "col": 21,
+      "old_rule": "reportOperatorIssue",
+      "new_rule": "reportOperatorIssue",
+      "old": "Operator \"%\" not supported for types \"dmp[_T@dmp]\" and \"Literal[7]\"",
+      "new": "Operator \"%\" not supported for types \"dmp[Unknown]\" and \"Literal[7]\"",
+      "old_sev": "error",
+      "new_sev": "error",
+      "id": 1851
+    },
+    {
+      "proj": "sympy",
+      "kind": "changed",
+      "file": "sympy/polys/polyclasses.py",
+      "line": 1631,
+      "col": 29,
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "old": "Argument of type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | _dmp2[Er@DMP_Python]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | _dmp2[Er@DMP_Python]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+      "new": "Argument of type \"_dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | list[Any | Unknown] | dmp[Er@DMP_Python]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"_dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | list[Any | Unknown] | dmp[Er@DMP_Python]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+      "old_sev": "error",
+      "new_sev": "error",
+      "id": 1854
+    },
+    {
+      "proj": "sympy",
+      "kind": "changed",
+      "file": "sympy/polys/polyclasses.py",
+      "line": 1795,
+      "col": 22,
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "old": "Argument of type \"dup[Unknown] | Unknown | _dmp2[Er@DMP_Python] | dmp[Unknown] | dmp[Er@IPolys]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | Unknown | _dmp2[Er@DMP_Python] | dmp[Unknown] | dmp[Er@IPolys]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+      "new": "Argument of type \"dup[Unknown] | _dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | dmp[Unknown] | dmp[Er@DMP_Python]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | _dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | dmp[Unknown] | dmp[Er@DMP_Python]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+      "old_sev": "error",
+      "new_sev": "error",
+      "id": 1861
+    },
+    {
+      "proj": "sympy",
+      "kind": "changed",
+      "file": "sympy/polys/polyclasses.py",
+      "line": 1805,
+      "col": 25,
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "old": "Argument of type \"dup[MPZ] | dup[Unknown] | Unknown\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[MPZ] | dup[Unknown] | Unknown\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[MPZ]\" is not assignable to \"list[dmp]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+      "new": "Argument of type \"dup[MPZ] | dup[Er@DMP_Python] | Unknown\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[MPZ] | dup[Er@DMP_Python] | Unknown\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+      "old_sev": "error",
+      "new_sev": "error",
+      "id": 1862
+    },
+    {
+      "proj": "sympy",
+      "kind": "changed",
+      "file": "sympy/polys/polyclasses.py",
+      "line": 1815,
+      "col": 25,
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "old": "Argument of type \"dup[Unknown] | Unknown | dmp[Er@IPolys]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | Unknown | dmp[Er@IPolys]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+      "new": "Argument of type \"dup[Er@DMP_Python] | dup[MPZ] | dmp[Er@DMP_Python] | Unknown\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Er@DMP_Python] | dup[MPZ] | dmp[Er@DMP_Python] | Unknown\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+      "old_sev": "error",
+      "new_sev": "error",
+      "id": 1863
+    }
+  ],
+  "snapshots": {
+    "a28cce407": {
+      "focused_output": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\sympy.json",
+      "full_output": "Q:\\src\\primer-cmp\\full\\a28cce407\\sympy.json",
+      "full_and_focused_targets_match": true,
+      "messages": {
+        "1851": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\numberfields\\tests\\test_utilities.py",
+            "severity": "error",
+            "message": "Operator \"%\" not supported for types \"dmp[_T@dmp]\" and \"Literal[7]\"",
+            "range": {
+              "start": {
+                "line": 37,
+                "character": 20
+              },
+              "end": {
+                "line": 37,
+                "character": 25
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ],
+        "1854": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | _dmp2[Er@DMP_Python]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | _dmp2[Er@DMP_Python]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1630,
+                "character": 28
+              },
+              "end": {
+                "line": 1630,
+                "character": 29
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1861": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Unknown] | Unknown | _dmp2[Er@DMP_Python] | dmp[Unknown] | dmp[Er@IPolys]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | Unknown | _dmp2[Er@DMP_Python] | dmp[Unknown] | dmp[Er@IPolys]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1794,
+                "character": 21
+              },
+              "end": {
+                "line": 1794,
+                "character": 55
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1862": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[MPZ] | dup[Unknown] | Unknown\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[MPZ] | dup[Unknown] | Unknown\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[MPZ]\" is not assignable to \"list[dmp]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1804,
+                "character": 24
+              },
+              "end": {
+                "line": 1804,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1863": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Unknown] | Unknown | dmp[Er@IPolys]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | Unknown | dmp[Er@IPolys]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1814,
+                "character": 24
+              },
+              "end": {
+                "line": 1814,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      }
+    },
+    "81d8253e1": {
+      "focused_output": "Q:\\src\\primer-cmp\\sweep\\81d8253e1\\sympy.json",
+      "full_output": null,
+      "full_and_focused_targets_match": null,
+      "messages": {
+        "1851": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\numberfields\\tests\\test_utilities.py",
+            "severity": "error",
+            "message": "Operator \"%\" not supported for types \"dmp\" and \"Literal[7]\"",
+            "range": {
+              "start": {
+                "line": 37,
+                "character": 20
+              },
+              "end": {
+                "line": 37,
+                "character": 25
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ],
+        "1854": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | _dmp2[Er@DMP_Python]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | _dmp2[Er@DMP_Python]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1630,
+                "character": 28
+              },
+              "end": {
+                "line": 1630,
+                "character": 29
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1861": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Unknown] | Unknown | _dmp2[Er@DMP_Python] | dmp[Unknown] | dmp[Er@IPolys]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | Unknown | _dmp2[Er@DMP_Python] | dmp[Unknown] | dmp[Er@IPolys]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1794,
+                "character": 21
+              },
+              "end": {
+                "line": 1794,
+                "character": 55
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1862": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[MPZ] | dup[Unknown] | Unknown\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[MPZ] | dup[Unknown] | Unknown\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[MPZ]\" is not assignable to \"list[dmp]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1804,
+                "character": 24
+              },
+              "end": {
+                "line": 1804,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1863": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Unknown] | Unknown | dmp[Er@IPolys]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | Unknown | dmp[Er@IPolys]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"builtins.list\" is not assignable to \"builtins.list\"\n      Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1814,
+                "character": 24
+              },
+              "end": {
+                "line": 1814,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      }
+    },
+    "02c7b9480": {
+      "focused_output": "Q:\\src\\primer-cmp\\sweep\\02c7b9480\\sympy.json",
+      "full_output": null,
+      "full_and_focused_targets_match": null,
+      "messages": {
+        "1851": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\numberfields\\tests\\test_utilities.py",
+            "severity": "error",
+            "message": "Operator \"%\" not supported for types \"dmp[Unknown]\" and \"Literal[7]\"",
+            "range": {
+              "start": {
+                "line": 37,
+                "character": 20
+              },
+              "end": {
+                "line": 37,
+                "character": 25
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ],
+        "1854": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | _dmp2[Er@DMP_Python]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | _dmp2[Er@DMP_Python]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[dmp[Er@IPolys]]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"dmp[Er@IPolys]\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1630,
+                "character": 28
+              },
+              "end": {
+                "line": 1630,
+                "character": 29
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1861": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Unknown] | Unknown | _dmp2[Er@DMP_Python] | dmp[Unknown] | dmp[Er@IPolys]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | Unknown | _dmp2[Er@DMP_Python] | dmp[Unknown] | dmp[Er@IPolys]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[dmp[Er@IPolys]]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"dmp[Er@IPolys]\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1794,
+                "character": 21
+              },
+              "end": {
+                "line": 1794,
+                "character": 55
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1862": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[MPZ] | dup[Unknown] | Unknown\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[MPZ] | dup[Unknown] | Unknown\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[MPZ]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1804,
+                "character": 24
+              },
+              "end": {
+                "line": 1804,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1863": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Unknown] | Unknown | dmp[Er@IPolys]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | Unknown | dmp[Er@IPolys]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[dmp[Er@IPolys]]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"dmp[Er@IPolys]\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1814,
+                "character": 24
+              },
+              "end": {
+                "line": 1814,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      }
+    },
+    "bd343ad2a": {
+      "focused_output": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\sympy.json",
+      "full_output": "Q:\\src\\primer-cmp\\full\\bd343ad2a\\sympy.json",
+      "full_and_focused_targets_match": true,
+      "messages": {
+        "1851": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\numberfields\\tests\\test_utilities.py",
+            "severity": "error",
+            "message": "Operator \"%\" not supported for types \"dmp[Unknown]\" and \"Literal[7]\"",
+            "range": {
+              "start": {
+                "line": 37,
+                "character": 20
+              },
+              "end": {
+                "line": 37,
+                "character": 25
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ],
+        "1854": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | _dmp2[Er@DMP_Python]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"Unknown | dup[Unknown] | dmp[Er@IPolys] | _dmp2[Er@DMP_Python]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[dmp[Er@IPolys]]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"dmp[Er@IPolys]\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1630,
+                "character": 28
+              },
+              "end": {
+                "line": 1630,
+                "character": 29
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1861": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Unknown] | Unknown | _dmp2[Er@DMP_Python] | dmp[Unknown] | dmp[Er@IPolys]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | Unknown | _dmp2[Er@DMP_Python] | dmp[Unknown] | dmp[Er@IPolys]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[dmp[Er@IPolys]]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"dmp[Er@IPolys]\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1794,
+                "character": 21
+              },
+              "end": {
+                "line": 1794,
+                "character": 55
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1862": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[MPZ] | dup[Unknown] | Unknown\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[MPZ] | dup[Unknown] | Unknown\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[MPZ]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"MPZ\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1804,
+                "character": 24
+              },
+              "end": {
+                "line": 1804,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1863": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Unknown] | Unknown | dmp[Er@IPolys]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | Unknown | dmp[Er@IPolys]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[dmp[Er@IPolys]]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"dmp[Er@IPolys]\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1814,
+                "character": 24
+              },
+              "end": {
+                "line": 1814,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      }
+    },
+    "b57fefae2": {
+      "focused_output": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\sympy.json",
+      "full_output": "Q:\\src\\primer-cmp\\full\\b57fefae2\\sympy.json",
+      "full_and_focused_targets_match": true,
+      "messages": {
+        "1851": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\numberfields\\tests\\test_utilities.py",
+            "severity": "error",
+            "message": "Operator \"%\" not supported for types \"dmp[Unknown]\" and \"Literal[7]\"",
+            "range": {
+              "start": {
+                "line": 37,
+                "character": 20
+              },
+              "end": {
+                "line": 37,
+                "character": 25
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ],
+        "1854": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"_dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | list[Any | Unknown] | dmp[Er@DMP_Python]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"_dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | list[Any | Unknown] | dmp[Er@DMP_Python]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1630,
+                "character": 28
+              },
+              "end": {
+                "line": 1630,
+                "character": 29
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1861": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Unknown] | _dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | dmp[Unknown] | dmp[Er@DMP_Python]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | _dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | dmp[Unknown] | dmp[Er@DMP_Python]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1794,
+                "character": 21
+              },
+              "end": {
+                "line": 1794,
+                "character": 55
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1862": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[MPZ] | dup[Er@DMP_Python] | Unknown\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[MPZ] | dup[Er@DMP_Python] | Unknown\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1804,
+                "character": 24
+              },
+              "end": {
+                "line": 1804,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1863": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Er@DMP_Python] | dup[MPZ] | dmp[Er@DMP_Python] | Unknown\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Er@DMP_Python] | dup[MPZ] | dmp[Er@DMP_Python] | Unknown\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1814,
+                "character": 24
+              },
+              "end": {
+                "line": 1814,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      }
+    },
+    "2981f9f1c": {
+      "focused_output": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\sympy.json",
+      "full_output": "Q:\\src\\primer-cmp\\full\\2981f9f1c\\sympy.json",
+      "full_and_focused_targets_match": true,
+      "messages": {
+        "1851": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\numberfields\\tests\\test_utilities.py",
+            "severity": "error",
+            "message": "Operator \"%\" not supported for types \"dmp[Unknown]\" and \"Literal[7]\"",
+            "range": {
+              "start": {
+                "line": 37,
+                "character": 20
+              },
+              "end": {
+                "line": 37,
+                "character": 25
+              }
+            },
+            "rule": "reportOperatorIssue"
+          }
+        ],
+        "1854": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"_dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | list[Any | Unknown] | dmp[Er@DMP_Python]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"_dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | list[Any | Unknown] | dmp[Er@DMP_Python]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1630,
+                "character": 28
+              },
+              "end": {
+                "line": 1630,
+                "character": 29
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1861": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Unknown] | _dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | dmp[Unknown] | dmp[Er@DMP_Python]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Unknown] | _dmp2[Er@DMP_Python] | dup[Er@DMP_Python] | dmp[Unknown] | dmp[Er@DMP_Python]\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1794,
+                "character": 21
+              },
+              "end": {
+                "line": 1794,
+                "character": 55
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1862": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[MPZ] | dup[Er@DMP_Python] | Unknown\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[MPZ] | dup[Er@DMP_Python] | Unknown\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1804,
+                "character": 24
+              },
+              "end": {
+                "line": 1804,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "1863": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py",
+            "severity": "error",
+            "message": "Argument of type \"dup[Er@DMP_Python] | dup[MPZ] | dmp[Er@DMP_Python] | Unknown\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP_Python]\" in function \"per\"\n  Type \"dup[Er@DMP_Python] | dup[MPZ] | dmp[Er@DMP_Python] | Unknown\" is not assignable to type \"dmp[Er@DMP_Python]\"\n    \"list[Er@DMP_Python]\" is not assignable to \"list[dmp[Er@DMP_Python]]\"\n      Type parameter \"_T@list\" is invariant, but \"Er@DMP_Python\" is not the same as \"dmp[Er@DMP_Python]\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant",
+            "range": {
+              "start": {
+                "line": 1814,
+                "character": 24
+              },
+              "end": {
+                "line": 1814,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      }
+    }
+  },
+  "runtime_evidence": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-polynomial-messages-runtime.json",
+  "runtime_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_polynomial_messages_runtime.py",
+  "static_controls": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-polynomial-messages-controls-replay.json",
+  "static_controls_source": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_polynomial_messages_controls.py",
+  "original_file_type_reveals": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-polynomial-messages-overlay-replay.json",
+  "observations": [
+    "All five existing diagnostics remain. Only their message details differ.",
+    "Five selected original tests passed; the coefficient test observed built-in integers and all 28 observed polynomial representations passed DMP._validate_args for their actual domain and level.",
+    "Original tests observed levels 0 and 2; constructed instances additionally observed level 1.",
+    "The original scalar-leaf representation is valid at runtime and _dmp is an identity marker; a scalar used in place of a representation raises TypeError.",
+    "In all six static controls direct dup[int] and an invalid scalar are rejected by per, a marked flat list is accepted, and modulo on dmp[int] is rejected."
+  ],
+  "suggested_classification": "Bounded expected message refinements for these original sites; do not infer general safety for arbitrary custom domains or claim the existing warnings were fixed."
+}

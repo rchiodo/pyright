@@ -1,0 +1,146 @@
+{
+  "groups": {
+    "relational": {
+      "ids": [
+        1655,
+        1656,
+        1657,
+        1658
+      ],
+      "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\relational.py",
+      "source_sha256": "2388862f42b4bdbace73799475d6141dc983768e2a3888743875987f445f1ecc",
+      "scopes": {
+        "a28cce407": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 3,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "1655": 0,
+            "1656": 0,
+            "1657": 1,
+            "1658": 0
+          }
+        },
+        "bd343ad2a": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 3,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "1655": 0,
+            "1656": 0,
+            "1657": 1,
+            "1658": 0
+          }
+        },
+        "b57fefae2": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 0,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "1655": 1,
+            "1656": 1,
+            "1657": 0,
+            "1658": 1
+          }
+        },
+        "2981f9f1c": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 0,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "1655": 1,
+            "1656": 1,
+            "1657": 0,
+            "1658": 1
+          }
+        }
+      },
+      "exact_parent_commit_targets_confirmed": true
+    },
+    "fu": {
+      "ids": [
+        2547,
+        2548,
+        2549,
+        2550
+      ],
+      "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\fu.py",
+      "source_sha256": "1bc4e90d8ef64122e85a6589f5e877f97cc94fec92874b324a105faaf7b8eb29",
+      "scopes": {
+        "a28cce407": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 0,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "2547": 1,
+            "2548": 1,
+            "2549": 1,
+            "2550": 1
+          }
+        },
+        "bd343ad2a": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 0,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "2547": 1,
+            "2548": 1,
+            "2549": 1,
+            "2550": 1
+          }
+        },
+        "b57fefae2": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 0,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "2547": 1,
+            "2548": 1,
+            "2549": 1,
+            "2550": 1
+          }
+        },
+        "2981f9f1c": {
+          "full_equals_sweep": true,
+          "sweep_missing_from_selected": 0,
+          "selected_extra_over_sweep": 0,
+          "selected_targets": {
+            "2547": 1,
+            "2548": 1,
+            "2549": 1,
+            "2550": 1
+          }
+        }
+      },
+      "exact_parent_commit_targets_confirmed": true
+    }
+  },
+  "expected_ids": [
+    1657
+  ],
+  "regression_ids": [
+    1655,
+    1656,
+    1658
+  ],
+  "undetermined_ids": [
+    2547,
+    2548,
+    2549,
+    2550
+  ],
+  "parent_commit_relationship_confirmed": true,
+  "relational_overlay_matches_after_known_column_shifts": true,
+  "relational_original_tests_and_numeric_witnesses": true,
+  "relational_minimal_reproduced_on_four_builds": true,
+  "fu_coordinator_runtime_replayed_exactly": true,
+  "fu_factor_probe_replayed_on_four_builds": true,
+  "limitations": [
+    "Relational selected-file release/parent omit the three old Basic messages present in both full and sweep snapshots.",
+    "The 1988 runtime witness uses constructed Expr subclasses; the four original tests and fifteen numeric pairs did not reach that branch.",
+    "SymPy's pre-existing sympify(int) overload accepts bool statically yet returns SymPy Boolean at runtime; incorrect message details are not evidence that Pyright should ignore the annotation.",
+    "The line-1988 declared bool | None return also excludes the observed SymPy Boolean, independently of the incorrect Integer detail.",
+    "The fu diagnostics retain a separate Unknown union alternative; observed non-integer exponents do not by themselves prove that the specific int alternative must cover them.",
+    "Original tests were called directly on Python 3.11.15 with an in-memory SymPy version shim, not run as the whole pytest suite."
+  ]
+}

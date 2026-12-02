@@ -1,0 +1,102 @@
+{
+  "passing_original_tests": [
+    "test_valued_canon_bp_swapaxes",
+    "test_issue_10972_TensMul_data",
+    "test_TensMul_data"
+  ],
+  "line_hits": {
+    "1793": 1,
+    "1762": 1,
+    "1796": 1,
+    "1701": 16,
+    "1707": 64
+  },
+  "actual_values": {
+    "1793": [
+      {
+        "canonical_result": {
+          "type": "TensMul",
+          "value": "F(\\mu, L_0)*F(\\nu, L_1)*u(-L_0)*u(-L_1)"
+        }
+      }
+    ],
+    "1762": [
+      {
+        "property_result": {
+          "type": "ImmutableDenseNDimArray",
+          "value": "[[0, 0], [0, 2]]"
+        }
+      },
+      {
+        "property_result": {
+          "type": "ImmutableDenseNDimArray",
+          "value": "[[0, 0], [0, 1]]"
+        }
+      }
+    ],
+    "1796": [
+      {
+        "property_result": {
+          "type": "ImmutableDenseNDimArray",
+          "value": "[[0, 0, 0, 0], [0, E_x**2, E_x*E_y, E_x*E_z], [0, E_x*E_y, E_y**2, E_y*E_z], [0, E_x*E_z, E_y*E_z, E_z**2]]"
+        }
+      }
+    ],
+    "1701": [
+      {
+        "canonical_result": {
+          "type": "TensMul",
+          "value": "A(i0)*A(i1)"
+        }
+      }
+    ],
+    "1707": [
+      {
+        "canonical_result": {
+          "type": "TensMul",
+          "value": "A(i1)*B(i2)*B(i0)"
+        }
+      }
+    ]
+  },
+  "supported_union_alternatives": {
+    "indexed_times_two": {
+      "type": "Mul",
+      "value": "2*z[0]"
+    },
+    "indexed_negated": {
+      "type": "Mul",
+      "value": "-z[0]"
+    },
+    "dense_times_two": {
+      "type": "ImmutableDenseNDimArray",
+      "value": "[4, 6]"
+    },
+    "dense_negated": {
+      "type": "ImmutableDenseNDimArray",
+      "value": "[-2, -3]"
+    }
+  },
+  "type_relationships": {
+    "indexed_is_basic": true,
+    "dense_is_ndim_array": true,
+    "dense_is_dense_ndim_array": true,
+    "one_is_expr": true
+  },
+  "one_member_controls": {
+    "index": "TypeError: 'One' object is not subscriptable",
+    "data": "AttributeError: 'One' object has no attribute 'data'"
+  },
+  "unset_tensor_data": {
+    "data": null,
+    "errors": {
+      "multiply": "TypeError: unsupported operand type(s) for *: 'int' and 'NoneType'",
+      "negate": "TypeError: bad operand type for unary -: 'NoneType'"
+    }
+  },
+  "one_component_free_canonicalization_attempt": "AttributeError: 'One' object has no attribute 'components'",
+  "scope_and_limits": [
+    "The traced original tests pass and each target line is executed. Values are observed for these fixed fixture inputs, not for all values the unannotated tensor methods can return.",
+    "The One controls establish only that One lacks these members, not that any of the three original canonicalization calls can return One."
+  ]
+}

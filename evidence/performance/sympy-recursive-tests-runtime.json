@@ -1,0 +1,101 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "ground_integer": {
+    "type": "builtins.int",
+    "value": "1"
+  },
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_densearith.py": "34b6fed9faac18cd785fb29f485e2fbbb202548b93c653e8635f886b8635efaa",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyclasses.py": "d74d9a84827999c846d02ea2e97e07477d777a2b8a5907c397b633762276a4b8"
+  },
+  "original_tests": {
+    "dense": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.0,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.0
+    },
+    "classes": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 0.026,
+      "instrumented": "passed",
+      "instrumented_seconds": 0.022
+    }
+  },
+  "events": {
+    "multiplications": [
+      {
+        "line": 1086,
+        "left": {
+          "type": "builtins.list",
+          "value": "[[1], [2]]"
+        },
+        "right": {
+          "type": "builtins.list",
+          "value": "[[7], [5], [4], [3]]"
+        },
+        "level": 1,
+        "domain": {
+          "type": "sympy.polys.domains.integerring.IntegerRing",
+          "value": "ZZ"
+        },
+        "result": {
+          "type": "builtins.list",
+          "value": "[[7], [19], [14], [11], [6]]"
+        }
+      },
+      {
+        "line": 1086,
+        "left": {
+          "type": "builtins.list",
+          "value": "[[1], [2], [3]]"
+        },
+        "right": {
+          "type": "builtins.list",
+          "value": "[[7], [19], [14], [11], [6]]"
+        },
+        "level": 1,
+        "domain": {
+          "type": "sympy.polys.domains.integerring.IntegerRing",
+          "value": "ZZ"
+        },
+        "result": {
+          "type": "builtins.list",
+          "value": "[[7], [33], [73], [96], [70], [45], [18]]"
+        }
+      }
+    ],
+    "constructor": [
+      {
+        "line": 294,
+        "input": {
+          "type": "builtins.list",
+          "value": "[1, 0, 20, 0, 150, 0, 500, 0, 625, -2, 0, -10, 9]"
+        },
+        "element_types": [
+          "builtins.int"
+        ],
+        "domain": {
+          "type": "sympy.polys.domains.integerring.IntegerRing",
+          "value": "ZZ"
+        },
+        "result": {
+          "type": "sympy.polys.polyclasses.DMP_Python",
+          "value": "DMP_Python([1, 0, 20, 0, 150, 0, 500, 0, 625, -2, 0, -10, 9], ZZ)"
+        },
+        "result_level": 0
+      }
+    ]
+  },
+  "constructed_control": {
+    "inconsistent_nesting": "invalid data structure for a multivariate polynomial"
+  },
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test functions are called directly, not through the whole pytest suite.",
+    "The dense test module's dmp_mul and DMP.__new__ are wrapped only in memory for the instrumented run; each wrapper calls the original implementation once.",
+    "This environment uses Python int for ZZ elements, not the optional gmpy MPZ implementation.",
+    "The recursive dmp alias intentionally uses helper casts to represent finite leaf levels; its literal annotation omits a finite leaf union.",
+    "The invalid inconsistent-nesting input is a constructed control, not the exact fixed fixture."
+  ]
+}

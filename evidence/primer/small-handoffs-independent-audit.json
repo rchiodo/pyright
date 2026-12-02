@@ -1,0 +1,33 @@
+{
+  "expected_ids": [
+    0,
+    7,
+    8,
+    13,
+    36,
+    37
+  ],
+  "regression_ids": [
+    25
+  ],
+  "checks": {
+    "all_four_build_control_and_original_multisets_independently_replayed": true,
+    "all_available_original_cached_multisets_match": true,
+    "each_selected_file_parent_commit_delta_contains_only_target_diagnostics": true,
+    "conditional_hidden_text_and_wrong_branch_controls": true,
+    "redirect_real_and_invalid_nonempty_bytes_controls": true,
+    "websockets_valid_and_invalid_socket_combinations": true,
+    "kornia_old_and_new_python_contract_and_narrow_override_controls": true,
+    "parso_ordinary_custom_and_non_tuple_result_controls": true,
+    "nested_map_original_and_genuine_invalid_iterable_controls": true,
+    "independent_runtime_checks_and_coordinator_original_tests": true
+  },
+  "limitations": [
+    "Pip HiddenText exact parent is not built; source-equivalent predecessor differs only in two Azure YAML files.",
+    "Pip redirect warning is a bounded compatibility false positive; genuine mixed bytes are correctly rejected.",
+    "WebSockets **kwargs can supply a socket: accepted no-argument serve and unknown-kwargs calls can still fail.",
+    "Kornia runtime source-extracts metaclass and enum because torch is missing; Python 3.12+ has a wider base contract.",
+    "Parso's custom string-returning comparison is a constructed operand, not an original test value.",
+    "The more-itertools nested-map warning predates the change and is false for the exercised project inputs."
+  ]
+}

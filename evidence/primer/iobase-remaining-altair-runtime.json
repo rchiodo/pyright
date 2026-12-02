@@ -1,0 +1,51 @@
+{
+  "mode": "altair",
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_altair_venv\\Scripts\\python.exe",
+  "command": [
+    "Q:\\src\\primer-cmp\\base\\projects\\_altair_venv\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "import runpy;runpy.run_path('C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\iobase_remaining_runtime.py',run_name='__main__')",
+    "altair"
+  ],
+  "project_revision": "96393197fd039ae313d4ff772f5471a88c2b2a60",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\altair\\altair\\datasets\\_cache.py",
+  "source_sha256": "748678ca144976ee6cb80c3075b961f833612db867c0cb83502cb233aefb2a01",
+  "iobase_has_read": false,
+  "detail": {
+    "schema_file": "Q:\\src\\primer-cmp\\base\\projects\\altair\\altair\\datasets\\_metadata\\schemas.json.gz",
+    "schema_size": 63,
+    "zero_argument_json_result": {
+      "value": 1
+    },
+    "no_read_error": {
+      "type": "AttributeError",
+      "message": "'NoRead' object has no attribute 'read'"
+    }
+  },
+  "events": [
+    {
+      "case": "original gzip schema cache",
+      "line": 232,
+      "type": "gzip.GzipFile",
+      "is_IOBase": true
+    },
+    {
+      "case": "constructed zero-argument reader",
+      "line": 232,
+      "type": "__main__.NoSizedRead",
+      "is_IOBase": true
+    },
+    {
+      "case": "constructed unreadable IOBase",
+      "line": 232,
+      "type": "__main__.NoRead",
+      "is_IOBase": true
+    }
+  ],
+  "limitations": [
+    "The original _cache module and bundled schema ran, but package initializers were replaced by import shims because the checkout has no installed Altair distribution metadata.",
+    "The custom cache subclasses demonstrate the declared broad IOBase contract; they do not establish that subclassing __enter__ is a documented user-facing extension."
+  ]
+}

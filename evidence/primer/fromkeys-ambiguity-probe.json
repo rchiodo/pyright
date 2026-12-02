@@ -1,0 +1,428 @@
+{
+ "source": "from typing import Any, Generic, Hashable, TypeVar\nT = TypeVar(\"T\")\nclass Box(Generic[T]): ...\nclass Index: ...\n\ndef untyped_box():\n    return Box()\n\ndef a_known(vs: dict[Hashable, object], v: Any) -> None:\n    reveal_type(dict.fromkeys(vs, v))  # A\n    d: dict[Hashable, Index] = {}\n    d.update(dict.fromkeys(vs, v))  # A_UPD\n\ndef b_partly_unknown(vs: dict[Hashable, Box], v: Any) -> None:\n    reveal_type(vs)\n    reveal_type(dict.fromkeys(vs, v))  # B\n    d: dict[Hashable, Index] = {}\n    d.update(dict.fromkeys(vs, v))  # B_UPD\n\ndef c_keys_known_values_unknown(v: Any) -> None:\n    vs = {\"k\": untyped_box()}\n    reveal_type(vs)\n    reveal_type(dict.fromkeys(vs, v))  # C\n\ndef d_getattr(index: Index, vs: dict[Hashable, Box], func: str) -> None:\n    v = getattr(index, func)({})\n    reveal_type(dict.fromkeys(vs, v))  # D\n\ndef e_none(vs: dict[Hashable, Box]) -> None:\n    reveal_type(dict.fromkeys(vs, None))  # E_NONE\n    reveal_type(dict.fromkeys(vs))  # E_MISSING\n\ndef f_any_first_overload(v: Any) -> None:\n    reveal_type(dict.fromkeys([\"a\"], v))  # F\n",
+ "results": {
+  "a28cce407": [
+   [
+    10,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    12,
+    5,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    12,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Index]]\" in function \"update\""
+   ],
+   [
+    15,
+    17,
+    "information",
+    null,
+    "Type of \"vs\" is \"dict[Hashable, Box[Unknown]]\""
+   ],
+   [
+    16,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"Unknown\""
+   ],
+   [
+    22,
+    17,
+    "information",
+    null,
+    "Type of \"vs\" is \"dict[str, Box[Unknown]]\""
+   ],
+   [
+    23,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"Unknown\""
+   ],
+   [
+    27,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"Unknown\""
+   ],
+   [
+    30,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, None)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    31,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    34,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys([\"a\"], v)\" is \"dict[str, Any | None]\""
+   ]
+  ],
+  "361c8ffc3": [
+   [
+    10,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    12,
+    5,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    12,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Index]]\" in function \"update\""
+   ],
+   [
+    15,
+    17,
+    "information",
+    null,
+    "Type of \"vs\" is \"dict[Hashable, Box[Unknown]]\""
+   ],
+   [
+    16,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Unknown]\""
+   ],
+   [
+    22,
+    17,
+    "information",
+    null,
+    "Type of \"vs\" is \"dict[str, Box[Unknown]]\""
+   ],
+   [
+    23,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[str, Unknown]\""
+   ],
+   [
+    27,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Unknown]\""
+   ],
+   [
+    30,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, None)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    31,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    34,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys([\"a\"], v)\" is \"dict[str, Any | None]\""
+   ]
+  ],
+  "e4967c79c": [
+   [
+    10,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    12,
+    5,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    12,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Index]]\" in function \"update\""
+   ],
+   [
+    15,
+    17,
+    "information",
+    null,
+    "Type of \"vs\" is \"dict[Hashable, Box[Unknown]]\""
+   ],
+   [
+    16,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Unknown]\""
+   ],
+   [
+    22,
+    17,
+    "information",
+    null,
+    "Type of \"vs\" is \"dict[str, Box[Unknown]]\""
+   ],
+   [
+    23,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[str, Unknown]\""
+   ],
+   [
+    27,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Unknown]\""
+   ],
+   [
+    30,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, None)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    31,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    34,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys([\"a\"], v)\" is \"dict[str, Any | None]\""
+   ]
+  ],
+  "a07bbdeae": [
+   [
+    10,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    12,
+    5,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    12,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Index]]\" in function \"update\""
+   ],
+   [
+    15,
+    17,
+    "information",
+    null,
+    "Type of \"vs\" is \"dict[Hashable, Box[Unknown]]\""
+   ],
+   [
+    16,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    18,
+    5,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    18,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Index]]\" in function \"update\""
+   ],
+   [
+    22,
+    17,
+    "information",
+    null,
+    "Type of \"vs\" is \"dict[str, Box[Unknown]]\""
+   ],
+   [
+    23,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[str, Any | None]\""
+   ],
+   [
+    27,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    30,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, None)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    31,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    34,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys([\"a\"], v)\" is \"dict[str, Any | None]\""
+   ]
+  ],
+  "2981f9f1c": [
+   [
+    10,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    12,
+    5,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    12,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Index]]\" in function \"update\""
+   ],
+   [
+    15,
+    17,
+    "information",
+    null,
+    "Type of \"vs\" is \"dict[Hashable, Box[Unknown]]\""
+   ],
+   [
+    16,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    18,
+    5,
+    "error",
+    "reportCallIssue",
+    "No overloads for \"update\" match the provided arguments"
+   ],
+   [
+    18,
+    14,
+    "error",
+    "reportArgumentType",
+    "Argument of type \"dict[Hashable, Any | None]\" cannot be assigned to parameter \"m\" of type \"Iterable[tuple[str, Index]]\" in function \"update\""
+   ],
+   [
+    22,
+    17,
+    "information",
+    null,
+    "Type of \"vs\" is \"dict[str, Box[Unknown]]\""
+   ],
+   [
+    23,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[str, Any | None]\""
+   ],
+   [
+    27,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, v)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    30,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs, None)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    31,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys(vs)\" is \"dict[Hashable, Any | None]\""
+   ],
+   [
+    34,
+    17,
+    "information",
+    null,
+    "Type of \"dict.fromkeys([\"a\"], v)\" is \"dict[str, Any | None]\""
+   ]
+  ]
+ }
+}

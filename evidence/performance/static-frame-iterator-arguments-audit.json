@@ -1,0 +1,306 @@
+{
+  "records": [
+    {
+      "id": 811,
+      "proj": "static-frame",
+      "file": "static_frame/core/frame.py",
+      "line": 3549,
+      "col": 55,
+      "attr": "3c6d80ab9",
+      "kind": "changed",
+      "old": "Argument of type \"Unknown | List[TNDArrayAny] | TypeBlocks\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"Unknown | List[TNDArrayAny] | TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"TypeBlocks\" is not assignable to \"ndarray[Any, Any]\"\n      \"TypeBlocks\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[TypeBlocks]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"",
+      "new": "Argument of type \"Unknown | List[TNDArrayAny] | TypeBlocks\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"Unknown | List[TNDArrayAny] | TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"TypeBlocks\" is not assignable to \"ndarray[Any, Any]\"\n      \"TypeBlocks\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[TypeBlocks]\" is not assignable to type \"() -> Iterator[TNDArrayAny]\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 812,
+      "proj": "static-frame",
+      "file": "static_frame/core/frame.py",
+      "line": 3554,
+      "col": 51,
+      "attr": "3c6d80ab9",
+      "kind": "changed",
+      "old": "Argument of type \"TFrameInitializer\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"TFrameInitializer\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to \"ndarray[Any, Any]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterable[TLabel]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"",
+      "new": "Argument of type \"TFrameInitializer\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"TFrameInitializer\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to \"ndarray[Any, Any]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterable[TLabel]\" is not assignable to type \"() -> Iterator[TNDArrayAny]\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "commit": "3c6d80ab96eb0d197479157e1ffaca3d757dc9c5",
+  "parent": "bcdd892256918b46eaca06f2017b27f94962cb31",
+  "snapshots": {
+    "a28cce407": {
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\static-frame.json",
+        "sha256": "982737b7dfae8455758a9099e948d1de0c251cfcc193f981de4ad789fd00ace9",
+        "files_analyzed": 6,
+        "file_diagnostic_counts": {
+          "static_frame\\core\\frame.py": 29
+        },
+        "targets": {
+          "811": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | List[TNDArrayAny] | TypeBlocks\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"Unknown | List[TNDArrayAny] | TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"TypeBlocks\" is not assignable to \"ndarray[Any, Any]\"\n      \"TypeBlocks\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[TypeBlocks]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"",
+              "range": {
+                "start": {
+                  "line": 3548,
+                  "character": 54
+                },
+                "end": {
+                  "line": 3548,
+                  "character": 66
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "812": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+              "severity": "error",
+              "message": "Argument of type \"TFrameInitializer\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"TFrameInitializer\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to \"ndarray[Any, Any]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterable[TLabel]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"",
+              "range": {
+                "start": {
+                  "line": 3553,
+                  "character": 50
+                },
+                "end": {
+                  "line": 3553,
+                  "character": 54
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    },
+    "bcdd89225": {
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\bcdd89225\\static-frame.json",
+        "sha256": "9201ec5b96f49c661486a20ccc48881941d9b8d181a379a8534654b8c263c083",
+        "files_analyzed": 6,
+        "file_diagnostic_counts": {
+          "static_frame\\core\\frame.py": 32
+        },
+        "targets": {
+          "811": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | List[TNDArrayAny] | TypeBlocks\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"Unknown | List[TNDArrayAny] | TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"TypeBlocks\" is not assignable to \"ndarray[Any, Any]\"\n      \"TypeBlocks\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[TypeBlocks]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"",
+              "range": {
+                "start": {
+                  "line": 3548,
+                  "character": 54
+                },
+                "end": {
+                  "line": 3548,
+                  "character": 66
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "812": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+              "severity": "error",
+              "message": "Argument of type \"TFrameInitializer\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"TFrameInitializer\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to \"ndarray[Any, Any]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterable[TLabel]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"",
+              "range": {
+                "start": {
+                  "line": 3553,
+                  "character": 50
+                },
+                "end": {
+                  "line": 3553,
+                  "character": 54
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    },
+    "3c6d80ab9": {
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\3c6d80ab9\\static-frame.json",
+        "sha256": "7ac27c2fe095ae9925fb4c4b3fcded21a48d4ab890692744bda949bb01612e1f",
+        "files_analyzed": 6,
+        "file_diagnostic_counts": {
+          "static_frame\\core\\frame.py": 32
+        },
+        "targets": {
+          "811": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | List[TNDArrayAny] | TypeBlocks\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"Unknown | List[TNDArrayAny] | TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"TypeBlocks\" is not assignable to \"ndarray[Any, Any]\"\n      \"TypeBlocks\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[TypeBlocks]\" is not assignable to type \"() -> Iterator[TNDArrayAny]\"",
+              "range": {
+                "start": {
+                  "line": 3548,
+                  "character": 54
+                },
+                "end": {
+                  "line": 3548,
+                  "character": 66
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "812": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+              "severity": "error",
+              "message": "Argument of type \"TFrameInitializer\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"TFrameInitializer\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to \"ndarray[Any, Any]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterable[TLabel]\" is not assignable to type \"() -> Iterator[TNDArrayAny]\"",
+              "range": {
+                "start": {
+                  "line": 3553,
+                  "character": 50
+                },
+                "end": {
+                  "line": 3553,
+                  "character": 54
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    },
+    "2981f9f1c": {
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\static-frame.json",
+        "sha256": "5f40eedfa5787d5f3eca8d2f6beb9f626bb6ba599760b33e60413780051baf1f",
+        "files_analyzed": 6,
+        "file_diagnostic_counts": {
+          "static_frame\\core\\frame.py": 32
+        },
+        "targets": {
+          "811": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+              "severity": "error",
+              "message": "Argument of type \"Unknown | List[TNDArrayAny] | TypeBlocks\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"Unknown | List[TNDArrayAny] | TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"TypeBlocks\" is not assignable to \"ndarray[Any, Any]\"\n      \"TypeBlocks\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[TypeBlocks]\" is not assignable to type \"() -> Iterator[TNDArrayAny]\"",
+              "range": {
+                "start": {
+                  "line": 3548,
+                  "character": 54
+                },
+                "end": {
+                  "line": 3548,
+                  "character": 66
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ],
+          "812": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+              "severity": "error",
+              "message": "Argument of type \"TFrameInitializer\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"TFrameInitializer\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to \"ndarray[Any, Any]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterable[TLabel]\" is not assignable to type \"() -> Iterator[TNDArrayAny]\"",
+              "range": {
+                "start": {
+                  "line": 3553,
+                  "character": 50
+                },
+                "end": {
+                  "line": 3553,
+                  "character": 54
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "parent_to_commit_sweep_deltas": {
+    "static_frame\\core\\frame.py": {
+      "removed": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "message": "Argument of type \"Unknown | List[TNDArrayAny] | TypeBlocks\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"Unknown | List[TNDArrayAny] | TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"TypeBlocks\" is not assignable to \"ndarray[Any, Any]\"\n      \"TypeBlocks\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[TypeBlocks]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"",
+          "range": {
+            "end": {
+              "character": 66,
+              "line": 3548
+            },
+            "start": {
+              "character": 54,
+              "line": 3548
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "message": "Argument of type \"TFrameInitializer\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"TFrameInitializer\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to \"ndarray[Any, Any]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterable[TLabel]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"",
+          "range": {
+            "end": {
+              "character": 54,
+              "line": 3553
+            },
+            "start": {
+              "character": 50,
+              "line": 3553
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        }
+      ],
+      "added": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "message": "Argument of type \"Unknown | List[TNDArrayAny] | TypeBlocks\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"Unknown | List[TNDArrayAny] | TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"TypeBlocks\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"TypeBlocks\" is not assignable to \"ndarray[Any, Any]\"\n      \"TypeBlocks\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[TypeBlocks]\" is not assignable to type \"() -> Iterator[TNDArrayAny]\"",
+          "range": {
+            "end": {
+              "character": 66,
+              "line": 3548
+            },
+            "start": {
+              "character": 54,
+              "line": 3548
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\static-frame\\static_frame\\core\\frame.py",
+          "message": "Argument of type \"TFrameInitializer\" cannot be assigned to parameter \"raw_blocks\" of type \"TNDArrayAny | Iterable[TNDArrayAny]\" in function \"from_blocks\"\n  Type \"TFrameInitializer\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n    Type \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to type \"TNDArrayAny | Iterable[TNDArrayAny]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is not assignable to \"ndarray[Any, Any]\"\n      \"Frame[Any, Any, *tuple[Any, ...]]\" is incompatible with protocol \"Iterable[TNDArrayAny]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterable[TLabel]\" is not assignable to type \"() -> Iterator[TNDArrayAny]\"",
+          "range": {
+            "end": {
+              "character": 54,
+              "line": 3553
+            },
+            "start": {
+              "character": 50,
+              "line": 3553
+            }
+          },
+          "rule": "reportArgumentType",
+          "severity": "error"
+        }
+      ]
+    }
+  },
+  "runtime_evidence": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\static-frame-iterator-arguments-runtime.json",
+  "limitations": [
+    "Intermediate analyzer evidence comes from previously cached changed-file sweeps.",
+    "Selected-file replays and their potential scope effects are separate.",
+    "Consult the linked runtime artifact for environment and scenario limitations."
+  ]
+}

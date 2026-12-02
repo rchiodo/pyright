@@ -1,0 +1,69 @@
+{
+  "records": [
+    {
+      "id": 30,
+      "proj": "werkzeug",
+      "file": "src/werkzeug/wrappers/request.py",
+      "line": 613,
+      "col": 9,
+      "attr": "fbaf3ddc8",
+      "kind": "removed",
+      "old": "Overload 1 for \"get_data\" overlaps overload 2 and returns an incompatible type",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 38,
+      "proj": "jinja",
+      "file": "src/jinja2/environment.py",
+      "line": 711,
+      "col": 9,
+      "attr": "fbaf3ddc8",
+      "kind": "removed",
+      "old": "Overload 1 for \"compile\" overlaps overload 2 and returns an incompatible type",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1265,
+      "proj": "streamlit",
+      "file": "lib/streamlit/elements/widgets/multiselect.py",
+      "line": 232,
+      "col": 9,
+      "attr": "fbaf3ddc8",
+      "kind": "removed",
+      "old": "Overload 1 for \"multiselect\" overlaps overload 2 and returns an incompatible type",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "static_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\related-overload-static.json",
+  "static_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\related_overload_static.py",
+  "runtime": {
+    "werkzeug": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\werkzeug-overload-runtime.json",
+    "jinja": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\jinja-overload-runtime.json",
+    "streamlit": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\streamlit-multiselect-constructed-runtime.json"
+  },
+  "runtime_scripts": [
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\related_overload_runtime.py",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\streamlit_multiselect_constructed_runtime.py"
+  ],
+  "recommendations": {
+    "30": "regression",
+    "38": "regression",
+    "1265": "regression"
+  },
+  "observations": [
+    "Each selected original-file multiset exactly matches its cached sweep on release, exact parent 74f48de21, commit fbaf3ddc8 and main. Each complete parent-to-commit file delta consists only of its one removed reportOverlappingOverload warning.",
+    "Werkzeug 30: get_data has defaulted Literal[False]/Literal[True] as_text overloads. A Callable[[], str] consumer accepts the actual bound method on all four builds, but the real default call returns bytes; the consumer's casefold raises AttributeError. Explicit as_text=True returns str. Direct result types and a rejected incompatible callable control remain unchanged across all builds.",
+    "Jinja 38: compile has defaulted Literal[False]/Literal[True] raw overloads. A Callable[[str], str] consumer accepts the actual bound method on all four builds, but its real default returns a code object; splitlines raises AttributeError. Explicit raw=True returns str. Direct result types and a rejected incompatible callable control remain unchanged across all builds.",
+    "Streamlit 1265: multiselect has defaulted Literal[False]/Literal[True] accept_new_options overloads returning invariant list[T] and list[T | str]. All four builds accept a Callable[[str, list[int]], list[int | str]] consumer and a constructed RetainingWidget subclass, while separately rejecting list[int] as list[int | str]. The original multiselect body was compiled with its decorator removed and a fake script context; the constructed subclass returns its input list. The consumer appends a string through the widened callable, and summing the retained list[int] raises TypeError. This demonstrates the signature-level mutability hazard for a valid constructed subclass, not a proven failure of the built-in Streamlit widget. A real Streamlit import was blocked by missing generated protobuf files. The pre-existing streamlit pyproject.toml modification was preserved.",
+    "Unsafe callable acceptance already existed on the parent. The newly introduced regressions are the lost declaration diagnostics, not newly accepted callers. Werkzeug and Jinja runtime witnesses loaded the actual checked-out source under their fixture Python 3.11.15 environments."
+  ]
+}

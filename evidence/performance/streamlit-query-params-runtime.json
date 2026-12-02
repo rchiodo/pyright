@@ -1,0 +1,136 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\streamlit\\runtime\\state\\query_params.py": "3e430418c99e31ec5059590e2a69d6fae1ff0042ce03f33ff72d69250072fdc0",
+    "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\streamlit\\errors.py": "41e17d90a55b5014f4fb3177df5508717cfb0524af666fc33b75b65d2809283b",
+    "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py": "bc3aad09869325f747feb9d06f714b50f622cddbcdcb590a90476433588c439d"
+  },
+  "original_tests": {
+    "test_from_dict_iterable": {
+      "before": {
+        "foo": "bar",
+        "two": [
+          "x",
+          "y"
+        ]
+      },
+      "after": {
+        "key1": "5",
+        "key2": "6"
+      },
+      "trace": [
+        {
+          "source": "test",
+          "line": 280
+        },
+        {
+          "source": "from_dict",
+          "input_type": "tuple",
+          "input": "(('key1', 5), ('key2', 6))"
+        },
+        {
+          "source": "_set_item_in_dict",
+          "key": "key1",
+          "value_type": "int"
+        },
+        {
+          "source": "_set_item_in_dict",
+          "key": "key2",
+          "value_type": "int"
+        }
+      ]
+    },
+    "test_from_dict_preserves_last_value_on_error": {
+      "before": {
+        "foo": "bar",
+        "two": [
+          "x",
+          "y"
+        ]
+      },
+      "after": {
+        "foo": "bar",
+        "two": [
+          "x",
+          "y"
+        ]
+      },
+      "trace": [
+        {
+          "source": "test",
+          "line": 310
+        },
+        {
+          "source": "from_dict",
+          "input_type": "dict",
+          "input": "{'a': 'b', 'embed': False}"
+        },
+        {
+          "source": "_set_item_in_dict",
+          "key": "a",
+          "value_type": "str"
+        },
+        {
+          "source": "_set_item_in_dict",
+          "key": "embed",
+          "value_type": "bool"
+        },
+        {
+          "source": "_set_item_in_dict",
+          "exception": "StreamlitAPIException",
+          "message": "Query param embed and embed_options (case-insensitive) cannot be set programmatically."
+        }
+      ]
+    }
+  },
+  "controls": {
+    "string_values": {
+      "exception": null,
+      "after": {
+        "key1": "5",
+        "key2": "6"
+      }
+    },
+    "numeric_values": {
+      "exception": null,
+      "after": {
+        "key1": "5",
+        "key2": "6"
+      }
+    },
+    "allowed_bool": {
+      "exception": null,
+      "after": {
+        "allowed": "False"
+      }
+    },
+    "embed_bool": {
+      "exception": "StreamlitAPIException",
+      "message": "Query param embed and embed_options (case-insensitive) cannot be set programmatically.",
+      "after": {
+        "foo": "bar",
+        "two": [
+          "x",
+          "y"
+        ]
+      }
+    },
+    "embed_string": {
+      "exception": "StreamlitAPIException",
+      "message": "Query param embed and embed_options (case-insensitive) cannot be set programmatically.",
+      "after": {
+        "foo": "bar",
+        "two": [
+          "x",
+          "y"
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "The original QueryParams and error classes were imported from the pinned fixture, while unrelated Streamlit modules were stubbed.",
+    "The two exact test method bodies were source-extracted and run against a QueryParams instance initialized like the original setup; the full unittest fixture and queue were not run.",
+    "get_script_run_ctx returned None, so forwarding a message to Streamlit's frontend was not exercised; these two tests do not assert frontend messages.",
+    "The source project has a pre-existing pyproject.toml modification; no fixture files were changed."
+  ]
+}

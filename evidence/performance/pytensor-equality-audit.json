@@ -1,0 +1,46 @@
+{
+  "records": [
+    {
+      "id": 3468,
+      "proj": "pytensor",
+      "file": "pytensor/tensor/variable.py",
+      "line": 916,
+      "col": 9,
+      "attr": "b059e5b85",
+      "kind": "changed",
+      "old": "Method \"__eq__\" overrides class \"tuple\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"Unknown | numpy.bool[builtins.bool] | Literal[False]\"\n    Type \"Unknown | numpy.bool[builtins.bool] | Literal[False]\" is not assignable to type \"bool\"\n      \"numpy.bool[builtins.bool]\" is not assignable to \"bool\"",
+      "new": "Method \"__eq__\" overrides class \"tuple\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"numpy.bool[builtins.bool] | Incomplete | Unknown | Literal[False]\"\n    Type \"numpy.bool[builtins.bool] | Incomplete | Unknown | Literal[False]\" is not assignable to type \"bool\"\n      \"numpy.bool[builtins.bool]\" is not assignable to \"bool\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 3469,
+      "proj": "pytensor",
+      "file": "pytensor/tensor/variable.py",
+      "line": 1069,
+      "col": 9,
+      "attr": "b059e5b85",
+      "kind": "changed",
+      "old": "Method \"equals\" overrides class \"AtomicVariable\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"Unknown | numpy.bool[builtins.bool] | Literal[False]\"\n    Type \"Unknown | numpy.bool[builtins.bool] | Literal[False]\" is not assignable to type \"bool\"\n      \"numpy.bool[builtins.bool]\" is not assignable to \"bool\"",
+      "new": "Method \"equals\" overrides class \"AtomicVariable\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"numpy.bool[builtins.bool] | Incomplete | Unknown | Literal[False]\"\n    Type \"numpy.bool[builtins.bool] | Incomplete | Unknown | Literal[False]\" is not assignable to type \"bool\"\n      \"numpy.bool[builtins.bool]\" is not assignable to \"bool\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "static_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-equality-static.json",
+  "static_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_equality_static.py",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-equality-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_equality_runtime.py",
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_equality_type_probe.py",
+  "recommendation": "expected message-detail changes for both records within the exercised contracts",
+  "observations": [
+    "The two existing incompatible-override warnings retain their locations, rules, and numpy.bool-versus-bool reason; their inferred return adds Incomplete in the diagnostic and reorders alternatives. The corresponding reveal_type output spells the additional member Any, and Unknown remains.",
+    "The original exact-type guard now narrows other from Unknown to Self@TensorConstantSignature. The sum comparison changes Unknown to Any | Unknown | bool and the ndarray all result remains numpy.bool. The old expression and return already included Unknown. This is a site-local inference observation, not a fully traced evaluator cause.",
+    "145 selected original tests passed; the 146 captured original signature equality calls returned numpy.bool 52 times and builtins.bool 94 times. Constructed equal and unequal signature/constant comparisons also return numpy.bool, while differing classes/shapes return bool. The numpy.bool override incompatibility therefore remains meaningful.",
+    "Typed signature and constant consumers still reject assignment to bool and nonexistent attributes on every build; direct np.bool_ controls also reject them. No lost error is shown by these controls, although the newly displayed Any remains an inference qualification.",
+    "All four selected-file diagnostic multisets match their sweeps and all four overlays preserve ordinary diagnostics. The complete a437ed124-to-b059e5b85 file delta is exactly the two changed messages. The exact parent e80c92027 was not executed: its Git diff from a437ed124 changes only two Azure pipeline YAML files.",
+    "Static analysis used Python 3.11.15 and NumPy 2.4.6; runtime used Python 3.12.13 and NumPy 2.5.5."
+  ]
+}

@@ -1,0 +1,1386 @@
+{
+  "source": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+  "source_sha256": "a61be7040c0869d5ad4fd787b66a636b31ea86bf9e96d4026eb05fa502ba14ff",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 0,
+        "informationCount": 16,
+        "timeInSec": 3.345
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep\" is \"list[Recursive]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 16
+            },
+            "end": {
+              "line": 21,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep[0]\" is \"Recursive[T@Recursive]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 16
+            },
+            "end": {
+              "line": 22,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[int]\" cannot be assigned to parameter \"rep\" of type \"Recursive[T@consume]\" in function \"consume\"\n  \"Literal[1]\" is not assignable to \"list[Recursive]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 9
+            },
+            "end": {
+              "line": 25,
+              "character": 10
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"polynomial_domain\" is \"PolynomialRing[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 12
+            },
+            "end": {
+              "line": 30,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"PolyElement[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 31,
+              "character": 12
+            },
+            "end": {
+              "line": 31,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([integer_poly], polynomial_domain)\" is \"DMP[PolyElement[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 12
+            },
+            "end": {
+              "line": 32,
+              "character": 50
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[MPZ]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"PolyElement[MPZ]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 17
+            },
+            "end": {
+              "line": 32,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational_domain\" is \"PolynomialRing[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 12
+            },
+            "end": {
+              "line": 36,
+              "character": 27
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational_poly\" is \"PolyElement[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 37,
+              "character": 12
+            },
+            "end": {
+              "line": 37,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([rational_poly], rational_domain)\" is \"DMP[PolyElement[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 12
+            },
+            "end": {
+              "line": 38,
+              "character": 49
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[MPQ]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"PolyElement[MPQ]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 17
+            },
+            "end": {
+              "line": 38,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"algebraic_domain\" is \"AlgebraicField\"",
+          "range": {
+            "start": {
+              "line": 42,
+              "character": 12
+            },
+            "end": {
+              "line": 42,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"algebraic_element\" is \"ANP[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 43,
+              "character": 12
+            },
+            "end": {
+              "line": 43,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([algebraic_element], algebraic_domain)\" is \"DMP[ANP[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 44,
+              "character": 12
+            },
+            "end": {
+              "line": 44,
+              "character": 54
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[Alg]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"ANP[MPQ]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 44,
+              "character": 17
+            },
+            "end": {
+              "line": 44,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"A\" is \"FracElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 48,
+              "character": 12
+            },
+            "end": {
+              "line": 48,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"domain\" is \"FractionField[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 49,
+              "character": 12
+            },
+            "end": {
+              "line": 49,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([A, F(0)], domain)\" is \"DMP[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 12
+            },
+            "end": {
+              "line": 50,
+              "character": 34
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[FracElement[Unknown]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"FracElement[Unknown]\" is not assignable to \"list[dmp]\"\n  \"FracElement[Unknown]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 16
+            },
+            "end": {
+              "line": 50,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 54,
+              "character": 16
+            },
+            "end": {
+              "line": 54,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep[0]\" is \"dmp[_T@dmp]\"",
+          "range": {
+            "start": {
+              "line": 55,
+              "character": 16
+            },
+            "end": {
+              "line": 55,
+              "character": 22
+            }
+          }
+        }
+      ]
+    },
+    "fbaf3ddc8": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 0,
+        "informationCount": 16,
+        "timeInSec": 3.016
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep\" is \"list[Recursive]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 16
+            },
+            "end": {
+              "line": 21,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep[0]\" is \"Recursive[T@Recursive]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 16
+            },
+            "end": {
+              "line": 22,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[int]\" cannot be assigned to parameter \"rep\" of type \"Recursive[T@consume]\" in function \"consume\"\n  \"Literal[1]\" is not assignable to \"list[Recursive]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 9
+            },
+            "end": {
+              "line": 25,
+              "character": 10
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"polynomial_domain\" is \"PolynomialRing[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 12
+            },
+            "end": {
+              "line": 30,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"PolyElement[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 31,
+              "character": 12
+            },
+            "end": {
+              "line": 31,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([integer_poly], polynomial_domain)\" is \"DMP[PolyElement[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 12
+            },
+            "end": {
+              "line": 32,
+              "character": 50
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[MPZ]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"PolyElement[MPZ]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 17
+            },
+            "end": {
+              "line": 32,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational_domain\" is \"PolynomialRing[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 12
+            },
+            "end": {
+              "line": 36,
+              "character": 27
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational_poly\" is \"PolyElement[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 37,
+              "character": 12
+            },
+            "end": {
+              "line": 37,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([rational_poly], rational_domain)\" is \"DMP[PolyElement[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 12
+            },
+            "end": {
+              "line": 38,
+              "character": 49
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[MPQ]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"PolyElement[MPQ]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 17
+            },
+            "end": {
+              "line": 38,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"algebraic_domain\" is \"AlgebraicField\"",
+          "range": {
+            "start": {
+              "line": 42,
+              "character": 12
+            },
+            "end": {
+              "line": 42,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"algebraic_element\" is \"ANP[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 43,
+              "character": 12
+            },
+            "end": {
+              "line": 43,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([algebraic_element], algebraic_domain)\" is \"DMP[ANP[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 44,
+              "character": 12
+            },
+            "end": {
+              "line": 44,
+              "character": 54
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[Alg]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"ANP[MPQ]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 44,
+              "character": 17
+            },
+            "end": {
+              "line": 44,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"A\" is \"FracElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 48,
+              "character": 12
+            },
+            "end": {
+              "line": 48,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"domain\" is \"FractionField[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 49,
+              "character": 12
+            },
+            "end": {
+              "line": 49,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([A, F(0)], domain)\" is \"DMP[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 12
+            },
+            "end": {
+              "line": 50,
+              "character": 34
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[FracElement[Unknown]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"FracElement[Unknown]\" is not assignable to \"list[dmp]\"\n  \"FracElement[Unknown]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 16
+            },
+            "end": {
+              "line": 50,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 54,
+              "character": 16
+            },
+            "end": {
+              "line": 54,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep[0]\" is \"dmp[_T@dmp]\"",
+          "range": {
+            "start": {
+              "line": 55,
+              "character": 16
+            },
+            "end": {
+              "line": 55,
+              "character": 22
+            }
+          }
+        }
+      ]
+    },
+    "02c7b9480": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\02c7b9480\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\02c7b9480\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 0,
+        "informationCount": 16,
+        "timeInSec": 3.219
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep\" is \"list[Recursive[int]]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 16
+            },
+            "end": {
+              "line": 21,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep[0]\" is \"Recursive[int]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 16
+            },
+            "end": {
+              "line": 22,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[int]\" cannot be assigned to parameter \"rep\" of type \"Recursive[T@consume]\" in function \"consume\"\n  \"Literal[1]\" is not assignable to \"list[Recursive[int]]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 9
+            },
+            "end": {
+              "line": 25,
+              "character": 10
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"polynomial_domain\" is \"PolynomialRing[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 12
+            },
+            "end": {
+              "line": 30,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"PolyElement[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 31,
+              "character": 12
+            },
+            "end": {
+              "line": 31,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([integer_poly], polynomial_domain)\" is \"DMP[PolyElement[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 12
+            },
+            "end": {
+              "line": 32,
+              "character": 50
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[MPZ]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"PolyElement[MPZ]\" is not assignable to \"list[dmp[PolyElement[MPZ]]]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 17
+            },
+            "end": {
+              "line": 32,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational_domain\" is \"PolynomialRing[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 12
+            },
+            "end": {
+              "line": 36,
+              "character": 27
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational_poly\" is \"PolyElement[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 37,
+              "character": 12
+            },
+            "end": {
+              "line": 37,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([rational_poly], rational_domain)\" is \"DMP[PolyElement[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 12
+            },
+            "end": {
+              "line": 38,
+              "character": 49
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[MPQ]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"PolyElement[MPQ]\" is not assignable to \"list[dmp[PolyElement[MPQ]]]\"",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 17
+            },
+            "end": {
+              "line": 38,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"algebraic_domain\" is \"AlgebraicField\"",
+          "range": {
+            "start": {
+              "line": 42,
+              "character": 12
+            },
+            "end": {
+              "line": 42,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"algebraic_element\" is \"ANP[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 43,
+              "character": 12
+            },
+            "end": {
+              "line": 43,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([algebraic_element], algebraic_domain)\" is \"DMP[ANP[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 44,
+              "character": 12
+            },
+            "end": {
+              "line": 44,
+              "character": 54
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[Alg]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"ANP[MPQ]\" is not assignable to \"list[dmp[Alg]]\"",
+          "range": {
+            "start": {
+              "line": 44,
+              "character": 17
+            },
+            "end": {
+              "line": 44,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"A\" is \"FracElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 48,
+              "character": 12
+            },
+            "end": {
+              "line": 48,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"domain\" is \"FractionField[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 49,
+              "character": 12
+            },
+            "end": {
+              "line": 49,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([A, F(0)], domain)\" is \"DMP[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 12
+            },
+            "end": {
+              "line": 50,
+              "character": 34
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[FracElement[Unknown]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"FracElement[Unknown]\" is not assignable to \"list[dmp[Unknown]]\"\n  \"FracElement[Unknown]\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 16
+            },
+            "end": {
+              "line": 50,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep\" is \"list[dmp[int]]\"",
+          "range": {
+            "start": {
+              "line": 54,
+              "character": 16
+            },
+            "end": {
+              "line": 54,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep[0]\" is \"dmp[int]\"",
+          "range": {
+            "start": {
+              "line": 55,
+              "character": 16
+            },
+            "end": {
+              "line": 55,
+              "character": 22
+            }
+          }
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 0,
+        "informationCount": 16,
+        "timeInSec": 3.652
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep\" is \"list[Recursive[int]]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 16
+            },
+            "end": {
+              "line": 21,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep[0]\" is \"Recursive[int]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 16
+            },
+            "end": {
+              "line": 22,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[int]\" cannot be assigned to parameter \"rep\" of type \"Recursive[T@consume]\" in function \"consume\"\n  \"Literal[1]\" is not assignable to \"list[Recursive[int]]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 9
+            },
+            "end": {
+              "line": 25,
+              "character": 10
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"polynomial_domain\" is \"PolynomialRing[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 12
+            },
+            "end": {
+              "line": 30,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"PolyElement[MPZ]\"",
+          "range": {
+            "start": {
+              "line": 31,
+              "character": 12
+            },
+            "end": {
+              "line": 31,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([integer_poly], polynomial_domain)\" is \"DMP[PolyElement[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 12
+            },
+            "end": {
+              "line": 32,
+              "character": 50
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[MPZ]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"PolyElement[MPZ]\" is not assignable to \"list[dmp[PolyElement[MPZ]]]\"",
+          "range": {
+            "start": {
+              "line": 32,
+              "character": 17
+            },
+            "end": {
+              "line": 32,
+              "character": 29
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational_domain\" is \"PolynomialRing[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 12
+            },
+            "end": {
+              "line": 36,
+              "character": 27
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rational_poly\" is \"PolyElement[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 37,
+              "character": 12
+            },
+            "end": {
+              "line": 37,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([rational_poly], rational_domain)\" is \"DMP[PolyElement[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 12
+            },
+            "end": {
+              "line": 38,
+              "character": 49
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[MPQ]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"PolyElement[MPQ]\" is not assignable to \"list[dmp[PolyElement[MPQ]]]\"",
+          "range": {
+            "start": {
+              "line": 38,
+              "character": 17
+            },
+            "end": {
+              "line": 38,
+              "character": 30
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"algebraic_domain\" is \"AlgebraicField\"",
+          "range": {
+            "start": {
+              "line": 42,
+              "character": 12
+            },
+            "end": {
+              "line": 42,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"algebraic_element\" is \"ANP[MPQ]\"",
+          "range": {
+            "start": {
+              "line": 43,
+              "character": 12
+            },
+            "end": {
+              "line": 43,
+              "character": 29
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([algebraic_element], algebraic_domain)\" is \"DMP[ANP[MPQ]]\"",
+          "range": {
+            "start": {
+              "line": 44,
+              "character": 12
+            },
+            "end": {
+              "line": 44,
+              "character": 54
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[Alg]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"ANP[MPQ]\" is not assignable to \"list[dmp[Alg]]\"",
+          "range": {
+            "start": {
+              "line": 44,
+              "character": 17
+            },
+            "end": {
+              "line": 44,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"A\" is \"FracElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 48,
+              "character": 12
+            },
+            "end": {
+              "line": 48,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"domain\" is \"FractionField[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 49,
+              "character": 12
+            },
+            "end": {
+              "line": 49,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"DMP([A, F(0)], domain)\" is \"DMP[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 12
+            },
+            "end": {
+              "line": 50,
+              "character": 34
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[FracElement[Unknown]]\" cannot be assigned to parameter \"rep\" of type \"dmp[Er@DMP]\" in function \"__new__\"\n  \"FracElement[Unknown]\" is not assignable to \"list[dmp[Unknown]]\"\n  \"FracElement[Unknown]\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 16
+            },
+            "end": {
+              "line": 50,
+              "character": 25
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep\" is \"list[dmp[int]]\"",
+          "range": {
+            "start": {
+              "line": 54,
+              "character": 16
+            },
+            "end": {
+              "line": 54,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_recursive_alias_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"rep[0]\" is \"dmp[int]\"",
+          "range": {
+            "start": {
+              "line": 55,
+              "character": 16
+            },
+            "end": {
+              "line": 55,
+              "character": 22
+            }
+          }
+        }
+      ]
+    }
+  }
+}

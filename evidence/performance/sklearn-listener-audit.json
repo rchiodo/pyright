@@ -1,0 +1,459 @@
+{
+  "records": [
+    {
+      "id": 390,
+      "proj": "scikit-learn",
+      "file": "sklearn/callback/_transport.py",
+      "line": 203,
+      "col": 5,
+      "attr": "81d8253e1",
+      "kind": "removed",
+      "old": "Argument of type \"_Address\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__setitem__\"\n  Type \"_Address\" is not assignable to type \"str\"\n    \"tuple[str, int]\" is not assignable to \"str\"",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 391,
+      "proj": "scikit-learn",
+      "file": "sklearn/callback/tests/test_transport.py",
+      "line": 277,
+      "col": 20,
+      "attr": "81d8253e1",
+      "kind": "removed",
+      "old": "Argument of type \"_Address\" cannot be assigned to parameter \"key\" of type \"str\" in function \"pop\"\n  Type \"_Address\" is not assignable to type \"str\"\n    \"tuple[str, int]\" is not assignable to \"str\"",
+      "new": null,
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "source_sha256": {
+    "sklearn\\callback\\_transport.py": "b87186f58089fc60461472b5b0484d7d7fec8e8948519b93e899a964f29e45e7",
+    "sklearn\\callback\\tests\\test_transport.py": "8d3707eede9844ca75eac0ae9fb96d7cc3dd7967e4a40742a5ee35acabf7ffd1"
+  },
+  "probe_sha256": "842e4e8e94037eb5e58f93b3fed5365c95cc85d1314901320898d86c576f9d91",
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "platform": "win32",
+    "original_test_events": [
+      {
+        "line": 203,
+        "address_type": "str",
+        "is_str": true
+      },
+      {
+        "line": 277,
+        "address_type": "str",
+        "is_str": true,
+        "registered": true
+      }
+    ],
+    "original_test_passed": true,
+    "tcp_string_consumer_error": "'tuple' object has no attribute 'upper'"
+  },
+  "replays": {
+    "a28cce407-original": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\_transport.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\tests\\test_transport.py"
+      ],
+      "output": {
+        "version": "1.1.414",
+        "time": "1796065873400",
+        "generalDiagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\_transport.py",
+            "severity": "error",
+            "message": "Argument of type \"_Address\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__setitem__\"\n  Type \"_Address\" is not assignable to type \"str\"\n    \"tuple[str, int]\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 202,
+                "character": 4
+              },
+              "end": {
+                "line": 202,
+                "character": 32
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\tests\\test_transport.py",
+            "severity": "error",
+            "message": "Argument of type \"_Address\" cannot be assigned to parameter \"key\" of type \"str\" in function \"pop\"\n  Type \"_Address\" is not assignable to type \"str\"\n    \"tuple[str, int]\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 276,
+                "character": 19
+              },
+              "end": {
+                "line": 276,
+                "character": 44
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.982
+        }
+      },
+      "stderr": ""
+    },
+    "a28cce407-probe": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_listener_precision_probe.py"
+      ],
+      "output": {
+        "version": "1.1.414",
+        "time": "1796065874711",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_listener_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"listener.address\" is \"str | tuple[str, int]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 20
+              },
+              "end": {
+                "line": 12,
+                "character": 36
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_listener_precision_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"_Address\" cannot be assigned to parameter \"address\" of type \"str\" in function \"use_address_as_string\"\n  Type \"_Address\" is not assignable to type \"str\"\n    \"tuple[str, int]\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 37
+              },
+              "end": {
+                "line": 13,
+                "character": 53
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 1,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.328
+        }
+      },
+      "stderr": ""
+    },
+    "361c8ffc3-original": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\_transport.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\tests\\test_transport.py"
+      ],
+      "output": {
+        "version": "1.1.414",
+        "time": "1796065876447",
+        "generalDiagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\_transport.py",
+            "severity": "error",
+            "message": "Argument of type \"_Address\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__setitem__\"\n  Type \"_Address\" is not assignable to type \"str\"\n    \"tuple[str, int]\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 202,
+                "character": 4
+              },
+              "end": {
+                "line": 202,
+                "character": 32
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\tests\\test_transport.py",
+            "severity": "error",
+            "message": "Argument of type \"_Address\" cannot be assigned to parameter \"key\" of type \"str\" in function \"pop\"\n  Type \"_Address\" is not assignable to type \"str\"\n    \"tuple[str, int]\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 276,
+                "character": 19
+              },
+              "end": {
+                "line": 276,
+                "character": 44
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.846
+        }
+      },
+      "stderr": ""
+    },
+    "361c8ffc3-probe": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_listener_precision_probe.py"
+      ],
+      "output": {
+        "version": "1.1.414",
+        "time": "1796065877788",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_listener_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"listener.address\" is \"str | tuple[str, int]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 20
+              },
+              "end": {
+                "line": 12,
+                "character": 36
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_listener_precision_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"_Address\" cannot be assigned to parameter \"address\" of type \"str\" in function \"use_address_as_string\"\n  Type \"_Address\" is not assignable to type \"str\"\n    \"tuple[str, int]\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 37
+              },
+              "end": {
+                "line": 13,
+                "character": 53
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 1,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.434
+        }
+      },
+      "stderr": ""
+    },
+    "81d8253e1-original": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\_transport.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\tests\\test_transport.py"
+      ],
+      "output": {
+        "version": "1.1.414",
+        "time": "1796065879548",
+        "generalDiagnostics": [],
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 0,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.846
+        }
+      },
+      "stderr": ""
+    },
+    "81d8253e1-probe": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_listener_precision_probe.py"
+      ],
+      "output": {
+        "version": "1.1.414",
+        "time": "1796065880803",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_listener_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"listener.address\" is \"Any\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 20
+              },
+              "end": {
+                "line": 12,
+                "character": 36
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 0,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.339
+        }
+      },
+      "stderr": ""
+    },
+    "2981f9f1c-original": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\_transport.py",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\callback\\tests\\test_transport.py"
+      ],
+      "output": {
+        "version": "1.1.415",
+        "time": "1796065882678",
+        "generalDiagnostics": [],
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 0,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.901
+        }
+      },
+      "stderr": ""
+    },
+    "2981f9f1c-probe": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_listener_precision_probe.py"
+      ],
+      "output": {
+        "version": "1.1.415",
+        "time": "1796065884015",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_listener_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"listener.address\" is \"Any\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 20
+              },
+              "end": {
+                "line": 12,
+                "character": 36
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 0,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.381
+        }
+      },
+      "stderr": ""
+    }
+  },
+  "full_project_endpoints": {
+    "a28cce407": {
+      "sha256": "c9ecd3aad01b2f920df4c9597ed8286e8fb00241cc0db90d276bc6ca4c8d184e",
+      "matches": [
+        {
+          "id": 390,
+          "matches_old": 1
+        },
+        {
+          "id": 391,
+          "matches_old": 1
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "sha256": "fe8cd38e5256a86cd9fa9d422b34a50ac03c04e5adecb9e8bb143df958ba92fb",
+      "matches": [
+        {
+          "id": 390,
+          "matches_old": 0
+        },
+        {
+          "id": 391,
+          "matches_old": 0
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "The original transport module and test body ran directly on Windows, with its thread helper bodies source-extracted and decorators removed; no full scikit-learn package import or pytest suite ran.",
+    "The source's default listener produced a string on this Windows run; this does not prove the default family on every platform.",
+    "The TCP counterexample is a separate constructed consumer, not one of the two removed primer warnings.",
+    "Typeshed deliberately widened Listener.address from _Address to Any to account for platform and address-family variation; the demonstrated lost static warning is a precision tradeoff, not proof that the two original source sites fail at runtime.",
+    "Original files were analyzed together; these are not full-project replays at the parent and commit."
+  ]
+}

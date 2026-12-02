@@ -1,0 +1,138 @@
+{
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\vector\\vector.py": "23d3b2b737729a6909f0f5f4946c04c3c0074a8c6ad3188603aa5b1e7e6ac3cf",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\vector\\tests\\test_vector.py": "14eb529f60ef75d168dd629847eeb530aa021240429b9572c8d777c1fa36f920"
+  },
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "pytest_arguments": [
+    "-m",
+    "not slow and not tooslow",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\vector\\tests\\test_vector.py::test_projection",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\vector\\tests\\test_vector.py::test_kind"
+  ],
+  "pytest_exit_code": 0,
+  "events": [
+    {
+      "case": "sympy/vector/tests/test_vector.py::test_projection (call)",
+      "line": 322,
+      "vector": "C.i + C.j + C.k",
+      "other": "C.i + C.j + C.k",
+      "other_type": "sympy.vector.vector.VectorAdd",
+      "scalar": false,
+      "numerator": "3",
+      "numerator_type": "sympy.core.numbers.Integer",
+      "numerator_callable": false,
+      "denominator": "3",
+      "denominator_type": "sympy.core.numbers.Integer",
+      "denominator_callable": false
+    },
+    {
+      "case": "sympy/vector/tests/test_vector.py::test_projection (call)",
+      "line": 322,
+      "vector": "C.i + C.j + C.k",
+      "other": "3*C.i + 4*C.j",
+      "other_type": "sympy.vector.vector.VectorAdd",
+      "scalar": false,
+      "numerator": "7",
+      "numerator_type": "sympy.core.numbers.Integer",
+      "numerator_callable": false,
+      "denominator": "3",
+      "denominator_type": "sympy.core.numbers.Integer",
+      "denominator_callable": false
+    },
+    {
+      "case": "sympy/vector/tests/test_vector.py::test_projection (call)",
+      "line": 320,
+      "vector": "C.i + C.j + C.k",
+      "other": "C.i + C.j + C.k",
+      "other_type": "sympy.vector.vector.VectorAdd",
+      "scalar": true,
+      "numerator": "3",
+      "numerator_type": "sympy.core.numbers.Integer",
+      "numerator_callable": false,
+      "denominator": "3",
+      "denominator_type": "sympy.core.numbers.Integer",
+      "denominator_callable": false
+    },
+    {
+      "case": "sympy/vector/tests/test_vector.py::test_projection (call)",
+      "line": 320,
+      "vector": "C.i + C.j + C.k",
+      "other": "3*C.i + 4*C.j",
+      "other_type": "sympy.vector.vector.VectorAdd",
+      "scalar": true,
+      "numerator": "7",
+      "numerator_type": "sympy.core.numbers.Integer",
+      "numerator_callable": false,
+      "denominator": "3",
+      "denominator_type": "sympy.core.numbers.Integer",
+      "denominator_callable": false
+    },
+    {
+      "case": "sympy/vector/tests/test_vector.py::test_kind (call)",
+      "line": 322,
+      "vector": "C.x*C.i + C.z**2*C.j",
+      "other": "C.x*C.i + C.y*C.j + C.z*C.k",
+      "other_type": "sympy.vector.vector.VectorAdd",
+      "scalar": false,
+      "numerator": "C.x**2 + C.y*C.z**2",
+      "numerator_type": "sympy.core.add.Add",
+      "numerator_callable": false,
+      "denominator": "C.x**2 + C.z**4",
+      "denominator_type": "sympy.core.add.Add",
+      "denominator_callable": false
+    },
+    {
+      "case": "sympy/vector/tests/test_vector.py::test_kind (call)",
+      "line": 322,
+      "vector": "C.x*C.i + C.y*C.j + C.z*C.k",
+      "other": "C.x*C.i + C.z**2*C.j",
+      "other_type": "sympy.vector.vector.VectorAdd",
+      "scalar": false,
+      "numerator": "C.x**2 + C.y*C.z**2",
+      "numerator_type": "sympy.core.add.Add",
+      "numerator_callable": false,
+      "denominator": "C.x**2 + C.y**2 + C.z**2",
+      "denominator_type": "sympy.core.add.Add",
+      "denominator_callable": false
+    },
+    {
+      "case": "constructed-del",
+      "line": 320,
+      "vector": "Probe.i",
+      "other": "delop",
+      "other_type": "sympy.vector.deloperator.Del",
+      "scalar": true,
+      "numerator": "<function Vector.dot.<locals>.directional_derivative at 0x000001FB4E0C8CC0>",
+      "numerator_type": "builtins.function",
+      "numerator_callable": true,
+      "denominator": "1",
+      "denominator_type": "sympy.core.numbers.One",
+      "denominator_callable": false
+    }
+  ],
+  "constructed_del": {
+    "error": "builtins.TypeError: unsupported operand type(s) for /: 'function' and 'One'",
+    "traceback": [
+      {
+        "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_vector_projection_runtime.py",
+        "line": 84,
+        "function": "<module>"
+      },
+      {
+        "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\vector\\vector.py",
+        "line": 320,
+        "function": "projection"
+      }
+    ]
+  },
+  "limitations": [
+    "Original tests and the constructed control ran with a synthetic version module because generated metadata is missing.",
+    "projection documents a vector argument; the constructed Del input is not established as a supported projection contract.",
+    "Tracing recomputes dot operands from each frame's original vector inputs and does not intercept the actual binary division."
+  ]
+}

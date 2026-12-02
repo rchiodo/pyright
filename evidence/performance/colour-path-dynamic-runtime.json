@@ -1,0 +1,46 @@
+{
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\colour\\colour\\io\\tm2714.py",
+  "source_sha256": "50898a64e80246a1731f3e4e988b8005090e52f68e8417941b93a01735c0b7f9",
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_colour_venv\\Scripts\\python.exe",
+  "ordinary_none_path": null,
+  "original_fixture_path": "Q:\\src\\primer-cmp\\base\\projects\\colour\\colour\\io\\tests\\resources\\Fluorescent.spdx",
+  "original_fixture_wavelength_count": 85,
+  "subclass_property_returns": [
+    "not-used.spdx",
+    null
+  ],
+  "subclass_exception": "TypeError: stat: path should be string, bytes, os.PathLike or integer, not NoneType",
+  "traceback": [
+    {
+      "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\colour_path_dynamic_runtime.py",
+      "line": 22,
+      "function": "<module>"
+    },
+    {
+      "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\colour_path_type_and_runtime_probe.py",
+      "line": 27,
+      "function": "construct"
+    },
+    {
+      "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\colour_path_type_and_runtime_probe.py",
+      "line": 12,
+      "function": "__init__"
+    },
+    {
+      "file": "Q:\\src\\primer-cmp\\base\\projects\\colour\\colour\\io\\tm2714.py",
+      "line": 1013,
+      "function": "__init__"
+    },
+    {
+      "file": "<frozen genericpath>",
+      "line": 19,
+      "function": "exists"
+    }
+  ],
+  "limitations": [
+    "The original class and its path getter/setter run from the pinned Colour checkout; the deliberately changing property is an additional synthetic subclass.",
+    "The Colour environment lacks SciPy. These constructor cases and two original read tests ran; the full project suite did not.",
+    "The dynamic subclass illustrates a property-stability limit, not a claim that the ordinary base implementation fails or that narrowing violates the typing specification."
+  ]
+}

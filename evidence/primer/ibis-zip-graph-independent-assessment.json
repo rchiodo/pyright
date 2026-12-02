@@ -1,0 +1,198 @@
+{
+  "ids": [
+    1167,
+    1168,
+    1177,
+    1178,
+    1232,
+    1238,
+    1239,
+    1240,
+    1184
+  ],
+  "recommendation": "expected for all nine individual diagnostic changes, assessed as full same-position multisets",
+  "cause": "Exact bd343ad2adbbdedbfb748fc96a0fae7c0558d304 to b57fefae2650597bd1a0f7fb3ce821015c25d317 edge (#11953), with pinned release/main endpoints.",
+  "full_selected_multisets_match_all_twenty_sweeps": true,
+  "all_twenty_overlays_preserve_ordinary_diagnostics": true,
+  "all_reveal_tags_observed": true,
+  "counts_release_parent_commit_main": {
+    "impala": [
+      5,
+      5,
+      3,
+      3
+    ],
+    "trino": [
+      16,
+      16,
+      14,
+      14
+    ],
+    "api": [
+      57,
+      57,
+      56,
+      56
+    ],
+    "vectorized": [
+      11,
+      11,
+      9,
+      9
+    ],
+    "graph": [
+      21,
+      21,
+      20,
+      20
+    ]
+  },
+  "full_file_parent_commit_deltas": {
+    "impala": {
+      "removed": [
+        [
+          134,
+          25,
+          134,
+          61,
+          "error",
+          "reportCallIssue",
+          "No overloads for \"__init__\" match the provided arguments"
+        ],
+        [
+          134,
+          30,
+          134,
+          60,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"zip[Unknown]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[list[bytes]]\" in function \"__init__\"\n  \"zip[Unknown]\" is incompatible with protocol \"Iterable[list[bytes]]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> zip[Unknown]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"zip[Unknown]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"zip[Unknown]\" is incompatible with protocol \"Iterator[_T_co@Iterable]\""
+        ]
+      ],
+      "added": [],
+      "entire_file_delta_is_reserved_records": true
+    },
+    "trino": {
+      "removed": [
+        [
+          152,
+          13,
+          152,
+          75,
+          "error",
+          "reportCallIssue",
+          "No overloads for \"__init__\" match the provided arguments"
+        ],
+        [
+          152,
+          18,
+          152,
+          74,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"zip[Unknown]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[list[bytes]]\" in function \"__init__\"\n  \"zip[Unknown]\" is incompatible with protocol \"Iterable[list[bytes]]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> zip[Unknown]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"zip[Unknown]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"zip[Unknown]\" is incompatible with protocol \"Iterator[_T_co@Iterable]\""
+        ]
+      ],
+      "added": [],
+      "entire_file_delta_is_reserved_records": true
+    },
+    "api": {
+      "removed": [
+        [
+          265,
+          35,
+          265,
+          52,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"zip[Unknown]\" cannot be assigned to parameter \"values\" of type \"Iterable[tuple[str, str | DataType]]\" in function \"from_tuples\"\n  \"zip[Unknown]\" is incompatible with protocol \"Iterable[tuple[str, str | DataType]]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> zip[Unknown]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"zip[Unknown]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"zip[Unknown]\" is incompatible with protocol \"Iterator[_T_co@Iterable]\""
+        ]
+      ],
+      "added": [],
+      "entire_file_delta_is_reserved_records": true
+    },
+    "vectorized": {
+      "removed": [
+        [
+          38,
+          12,
+          38,
+          46,
+          "error",
+          "reportCallIssue",
+          "No overloads for \"__init__\" match the provided arguments"
+        ],
+        [
+          38,
+          12,
+          38,
+          46,
+          "error",
+          "reportReturnType",
+          "Type \"dict[bytes, bytes]\" is not assignable to return type \"tuple[Unknown, ...]\"\n  \"dict[bytes, bytes]\" is not assignable to \"tuple[Unknown, ...]\""
+        ],
+        [
+          38,
+          17,
+          38,
+          45,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"zip[Unknown]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[list[bytes]]\" in function \"__init__\"\n  \"zip[Unknown]\" is incompatible with protocol \"Iterable[list[bytes]]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> zip[Unknown]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"zip[Unknown]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"zip[Unknown]\" is incompatible with protocol \"Iterator[_T_co@Iterable]\""
+        ]
+      ],
+      "added": [
+        [
+          38,
+          12,
+          38,
+          46,
+          "error",
+          "reportReturnType",
+          "Type \"dict[Unknown, Unknown]\" is not assignable to return type \"tuple[Unknown, ...]\"\n  \"dict[Unknown, Unknown]\" is not assignable to \"tuple[Unknown, ...]\""
+        ]
+      ],
+      "entire_file_delta_is_reserved_records": true
+    },
+    "graph": {
+      "removed": [
+        [
+          721,
+          26,
+          721,
+          44,
+          "error",
+          "reportArgumentType",
+          "Argument of type \"reversed[Unknown]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[Node]\" in function \"extend\"\n  \"reversed[Unknown]\" is incompatible with protocol \"Iterable[Node]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> reversed[Unknown]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"reversed[Unknown]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"reversed[Unknown]\" is incompatible with protocol \"Iterator[_T_co@Iterable]\""
+        ]
+      ],
+      "added": [],
+      "entire_file_delta_is_reserved_records": true
+    }
+  },
+  "zip": {
+    "interpretation": "Original zip remains Unknown on every build; no newly inferred typed string pairs. Existing setup errors remain. Ancillary zip/dict compatibility errors disappear and wrong dict[bytes,bytes] becomes dict[Unknown,Unknown]. Correctly typed zip controls already work and bad key/value controls remain rejected.",
+    "1238_1239": "One continuing real dict-versus-tuple return mismatch, not an independently lost return warning. Heuristic pairing maps the old overload diagnostic to the new return diagnostic and separately removes the old return diagnostic.",
+    "countercontrols": "Bare zip[Unknown] already works on the parent. Hoisted optional-input construction is unchanged. Triple-element zip remains rejected on every build. These are controls, not minimal reproductions of the original change.",
+    "control_message_details": "Typed control locations, rules, revealed types and headlines remain identical. Main specializes the Schema protocol-error continuations; exact parent and commit messages are identical.",
+    "runtime": "Coordinator's three original schema tests pass; backend ASTs use a real schema and unbound Ibis table with a fake connection, not a server. Real struct coercer returns dicts for list/NumPy/pandas, contradicting its tuple annotation."
+  },
+  "1184": {
+    "interpretation": "Only redundant reversed[Unknown]-to-Iterable[Node] complaint disappears; children/reversed reveals are unchanged and nonreversible-input errors remain. Correct Node children pass, wrong string children remain rejected.",
+    "runtime": "Coordinator's original traversal test observes tuple-of-Node children; constructed list callback works. A generator allowed by the broad Iterable annotation fails at reversed before extend, and the candidate still diagnoses that input limitation."
+  },
+  "limitations": [
+    "Static primer venv is Python 3.11.15 with NumPy 2.4.6 and pandas-stubs 3.1.0.261029, but no pandas runtime distribution.",
+    "Zip runtime witnesses use coordinator's distinct Python 3.12.13/NumPy 2.5.5/pandas 3.1.1 environment; graph runtime uses primer Python plus isolated source dependencies.",
+    "Every original zip path retains a setup error; no claim that the full original functions type-check or that every dynamic input is valid.",
+    "Low-level evaluator/cache mechanism was not traced; exact causal edge and observable diagnostic/type changes are independently reproduced.",
+    "No product changes, live backend server, full-project replay, issue, comment, commit, or push."
+  ],
+  "replay_commands": [
+    "python -B C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\ibis_zip_replay.py",
+    "python -B C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\ibis_zip_replay.py graph",
+    "python -B C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\ibis_zip_replay.py gradual",
+    "python -B C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\ibis_zip_replay.py partial",
+    "python -B C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\ibis_zip_assess.py"
+  ]
+}

@@ -1,0 +1,104 @@
+{
+  "expected_ids": [
+    365,
+    805,
+    1273,
+    1274
+  ],
+  "qualified_regression_ids": [
+    332,
+    366
+  ],
+  "groups": {
+    "pywin32-editor-indent": {
+      "id": 805,
+      "parent": "bd343ad2adbbdedbfb748fc96a0fae7c0558d304",
+      "commit": "b57fefae2650597bd1a0f7fb3ce821015c25d317",
+      "snapshots": {
+        "a28cce407": {
+          "targets_match": true,
+          "files_analyzed": 2
+        },
+        "bd343ad2a": {
+          "targets_match": true,
+          "files_analyzed": 2
+        },
+        "b57fefae2": {
+          "targets_match": true,
+          "files_analyzed": 2
+        },
+        "2981f9f1c": {
+          "targets_match": true,
+          "files_analyzed": 2
+        }
+      },
+      "runtime_replayed_exactly": true,
+      "runtime_source_hashes_match": true
+    },
+    "streamlit-exception-group": {
+      "id": 1273,
+      "parent": "bd343ad2adbbdedbfb748fc96a0fae7c0558d304",
+      "commit": "b57fefae2650597bd1a0f7fb3ce821015c25d317",
+      "snapshots": {
+        "a28cce407": {
+          "targets_match": true,
+          "files_analyzed": 6
+        },
+        "bd343ad2a": {
+          "targets_match": true,
+          "files_analyzed": 6
+        },
+        "b57fefae2": {
+          "targets_match": true,
+          "files_analyzed": 6
+        },
+        "2981f9f1c": {
+          "targets_match": true,
+          "files_analyzed": 6
+        }
+      },
+      "runtime_replayed_exactly": true,
+      "runtime_source_hashes_match": true
+    },
+    "streamlit-enum-options": {
+      "id": 1274,
+      "parent": "bcdd892256918b46eaca06f2017b27f94962cb31",
+      "commit": "3c6d80ab96eb0d197479157e1ffaca3d757dc9c5",
+      "snapshots": {
+        "a28cce407": {
+          "targets_match": true,
+          "files_analyzed": 6
+        },
+        "bcdd89225": {
+          "targets_match": true,
+          "files_analyzed": 6
+        },
+        "3c6d80ab9": {
+          "targets_match": true,
+          "files_analyzed": 6
+        },
+        "2981f9f1c": {
+          "targets_match": true,
+          "files_analyzed": 6
+        }
+      },
+      "runtime_replayed_exactly": true,
+      "runtime_source_hashes_match": true
+    }
+  },
+  "snapshot_paths_verified": 10,
+  "jax_two_file_selected_replays_match_sweeps": true,
+  "jax_overlays_preserve_ordinary_diagnostics": true,
+  "jax_loops_selected_replays_match_sweeps": true,
+  "jax_exact_d95_parent_not_built": true,
+  "jax_real_runtime_replayed_exactly": true,
+  "jax_runtime_source_hashes_match": true,
+  "minimal_spoof_and_flip_transitions_reproduced": true,
+  "namedtuple_and_message_neighbor_controls_replayed": true,
+  "limitations": [
+    "JAX d95 immediate parent is unavailable; release, d95, and main are compared.",
+    "JAX runtime uses Python 3.13 and separately installed jaxlib, not the primer's Python 3.11 fixture.",
+    "All original-file static checks use selected files, not full-project snapshots.",
+    "PythonWin UI and Streamlit's full runtime dependencies and end-to-end UI were not exercised."
+  ]
+}

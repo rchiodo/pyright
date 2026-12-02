@@ -1,0 +1,83 @@
+{
+  "static": [
+    {
+      "id": 2804,
+      "range": {
+        "start": {
+          "line": 106,
+          "character": 36
+        },
+        "end": {
+          "line": 106,
+          "character": 43
+        }
+      },
+      "expression": "l[k]**2",
+      "old": "Operator \"**\" not supported for types \"Unknown | Tuple\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Tuple\" and \"Literal[2]\"",
+      "new": "Operator \"**\" not supported for types \"Unknown | Tuple | Indexed\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Tuple\" and \"Literal[2]\"",
+      "counts": {
+        "a28cce407": 1,
+        "bd343ad2a": 1,
+        "b57fefae2": 1,
+        "2981f9f1c": 1
+      }
+    },
+    {
+      "id": 2809,
+      "range": {
+        "start": {
+          "line": 1618,
+          "character": 19
+        },
+        "end": {
+          "line": 1618,
+          "character": 30
+        }
+      },
+      "expression": "sum(wi) - 1",
+      "old": "Operator \"-\" not supported for types \"Expr | Unknown | Tuple | Literal[0]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"Tuple\" and \"Literal[1]\"",
+      "new": "Operator \"-\" not supported for types \"Expr | Unknown | Tuple | Indexed | Literal[0]\" and \"Literal[1]\"\n  Operator \"-\" not supported for types \"Tuple\" and \"Literal[1]\"",
+      "counts": {
+        "a28cce407": 1,
+        "bd343ad2a": 1,
+        "b57fefae2": 1,
+        "2981f9f1c": 1
+      }
+    }
+  ],
+  "tests": [
+    "test_GaussianUnitaryEnsemble",
+    "test_ContinuousMarkovChain"
+  ],
+  "witnesses": {
+    "2804": [
+      {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_expr": true,
+        "is_indexed": true,
+        "repr": "l[_k]"
+      }
+    ],
+    "2809": [
+      {
+        "type": "sympy.core.add.Add",
+        "is_expr": true,
+        "is_indexed": false,
+        "repr": "w[0] + w[1] + w[2]"
+      },
+      {
+        "type": "sympy.tensor.indexed.Indexed",
+        "is_expr": true,
+        "is_indexed": true,
+        "repr": "w[0]"
+      }
+    ]
+  },
+  "single_state_control": "ContinuousMarkovChain('one', [0], Matrix([[0]])).limiting_distribution() == Matrix([[1]])",
+  "limitations": [
+    "Both complete original tests passed unmodified and again with method-local same-object wrappers.",
+    "The original three-state chain yields an Add; the valid single-state chain yields an Indexed operand.",
+    "The existing warnings remain; only the displayed Indexed type alternative was added.",
+    "All exact identities match four full-project snapshots."
+  ]
+}

@@ -1,0 +1,518 @@
+{
+  "identities": {
+    "310": {
+      "proj": "pandera",
+      "file": "pandera/typing/pandas.py",
+      "line": 436,
+      "col": 50,
+      "attr": "3c6d80ab9",
+      "kind": "changed",
+      "old": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n          \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n  ...",
+      "new": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n          \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[SequenceNotStr[Any]]\"\n  ..."
+    }
+  },
+  "expected_ids": [
+    310
+  ],
+  "first_line_added": 0,
+  "first_line_removed": 0,
+  "fixture_revision": "fcfc82153be128300055996cde7db2c34990e357",
+  "source_sha256": {
+    "project": "ae9eef48917b8e62df8cad0d276e1d58f762a3e89972423399dc173279b02b6f",
+    "frame_stub": "1f99d587414a9b6d89cf51dd47a0e5027906ed9a928af12b9e2f7d96c559ef30",
+    "typing_stub": "92ae8f8f8430798bc7e0db289043eaed033558647e094a4180547adfe5f07f4b"
+  },
+  "source_paths": {
+    "project": "Q:\\src\\primer-cmp\\base\\projects\\pandera\\pandera\\typing\\pandas.py",
+    "frame_stub": "Q:\\src\\primer-cmp\\base\\projects\\_pandera_venv\\Lib\\site-packages\\pandas-stubs\\core\\frame.pyi",
+    "typing_stub": "Q:\\src\\primer-cmp\\base\\projects\\_pandera_venv\\Lib\\site-packages\\pandas-stubs\\_typing.pyi"
+  },
+  "comparisons": {
+    "sweep:old:a28cce407": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\pandera\\typing\\pandas.py",
+        "severity": "error",
+        "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n          \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 435,
+            "character": 49
+          },
+          "end": {
+            "line": 435,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "sweep:new:a28cce407": [],
+    "selected:old:a28cce407": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\pandera\\typing\\pandas.py",
+        "severity": "error",
+        "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n          \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 435,
+            "character": 49
+          },
+          "end": {
+            "line": 435,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "selected:new:a28cce407": [],
+    "sweep:old:bcdd89225": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\pandera\\typing\\pandas.py",
+        "severity": "error",
+        "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n          \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 435,
+            "character": 49
+          },
+          "end": {
+            "line": 435,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "sweep:new:bcdd89225": [],
+    "selected:old:bcdd89225": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\pandera\\typing\\pandas.py",
+        "severity": "error",
+        "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n          \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n        \"__iter__\" is an incompatible type\n          Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 435,
+            "character": 49
+          },
+          "end": {
+            "line": 435,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "selected:new:bcdd89225": [],
+    "sweep:old:3c6d80ab9": [],
+    "sweep:new:3c6d80ab9": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\pandera\\typing\\pandas.py",
+        "severity": "error",
+        "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n          \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[SequenceNotStr[Any]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 435,
+            "character": 49
+          },
+          "end": {
+            "line": 435,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "selected:old:3c6d80ab9": [],
+    "selected:new:3c6d80ab9": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\pandera\\typing\\pandas.py",
+        "severity": "error",
+        "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n          \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[SequenceNotStr[Any]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 435,
+            "character": 49
+          },
+          "end": {
+            "line": 435,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "sweep:old:2981f9f1c": [],
+    "sweep:new:2981f9f1c": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\pandera\\typing\\pandas.py",
+        "severity": "error",
+        "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n          \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[SequenceNotStr[Any]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 435,
+            "character": 49
+          },
+          "end": {
+            "line": 435,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "selected:old:2981f9f1c": [],
+    "selected:new:2981f9f1c": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\pandera\\pandera\\typing\\pandas.py",
+        "severity": "error",
+        "message": "Argument of type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"ndarray[_AnyShape, dtype[Any]] | list[tuple[Any, ...]] | dict[Any, Any] | DataFrame | Sequence[Mapping[str, Any]]\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n          \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n      \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n        \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[SequenceNotStr[Any]]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 435,
+            "character": 49
+          },
+          "end": {
+            "line": 435,
+            "character": 53
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "probe_diagnostics": {
+    "a28cce407": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "warning",
+        "message": "Import \"pandas\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 3,
+            "character": 7
+          },
+          "end": {
+            "line": 3,
+            "character": 13
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "warning",
+        "message": "Import \"pandas._typing\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 4,
+            "character": 5
+          },
+          "end": {
+            "line": 4,
+            "character": 19
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "information",
+        "message": "Type of \"frame.__iter__\" is \"() -> Iterator[Hashable]\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 16
+          },
+          "end": {
+            "line": 12,
+            "character": 30
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"DataFrame\" cannot be assigned to parameter \"values\" of type \"Iterable[SequenceNotStr[Any]]\" in function \"rows\"\n  \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"Iterator[Hashable]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"Iterator[Hashable]\" is not assignable to \"Iterator[_T_co@Iterable]\"",
+        "range": {
+          "start": {
+            "line": 13,
+            "character": 9
+          },
+          "end": {
+            "line": 13,
+            "character": 14
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"DataFrame\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n        \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n    \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n          Function return type \"Iterator[Hashable]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 35
+          },
+          "end": {
+            "line": 15,
+            "character": 40
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "bcdd89225": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "warning",
+        "message": "Import \"pandas\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 3,
+            "character": 7
+          },
+          "end": {
+            "line": 3,
+            "character": 13
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "warning",
+        "message": "Import \"pandas._typing\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 4,
+            "character": 5
+          },
+          "end": {
+            "line": 4,
+            "character": 19
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "information",
+        "message": "Type of \"frame.__iter__\" is \"() -> Iterator[Hashable]\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 16
+          },
+          "end": {
+            "line": 12,
+            "character": 30
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"DataFrame\" cannot be assigned to parameter \"values\" of type \"Iterable[SequenceNotStr[Any]]\" in function \"rows\"\n  \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"Iterator[Hashable]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"Iterator[Hashable]\" is not assignable to \"Iterator[_T_co@Iterable]\"",
+        "range": {
+          "start": {
+            "line": 13,
+            "character": 9
+          },
+          "end": {
+            "line": 13,
+            "character": 14
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"DataFrame\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n        \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n    \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n          Function return type \"Iterator[Hashable]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n  ...",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 35
+          },
+          "end": {
+            "line": 15,
+            "character": 40
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "3c6d80ab9": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "warning",
+        "message": "Import \"pandas\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 3,
+            "character": 7
+          },
+          "end": {
+            "line": 3,
+            "character": 13
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "warning",
+        "message": "Import \"pandas._typing\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 4,
+            "character": 5
+          },
+          "end": {
+            "line": 4,
+            "character": 19
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "information",
+        "message": "Type of \"frame.__iter__\" is \"() -> Iterator[Hashable]\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 16
+          },
+          "end": {
+            "line": 12,
+            "character": 30
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"DataFrame\" cannot be assigned to parameter \"values\" of type \"Iterable[SequenceNotStr[Any]]\" in function \"rows\"\n  \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n    \"__iter__\" is an incompatible type\n    Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[SequenceNotStr[Any]]\"",
+        "range": {
+          "start": {
+            "line": 13,
+            "character": 9
+          },
+          "end": {
+            "line": 13,
+            "character": 14
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"DataFrame\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n        \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n    \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[SequenceNotStr[Any]]\"\n    \"DataFrame\" is not assignable to \"ndarray[tuple[int, int], dtype[Any]]\"",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 35
+          },
+          "end": {
+            "line": 15,
+            "character": 40
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "2981f9f1c": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "warning",
+        "message": "Import \"pandas\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 3,
+            "character": 7
+          },
+          "end": {
+            "line": 3,
+            "character": 13
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "warning",
+        "message": "Import \"pandas._typing\" could not be resolved from source",
+        "range": {
+          "start": {
+            "line": 4,
+            "character": 5
+          },
+          "end": {
+            "line": 4,
+            "character": 19
+          }
+        },
+        "rule": "reportMissingModuleSource"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "information",
+        "message": "Type of \"frame.__iter__\" is \"() -> Iterator[Hashable]\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 16
+          },
+          "end": {
+            "line": 12,
+            "character": 30
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"DataFrame\" cannot be assigned to parameter \"values\" of type \"Iterable[SequenceNotStr[Any]]\" in function \"rows\"\n  \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n    \"__iter__\" is an incompatible type\n    Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[SequenceNotStr[Any]]\"",
+        "range": {
+          "start": {
+            "line": 13,
+            "character": 9
+          },
+          "end": {
+            "line": 13,
+            "character": 14
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pandera_iterator_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"DataFrame\" cannot be assigned to parameter \"data\" of type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\" in function \"from_records\"\n  Type \"DataFrame\" is not assignable to type \"np_2darray[Any] | Iterable[SequenceNotStr[Any]] | Iterable[Mapping[HashableT@from_records, Any]]\"\n    \"DataFrame\" is incompatible with protocol \"Iterable[Mapping[HashableT@from_records, Any]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Hashable\" is not a subtype of \"Mapping[HashableT@from_records, Any]\"\n        \"Hashable\" is not assignable to \"Mapping[HashableT@from_records, Any]\"\n    \"DataFrame\" is incompatible with protocol \"Iterable[SequenceNotStr[Any]]\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[Hashable]\" is not assignable to type \"() -> Iterator[SequenceNotStr[Any]]\"\n    \"DataFrame\" is not assignable to \"ndarray[tuple[int, int], dtype[Any]]\"",
+        "range": {
+          "start": {
+            "line": 15,
+            "character": 35
+          },
+          "end": {
+            "line": 15,
+            "character": 40
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "runtime": "pandera-iterator-runtime.json",
+  "limitations": [
+    "Pandas 3.1.1 comes from the separate pandas-stubs primer venv; the Pandera primer venv contains stubs but no pandas runtime.",
+    "This is a runtime control of pandas, not an execution of Pandera or its tests; the version may differ from supported Pandera installations.",
+    "The static verdict concerns only the changed nested iterator explanation, not whether the original from_records warning is correct across pandas versions.",
+    "Seven-file sweep and independent selected-file replays reproduce the exact transition; no full-project replay was run.",
+    "The probe contains two pre-existing missing-pandas-source warnings because the primer venv has only stubs."
+  ]
+}

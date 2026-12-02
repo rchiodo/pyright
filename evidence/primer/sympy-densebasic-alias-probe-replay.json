@@ -1,0 +1,2126 @@
+{
+  "a28cce407": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pyrightconfig-sympy-densebasic-alias.json"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.414",
+      "time": "1796084373634",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPZ]\" is not assignable to declared type \"dmp[str]\"\n  \"builtins.list\" is not assignable to \"builtins.list\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 21
+            },
+            "end": {
+              "line": 19,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int] | list[dmp]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_true_LT]\" in function \"dmp_true_LT\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 14
+            },
+            "end": {
+              "line": 21,
+              "character": 15
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[dmp] | list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_strip]\" in function \"dmp_strip\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 19
+            },
+            "end": {
+              "line": 22,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_copy]\" in function \"dmp_copy\"\n  \"MPZ\" is not assignable to \"list[dmp]\"\n  \"MPZ\" is not assignable to \"list[dmp]\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 18
+            },
+            "end": {
+              "line": 23,
+              "character": 43
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"copied\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 12
+            },
+            "end": {
+              "line": 24,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ\" cannot be assigned to parameter \"value\" of type \"dmp\" in function \"__setitem__\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 15
+            },
+            "end": {
+              "line": 27,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[MPZ] | list[dmp]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 28,
+              "character": 16
+            },
+            "end": {
+              "line": 28,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 12
+            },
+            "end": {
+              "line": 33,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"R(1)\" is \"PolyElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 12
+            },
+            "end": {
+              "line": 34,
+              "character": 16
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_inject]\" in function \"dmp_inject\"\n  \"PolyElement[Unknown]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 35,
+              "character": 12
+            },
+            "end": {
+              "line": 35,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_eject]\" in function \"dmp_eject\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 13
+            },
+            "end": {
+              "line": 36,
+              "character": 14
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 10,
+        "warningCount": 0,
+        "informationCount": 5,
+        "timeInSec": 0.87
+      }
+    },
+    "by_marker": {
+      "INTEGER": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 19
+            }
+          }
+        }
+      ],
+      "INTEGER_POLY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 24
+            }
+          }
+        }
+      ],
+      "BAD_POLY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPZ]\" is not assignable to declared type \"dmp[str]\"\n  \"builtins.list\" is not assignable to \"builtins.list\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 21
+            },
+            "end": {
+              "line": 19,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "TRUE_LT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int] | list[dmp]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_true_LT]\" in function \"dmp_true_LT\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 14
+            },
+            "end": {
+              "line": 21,
+              "character": 15
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "STRIP": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[dmp] | list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_strip]\" in function \"dmp_strip\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 19
+            },
+            "end": {
+              "line": 22,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "COPY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_copy]\" in function \"dmp_copy\"\n  \"MPZ\" is not assignable to \"list[dmp]\"\n  \"MPZ\" is not assignable to \"list[dmp]\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 18
+            },
+            "end": {
+              "line": 23,
+              "character": 43
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "COPY_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"copied\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 12
+            },
+            "end": {
+              "line": 24,
+              "character": 18
+            }
+          }
+        }
+      ],
+      "COPY_ASSIGN": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ\" cannot be assigned to parameter \"value\" of type \"dmp\" in function \"__setitem__\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_INT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 15
+            },
+            "end": {
+              "line": 27,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_NONE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[MPZ] | list[dmp]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 28,
+              "character": 16
+            },
+            "end": {
+              "line": 28,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_VALID": [],
+      "RING_DOMAIN": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 12
+            },
+            "end": {
+              "line": 33,
+              "character": 13
+            }
+          }
+        }
+      ],
+      "POLYELEMENT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"R(1)\" is \"PolyElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 12
+            },
+            "end": {
+              "line": 34,
+              "character": 16
+            }
+          }
+        }
+      ],
+      "INJECT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_inject]\" in function \"dmp_inject\"\n  \"PolyElement[Unknown]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 35,
+              "character": 12
+            },
+            "end": {
+              "line": 35,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "EJECT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_eject]\" in function \"dmp_eject\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 13
+            },
+            "end": {
+              "line": 36,
+              "character": 14
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    }
+  },
+  "fbaf3ddc8": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pyrightconfig-sympy-densebasic-alias.json"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.414",
+      "time": "1796084375933",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPZ]\" is not assignable to declared type \"dmp[str]\"\n  \"builtins.list\" is not assignable to \"builtins.list\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 21
+            },
+            "end": {
+              "line": 19,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int] | list[dmp]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_true_LT]\" in function \"dmp_true_LT\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 14
+            },
+            "end": {
+              "line": 21,
+              "character": 15
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[dmp] | list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_strip]\" in function \"dmp_strip\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 19
+            },
+            "end": {
+              "line": 22,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_copy]\" in function \"dmp_copy\"\n  \"MPZ\" is not assignable to \"list[dmp]\"\n  \"MPZ\" is not assignable to \"list[dmp]\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 18
+            },
+            "end": {
+              "line": 23,
+              "character": 43
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"copied\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 12
+            },
+            "end": {
+              "line": 24,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ\" cannot be assigned to parameter \"value\" of type \"dmp\" in function \"__setitem__\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 15
+            },
+            "end": {
+              "line": 27,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[MPZ] | list[dmp]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 28,
+              "character": 16
+            },
+            "end": {
+              "line": 28,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 12
+            },
+            "end": {
+              "line": 33,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"R(1)\" is \"PolyElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 12
+            },
+            "end": {
+              "line": 34,
+              "character": 16
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_inject]\" in function \"dmp_inject\"\n  \"PolyElement[Unknown]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 35,
+              "character": 12
+            },
+            "end": {
+              "line": 35,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_eject]\" in function \"dmp_eject\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 13
+            },
+            "end": {
+              "line": 36,
+              "character": 14
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 10,
+        "warningCount": 0,
+        "informationCount": 5,
+        "timeInSec": 0.93
+      }
+    },
+    "by_marker": {
+      "INTEGER": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 19
+            }
+          }
+        }
+      ],
+      "INTEGER_POLY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 24
+            }
+          }
+        }
+      ],
+      "BAD_POLY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPZ]\" is not assignable to declared type \"dmp[str]\"\n  \"builtins.list\" is not assignable to \"builtins.list\"\n    Type parameter \"_T@list\" is invariant, but \"dmp\" is not the same as \"dmp\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 21
+            },
+            "end": {
+              "line": 19,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "TRUE_LT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int] | list[dmp]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_true_LT]\" in function \"dmp_true_LT\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 14
+            },
+            "end": {
+              "line": 21,
+              "character": 15
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "STRIP": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[dmp] | list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_strip]\" in function \"dmp_strip\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 19
+            },
+            "end": {
+              "line": 22,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "COPY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_copy]\" in function \"dmp_copy\"\n  \"MPZ\" is not assignable to \"list[dmp]\"\n  \"MPZ\" is not assignable to \"list[dmp]\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 18
+            },
+            "end": {
+              "line": 23,
+              "character": 43
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "COPY_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"copied\" is \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 12
+            },
+            "end": {
+              "line": 24,
+              "character": 18
+            }
+          }
+        }
+      ],
+      "COPY_ASSIGN": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ\" cannot be assigned to parameter \"value\" of type \"dmp\" in function \"__setitem__\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_INT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 15
+            },
+            "end": {
+              "line": 27,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_NONE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[MPZ] | list[dmp]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 28,
+              "character": 16
+            },
+            "end": {
+              "line": 28,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_VALID": [],
+      "RING_DOMAIN": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 12
+            },
+            "end": {
+              "line": 33,
+              "character": 13
+            }
+          }
+        }
+      ],
+      "POLYELEMENT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"R(1)\" is \"PolyElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 12
+            },
+            "end": {
+              "line": 34,
+              "character": 16
+            }
+          }
+        }
+      ],
+      "INJECT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_inject]\" in function \"dmp_inject\"\n  \"PolyElement[Unknown]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 35,
+              "character": 12
+            },
+            "end": {
+              "line": 35,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "EJECT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_eject]\" in function \"dmp_eject\"\n  \"Literal[1]\" is not assignable to \"list[dmp]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 13
+            },
+            "end": {
+              "line": 36,
+              "character": 14
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    }
+  },
+  "02c7b9480": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\02c7b9480\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pyrightconfig-sympy-densebasic-alias.json"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\02c7b9480\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.414",
+      "time": "1796084378202",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPZ]\" is not assignable to declared type \"dmp[str]\"\n  \"list[dmp[MPZ]]\" is not assignable to \"list[dmp[str]]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[MPZ]\" is not the same as \"dmp[str]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 21
+            },
+            "end": {
+              "line": 19,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int] | list[dmp[MPZ]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_true_LT]\" in function \"dmp_true_LT\"\n  \"Literal[1]\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 14
+            },
+            "end": {
+              "line": 21,
+              "character": 15
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[dmp[MPZ]] | list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_strip]\" in function \"dmp_strip\"\n  \"Literal[1]\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 19
+            },
+            "end": {
+              "line": 22,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_copy]\" in function \"dmp_copy\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 18
+            },
+            "end": {
+              "line": 23,
+              "character": 43
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"copied\" is \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 12
+            },
+            "end": {
+              "line": 24,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ\" cannot be assigned to parameter \"value\" of type \"dmp[Unknown]\" in function \"__setitem__\"\n  \"MPZ\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp[int]]\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 15
+            },
+            "end": {
+              "line": 27,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[MPZ] | list[dmp[Unknown]]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 28,
+              "character": 16
+            },
+            "end": {
+              "line": 28,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 12
+            },
+            "end": {
+              "line": 33,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"R(1)\" is \"PolyElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 12
+            },
+            "end": {
+              "line": 34,
+              "character": 16
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_inject]\" in function \"dmp_inject\"\n  \"PolyElement[Unknown]\" is not assignable to \"list[dmp[PolyElement[Unknown]]]\"",
+          "range": {
+            "start": {
+              "line": 35,
+              "character": 12
+            },
+            "end": {
+              "line": 35,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_eject]\" in function \"dmp_eject\"\n  \"Literal[1]\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 13
+            },
+            "end": {
+              "line": 36,
+              "character": 14
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 10,
+        "warningCount": 0,
+        "informationCount": 5,
+        "timeInSec": 0.968
+      }
+    },
+    "by_marker": {
+      "INTEGER": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 19
+            }
+          }
+        }
+      ],
+      "INTEGER_POLY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 24
+            }
+          }
+        }
+      ],
+      "BAD_POLY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPZ]\" is not assignable to declared type \"dmp[str]\"\n  \"list[dmp[MPZ]]\" is not assignable to \"list[dmp[str]]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[MPZ]\" is not the same as \"dmp[str]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 21
+            },
+            "end": {
+              "line": 19,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "TRUE_LT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int] | list[dmp[MPZ]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_true_LT]\" in function \"dmp_true_LT\"\n  \"Literal[1]\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 14
+            },
+            "end": {
+              "line": 21,
+              "character": 15
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "STRIP": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[dmp[MPZ]] | list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_strip]\" in function \"dmp_strip\"\n  \"Literal[1]\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 19
+            },
+            "end": {
+              "line": 22,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "COPY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_copy]\" in function \"dmp_copy\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 18
+            },
+            "end": {
+              "line": 23,
+              "character": 43
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "COPY_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"copied\" is \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 12
+            },
+            "end": {
+              "line": 24,
+              "character": 18
+            }
+          }
+        }
+      ],
+      "COPY_ASSIGN": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ\" cannot be assigned to parameter \"value\" of type \"dmp[Unknown]\" in function \"__setitem__\"\n  \"MPZ\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_INT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp[int]]\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 15
+            },
+            "end": {
+              "line": 27,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_NONE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[MPZ] | list[dmp[Unknown]]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 28,
+              "character": 16
+            },
+            "end": {
+              "line": 28,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_VALID": [],
+      "RING_DOMAIN": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 12
+            },
+            "end": {
+              "line": 33,
+              "character": 13
+            }
+          }
+        }
+      ],
+      "POLYELEMENT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"R(1)\" is \"PolyElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 12
+            },
+            "end": {
+              "line": 34,
+              "character": 16
+            }
+          }
+        }
+      ],
+      "INJECT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_inject]\" in function \"dmp_inject\"\n  \"PolyElement[Unknown]\" is not assignable to \"list[dmp[PolyElement[Unknown]]]\"",
+          "range": {
+            "start": {
+              "line": 35,
+              "character": 12
+            },
+            "end": {
+              "line": 35,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "EJECT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_eject]\" in function \"dmp_eject\"\n  \"Literal[1]\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 13
+            },
+            "end": {
+              "line": 36,
+              "character": 14
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    }
+  },
+  "2981f9f1c": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pyrightconfig-sympy-densebasic-alias.json"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "result": {
+      "version": "1.1.415",
+      "time": "1796084380223",
+      "generalDiagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 19
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 24
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPZ]\" is not assignable to declared type \"dmp[str]\"\n  \"list[dmp[MPZ]]\" is not assignable to \"list[dmp[str]]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[MPZ]\" is not the same as \"dmp[str]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 21
+            },
+            "end": {
+              "line": 19,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int] | list[dmp[MPZ]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_true_LT]\" in function \"dmp_true_LT\"\n  \"Literal[1]\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 14
+            },
+            "end": {
+              "line": 21,
+              "character": 15
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[dmp[MPZ]] | list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_strip]\" in function \"dmp_strip\"\n  \"Literal[1]\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 19
+            },
+            "end": {
+              "line": 22,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_copy]\" in function \"dmp_copy\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 18
+            },
+            "end": {
+              "line": 23,
+              "character": 43
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"copied\" is \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 12
+            },
+            "end": {
+              "line": 24,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ\" cannot be assigned to parameter \"value\" of type \"dmp[Unknown]\" in function \"__setitem__\"\n  \"MPZ\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp[int]]\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 15
+            },
+            "end": {
+              "line": 27,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[MPZ] | list[dmp[Unknown]]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 28,
+              "character": 16
+            },
+            "end": {
+              "line": 28,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 12
+            },
+            "end": {
+              "line": 33,
+              "character": 13
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"R(1)\" is \"PolyElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 12
+            },
+            "end": {
+              "line": 34,
+              "character": 16
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_inject]\" in function \"dmp_inject\"\n  \"PolyElement[Unknown]\" is not assignable to \"list[dmp[PolyElement[Unknown]]]\"",
+          "range": {
+            "start": {
+              "line": 35,
+              "character": 12
+            },
+            "end": {
+              "line": 35,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_eject]\" in function \"dmp_eject\"\n  \"Literal[1]\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 13
+            },
+            "end": {
+              "line": 36,
+              "character": 14
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 10,
+        "warningCount": 0,
+        "informationCount": 5,
+        "timeInSec": 0.838
+      }
+    },
+    "by_marker": {
+      "INTEGER": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer\" is \"MPZ\"",
+          "range": {
+            "start": {
+              "line": 16,
+              "character": 12
+            },
+            "end": {
+              "line": 16,
+              "character": 19
+            }
+          }
+        }
+      ],
+      "INTEGER_POLY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"integer_poly\" is \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 24
+            }
+          }
+        }
+      ],
+      "BAD_POLY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Type \"dmp[MPZ]\" is not assignable to declared type \"dmp[str]\"\n  \"list[dmp[MPZ]]\" is not assignable to \"list[dmp[str]]\"\n    Type parameter \"_T@list\" is invariant, but \"dmp[MPZ]\" is not the same as \"dmp[str]\"\n    Consider switching from \"list\" to \"Sequence\" which is covariant",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 21
+            },
+            "end": {
+              "line": 19,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "TRUE_LT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[int] | list[dmp[MPZ]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_true_LT]\" in function \"dmp_true_LT\"\n  \"Literal[1]\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 21,
+              "character": 14
+            },
+            "end": {
+              "line": 21,
+              "character": 15
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "STRIP": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[dmp[MPZ]] | list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_strip]\" in function \"dmp_strip\"\n  \"Literal[1]\" is not assignable to \"list[dmp[MPZ]]\"",
+          "range": {
+            "start": {
+              "line": 22,
+              "character": 19
+            },
+            "end": {
+              "line": 22,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "COPY": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_copy]\" in function \"dmp_copy\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"\n  \"MPZ\" is not assignable to \"list[dmp[Er@dmp_copy]]\"",
+          "range": {
+            "start": {
+              "line": 23,
+              "character": 18
+            },
+            "end": {
+              "line": 23,
+              "character": 43
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "COPY_TYPE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"copied\" is \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 12
+            },
+            "end": {
+              "line": 24,
+              "character": 18
+            }
+          }
+        }
+      ],
+      "COPY_ASSIGN": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"MPZ\" cannot be assigned to parameter \"value\" of type \"dmp[Unknown]\" in function \"__setitem__\"\n  \"MPZ\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 25,
+              "character": 0
+            },
+            "end": {
+              "line": 25,
+              "character": 12
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_INT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[MPZ]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp[int]]\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 15
+            },
+            "end": {
+              "line": 27,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_NONE": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[MPZ] | list[dmp[Unknown]]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_ground_p]\" in function \"dmp_ground_p\"\n  \"MPZ\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 28,
+              "character": 16
+            },
+            "end": {
+              "line": 28,
+              "character": 21
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "GROUND_VALID": [],
+      "RING_DOMAIN": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"K\" is \"PolynomialRing[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 33,
+              "character": 12
+            },
+            "end": {
+              "line": 33,
+              "character": 13
+            }
+          }
+        }
+      ],
+      "POLYELEMENT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "information",
+          "message": "Type of \"R(1)\" is \"PolyElement[Unknown]\"",
+          "range": {
+            "start": {
+              "line": 34,
+              "character": 12
+            },
+            "end": {
+              "line": 34,
+              "character": 16
+            }
+          }
+        }
+      ],
+      "INJECT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[PolyElement[Unknown]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_inject]\" in function \"dmp_inject\"\n  \"PolyElement[Unknown]\" is not assignable to \"list[dmp[PolyElement[Unknown]]]\"",
+          "range": {
+            "start": {
+              "line": 35,
+              "character": 12
+            },
+            "end": {
+              "line": 35,
+              "character": 16
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "EJECT": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_densebasic_alias_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"list[list[list[int]]]\" cannot be assigned to parameter \"f\" of type \"dmp[Er@dmp_eject]\" in function \"dmp_eject\"\n  \"Literal[1]\" is not assignable to \"list[dmp[Unknown]]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 13
+            },
+            "end": {
+              "line": 36,
+              "character": 14
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    }
+  }
+}

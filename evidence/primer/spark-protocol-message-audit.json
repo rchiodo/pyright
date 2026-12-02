@@ -1,0 +1,2101 @@
+{
+  "commit": "3c6d80ab96eb0d197479157e1ffaca3d757dc9c5",
+  "parent": "bcdd892256918b46eaca06f2017b27f94962cb31",
+  "records": [
+    {
+      "id": 3484,
+      "file": "python/pyspark/pandas/tests/indexes/test_indexing.py",
+      "line": 455,
+      "col": 42,
+      "old": "Argument of type \"Series[Unknown] | DataFrame[Unknown] | Index\" cannot be assigned to parameter \"iter1\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"Series[Unknown] | DataFrame[Unknown] | Index\" is not assignable to type \"Iterable[Name]\"\n    \"Series[Unknown]\" is incompatible with protocol \"Iterable[Name]\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterable]\"",
+      "new": "Argument of type \"Series[Unknown] | DataFrame[Unknown] | Index\" cannot be assigned to parameter \"iter1\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"Series[Unknown] | DataFrame[Unknown] | Index\" is not assignable to type \"Iterable[Name]\"\n    \"Series[Unknown]\" is incompatible with protocol \"Iterable[Name]\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Name]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 454,
+              "character": 41
+            },
+            "end": {
+              "line": 454,
+              "character": 45
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 454,
+              "character": 41
+            },
+            "end": {
+              "line": 454,
+              "character": 45
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 454,
+              "character": 41
+            },
+            "end": {
+              "line": 454,
+              "character": 45
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 454,
+              "character": 41
+            },
+            "end": {
+              "line": 454,
+              "character": 45
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Name"
+    },
+    {
+      "id": 3485,
+      "file": "python/pyspark/pandas/tests/indexes/test_indexing.py",
+      "line": 455,
+      "col": 42,
+      "old": "Argument of type \"Series[Unknown] | DataFrame[Unknown] | Index\" cannot be assigned to parameter \"iter1\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"Series[Unknown] | DataFrame[Unknown] | Index\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"Series[Unknown]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterable]\"",
+      "new": "Argument of type \"Series[Unknown] | DataFrame[Unknown] | Index\" cannot be assigned to parameter \"iter1\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"Series[Unknown] | DataFrame[Unknown] | Index\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"Series[Unknown]\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Name]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 454,
+              "character": 41
+            },
+            "end": {
+              "line": 454,
+              "character": 45
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 454,
+              "character": 41
+            },
+            "end": {
+              "line": 454,
+              "character": 45
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 454,
+              "character": 41
+            },
+            "end": {
+              "line": 454,
+              "character": 45
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 454,
+              "character": 41
+            },
+            "end": {
+              "line": 454,
+              "character": 45
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Name"
+    },
+    {
+      "id": 3501,
+      "file": "python/pyspark/sql/tests/arrow/test_arrow_udf_typehints.py",
+      "line": 333,
+      "col": 37,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"itr\" of type \"Iterator[Unknown]\" in function \"plus_one\"\n  \"Column\" is incompatible with protocol \"Iterator[Unknown]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"itr\" of type \"Iterator[Unknown]\" in function \"plus_one\"\n  \"Column\" is incompatible with protocol \"Iterator[Unknown]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Unknown]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 332,
+              "character": 36
+            },
+            "end": {
+              "line": 332,
+              "character": 40
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 332,
+              "character": 36
+            },
+            "end": {
+              "line": 332,
+              "character": 40
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 332,
+              "character": 36
+            },
+            "end": {
+              "line": 332,
+              "character": 40
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 332,
+              "character": 36
+            },
+            "end": {
+              "line": 332,
+              "character": 40
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Unknown"
+    },
+    {
+      "id": 3502,
+      "file": "python/pyspark/sql/tests/arrow/test_arrow_udf_typehints.py",
+      "line": 370,
+      "col": 55,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Unknown]\" in function \"arrow_mean_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Unknown]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Unknown]\" in function \"arrow_mean_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Unknown]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Unknown]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 369,
+              "character": 54
+            },
+            "end": {
+              "line": 369,
+              "character": 61
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 369,
+              "character": 54
+            },
+            "end": {
+              "line": 369,
+              "character": 61
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 369,
+              "character": 54
+            },
+            "end": {
+              "line": 369,
+              "character": 61
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 369,
+              "character": 54
+            },
+            "end": {
+              "line": 369,
+              "character": 61
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Unknown"
+    },
+    {
+      "id": 3503,
+      "file": "python/pyspark/sql/tests/pandas/test_pandas_udf_typehints.py",
+      "line": 372,
+      "col": 37,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"itr\" of type \"Iterator[Series[Any]]\" in function \"plus_one\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"itr\" of type \"Iterator[Series[Any]]\" in function \"plus_one\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 371,
+              "character": 36
+            },
+            "end": {
+              "line": 371,
+              "character": 40
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 371,
+              "character": 36
+            },
+            "end": {
+              "line": 371,
+              "character": 40
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 371,
+              "character": 36
+            },
+            "end": {
+              "line": 371,
+              "character": 40
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 371,
+              "character": 36
+            },
+            "end": {
+              "line": 371,
+              "character": 40
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3504,
+      "file": "python/pyspark/sql/tests/pandas/test_pandas_udf_typehints.py",
+      "line": 403,
+      "col": 56,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"pandas_mean_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"pandas_mean_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 402,
+              "character": 55
+            },
+            "end": {
+              "line": 402,
+              "character": 62
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 402,
+              "character": 55
+            },
+            "end": {
+              "line": 402,
+              "character": 62
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 402,
+              "character": 55
+            },
+            "end": {
+              "line": 402,
+              "character": 62
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 402,
+              "character": 55
+            },
+            "end": {
+              "line": 402,
+              "character": 62
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3505,
+      "file": "python/pyspark/sql/tests/pandas/test_pandas_udf_typehints_with_future_annotations.py",
+      "line": 267,
+      "col": 37,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"itr\" of type \"Iterator[Series[Any]]\" in function \"plus_one\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"itr\" of type \"Iterator[Series[Any]]\" in function \"plus_one\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 266,
+              "character": 36
+            },
+            "end": {
+              "line": 266,
+              "character": 40
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 266,
+              "character": 36
+            },
+            "end": {
+              "line": 266,
+              "character": 40
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 266,
+              "character": 36
+            },
+            "end": {
+              "line": 266,
+              "character": 40
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 266,
+              "character": 36
+            },
+            "end": {
+              "line": 266,
+              "character": 40
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3506,
+      "file": "python/pyspark/sql/tests/test_python_worker_env.py",
+      "line": 269,
+      "col": 58,
+      "old": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"batches\" of type \"Iterator[Series[Any]]\" in function \"read_env\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"Iterator[str]\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"batches\" of type \"Iterator[Series[Any]]\" in function \"read_env\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 268,
+              "character": 57
+            },
+            "end": {
+              "line": 268,
+              "character": 61
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 268,
+              "character": 57
+            },
+            "end": {
+              "line": 268,
+              "character": 61
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 268,
+              "character": 57
+            },
+            "end": {
+              "line": 268,
+              "character": 61
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 268,
+              "character": 57
+            },
+            "end": {
+              "line": 268,
+              "character": 61
+            }
+          }
+        }
+      },
+      "source_iter_type": "Iterator[str]",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3507,
+      "file": "python/pyspark/sql/tests/test_udf_in_higher_order_function.py",
+      "line": 1049,
+      "col": 70,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"plus_one_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"plus_one_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1048,
+              "character": 69
+            },
+            "end": {
+              "line": 1048,
+              "character": 70
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1048,
+              "character": 69
+            },
+            "end": {
+              "line": 1048,
+              "character": 70
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1048,
+              "character": 69
+            },
+            "end": {
+              "line": 1048,
+              "character": 70
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1048,
+              "character": 69
+            },
+            "end": {
+              "line": 1048,
+              "character": 70
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3508,
+      "file": "python/pyspark/sql/tests/test_udf_in_higher_order_function.py",
+      "line": 1071,
+      "col": 76,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Unknown]\" in function \"plus_one_arrow_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Unknown]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Unknown]\" in function \"plus_one_arrow_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Unknown]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Unknown]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1070,
+              "character": 75
+            },
+            "end": {
+              "line": 1070,
+              "character": 76
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1070,
+              "character": 75
+            },
+            "end": {
+              "line": 1070,
+              "character": 76
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1070,
+              "character": 75
+            },
+            "end": {
+              "line": 1070,
+              "character": 76
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1070,
+              "character": 75
+            },
+            "end": {
+              "line": 1070,
+              "character": 76
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Unknown"
+    },
+    {
+      "id": 3509,
+      "file": "python/pyspark/sql/tests/test_udf_in_higher_order_function.py",
+      "line": 1215,
+      "col": 77,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"to_ts_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"to_ts_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1214,
+              "character": 76
+            },
+            "end": {
+              "line": 1214,
+              "character": 77
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1214,
+              "character": 76
+            },
+            "end": {
+              "line": 1214,
+              "character": 77
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1214,
+              "character": 76
+            },
+            "end": {
+              "line": 1214,
+              "character": 77
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1214,
+              "character": 76
+            },
+            "end": {
+              "line": 1214,
+              "character": 77
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3510,
+      "file": "python/pyspark/sql/tests/test_udf_in_higher_order_function.py",
+      "line": 1264,
+      "col": 62,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Unknown]\" in function \"skip_empty_arrow\"\n  \"Column\" is incompatible with protocol \"Iterator[Unknown]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Unknown]\" in function \"skip_empty_arrow\"\n  \"Column\" is incompatible with protocol \"Iterator[Unknown]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Unknown]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1263,
+              "character": 61
+            },
+            "end": {
+              "line": 1263,
+              "character": 62
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1263,
+              "character": 61
+            },
+            "end": {
+              "line": 1263,
+              "character": 62
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1263,
+              "character": 61
+            },
+            "end": {
+              "line": 1263,
+              "character": 62
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1263,
+              "character": 61
+            },
+            "end": {
+              "line": 1263,
+              "character": 62
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Unknown"
+    },
+    {
+      "id": 3511,
+      "file": "python/pyspark/sql/tests/test_udf_in_higher_order_function.py",
+      "line": 1306,
+      "col": 71,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"to_ts_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"to_ts_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1305,
+              "character": 70
+            },
+            "end": {
+              "line": 1305,
+              "character": 71
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1305,
+              "character": 70
+            },
+            "end": {
+              "line": 1305,
+              "character": 71
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1305,
+              "character": 70
+            },
+            "end": {
+              "line": 1305,
+              "character": 71
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1305,
+              "character": 70
+            },
+            "end": {
+              "line": 1305,
+              "character": 71
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3512,
+      "file": "python/pyspark/sql/tests/test_udf_in_higher_order_function.py",
+      "line": 1372,
+      "col": 79,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"plus_one_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"plus_one_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1371,
+              "character": 78
+            },
+            "end": {
+              "line": 1371,
+              "character": 79
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1371,
+              "character": 78
+            },
+            "end": {
+              "line": 1371,
+              "character": 79
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1371,
+              "character": 78
+            },
+            "end": {
+              "line": 1371,
+              "character": 79
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1371,
+              "character": 78
+            },
+            "end": {
+              "line": 1371,
+              "character": 79
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3513,
+      "file": "python/pyspark/sql/tests/test_udf_in_higher_order_function.py",
+      "line": 1397,
+      "col": 71,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"to_struct_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Series[Any]]\" in function \"to_struct_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1396,
+              "character": 70
+            },
+            "end": {
+              "line": 1396,
+              "character": 71
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1396,
+              "character": 70
+            },
+            "end": {
+              "line": 1396,
+              "character": 71
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1396,
+              "character": 70
+            },
+            "end": {
+              "line": 1396,
+              "character": 71
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 1396,
+              "character": 70
+            },
+            "end": {
+              "line": 1396,
+              "character": 71
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3514,
+      "file": "python/pyspark/sql/tests/test_udf_profiler.py",
+      "line": 132,
+      "col": 50,
+      "old": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"batch_ser\" of type \"Iterator[Series[Any]]\" in function \"iter_to_iter\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"Iterator[str]\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"batch_ser\" of type \"Iterator[Series[Any]]\" in function \"iter_to_iter\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 131,
+              "character": 49
+            },
+            "end": {
+              "line": 131,
+              "character": 53
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 131,
+              "character": 49
+            },
+            "end": {
+              "line": 131,
+              "character": 53
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 131,
+              "character": 49
+            },
+            "end": {
+              "line": 131,
+              "character": 53
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 131,
+              "character": 49
+            },
+            "end": {
+              "line": 131,
+              "character": 53
+            }
+          }
+        }
+      },
+      "source_iter_type": "Iterator[str]",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3515,
+      "file": "python/pyspark/sql/tests/test_udf_profiler.py",
+      "line": 159,
+      "col": 46,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Unknown]\" in function \"arrow_mean_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Unknown]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"it\" of type \"Iterator[Unknown]\" in function \"arrow_mean_iter\"\n  \"Column\" is incompatible with protocol \"Iterator[Unknown]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Unknown]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 158,
+              "character": 45
+            },
+            "end": {
+              "line": 158,
+              "character": 52
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 158,
+              "character": 45
+            },
+            "end": {
+              "line": 158,
+              "character": 52
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 158,
+              "character": 45
+            },
+            "end": {
+              "line": 158,
+              "character": 52
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 158,
+              "character": 45
+            },
+            "end": {
+              "line": 158,
+              "character": 52
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Unknown"
+    },
+    {
+      "id": 3516,
+      "file": "python/pyspark/sql/tests/test_udf_profiler.py",
+      "line": 380,
+      "col": 67,
+      "old": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"iter\" of type \"Iterator[Series[Any]]\" in function \"add\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"Iterator[str]\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"iter\" of type \"Iterator[Series[Any]]\" in function \"add\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 379,
+              "character": 66
+            },
+            "end": {
+              "line": 379,
+              "character": 70
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 379,
+              "character": 66
+            },
+            "end": {
+              "line": 379,
+              "character": 70
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 379,
+              "character": 66
+            },
+            "end": {
+              "line": 379,
+              "character": 70
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 379,
+              "character": 66
+            },
+            "end": {
+              "line": 379,
+              "character": 70
+            }
+          }
+        }
+      },
+      "source_iter_type": "Iterator[str]",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3521,
+      "file": "python/pyspark/testing/pandasutils.py",
+      "line": 486,
+      "col": 37,
+      "old": "Argument of type \"Any | Unknown | <subclass of DataFrame and Index> | <subclass of DataFrame and Series> | <subclass of Series and Index> | <subclass of Series and Series> | <subclass of Index and Index> | <subclass of Index and Series> | DataFrame | <subclass of DataFrame and DataFrame> | <subclass of Series and DataFrame> | <subclass of Index and DataFrame>\" cannot be assigned to parameter \"iter1\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"Any | Unknown | <subclass of DataFrame and Index> | <subclass of DataFrame and Series> | <subclass of Series and Index> | <subclass of Series and Series> | <subclass of Index and Index> | <subclass of Index and Series> | DataFrame | <subclass of DataFrame and DataFrame> | <subclass of Series and DataFrame> | <subclass of Index and DataFrame>\" is not assignable to type \"Iterable[Name]\"\n    \"<subclass of Series and Index>\" is incompatible with protocol \"Iterable[Name]\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterable]\"",
+      "new": "Argument of type \"Any | Unknown | <subclass of DataFrame and Index> | <subclass of DataFrame and Series> | <subclass of Series and Index> | <subclass of Series and Series> | <subclass of Index and Index> | <subclass of Index and Series> | DataFrame | <subclass of DataFrame and DataFrame> | <subclass of Series and DataFrame> | <subclass of Index and DataFrame>\" cannot be assigned to parameter \"iter1\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"Any | Unknown | <subclass of DataFrame and Index> | <subclass of DataFrame and Series> | <subclass of Series and Index> | <subclass of Series and Series> | <subclass of Index and Index> | <subclass of Index and Series> | DataFrame | <subclass of DataFrame and DataFrame> | <subclass of Series and DataFrame> | <subclass of Index and DataFrame>\" is not assignable to type \"Iterable[Name]\"\n    \"<subclass of Series and Index>\" is incompatible with protocol \"Iterable[Name]\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Name]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 485,
+              "character": 36
+            },
+            "end": {
+              "line": 485,
+              "character": 40
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 485,
+              "character": 36
+            },
+            "end": {
+              "line": 485,
+              "character": 40
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 485,
+              "character": 36
+            },
+            "end": {
+              "line": 485,
+              "character": 40
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 485,
+              "character": 36
+            },
+            "end": {
+              "line": 485,
+              "character": 40
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Name"
+    },
+    {
+      "id": 3522,
+      "file": "python/pyspark/testing/pandasutils.py",
+      "line": 486,
+      "col": 37,
+      "old": "Argument of type \"Any | Unknown | <subclass of DataFrame and Index> | <subclass of DataFrame and Series> | <subclass of Series and Index> | <subclass of Series and Series> | <subclass of Index and Index> | <subclass of Index and Series> | DataFrame | <subclass of DataFrame and DataFrame> | <subclass of Series and DataFrame> | <subclass of Index and DataFrame>\" cannot be assigned to parameter \"iter1\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"Any | Unknown | <subclass of DataFrame and Index> | <subclass of DataFrame and Series> | <subclass of Series and Index> | <subclass of Series and Series> | <subclass of Index and Index> | <subclass of Index and Series> | DataFrame | <subclass of DataFrame and DataFrame> | <subclass of Series and DataFrame> | <subclass of Index and DataFrame>\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"<subclass of Series and Index>\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterable]\"",
+      "new": "Argument of type \"Any | Unknown | <subclass of DataFrame and Index> | <subclass of DataFrame and Series> | <subclass of Series and Index> | <subclass of Series and Series> | <subclass of Index and Index> | <subclass of Index and Series> | DataFrame | <subclass of DataFrame and DataFrame> | <subclass of Series and DataFrame> | <subclass of Index and DataFrame>\" cannot be assigned to parameter \"iter1\" of type \"Iterable[_T1@__new__]\" in function \"__new__\"\n  Type \"Any | Unknown | <subclass of DataFrame and Index> | <subclass of DataFrame and Series> | <subclass of Series and Index> | <subclass of Series and Series> | <subclass of Index and Index> | <subclass of Index and Series> | DataFrame | <subclass of DataFrame and DataFrame> | <subclass of Series and DataFrame> | <subclass of Index and DataFrame>\" is not assignable to type \"Iterable[_T1@__new__]\"\n    \"<subclass of Series and Index>\" is incompatible with protocol \"Iterable[_T1@__new__]\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Name]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 485,
+              "character": 36
+            },
+            "end": {
+              "line": 485,
+              "character": 40
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 485,
+              "character": 36
+            },
+            "end": {
+              "line": 485,
+              "character": 40
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 485,
+              "character": 36
+            },
+            "end": {
+              "line": 485,
+              "character": 40
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 1,
+          "range": {
+            "start": {
+              "line": 485,
+              "character": 36
+            },
+            "end": {
+              "line": 485,
+              "character": 40
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Name"
+    },
+    {
+      "id": 3523,
+      "file": "python/pyspark/tests/test_memory_profiler.py",
+      "line": 193,
+      "col": 50,
+      "old": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"batch_ser\" of type \"Iterator[Series[Any]]\" in function \"iter_to_iter\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"Iterator[str]\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"batch_ser\" of type \"Iterator[Series[Any]]\" in function \"iter_to_iter\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 192,
+              "character": 49
+            },
+            "end": {
+              "line": 192,
+              "character": 53
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 192,
+              "character": 49
+            },
+            "end": {
+              "line": 192,
+              "character": 53
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 192,
+              "character": 49
+            },
+            "end": {
+              "line": 192,
+              "character": 53
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 192,
+              "character": 49
+            },
+            "end": {
+              "line": 192,
+              "character": 53
+            }
+          }
+        }
+      },
+      "source_iter_type": "Iterator[str]",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3524,
+      "file": "python/pyspark/tests/test_memory_profiler.py",
+      "line": 359,
+      "col": 22,
+      "old": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"iter\" of type \"Iterator[Series[Any]]\" in function \"add1\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"Iterator[str]\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"iter\" of type \"Iterator[Series[Any]]\" in function \"add1\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 21
+            },
+            "end": {
+              "line": 358,
+              "character": 25
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 21
+            },
+            "end": {
+              "line": 358,
+              "character": 25
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 21
+            },
+            "end": {
+              "line": 358,
+              "character": 25
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 21
+            },
+            "end": {
+              "line": 358,
+              "character": 25
+            }
+          }
+        }
+      },
+      "source_iter_type": "Iterator[str]",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3525,
+      "file": "python/pyspark/tests/test_memory_profiler.py",
+      "line": 359,
+      "col": 34,
+      "old": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"iter\" of type \"Iterator[Series[Any]]\" in function \"add2\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"Iterator[str]\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"iter\" of type \"Iterator[Series[Any]]\" in function \"add2\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 33
+            },
+            "end": {
+              "line": 358,
+              "character": 37
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 33
+            },
+            "end": {
+              "line": 358,
+              "character": 37
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 33
+            },
+            "end": {
+              "line": 358,
+              "character": 37
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 33
+            },
+            "end": {
+              "line": 358,
+              "character": 37
+            }
+          }
+        }
+      },
+      "source_iter_type": "Iterator[str]",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3526,
+      "file": "python/pyspark/tests/test_memory_profiler.py",
+      "line": 359,
+      "col": 46,
+      "old": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"iter\" of type \"Iterator[Series[Any]]\" in function \"add1\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"Iterator[str]\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Literal['id']\" cannot be assigned to parameter \"iter\" of type \"Iterator[Series[Any]]\" in function \"add1\"\n  \"Literal['id']\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      Could not bind method \"__iter__\" because \"str\" is not assignable to parameter \"self\"\n        \"str\" is not assignable to \"LiteralString\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[str]\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 45
+            },
+            "end": {
+              "line": 358,
+              "character": 49
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 45
+            },
+            "end": {
+              "line": 358,
+              "character": 49
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 45
+            },
+            "end": {
+              "line": 358,
+              "character": 49
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 45
+            },
+            "end": {
+              "line": 358,
+              "character": 49
+            }
+          }
+        }
+      },
+      "source_iter_type": "Iterator[str]",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3527,
+      "file": "python/pyspark/tests/test_memory_profiler.py",
+      "line": 359,
+      "col": 58,
+      "old": "Argument of type \"Column\" cannot be assigned to parameter \"iter\" of type \"Iterator[Series[Any]]\" in function \"add2\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> None\" is not assignable to type \"() -> Iterator[_T_co@Iterator]\"\n          Function return type \"None\" is incompatible with type \"Iterator[_T_co@Iterator]\"",
+      "new": "Argument of type \"Column\" cannot be assigned to parameter \"iter\" of type \"Iterator[Series[Any]]\" in function \"add2\"\n  \"Column\" is incompatible with protocol \"Iterator[Series[Any]]\"\n    \"__next__\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> None\" is not assignable to type \"() -> Iterator[Series[Any]]\"",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 57
+            },
+            "end": {
+              "line": 358,
+              "character": 70
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 57
+            },
+            "end": {
+              "line": 358,
+              "character": 70
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 57
+            },
+            "end": {
+              "line": 358,
+              "character": 70
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 358,
+              "character": 57
+            },
+            "end": {
+              "line": 358,
+              "character": 70
+            }
+          }
+        }
+      },
+      "source_iter_type": "None",
+      "target_element": "Series[Any]"
+    },
+    {
+      "id": 3528,
+      "file": "python/pyspark/tests/upstream/pyarrow/test_pyarrow_array_from_pandas_default.py",
+      "line": 221,
+      "col": 33,
+      "old": "Argument of type \"list[str | None]\" cannot be assigned to parameter \"arg\" of type \"ArrayLike | SequenceNotStr[str | float | timedelta] | range | Index[Any]\" in function \"to_timedelta\"\n  Type \"list[str | None]\" is not assignable to type \"ArrayLike | SequenceNotStr[str | float | timedelta] | range | Index[Any]\"\n    \"list[str | None]\" is incompatible with protocol \"SequenceNotStr[str | float | timedelta]\"\n      \"__getitem__\" is an incompatible type\n        One or more overloads of \"__getitem__\" is not assignable\n          No overloaded function matches type \"(index: SupportsIndex, /) -> _T_co@SequenceNotStr\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[str | None]\" is not assignable to type \"() -> Iterator[_T_co@SequenceNotStr]\"\n          Function return type \"Iterator[str | None]\" is incompatible with type \"Iterator[_T_co@SequenceNotStr]\"\n  ...",
+      "new": "Argument of type \"list[str | None]\" cannot be assigned to parameter \"arg\" of type \"ArrayLike | SequenceNotStr[str | float | timedelta] | range | Index[Any]\" in function \"to_timedelta\"\n  Type \"list[str | None]\" is not assignable to type \"ArrayLike | SequenceNotStr[str | float | timedelta] | range | Index[Any]\"\n    \"list[str | None]\" is incompatible with protocol \"SequenceNotStr[str | float | timedelta]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(i: SupportsIndex, /) -> (str | None), (s: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> list[str | None]]\" is not assignable to type \"Overload[(index: SupportsIndex, /) -> (str | float | timedelta), (index: slice[Any, Any, Any], /) -> Sequence[str | float | timedelta]]\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[str | None]\" is not assignable to type \"() -> Iterator[str | float | timedelta]\"\n      \"__reversed__\" is an incompatible type\n      Type \"() -> Iterator[str | None]\" is not assignable to type \"() -> Iterator[str | float | timedelta]\"\n  ...",
+      "old_rule": "reportArgumentType",
+      "new_rule": "reportArgumentType",
+      "versions": {
+        "a28cce407": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 32
+            },
+            "end": {
+              "line": 220,
+              "character": 48
+            }
+          }
+        },
+        "bcdd89225": {
+          "old": 1,
+          "new": 0,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 32
+            },
+            "end": {
+              "line": 220,
+              "character": 48
+            }
+          }
+        },
+        "3c6d80ab9": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 32
+            },
+            "end": {
+              "line": 220,
+              "character": 48
+            }
+          }
+        },
+        "2981f9f1c": {
+          "old": 0,
+          "new": 1,
+          "same_start_rule_alternatives": 0,
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 32
+            },
+            "end": {
+              "line": 220,
+              "character": 48
+            }
+          }
+        }
+      }
+    }
+  ],
+  "first_line_added": 0,
+  "first_line_removed": 0,
+  "snapshots": {
+    "a28cce407": {
+      "path": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\spark.json",
+      "sha256": "f5a986237321373d73608c337be01a9ea952c11ffaf456a505479c9b1a736c6b",
+      "files_analyzed": 25
+    },
+    "bcdd89225": {
+      "path": "Q:\\src\\primer-cmp\\sweep\\bcdd89225\\spark.json",
+      "sha256": "32a73423b7fa294fe746d1a2e5cc33118add7a708db87edc6d55b3dc1b38e2be",
+      "files_analyzed": 25
+    },
+    "3c6d80ab9": {
+      "path": "Q:\\src\\primer-cmp\\sweep\\3c6d80ab9\\spark.json",
+      "sha256": "e7de1aa51bd7e684c29c9cd5a1f159d884f432c9585829e82cfce8f8b34aeaf5",
+      "files_analyzed": 25
+    },
+    "2981f9f1c": {
+      "path": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\spark.json",
+      "sha256": "9e80076a6d19ab4d58be4b8cb27765d7d0ec9b0c52e739af8cdce0cda650fd15",
+      "files_analyzed": 25
+    }
+  },
+  "source_files": {
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\column.py": "1a3df7d4d316194a0ff415ee8ab0853c208ae9ef339a62ef625e1398d7592989",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\series.py": "ff4f2510800b5e66833ff0e0bce4f85fc08ae8e0f062f2a322ff20a2b7f6f083",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\frame.py": "8af5dd7773341ec63e03aea6fa94f181c3ba364e88d4df395e8961a0799d65c3",
+    "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\_typing.py": "34bdc3afe3dce3018cfc56bf09f25f32b3bfe0eab9f1c5995d7d348ebfafc287",
+    "Q:\\src\\primer-cmp\\base\\projects\\_spark_venv\\Lib\\site-packages\\pandas-stubs\\_typing.pyi": "92ae8f8f8430798bc7e0db289043eaed033558647e094a4180547adfe5f07f4b"
+  },
+  "probe": {
+    "source": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_protocol_message_probe.py",
+    "config": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_protocol_message_config.json",
+    "replays": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_protocol_message_config.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_protocol_message_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "stderr": "",
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark-protocol-message-probe-a28cce407.json",
+        "errors": 6,
+        "missing_module_source_warnings": 2
+      },
+      "bcdd89225": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bcdd89225\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_protocol_message_config.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_protocol_message_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "stderr": "",
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark-protocol-message-probe-bcdd89225.json",
+        "errors": 6,
+        "missing_module_source_warnings": 2
+      },
+      "3c6d80ab9": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3c6d80ab9\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_protocol_message_config.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_protocol_message_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "stderr": "",
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark-protocol-message-probe-3c6d80ab9.json",
+        "errors": 6,
+        "missing_module_source_warnings": 2
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_protocol_message_config.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_protocol_message_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "stderr": "",
+        "output": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark-protocol-message-probe-2981f9f1c.json",
+        "errors": 6,
+        "missing_module_source_warnings": 2
+      }
+    }
+  },
+  "runtime_command": [
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-arrow11-venv\\Scripts\\python.exe",
+    "-c",
+    "__file__='C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\spark_protocol_message_runtime.py'; exec(compile(open(__file__, encoding='utf-8').read(), __file__, 'exec'))"
+  ],
+  "runtime": {
+    "python": "3.10.20 (main, Mar  3 2026, 14:57:27) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "1.26.4",
+    "pandas": "2.2.3",
+    "column_source_iterator": {
+      "type": "PySparkTypeError",
+      "details": null,
+      "error_class": "NOT_ITERABLE"
+    },
+    "series_source_iterator": {
+      "type": "PandasNotImplementedError",
+      "details": {
+        "class_name": "pd.Series",
+        "method_name": "__iter__",
+        "reason": "If you want to collect your data as an NumPy array, use 'to_numpy()' instead."
+      },
+      "error_class": null
+    },
+    "string_elements": [
+      "i",
+      "d"
+    ],
+    "string_is_iterator": false,
+    "list_items": [
+      "1 days",
+      null
+    ],
+    "list_reversed": [
+      null,
+      "1 days"
+    ],
+    "pandas_timedelta_result_type": "TimedeltaIndex",
+    "pandas_timedelta_isna": [
+      false,
+      true
+    ],
+    "limitations": [
+      "Spark iterator bodies and their unsupported-function factories were source-extracted; exception classes were stand-ins.",
+      "No Spark package import, engine, original UDF, or original Spark test ran.",
+      "The pandas runtime uses Python 3.10 and pandas 2.2.3, not the primer's Python 3.11 environment."
+    ]
+  },
+  "limitations": [
+    "The four Spark snapshots analyze the same 25 selected files, not the whole project.",
+    "Four records share a start, range and rule with a second recorded diagnostic; their exact messages differ.",
+    "The original Spark iterator UDF annotations describe worker-side batches; the old call-site warnings remain.",
+    "The Spark primer environment lacks pandas source, so the static probes retain two missing-source warnings.",
+    "Spark iterator bodies and their unsupported-function factories were source-extracted; exception classes were stand-ins.",
+    "No Spark package import, engine, original UDF, or original Spark test ran.",
+    "The pandas runtime uses Python 3.10 and pandas 2.2.3, not the primer's Python 3.11 environment."
+  ]
+}

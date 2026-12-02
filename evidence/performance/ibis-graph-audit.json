@@ -1,0 +1,299 @@
+{
+  "record": {
+    "id": 1184,
+    "proj": "ibis",
+    "file": "ibis/common/graph.py",
+    "line": 721,
+    "col": 26,
+    "attr": "b57fefae2",
+    "kind": "removed",
+    "old": "Argument of type \"reversed[Unknown]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[Node]\" in function \"extend\"\n  \"reversed[Unknown]\" is incompatible with protocol \"Iterable[Node]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> reversed[Unknown]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"reversed[Unknown]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"reversed[Unknown]\" is incompatible with protocol \"Iterator[_T_co@Iterable]\"",
+    "new": null,
+    "category": "unverified",
+    "reason": "group sampled only",
+    "attribution": "exact"
+  },
+  "neighboring_record": {
+    "id": 1185,
+    "proj": "ibis",
+    "file": "ibis/common/graph.py",
+    "line": 721,
+    "col": 35,
+    "attr": "81d8253e1",
+    "kind": "changed",
+    "old": "Argument of type \"tuple[Node, ...] | Iterable[Unknown]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T@reversed]\" in function \"__new__\"\n  Type \"tuple[Node, ...] | Iterable[Unknown]\" is not assignable to type \"SupportsLenAndGetItem[_T@reversed]\"\n    \"Iterable[Unknown]\" is incompatible with protocol \"SupportsLenAndGetItem[_T@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+    "new": "Argument of type \"tuple[Node, ...] | Iterable[Unknown]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  Type \"tuple[Node, ...] | Iterable[Unknown]\" is not assignable to type \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"Iterable[Unknown]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+    "category": "verified-expected",
+    "reason": "the continuing reversed protocol mismatch changes only the bound type-variable name _T to _T_co; the underlying call is not generally adjudicated (typeshed-sentinel-reversed-audit.json)",
+    "attribution": "exact",
+    "runtime_and_replay_evidence": {
+      "audit": "typeshed-sentinel-reversed-audit.json",
+      "runtime": "typeshed-sentinel-reversed-runtime.json",
+      "runtime_script": "typeshed_sentinel_reversed_runtime.py",
+      "probe": "typeshed_sentinel_reversed_probe.py",
+      "replay": "typeshed_sentinel_reversed_replay.py",
+      "commands": "typeshed-sentinel-reversed-replay.json",
+      "older_probe": "typing_extensions_older_probe.py",
+      "older_replay": "typing-extensions-older-replay.json"
+    }
+  },
+  "source_files": [
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\graph.py",
+      "sha256": "9d0b8d2ddeccd8b2f57fc93bdf3e919d67511cc75bc37de508f55209af54134b"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\tests\\test_graph.py",
+      "sha256": "14daf903e9fd12e94c33a8d8c5858933c26660b76fff888334fc8dffb5b2f0dc"
+    }
+  ],
+  "cached_sweeps": {
+    "a28cce407": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\ibis.json",
+    "bd343ad2a": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\ibis.json",
+    "b57fefae2": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\ibis.json",
+    "2981f9f1c": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\ibis.json"
+  },
+  "same_line_diagnostics": {
+    "a28cce407": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\graph.py",
+        "severity": "error",
+        "message": "No overloads for \"__new__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 720,
+            "character": 25
+          },
+          "end": {
+            "line": 720,
+            "character": 43
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\graph.py",
+        "severity": "error",
+        "message": "Argument of type \"reversed[Unknown]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[Node]\" in function \"extend\"\n  \"reversed[Unknown]\" is incompatible with protocol \"Iterable[Node]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> reversed[Unknown]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"reversed[Unknown]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"reversed[Unknown]\" is incompatible with protocol \"Iterator[_T_co@Iterable]\"",
+        "range": {
+          "start": {
+            "line": 720,
+            "character": 25
+          },
+          "end": {
+            "line": 720,
+            "character": 43
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\graph.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Node, ...] | Iterable[Unknown]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T@reversed]\" in function \"__new__\"\n  Type \"tuple[Node, ...] | Iterable[Unknown]\" is not assignable to type \"SupportsLenAndGetItem[_T@reversed]\"\n    \"Iterable[Unknown]\" is incompatible with protocol \"SupportsLenAndGetItem[_T@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+        "range": {
+          "start": {
+            "line": 720,
+            "character": 34
+          },
+          "end": {
+            "line": 720,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "bd343ad2a": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\graph.py",
+        "severity": "error",
+        "message": "No overloads for \"__new__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 720,
+            "character": 25
+          },
+          "end": {
+            "line": 720,
+            "character": 43
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\graph.py",
+        "severity": "error",
+        "message": "Argument of type \"reversed[Unknown]\" cannot be assigned to parameter \"iterable\" of type \"Iterable[Node]\" in function \"extend\"\n  \"reversed[Unknown]\" is incompatible with protocol \"Iterable[Node]\"\n    \"__iter__\" is an incompatible type\n      Type \"() -> reversed[Unknown]\" is not assignable to type \"() -> Iterator[_T_co@Iterable]\"\n        Function return type \"reversed[Unknown]\" is incompatible with type \"Iterator[_T_co@Iterable]\"\n          \"reversed[Unknown]\" is incompatible with protocol \"Iterator[_T_co@Iterable]\"",
+        "range": {
+          "start": {
+            "line": 720,
+            "character": 25
+          },
+          "end": {
+            "line": 720,
+            "character": 43
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\graph.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Node, ...] | Iterable[Unknown]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  Type \"tuple[Node, ...] | Iterable[Unknown]\" is not assignable to type \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"Iterable[Unknown]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+        "range": {
+          "start": {
+            "line": 720,
+            "character": 34
+          },
+          "end": {
+            "line": 720,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "b57fefae2": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\graph.py",
+        "severity": "error",
+        "message": "No overloads for \"__new__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 720,
+            "character": 25
+          },
+          "end": {
+            "line": 720,
+            "character": 43
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\graph.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Node, ...] | Iterable[Unknown]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  Type \"tuple[Node, ...] | Iterable[Unknown]\" is not assignable to type \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"Iterable[Unknown]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+        "range": {
+          "start": {
+            "line": 720,
+            "character": 34
+          },
+          "end": {
+            "line": 720,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ],
+    "2981f9f1c": [
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\graph.py",
+        "severity": "error",
+        "message": "No overloads for \"__new__\" match the provided arguments",
+        "range": {
+          "start": {
+            "line": 720,
+            "character": 25
+          },
+          "end": {
+            "line": 720,
+            "character": 43
+          }
+        },
+        "rule": "reportCallIssue"
+      },
+      {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\common\\graph.py",
+        "severity": "error",
+        "message": "Argument of type \"tuple[Node, ...] | Iterable[Unknown]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  Type \"tuple[Node, ...] | Iterable[Unknown]\" is not assignable to type \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"Iterable[Unknown]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+        "range": {
+          "start": {
+            "line": 720,
+            "character": 34
+          },
+          "end": {
+            "line": 720,
+            "character": 42
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    ]
+  },
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "Q:\\src\\primer-cmp\\base\\projects\\_ibis_venv\\Scripts\\python.exe",
+    "ibis_source": "Q:\\src\\primer-cmp\\base\\projects\\ibis\\ibis\\__init__.py",
+    "ibis_version": "12.0.0",
+    "original_test": "test_graph.test_traverse passed",
+    "events_at_reversed_children": [
+      {
+        "scenario": "original_test",
+        "type": "builtins.tuple",
+        "reversible": true,
+        "count": 2,
+        "all_nodes": true
+      },
+      {
+        "scenario": "original_test",
+        "type": "builtins.tuple",
+        "reversible": true,
+        "count": 2,
+        "all_nodes": true
+      },
+      {
+        "scenario": "original_test",
+        "type": "builtins.tuple",
+        "reversible": true,
+        "count": 0,
+        "all_nodes": true
+      },
+      {
+        "scenario": "original_test",
+        "type": "builtins.tuple",
+        "reversible": true,
+        "count": 0,
+        "all_nodes": true
+      },
+      {
+        "scenario": "original_test",
+        "type": "builtins.tuple",
+        "reversible": true,
+        "count": 0,
+        "all_nodes": true
+      },
+      {
+        "scenario": "explicit_list",
+        "type": "builtins.list",
+        "reversible": true,
+        "count": 2,
+        "all_nodes": true
+      },
+      {
+        "scenario": "generator_control",
+        "type": "builtins.generator",
+        "reversible": false
+      }
+    ],
+    "explicit_list_results": [
+      "A",
+      "C",
+      "B"
+    ],
+    "generator_error": "'generator' object is not reversible",
+    "limitations": "The original traversal test runs directly with source dependencies supplied from an isolated site directory. List and generator callbacks are constructed controls. The generator is an Iterable accepted by the declared callback type but fails in reversed before deque.extend."
+  },
+  "runtime_path": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\ibis-graph-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\ibis_graph_runtime.py",
+  "static_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\ibis_graph_type_probe.py",
+  "independent_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\ibis-graph-independent-replay.json",
+  "observations": [
+    "The complete reversed[Unknown] error occurs on release and parent and is absent on commit and main. The reversed overload warning and its Iterable argument warning remain. The latter separately changes its type-variable name between release and parent.",
+    "The original traversal test exercises tuple[Node, ...] children; a constructed list-of-Node callback also traverses correctly. A constructed generator callback satisfies the broad Iterable annotation but raises at reversed(children), before deque.extend. The surviving warning still describes that non-reversible case.",
+    "All four selected-file diagnostic multisets match cached sweeps and all overlays preserve ordinary diagnostics. children remains tuple[Node, ...] | Iterable[Unknown] and reversed(children) remains reversed[Unknown]. The removed warning is the extra extend compatibility error, not the surviving reversed overload or argument errors.",
+    "Typed Node reversal remains Iterator[Node]; a typed string-child rejection remains, and the nonreversible Iterable warning remains. Runtime uses source plus isolated dependencies, not the primer environment."
+  ]
+}

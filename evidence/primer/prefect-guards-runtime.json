@@ -1,0 +1,272 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py": "6ecb47fe9ec402787814532e69873bf0323ccc6a4c8947696b4cbc7f98cda217",
+    "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py": "b90be062c66bd0c7c6aaa06b110ec9f05b45a6483917f280cee2ad1c44319f68",
+    "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\_prompts.py": "de8cdc54b7a125379efde6c7bfd480b57d059b5c630e09af1464c0f68b6f83c2",
+    "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\bundles\\__init__.py": "54ebe84e16d57645bea3188da8adc32f7494ff23fea78d8abf21cc33e6db396f"
+  },
+  "launcher_cases": {
+    "none": null,
+    "list": {
+      "upload": [
+        "python"
+      ],
+      "execution": [
+        "python"
+      ]
+    },
+    "upload": {
+      "upload": [
+        "uv",
+        "run"
+      ]
+    },
+    "execution": {
+      "execution": [
+        "python"
+      ]
+    },
+    "both": {
+      "upload": [
+        "uv"
+      ],
+      "execution": [
+        "python"
+      ]
+    }
+  },
+  "launcher_validation": {
+    "empty": "launcher must specify at least one of 'upload' or 'execution'",
+    "unknown": "launcher may only specify 'upload' and 'execution'; got ['download']",
+    "blank": "launcher['upload'][0] must be a non-empty string"
+  },
+  "deceptive_dict_control": {
+    "error": "'execution'",
+    "description": "A dict subclass lies about membership; it is not shown to satisfy the TypedDict annotation."
+  },
+  "actions_cases": {
+    "s3": {
+      "selected_type": "str",
+      "selection": "s3",
+      "callbacks": {
+        "available": [
+          "git",
+          "s3",
+          "gcs",
+          "azure_blob_storage"
+        ],
+        "credentials": [
+          "s3"
+        ]
+      },
+      "actions": {
+        "push": [
+          {
+            "prefect_aws.deployments.steps.push_to_s3": {
+              "bucket": "bucket",
+              "folder": "folder",
+              "credentials": "{{ test-credentials }}"
+            }
+          }
+        ],
+        "pull": [
+          {
+            "prefect_aws.deployments.steps.pull_from_s3": {
+              "bucket": "bucket",
+              "folder": "folder",
+              "credentials": "{{ test-credentials }}"
+            }
+          }
+        ]
+      }
+    },
+    "gcs": {
+      "selected_type": "str",
+      "selection": "gcs",
+      "callbacks": {
+        "available": [
+          "git",
+          "s3",
+          "gcs",
+          "azure_blob_storage"
+        ],
+        "credentials": [
+          "gcs"
+        ]
+      },
+      "actions": {
+        "push": [
+          {
+            "prefect_gcp.deployments.steps.push_to_gcs": {
+              "bucket": "bucket",
+              "folder": "folder",
+              "credentials": "{{ test-credentials }}"
+            }
+          }
+        ],
+        "pull": [
+          {
+            "prefect_gcp.deployments.steps.pull_from_gcs": {
+              "bucket": "bucket",
+              "folder": "folder",
+              "credentials": "{{ test-credentials }}"
+            }
+          }
+        ]
+      }
+    },
+    "azure_blob_storage": {
+      "selected_type": "str",
+      "selection": "azure_blob_storage",
+      "callbacks": {
+        "available": [
+          "git",
+          "s3",
+          "gcs",
+          "azure_blob_storage"
+        ],
+        "credentials": [
+          "azure_blob_storage"
+        ]
+      },
+      "actions": {
+        "push": [
+          {
+            "prefect_azure.deployments.steps.push_to_azure_blob_storage": {
+              "container": "bucket",
+              "folder": "folder",
+              "credentials": "{{ test-credentials }}"
+            }
+          }
+        ],
+        "pull": [
+          {
+            "prefect_azure.deployments.steps.pull_from_azure_blob_storage": {
+              "container": "bucket",
+              "folder": "folder",
+              "credentials": "{{ test-credentials }}"
+            }
+          }
+        ]
+      }
+    },
+    "git": {
+      "selected_type": "str",
+      "selection": "git",
+      "callbacks": {
+        "available": [
+          "git",
+          "s3",
+          "gcs",
+          "azure_blob_storage"
+        ],
+        "credentials": []
+      },
+      "actions": {
+        "push": [],
+        "pull": [
+          {
+            "git": "https://example.invalid/repository"
+          }
+        ]
+      }
+    },
+    "none": {
+      "push": [],
+      "pull": []
+    },
+    "unknown": {
+      "push": [],
+      "pull": []
+    }
+  },
+  "changing_hash_control": {
+    "error": "'s3'",
+    "hash_count": 2,
+    "description": "The prompt is replaced to return a str subclass whose hash changes between membership and lookup."
+  },
+  "no_options_control": {
+    "error": "'NoneType' object is not subscriptable",
+    "description": "The extracted prompt helper receives no selectable rows and a mocked table returns None; it fails before returning to the changed guard."
+  },
+  "trace": [
+    {
+      "scenario": "upload",
+      "file": "launchers.py",
+      "line": 65,
+      "side": "upload",
+      "mapping_type": "dict"
+    },
+    {
+      "scenario": "execution",
+      "file": "launchers.py",
+      "line": 65,
+      "side": "execution",
+      "mapping_type": "dict"
+    },
+    {
+      "scenario": "both",
+      "file": "launchers.py",
+      "line": 65,
+      "side": "upload",
+      "mapping_type": "dict"
+    },
+    {
+      "scenario": "both",
+      "file": "launchers.py",
+      "line": 65,
+      "side": "execution",
+      "mapping_type": "dict"
+    },
+    {
+      "scenario": "s3",
+      "file": "_actions.py",
+      "line": 171,
+      "provider_type": "str",
+      "provider": "s3"
+    },
+    {
+      "scenario": "s3",
+      "file": "_actions.py",
+      "line": 177,
+      "provider_type": "str",
+      "provider": "s3"
+    },
+    {
+      "scenario": "gcs",
+      "file": "_actions.py",
+      "line": 171,
+      "provider_type": "str",
+      "provider": "gcs"
+    },
+    {
+      "scenario": "gcs",
+      "file": "_actions.py",
+      "line": 177,
+      "provider_type": "str",
+      "provider": "gcs"
+    },
+    {
+      "scenario": "azure_blob_storage",
+      "file": "_actions.py",
+      "line": 171,
+      "provider_type": "str",
+      "provider": "azure_blob_storage"
+    },
+    {
+      "scenario": "azure_blob_storage",
+      "file": "_actions.py",
+      "line": 177,
+      "provider_type": "str",
+      "provider": "azure_blob_storage"
+    }
+  ],
+  "limitations": [
+    "Launcher functions are imported from their unchanged source file; the full Prefect package could not import because generated prefect._build_info is missing.",
+    "The two asynchronous function bodies are source-extracted, with the prompt's client_injector decorator removed and all interactive, service and Git calls mocked.",
+    "No Prefect CLI, deployment, server, credentials, or remote storage ran.",
+    "The actions argument is a dict as used by the caller, despite the helper's pre-existing list annotation.",
+    "ChangingHash violates Python's stable-hash expectation and is not produced by the exercised prompt helper."
+  ]
+}

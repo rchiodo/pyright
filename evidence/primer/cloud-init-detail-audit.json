@@ -1,0 +1,38 @@
+{
+  "ids": [
+    797,
+    798,
+    799,
+    800
+  ],
+  "recommendations": {
+    "797": "verified-expected",
+    "798": "unverified",
+    "799": "unverified",
+    "800": "verified-regression"
+  },
+  "parent": "bd343ad2adbbdedbfb748fc96a0fae7c0558d304",
+  "commit": "b57fefae2650597bd1a0f7fb3ce821015c25d317",
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\cloud-init",
+  "fixture_revision": "d8f758fcc2bd6d440b94e9baf4045959fc0df26a",
+  "checks": {
+    "all_target_full_messages_ranges_rules_and_severities_match": true,
+    "all_original_file_multisets_match_sweeps": true,
+    "all_overlays_preserve_original_diagnostics": true,
+    "parent_commit_file_delta_exactly_four_replacements": true,
+    "constructed_bytes_subclass_accepted_by_all_builds": true,
+    "annotated_incompatible_override_rejected_by_all_builds": true,
+    "list_str_inference_excludes_constructed_bytes_subclass_result": true,
+    "prior_unknown_consumer_was_already_accepted": true,
+    "sentinel_subclass_none_catches_lost_optional_rule_when_attribute_rule_disabled": true,
+    "smartos_binary_encode_error_preexists_on_all_builds": true,
+    "network_original_state_test_bodies_pass": true,
+    "original_cloud_init_fixture_remains_clean": true
+  },
+  "summary": {
+    "797": "The refinement Unknown | Literal[False] to bool is witnessed for normal state values; the existing str return complaint remains.",
+    "798_799": "Both diagnostic rules change. Concrete base protocol returns sentinel/text/bytes, but a statically accepted constructed None-returning override reaches both errors. With the attribute rule disabled and optional rule enabled, both previous warnings disappear. Whether the old coincidental None warning versus new object classification counts as a regression is unresolved; with default rules the object warnings remain.",
+    "800": "The new list[str] description matches the original concrete class but excludes bytes returned by a statically accepted constructed path override. The old list[Unknown] also accepted the unsafe consumer; the new regression is wrong concrete inference."
+  },
+  "limitations": "The original networking wrapper, selected test bodies, SmartOS classes and OpenStack classes were source-extracted to avoid missing configobj and Unix-only modules on Windows. The original cloudinit.net and atomic_helper modules ran with grp, pwd and fcntl stubbed; tests used temporary local files and a synthetic Joyent protocol transport, not real Linux sysfs or a SmartOS serial device. OpenStack version names came from a constructed local directory, not a real config drive."
+}

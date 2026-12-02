@@ -1,0 +1,26 @@
+{
+  "ids": [
+    1408,
+    1409,
+    1410,
+    1411
+  ],
+  "parent": "e4967c79c",
+  "commit": "a07bbdeae",
+  "checks": {
+    "original_overlay_probe_witness_complete_multisets_match_coordinator_all_builds": true,
+    "three_cached_sweeps_match_and_parent_has_no_cached_sweep": true,
+    "parent_commit_file_delta_only_four_record_removals": true,
+    "original_overlays_preserve_non_information_diagnostics": true,
+    "all_record_identity_fields_match_parent_removals": true,
+    "dynamic_descriptor_and_concrete_controls_confirmed": true,
+    "valid_consumers_false_branch_and_invalid_assert_controls_confirmed": true,
+    "original_test_and_minimal_runtime_replayed": true
+  },
+  "static": "pandas-datetime-independent-static.json",
+  "runtime": "pandas-datetime-independent-runtime.json",
+  "minimal": "pandas_datetime_minimal.py",
+  "typing_spec": "https://typing.python.org/en/latest/spec/overload.html#overload-call-evaluation",
+  "classification": "verified-regression",
+  "qualification": "The original Series[int]/Series[float] assertions agree with their selected runtime columns; old Any already accepted unsafe attribute accesses. This is a newly inaccurate exact result and newly accepted wrong assert_type, not a newly removed missing-attribute warning. The stub deliberately approximates the dynamic accessor with Combined. Runtime pandas 3.1.1 differs from the project's 3.1.0 pin."
+}

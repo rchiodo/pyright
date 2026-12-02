@@ -1,0 +1,602 @@
+{
+  "source": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+  "source_sha256": "f05697fbbcbbcae9c81035f6937ec60b1026c801490b0f4f6159b0a4b70fd447",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 1,
+        "informationCount": 4,
+        "timeInSec": 1.155
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"left\" is \"Self@DomainScalar\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 16
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"right\" is \"MarkedScalar\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 12
+            },
+            "end": {
+              "line": 19,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"marker\" for class \"DomainScalar*\"\n  Attribute \"marker\" is unknown",
+          "range": {
+            "start": {
+              "line": 20,
+              "character": 5
+            },
+            "end": {
+              "line": 20,
+              "character": 11
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"matrix_sum\" is \"NotImplementedType | Unknown\"",
+          "range": {
+            "start": {
+              "line": 26,
+              "character": 12
+            },
+            "end": {
+              "line": 26,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"matrix_scaled\" is \"DomainMatrix | Self@DomainMatrix | Unknown | NotImplementedType\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 12
+            },
+            "end": {
+              "line": 27,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"marker\" for class \"DomainMatrix\"\n  Attribute \"marker\" is unknown",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 14
+            },
+            "end": {
+              "line": 29,
+              "character": 20
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"marker\" for class \"DomainMatrix*\"\n  Attribute \"marker\" is unknown",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 14
+            },
+            "end": {
+              "line": 29,
+              "character": 20
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"MPZ\" and \"MarkedMatrix\"",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 0
+            },
+            "end": {
+              "line": 30,
+              "character": 14
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 0
+            },
+            "end": {
+              "line": 30,
+              "character": 14
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 1,
+        "informationCount": 4,
+        "timeInSec": 2.052
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"left\" is \"Self@DomainScalar\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 16
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"right\" is \"MarkedScalar\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 12
+            },
+            "end": {
+              "line": 19,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"marker\" for class \"DomainScalar*\"\n  Attribute \"marker\" is unknown",
+          "range": {
+            "start": {
+              "line": 20,
+              "character": 5
+            },
+            "end": {
+              "line": 20,
+              "character": 11
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"matrix_sum\" is \"NotImplementedType | Unknown\"",
+          "range": {
+            "start": {
+              "line": 26,
+              "character": 12
+            },
+            "end": {
+              "line": 26,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"matrix_scaled\" is \"DomainMatrix | Self@DomainMatrix | Unknown | NotImplementedType\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 12
+            },
+            "end": {
+              "line": 27,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"marker\" for class \"DomainMatrix\"\n  Attribute \"marker\" is unknown",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 14
+            },
+            "end": {
+              "line": 29,
+              "character": 20
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"marker\" for class \"DomainMatrix*\"\n  Attribute \"marker\" is unknown",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 14
+            },
+            "end": {
+              "line": 29,
+              "character": 20
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"MPZ\" and \"MarkedMatrix\"",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 0
+            },
+            "end": {
+              "line": 30,
+              "character": 14
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 0
+            },
+            "end": {
+              "line": 30,
+              "character": 14
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 2,
+        "warningCount": 1,
+        "informationCount": 4,
+        "timeInSec": 2.283
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"left\" is \"MarkedScalar\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 16
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"right\" is \"MarkedScalar\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 12
+            },
+            "end": {
+              "line": 19,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"matrix_sum\" is \"NotImplementedType | Unknown\"",
+          "range": {
+            "start": {
+              "line": 26,
+              "character": 12
+            },
+            "end": {
+              "line": 26,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"matrix_scaled\" is \"DomainMatrix | MarkedMatrix | Unknown | NotImplementedType\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 12
+            },
+            "end": {
+              "line": 27,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"marker\" for class \"DomainMatrix\"\n  Attribute \"marker\" is unknown",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 14
+            },
+            "end": {
+              "line": 29,
+              "character": 20
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"MPZ\" and \"MarkedMatrix\"",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 0
+            },
+            "end": {
+              "line": 30,
+              "character": 14
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 0
+            },
+            "end": {
+              "line": 30,
+              "character": 14
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 2,
+        "warningCount": 1,
+        "informationCount": 4,
+        "timeInSec": 1.96
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"left\" is \"MarkedScalar\"",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 12
+            },
+            "end": {
+              "line": 18,
+              "character": 16
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"right\" is \"MarkedScalar\"",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 12
+            },
+            "end": {
+              "line": 19,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"matrix_sum\" is \"NotImplementedType | Unknown\"",
+          "range": {
+            "start": {
+              "line": 26,
+              "character": 12
+            },
+            "end": {
+              "line": 26,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"matrix_scaled\" is \"DomainMatrix | MarkedMatrix | Unknown | NotImplementedType\"",
+          "range": {
+            "start": {
+              "line": 27,
+              "character": 12
+            },
+            "end": {
+              "line": 27,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"marker\" for class \"DomainMatrix\"\n  Attribute \"marker\" is unknown",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 14
+            },
+            "end": {
+              "line": 29,
+              "character": 20
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "error",
+          "message": "Operator \"+\" not supported for types \"MPZ\" and \"MarkedMatrix\"",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 0
+            },
+            "end": {
+              "line": 30,
+              "character": 14
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_domainmatrix_type_probe.py",
+          "severity": "warning",
+          "message": "Expression value is unused",
+          "range": {
+            "start": {
+              "line": 30,
+              "character": 0
+            },
+            "end": {
+              "line": 30,
+              "character": 14
+            }
+          },
+          "rule": "reportUnusedExpression"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "Q:\\src\\primer-cmp\\base\\projects\\_pandas-stubs_venv\\Scripts\\python.exe",
+  "pandas": "3.1.1",
+  "numpy": "2.4.6",
+  "pytz": "2026.6",
+  "pytz_file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-reflected-deps\\pytz\\__init__.py",
+  "original_test_passed_with_real_check_twice": [
+    {
+      "line": 572,
+      "left_type": "timedelta",
+      "right_type": "Timedelta",
+      "result_type": "Timedelta",
+      "seconds": 172800.0
+    },
+    {
+      "line": 613,
+      "left_type": "timedelta",
+      "right_type": "Timedelta",
+      "result_type": "Timedelta",
+      "seconds": 0.0
+    }
+  ],
+  "actual_vs_direct_calls": {
+    "add_operator": {
+      "type": "Timedelta",
+      "seconds": 172800.0
+    },
+    "add_forward_direct": {
+      "type": "timedelta",
+      "seconds": 172800.0
+    },
+    "add_reflected_direct": {
+      "type": "Timedelta",
+      "seconds": 172800.0
+    },
+    "sub_operator": {
+      "type": "Timedelta",
+      "seconds": 0.0
+    },
+    "sub_forward_direct": {
+      "type": "timedelta",
+      "seconds": 0.0
+    },
+    "sub_reflected_direct": {
+      "type": "Timedelta",
+      "seconds": 0.0
+    }
+  },
+  "same_type_and_inherited_subclass_controls": "all returned datetime.timedelta",
+  "all_runtime_observations_match_coordinator": true,
+  "fixture_note": "pyproject pins pandas 3.1.0; primer venv contains 3.1.1. The missing pytz dependency was installed in a separate session-local target."
+}

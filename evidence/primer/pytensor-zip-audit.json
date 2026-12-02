@@ -1,0 +1,779 @@
+{
+  "ids": [
+    3419,
+    3420,
+    3421,
+    3422,
+    3423,
+    3424,
+    3425,
+    3452,
+    3453,
+    3464,
+    3465
+  ],
+  "project_revision": "d9cea2908b5d87b16adfd4de9b7e20bcf3a30be7",
+  "source_sha256": {
+    "pytensor\\conditional\\op.py": "3a9cca04a820152c60a1787567375e61c77b92c668224a1cf98ecf35283ef6d7",
+    "pytensor\\conditional\\rewriting.py": "f9b11ced1aab7e4b8834b707df8f1c409eb32291f63f59ead27865f136ace7b7",
+    "pytensor\\gradient.py": "b7bd41ce4177afd0694149f6af17b8fa18be71416212c5a5d9f3c31872060193",
+    "pytensor\\graph\\basic.py": "f6ec5b9d5154a3e8e34c8d93a30c37fa479fd88e58ae6defe1b8d2b23f6e33f7",
+    "pytensor\\graph\\replace.py": "dca99e8e7693a6818d4186e3327c3f4803ff30b804ab6a50d078fe86c7a95ccd",
+    "pytensor\\tensor\\rewriting\\elemwise.py": "6e3e676dd43eab895212d01e5c95bae072bcfc0d11b51657e4f1d0ec0ec60760",
+    "pytensor\\tensor\\utils.py": "2928dc2db22c1232696ff080163fe960f82b45383d8b980a17ccf49753b3d5b4",
+    "tests\\conditional\\test_rewriting.py": "69b7033b496a269629ea85c87229d4830d09fa7f0ceb277f7f68ad7277b8fe32",
+    "tests\\test_gradient.py": "b511b6ec81d14da085dab4d20f043cb303845251aafa3c87e7cb52f7717fc396",
+    "tests\\tensor\\rewriting\\test_elemwise.py": "1c108219b45748bf929d6889fe1f083d0b776c58f23a98a46465a69f7fafd4e1",
+    "tests\\tensor\\test_utils.py": "0c9e3480efc919cc5997ca29e4020029a937b7dc5cf7c2c13a884c75c3608af1"
+  },
+  "records": [
+    {
+      "id": 3419,
+      "operation": "clone_replace",
+      "file": "pytensor/conditional/rewriting.py",
+      "range": {
+        "start": {
+          "line": 381,
+          "character": 24
+        },
+        "end": {
+          "line": 381,
+          "character": 71
+        }
+      },
+      "rule": "reportCallIssue",
+      "severity": "error",
+      "runtime_events": [
+        {
+          "operation": "clone_replace",
+          "case": "constructed disabled conditional rewrite",
+          "line": 382,
+          "key_count": 2,
+          "value_count": 2,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "outcome": "completed",
+          "result_type": "list",
+          "result_count": 1
+        }
+      ]
+    },
+    {
+      "id": 3420,
+      "operation": "clone_replace",
+      "file": "pytensor/conditional/rewriting.py",
+      "range": {
+        "start": {
+          "line": 381,
+          "character": 65
+        },
+        "end": {
+          "line": 381,
+          "character": 70
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "runtime_events": [
+        {
+          "operation": "clone_replace",
+          "case": "constructed disabled conditional rewrite",
+          "line": 382,
+          "key_count": 2,
+          "value_count": 2,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "outcome": "completed",
+          "result_type": "list",
+          "result_count": 1
+        }
+      ]
+    },
+    {
+      "id": 3421,
+      "operation": "sibling_dict",
+      "file": "pytensor/conditional/rewriting.py",
+      "range": {
+        "start": {
+          "line": 501,
+          "character": 27
+        },
+        "end": {
+          "line": 503,
+          "character": 13
+        }
+      },
+      "rule": "reportCallIssue",
+      "severity": "error",
+      "runtime_events": [
+        {
+          "operation": "sibling_dict",
+          "case": "tests/conditional/test_rewriting.py::test_merge_sibling_ifelse[False-False]",
+          "line": 502,
+          "key_count": 2,
+          "value_count": 2,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        }
+      ]
+    },
+    {
+      "id": 3422,
+      "operation": "sibling_dict",
+      "file": "pytensor/conditional/rewriting.py",
+      "range": {
+        "start": {
+          "line": 502,
+          "character": 16
+        },
+        "end": {
+          "line": 502,
+          "character": 73
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "runtime_events": [
+        {
+          "operation": "sibling_dict",
+          "case": "tests/conditional/test_rewriting.py::test_merge_sibling_ifelse[False-False]",
+          "line": 502,
+          "key_count": 2,
+          "value_count": 2,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        }
+      ]
+    },
+    {
+      "id": 3423,
+      "operation": "gradient_dict",
+      "file": "pytensor/gradient.py",
+      "range": {
+        "start": {
+          "line": 954,
+          "character": 13
+        },
+        "end": {
+          "line": 954,
+          "character": 50
+        }
+      },
+      "rule": "reportCallIssue",
+      "severity": "error",
+      "runtime_events": [
+        {
+          "operation": "gradient_dict",
+          "case": "tests/test_gradient.py::test_subgraph_grad",
+          "line": 955,
+          "key_count": 2,
+          "value_count": 2,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1,
+            "pytensor.tensor.sharedvar.TensorSharedVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        },
+        {
+          "operation": "gradient_dict",
+          "case": "tests/test_gradient.py::test_subgraph_grad",
+          "line": 955,
+          "key_count": 2,
+          "value_count": 2,
+          "key_types": {
+            "pytensor.tensor.sharedvar.TensorSharedVariable": 1,
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        },
+        {
+          "operation": "gradient_dict",
+          "case": "gradient control cost only",
+          "line": 955,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 1
+        },
+        {
+          "operation": "gradient_dict",
+          "case": "gradient control start only",
+          "line": 955,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 1
+        },
+        {
+          "operation": "gradient_dict",
+          "case": "gradient control start and cost",
+          "line": 955,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 1
+        }
+      ]
+    },
+    {
+      "id": 3424,
+      "operation": "gradient_dict",
+      "file": "pytensor/gradient.py",
+      "range": {
+        "start": {
+          "line": 954,
+          "character": 18
+        },
+        "end": {
+          "line": 954,
+          "character": 49
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "runtime_events": [
+        {
+          "operation": "gradient_dict",
+          "case": "tests/test_gradient.py::test_subgraph_grad",
+          "line": 955,
+          "key_count": 2,
+          "value_count": 2,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1,
+            "pytensor.tensor.sharedvar.TensorSharedVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        },
+        {
+          "operation": "gradient_dict",
+          "case": "tests/test_gradient.py::test_subgraph_grad",
+          "line": 955,
+          "key_count": 2,
+          "value_count": 2,
+          "key_types": {
+            "pytensor.tensor.sharedvar.TensorSharedVariable": 1,
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        },
+        {
+          "operation": "gradient_dict",
+          "case": "gradient control cost only",
+          "line": 955,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 1
+        },
+        {
+          "operation": "gradient_dict",
+          "case": "gradient control start only",
+          "line": 955,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 1
+        },
+        {
+          "operation": "gradient_dict",
+          "case": "gradient control start and cost",
+          "line": 955,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 1
+        }
+      ]
+    },
+    {
+      "id": 3425,
+      "operation": "jacobian_zip",
+      "file": "pytensor/gradient.py",
+      "range": {
+        "start": {
+          "line": 2081,
+          "character": 16
+        },
+        "end": {
+          "line": 2081,
+          "character": 57
+        }
+      },
+      "rule": "reportGeneralTypeIssues",
+      "severity": "error",
+      "runtime_events": [
+        {
+          "operation": "jacobian_zip",
+          "case": "tests/test_gradient.py::TestJacobian::test_jacobian_disconnected_inputs[vectorize=True]",
+          "line": 2083,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "tuple",
+          "result_count": 2
+        },
+        {
+          "operation": "jacobian_zip",
+          "case": "tests/test_gradient.py::TestJacobian::test_jacobian_disconnected_inputs[vectorize=True]",
+          "line": 2083,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "tuple",
+          "result_count": 2
+        }
+      ]
+    },
+    {
+      "id": 3452,
+      "operation": "elemwise_dict",
+      "file": "pytensor/tensor/rewriting/elemwise.py",
+      "range": {
+        "start": {
+          "line": 886,
+          "character": 15
+        },
+        "end": {
+          "line": 886,
+          "character": 86
+        }
+      },
+      "rule": "reportCallIssue",
+      "severity": "error",
+      "runtime_events": [
+        {
+          "operation": "elemwise_dict",
+          "case": "tests/tensor/rewriting/test_elemwise.py::test_local_useless_composite_outputs",
+          "line": 887,
+          "key_count": 2,
+          "value_count": 2,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        },
+        {
+          "operation": "elemwise_dict",
+          "case": "tests/tensor/rewriting/test_elemwise.py::test_local_useless_composite_outputs",
+          "line": 887,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 1
+        },
+        {
+          "operation": "elemwise_dict",
+          "case": "tests/tensor/rewriting/test_elemwise.py::test_local_useless_composite_outputs",
+          "line": 887,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 1
+        }
+      ]
+    },
+    {
+      "id": 3453,
+      "operation": "elemwise_dict",
+      "file": "pytensor/tensor/rewriting/elemwise.py",
+      "range": {
+        "start": {
+          "line": 886,
+          "character": 20
+        },
+        "end": {
+          "line": 886,
+          "character": 85
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "runtime_events": [
+        {
+          "operation": "elemwise_dict",
+          "case": "tests/tensor/rewriting/test_elemwise.py::test_local_useless_composite_outputs",
+          "line": 887,
+          "key_count": 2,
+          "value_count": 2,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 2
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        },
+        {
+          "operation": "elemwise_dict",
+          "case": "tests/tensor/rewriting/test_elemwise.py::test_local_useless_composite_outputs",
+          "line": 887,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 1
+        },
+        {
+          "operation": "elemwise_dict",
+          "case": "tests/tensor/rewriting/test_elemwise.py::test_local_useless_composite_outputs",
+          "line": 887,
+          "key_count": 1,
+          "value_count": 1,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "value_types": {
+            "pytensor.tensor.variable.TensorVariable": 1
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 1
+        }
+      ]
+    },
+    {
+      "id": 3464,
+      "operation": "shape_dict",
+      "file": "pytensor/tensor/utils.py",
+      "range": {
+        "start": {
+          "line": 116,
+          "character": 22
+        },
+        "end": {
+          "line": 116,
+          "character": 78
+        }
+      },
+      "rule": "reportCallIssue",
+      "severity": "error",
+      "runtime_events": [
+        {
+          "operation": "shape_dict",
+          "case": "tests/tensor/test_utils.py::TestShapeOfVariables::test_simple",
+          "line": 117,
+          "key_count": 4,
+          "value_count": 4,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 4
+          },
+          "value_types": {
+            "numpy.ndarray": 4
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        },
+        {
+          "operation": "shape_dict",
+          "case": "tests/tensor/test_utils.py::TestShapeOfVariables::test_simple",
+          "line": 117,
+          "key_count": 6,
+          "value_count": 6,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 6
+          },
+          "value_types": {
+            "numpy.ndarray": 6
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        },
+        {
+          "operation": "shape_dict",
+          "case": "tests/tensor/test_utils.py::TestShapeOfVariables::test_subtensor",
+          "line": 117,
+          "key_count": 4,
+          "value_count": 4,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 4
+          },
+          "value_types": {
+            "numpy.ndarray": 4
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 3
+        }
+      ]
+    },
+    {
+      "id": 3465,
+      "operation": "shape_dict",
+      "file": "pytensor/tensor/utils.py",
+      "range": {
+        "start": {
+          "line": 116,
+          "character": 27
+        },
+        "end": {
+          "line": 116,
+          "character": 77
+        }
+      },
+      "rule": "reportArgumentType",
+      "severity": "error",
+      "runtime_events": [
+        {
+          "operation": "shape_dict",
+          "case": "tests/tensor/test_utils.py::TestShapeOfVariables::test_simple",
+          "line": 117,
+          "key_count": 4,
+          "value_count": 4,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 4
+          },
+          "value_types": {
+            "numpy.ndarray": 4
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        },
+        {
+          "operation": "shape_dict",
+          "case": "tests/tensor/test_utils.py::TestShapeOfVariables::test_simple",
+          "line": 117,
+          "key_count": 6,
+          "value_count": 6,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 6
+          },
+          "value_types": {
+            "numpy.ndarray": 6
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 2
+        },
+        {
+          "operation": "shape_dict",
+          "case": "tests/tensor/test_utils.py::TestShapeOfVariables::test_subtensor",
+          "line": 117,
+          "key_count": 4,
+          "value_count": 4,
+          "key_types": {
+            "pytensor.tensor.variable.TensorVariable": 4
+          },
+          "value_types": {
+            "numpy.ndarray": 4
+          },
+          "outcome": "completed",
+          "result_type": "dict",
+          "result_count": 3
+        }
+      ]
+    }
+  ],
+  "selected_file_parent_commit_delta": {
+    "removed": 13,
+    "added": 2,
+    "selected_removals": 11,
+    "other_old_and_new_signatures": 2
+  },
+  "runtime_pytest_exit": 0,
+  "runtime_test_outcomes": {
+    "tests/conditional/test_rewriting.py::test_merge_sibling_ifelse[False-False]": "passed",
+    "tests/conditional/test_rewriting.py::test_merge_sibling_ifelse[True-False]": "passed",
+    "tests/conditional/test_rewriting.py::test_merge_sibling_ifelse[False-True]": "passed",
+    "tests/test_gradient.py::test_subgraph_grad": "passed",
+    "tests/test_gradient.py::TestJacobian::test_jacobian_disconnected_inputs[vectorize=False]": "passed",
+    "tests/test_gradient.py::TestJacobian::test_jacobian_disconnected_inputs[vectorize=True]": "passed",
+    "tests/tensor/rewriting/test_elemwise.py::test_local_useless_composite_outputs": "passed",
+    "tests/tensor/test_utils.py::TestShapeOfVariables::test_simple": "passed",
+    "tests/tensor/test_utils.py::TestShapeOfVariables::test_subtensor": "passed",
+    "tests/tensor/test_utils.py::TestShapeOfVariables::test_err": "passed"
+  },
+  "strict_mismatch_controls": [
+    {
+      "operation": "gradient_dict",
+      "case": "mismatch control gradient: mocked pytensor.grad",
+      "line": 955,
+      "key_count": 1,
+      "value_count": 0,
+      "key_types": {
+        "pytensor.tensor.variable.TensorVariable": 1
+      },
+      "value_types": {},
+      "outcome": "ValueError: zip() argument 2 is shorter than argument 1"
+    },
+    {
+      "operation": "shape_dict",
+      "case": "mismatch control shape: mocked pytensor.function",
+      "line": 117,
+      "key_count": 4,
+      "value_count": 0,
+      "key_types": {
+        "pytensor.tensor.variable.TensorVariable": 4
+      },
+      "value_types": {},
+      "outcome": "ValueError: zip() argument 2 is shorter than argument 1"
+    }
+  ],
+  "probe_summary": {
+    "a28cce407": {
+      "errors": 3,
+      "information": {
+        "7": "Type of \"pairs\" is \"list[tuple[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]]\"",
+        "10": "Type of \"mapping\" is \"dict[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]\"",
+        "14": "Type of \"bad_mapping\" is \"dict[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]\""
+      }
+    },
+    "bd343ad2a": {
+      "errors": 3,
+      "information": {
+        "7": "Type of \"pairs\" is \"list[tuple[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]]\"",
+        "10": "Type of \"mapping\" is \"dict[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]\"",
+        "14": "Type of \"bad_mapping\" is \"dict[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]\""
+      }
+    },
+    "b57fefae2": {
+      "errors": 3,
+      "information": {
+        "7": "Type of \"pairs\" is \"list[tuple[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]]\"",
+        "10": "Type of \"mapping\" is \"dict[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]\"",
+        "14": "Type of \"bad_mapping\" is \"dict[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]\""
+      }
+    },
+    "2981f9f1c": {
+      "errors": 3,
+      "information": {
+        "7": "Type of \"pairs\" is \"list[tuple[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]]\"",
+        "10": "Type of \"mapping\" is \"dict[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]\"",
+        "14": "Type of \"bad_mapping\" is \"dict[Variable[Unknown, Unknown], Variable[Unknown, Unknown]]\""
+      }
+    }
+  },
+  "limitations": [
+    "The conditional clone_replace witness explicitly bypasses track enforcement; the rewrite is disabled and its default transform does not reach that branch.",
+    "The two mismatched-length controls deliberately mock internal producer APIs and do not establish an ordinary product failure.",
+    "Observed operands and original tests are selected cases, not a proof over all PyTensor inputs or subclasses.",
+    "Runtime uses Python 3.12 and different NumPy/SciPy versions from the Python 3.11 primer analysis environment.",
+    "The exact parent/commit delta is for four selected files, not a full-project attribution.",
+    "The static valid and invalid probes are unchanged controls, not failing-before demonstrations."
+  ]
+}

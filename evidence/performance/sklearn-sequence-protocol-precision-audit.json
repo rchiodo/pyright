@@ -1,0 +1,872 @@
+{
+  "record": {
+    "id": 580,
+    "proj": "scikit-learn",
+    "file": "sklearn/metrics/_classification.py",
+    "line": 599,
+    "col": 9,
+    "attr": "3c6d80ab9",
+    "kind": "changed",
+    "old": "Argument of type \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" cannot be assigned to parameter \"arg1\" of type \"ToComplexND\" in function \"__init__\"\n  Type \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (T_co@SequenceND | SequenceND[T_co@SequenceND])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]] | tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is not assignable to type \"() -> Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n  ...",
+    "new": "Argument of type \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" cannot be assigned to parameter \"arg1\" of type \"ToComplexND\" in function \"__init__\"\n  Type \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]] | tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]] | tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]], ...]]\" is not assignable to type \"(index: int, /) -> (complex | _CanArray[complexfloating_co] | SequenceND[complex | _CanArray[complexfloating_co]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]] | tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is not assignable to type \"() -> Iterator[_Array1D[signedinteger[_64Bit]] | SequenceND[_Array1D[signedinteger[_64Bit]]]]\"\n  ...",
+    "category": "unverified",
+    "reason": "group sampled only",
+    "attribution": "exact"
+  },
+  "source_sha256": "529af6cb1f3d83f0174f1b1451ac897331641e7fec5e710b1a448e923de60e79",
+  "fixture_sha256": "67b95f2cf6419098addeb1664d8a0f6472f819b9a506f3b78feb32e363e90cf8",
+  "config_sha256": "991316ff7e84afeb158665f612d7d6c5a64209ca27c96064d595ab41d50c11f3",
+  "full_project": {
+    "a28cce407": {
+      "sha256": "c9ecd3aad01b2f920df4c9597ed8286e8fb00241cc0db90d276bc6ca4c8d184e",
+      "side": "old",
+      "range": {
+        "start": {
+          "line": 598,
+          "character": 8
+        },
+        "end": {
+          "line": 598,
+          "character": 41
+        }
+      },
+      "severity": "error",
+      "rule": "reportArgumentType",
+      "same_range_and_rule_count": 1
+    },
+    "2981f9f1c": {
+      "sha256": "fe8cd38e5256a86cd9fa9d422b34a50ac03c04e5adecb9e8bb143df958ba92fb",
+      "side": "new",
+      "range": {
+        "start": {
+          "line": 598,
+          "character": 8
+        },
+        "end": {
+          "line": 598,
+          "character": 41
+        }
+      },
+      "severity": "error",
+      "rule": "reportArgumentType",
+      "same_range_and_rule_count": 1
+    }
+  },
+  "selected_file": {
+    "bcdd89225": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bcdd89225\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\metrics\\_classification.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 57,
+        "warningCount": 1,
+        "informationCount": 0,
+        "timeInSec": 5.46
+      },
+      "old_exact": 1,
+      "new_exact": 0,
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\metrics\\_classification.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" cannot be assigned to parameter \"arg1\" of type \"ToComplexND\" in function \"__init__\"\n  Type \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (T_co@SequenceND | SequenceND[T_co@SequenceND])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]] | tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is not assignable to type \"() -> Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 598,
+              "character": 8
+            },
+            "end": {
+              "line": 598,
+              "character": 41
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "3c6d80ab9": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3c6d80ab9\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\metrics\\_classification.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 57,
+        "warningCount": 1,
+        "informationCount": 0,
+        "timeInSec": 5.447
+      },
+      "old_exact": 0,
+      "new_exact": 1,
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\metrics\\_classification.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" cannot be assigned to parameter \"arg1\" of type \"ToComplexND\" in function \"__init__\"\n  Type \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]], tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]] | tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]] | tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]], ...]]\" is not assignable to type \"(index: int, /) -> (complex | _CanArray[complexfloating_co] | SequenceND[complex | _CanArray[complexfloating_co]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[ndarray[_AnyShape, dtype[signedinteger[_64Bit]]] | Any | Unknown | _Array1D[signedinteger[_64Bit]] | tuple[ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]], ndarray[_AnyShape, dtype[Any]] | Any | Unknown | ndarray[_AnyShape, Unknown] | csr_array[Any, Unknown] | <subclass of csr_array[Any, Unknown] and spmatrix[Any]> | ndarray[Unknown, Unknown] | ndarray[Unknown, dtype[Any]]]]\" is not assignable to type \"() -> Iterator[_Array1D[signedinteger[_64Bit]] | SequenceND[_Array1D[signedinteger[_64Bit]]]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 598,
+              "character": 8
+            },
+            "end": {
+              "line": 598,
+              "character": 41
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    }
+  },
+  "replays": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn-sequence-protocol-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 1,
+        "informationCount": 4,
+        "timeInSec": 1.257
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 5
+            },
+            "end": {
+              "line": 9,
+              "character": 17
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" cannot be assigned to parameter \"value\" of type \"ToComplexND\" in function \"accept_complex_array\"\n  Type \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (T_co@SequenceND | SequenceND[T_co@SequenceND])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]] | tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"() -> Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 25
+            },
+            "end": {
+              "line": 29,
+              "character": 61
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"ndarray[Any, dtype[signedinteger[_64Bit]]] | Any | ndarray[tuple[int], dtype[signedinteger[_64Bit]]]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 16
+            },
+            "end": {
+              "line": 36,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" cannot be assigned to parameter \"value\" of type \"ToComplexND\" in function \"accept_complex_array\"\n  Type \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (T_co@SequenceND | SequenceND[T_co@SequenceND])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[ndarray[Any, dtype[int64]] | Any | _Array1D[int64] | tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"() -> Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 37,
+              "character": 25
+            },
+            "end": {
+              "line": 37,
+              "character": 61
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"value.__iter__\" is \"() -> Iterator[complex | _CanArray[number[Any, int | float | complex] | numpy.bool[builtins.bool]] | SequenceND[complex | _CanArray[number[Any, int | float | complex] | numpy.bool[builtins.bool]]]]\"",
+          "range": {
+            "start": {
+              "line": 43,
+              "character": 16
+            },
+            "end": {
+              "line": 43,
+              "character": 30
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[complex, complex]\" cannot be assigned to parameter \"value\" of type \"SequenceND[_Array1D[int64]]\" in function \"accept_narrow_sequence\"\n  \"complex\" is not assignable to \"ndarray[tuple[int], dtype[int64]]\"\n  \"complex\" is not assignable to \"ndarray[tuple[int], dtype[int64]]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 23
+            },
+            "end": {
+              "line": 50,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"texts\" is \"tuple[Literal['wrong'], tuple[Literal['a'], Literal['b']]]\"",
+          "range": {
+            "start": {
+              "line": 54,
+              "character": 12
+            },
+            "end": {
+              "line": 54,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"value\" of type \"SequenceND[int]\" in function \"accept_int_sequence\"\n  \"Literal[42]\" is incompatible with protocol \"SequenceND[int]\"\n    \"__getitem__\" is not present\n    \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 56,
+              "character": 20
+            },
+            "end": {
+              "line": 56,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"ndarray[tuple[Any, ...], dtype[signedinteger[_64Bit]]]\"",
+          "range": {
+            "start": {
+              "line": 60,
+              "character": 12
+            },
+            "end": {
+              "line": 60,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Type \"Literal['not an integer']\" is not assignable to declared type \"int\"\n  \"Literal['not an integer']\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 62,
+              "character": 23
+            },
+            "end": {
+              "line": 62,
+              "character": 39
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ]
+    },
+    "bcdd89225": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bcdd89225\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn-sequence-protocol-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 1,
+        "informationCount": 4,
+        "timeInSec": 1.198
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 5
+            },
+            "end": {
+              "line": 9,
+              "character": 17
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" cannot be assigned to parameter \"value\" of type \"ToComplexND\" in function \"accept_complex_array\"\n  Type \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (T_co@SequenceND | SequenceND[T_co@SequenceND])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]] | tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"() -> Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 25
+            },
+            "end": {
+              "line": 29,
+              "character": 61
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"ndarray[Any, dtype[signedinteger[_64Bit]]] | Any | ndarray[tuple[int], dtype[signedinteger[_64Bit]]]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 16
+            },
+            "end": {
+              "line": 36,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" cannot be assigned to parameter \"value\" of type \"ToComplexND\" in function \"accept_complex_array\"\n  Type \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n        No overloaded function matches type \"(index: int, /) -> (T_co@SequenceND | SequenceND[T_co@SequenceND])\"\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[ndarray[Any, dtype[int64]] | Any | _Array1D[int64] | tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"() -> Iterator[T_co@SequenceND | SequenceND[T_co@SequenceND]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 37,
+              "character": 25
+            },
+            "end": {
+              "line": 37,
+              "character": 61
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"value.__iter__\" is \"() -> Iterator[complex | _CanArray[number[Any, int | float | complex] | numpy.bool[builtins.bool]] | SequenceND[complex | _CanArray[number[Any, int | float | complex] | numpy.bool[builtins.bool]]]]\"",
+          "range": {
+            "start": {
+              "line": 43,
+              "character": 16
+            },
+            "end": {
+              "line": 43,
+              "character": 30
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[complex, complex]\" cannot be assigned to parameter \"value\" of type \"SequenceND[_Array1D[int64]]\" in function \"accept_narrow_sequence\"\n  \"complex\" is not assignable to \"ndarray[tuple[int], dtype[int64]]\"\n  \"complex\" is not assignable to \"ndarray[tuple[int], dtype[int64]]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 23
+            },
+            "end": {
+              "line": 50,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"texts\" is \"tuple[Literal['wrong'], tuple[Literal['a'], Literal['b']]]\"",
+          "range": {
+            "start": {
+              "line": 54,
+              "character": 12
+            },
+            "end": {
+              "line": 54,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"value\" of type \"SequenceND[int]\" in function \"accept_int_sequence\"\n  \"Literal[42]\" is incompatible with protocol \"SequenceND[int]\"\n    \"__getitem__\" is not present\n    \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 56,
+              "character": 20
+            },
+            "end": {
+              "line": 56,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"ndarray[tuple[Any, ...], dtype[signedinteger[_64Bit]]]\"",
+          "range": {
+            "start": {
+              "line": 60,
+              "character": 12
+            },
+            "end": {
+              "line": 60,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Type \"Literal['not an integer']\" is not assignable to declared type \"int\"\n  \"Literal['not an integer']\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 62,
+              "character": 23
+            },
+            "end": {
+              "line": 62,
+              "character": 39
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ]
+    },
+    "3c6d80ab9": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3c6d80ab9\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn-sequence-protocol-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 1,
+        "informationCount": 4,
+        "timeInSec": 1.424
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 5
+            },
+            "end": {
+              "line": 9,
+              "character": 17
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" cannot be assigned to parameter \"value\" of type \"ToComplexND\" in function \"accept_complex_array\"\n  Type \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]] | tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]] | tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]], ...]]\" is not assignable to type \"(index: int, /) -> (complex | _CanArray[complexfloating_co] | SequenceND[complex | _CanArray[complexfloating_co]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]] | tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"() -> Iterator[complex | _CanArray[complexfloating_co] | SequenceND[complex | _CanArray[complexfloating_co]]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 25
+            },
+            "end": {
+              "line": 29,
+              "character": 61
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"ndarray[Any, dtype[signedinteger[_64Bit]]] | Any | ndarray[tuple[int], dtype[signedinteger[_64Bit]]]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 16
+            },
+            "end": {
+              "line": 36,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" cannot be assigned to parameter \"value\" of type \"ToComplexND\" in function \"accept_complex_array\"\n  Type \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (ndarray[Any, dtype[int64]] | Any | _Array1D[int64] | tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64] | tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]], ...]]\" is not assignable to type \"(index: int, /) -> (complex | _CanArray[complexfloating_co] | SequenceND[complex | _CanArray[complexfloating_co]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[ndarray[Any, dtype[int64]] | Any | _Array1D[int64] | tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"() -> Iterator[_Array1D[int64] | SequenceND[_Array1D[int64]]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 37,
+              "character": 25
+            },
+            "end": {
+              "line": 37,
+              "character": 61
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"value.__iter__\" is \"() -> Iterator[complex | _CanArray[number[Any, int | float | complex] | numpy.bool[builtins.bool]] | SequenceND[complex | _CanArray[number[Any, int | float | complex] | numpy.bool[builtins.bool]]]]\"",
+          "range": {
+            "start": {
+              "line": 43,
+              "character": 16
+            },
+            "end": {
+              "line": 43,
+              "character": 30
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[complex, complex]\" cannot be assigned to parameter \"value\" of type \"SequenceND[_Array1D[int64]]\" in function \"accept_narrow_sequence\"\n  \"complex\" is not assignable to \"ndarray[tuple[int], dtype[int64]]\"\n  \"complex\" is not assignable to \"ndarray[tuple[int], dtype[int64]]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 23
+            },
+            "end": {
+              "line": 50,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"texts\" is \"tuple[Literal['wrong'], tuple[Literal['a'], Literal['b']]]\"",
+          "range": {
+            "start": {
+              "line": 54,
+              "character": 12
+            },
+            "end": {
+              "line": 54,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"value\" of type \"SequenceND[int]\" in function \"accept_int_sequence\"\n  \"Literal[42]\" is incompatible with protocol \"SequenceND[int]\"\n    \"__getitem__\" is not present\n    \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 56,
+              "character": 20
+            },
+            "end": {
+              "line": 56,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"ndarray[tuple[Any, ...], dtype[signedinteger[_64Bit]]]\"",
+          "range": {
+            "start": {
+              "line": 60,
+              "character": 12
+            },
+            "end": {
+              "line": 60,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Type \"Literal['not an integer']\" is not assignable to declared type \"int\"\n  \"Literal['not an integer']\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 62,
+              "character": 23
+            },
+            "end": {
+              "line": 62,
+              "character": 39
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn-sequence-protocol-config.json",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 1,
+        "informationCount": 4,
+        "timeInSec": 1.477
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "warning",
+          "message": "Import \"scipy.sparse\" could not be resolved from source",
+          "range": {
+            "start": {
+              "line": 9,
+              "character": 5
+            },
+            "end": {
+              "line": 9,
+              "character": 17
+            }
+          },
+          "rule": "reportMissingModuleSource"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" cannot be assigned to parameter \"value\" of type \"ToComplexND\" in function \"accept_complex_array\"\n  Type \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]] | tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]] | tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]], ...]]\" is not assignable to type \"(index: int, /) -> (complex | _CanArray[complexfloating_co] | SequenceND[complex | _CanArray[complexfloating_co]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]] | tuple[ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]], ndarray[tuple[int, ...], dtype[int64]] | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"() -> Iterator[complex | _CanArray[complexfloating_co] | SequenceND[complex | _CanArray[complexfloating_co]]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 29,
+              "character": 25
+            },
+            "end": {
+              "line": 29,
+              "character": 61
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"ndarray[Any, dtype[signedinteger[_64Bit]]] | Any | ndarray[tuple[int], dtype[signedinteger[_64Bit]]]\"",
+          "range": {
+            "start": {
+              "line": 36,
+              "character": 16
+            },
+            "end": {
+              "line": 36,
+              "character": 22
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" cannot be assigned to parameter \"value\" of type \"ToComplexND\" in function \"accept_complex_array\"\n  Type \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"ToComplexND\"\n    \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"_CanArrayND[complexfloating_co]\"\n      \"__array__\" is not present\n    \"tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64], tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is incompatible with protocol \"SequenceND[complex | _CanArray[complexfloating_co]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"Overload[(key: SupportsIndex, /) -> (ndarray[Any, dtype[int64]] | Any | _Array1D[int64] | tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]), (key: slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None], /) -> tuple[ndarray[Any, dtype[int64]] | Any | _Array1D[int64] | tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]], ...]]\" is not assignable to type \"(index: int, /) -> (complex | _CanArray[complexfloating_co] | SequenceND[complex | _CanArray[complexfloating_co]])\"\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[ndarray[Any, dtype[int64]] | Any | _Array1D[int64] | tuple[ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]], ndarray[Any, dtype[Any]] | Any | csr_array[Any, tuple[int, int]]]]\" is not assignable to type \"() -> Iterator[_Array1D[int64] | SequenceND[_Array1D[int64]]]\"\n  ...",
+          "range": {
+            "start": {
+              "line": 37,
+              "character": 25
+            },
+            "end": {
+              "line": 37,
+              "character": 61
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"value.__iter__\" is \"() -> Iterator[complex | _CanArray[number[Any, int | float | complex] | numpy.bool[builtins.bool]] | SequenceND[complex | _CanArray[number[Any, int | float | complex] | numpy.bool[builtins.bool]]]]\"",
+          "range": {
+            "start": {
+              "line": 43,
+              "character": 16
+            },
+            "end": {
+              "line": 43,
+              "character": 30
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[complex, complex]\" cannot be assigned to parameter \"value\" of type \"SequenceND[_Array1D[int64]]\" in function \"accept_narrow_sequence\"\n  \"complex\" is not assignable to \"ndarray[tuple[int], dtype[int64]]\"\n  \"complex\" is not assignable to \"ndarray[tuple[int], dtype[int64]]\"",
+          "range": {
+            "start": {
+              "line": 50,
+              "character": 23
+            },
+            "end": {
+              "line": 50,
+              "character": 31
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"texts\" is \"tuple[Literal['wrong'], tuple[Literal['a'], Literal['b']]]\"",
+          "range": {
+            "start": {
+              "line": 54,
+              "character": 12
+            },
+            "end": {
+              "line": 54,
+              "character": 17
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"value\" of type \"SequenceND[int]\" in function \"accept_int_sequence\"\n  \"Literal[42]\" is incompatible with protocol \"SequenceND[int]\"\n    \"__getitem__\" is not present\n    \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 56,
+              "character": 20
+            },
+            "end": {
+              "line": 56,
+              "character": 22
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "information",
+          "message": "Type of \"values\" is \"ndarray[tuple[Any, ...], dtype[signedinteger[_64Bit]]]\"",
+          "range": {
+            "start": {
+              "line": 60,
+              "character": 12
+            },
+            "end": {
+              "line": 60,
+              "character": 18
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sklearn_sequence_protocol_precision_probe.py",
+          "severity": "error",
+          "message": "Type \"Literal['not an integer']\" is not assignable to declared type \"int\"\n  \"Literal['not an integer']\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 62,
+              "character": 23
+            },
+            "end": {
+              "line": 62,
+              "character": 39
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "The standalone recursive-protocol probe is a reduction, not a full-project analysis or a replay of the original confusion-matrix call.",
+    "The original confusion-matrix warning already existed; only the newly printed iterator target is assessed.",
+    "The calls intentionally pass values that the declared target protocols may reject; this audit tests the declared static target and diagnostic text, not runtime validity of the original call.",
+    "The fixture uses the SciPy stub-only venv, which reports a missing implementation source for scipy.sparse; its typings and NumPy/optype dependencies are loaded.",
+    "The full-project JSON omits the ledger's trailing truncation ellipsis while the selected-file output includes it; all other message text is compared exactly."
+  ]
+}

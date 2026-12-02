@@ -1,0 +1,29 @@
+{
+  "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "C:\\Users\\rchiodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\manticore\\scripts\\gdb.py": "1ac11fb15e02e706b3b8780b0d6e91d212e0d30f33a1ab7540ae68a10fe2a425",
+    "Q:\\src\\primer-cmp\\base\\projects\\manticore\\scripts\\verify.py": "63a4d566d9f08fab4265a29b9b40003c262fe432c98ccb5691ec0b501a1e75fd"
+  },
+  "gdb_multiarch": null,
+  "outcomes": {
+    "binary_stdout": {
+      "error": "can only concatenate str (not \"bytes\") to str",
+      "stdout_type": "BufferedReader",
+      "remaining_bytes": "b'ello(gdb) '"
+    },
+    "text_stdout": {
+      "value": "hello",
+      "stdout_type": "TextIOWrapper"
+    },
+    "binary_stdin": {
+      "error": "a bytes-like object is required, not 'str'",
+      "stdin_type": "BufferedWriter"
+    }
+  },
+  "limitations": [
+    "The real gdb-multiarch executable is unavailable; the test uses real subprocess pipes to a Python child.",
+    "The original start() boundary cannot be exercised without gdb-multiarch and a debugging target.",
+    "Both runtime type errors predate the analyzer change; only the stdout warning is this primer record."
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "ids": [
+    1285,
+    1413
+  ],
+  "recommendations": {
+    "1285": "regression; unique() incorrectly inferred as ndarray for ambiguous Series[Any]",
+    "1413": "expected; to_numpy() returns a one-dimensional ndarray for the original empty Series"
+  },
+  "parent": "e4967c79c",
+  "commit": "a07bbdeae",
+  "checks": {
+    "target_full_messages_ranges_rules_and_severities_match": true,
+    "three_cached_sweeps_match_complete_selected_file_multisets": true,
+    "exact_parent_has_no_cached_sweep": true,
+    "all_four_source_overlays_preserve_ordinary_diagnostics": true,
+    "exact_parent_commit_delta_has_two_target_removals_and_unrelated_1412": true,
+    "both_original_tests_pass_with_original_and_recording_check": true,
+    "original_unique_and_empty_to_numpy_results_are_one_dimensional_ndarrays": true,
+    "timestamps_and_timedeltas_have_explicit_non_ndarray_unique_overload_returns": true,
+    "new_ndarray_result_is_not_assignable_to_those_unique_return_types": true,
+    "new_typed_to_numpy_array_is_assignable_to_both_dtype_controls": true,
+    "runtime_to_numpy_matrix_contains_12_one_dimensional_ndarrays": true,
+    "four_constructed_unique_cases_return_non_ndarrays_and_raise_on_tobytes": true
+  },
+  "analysis": "The original unique() test uses numeric data and really returns ndarray. However, Series[Any] also materializes to Series[Timestamp] and Series[Timedelta], whose declared and actual unique() returns are DatetimeArray and TimedeltaArray. Release/parent infer Any; commit/main incorrectly infer ndarray and suppress the assert_type mismatch, produce a false unnecessary-isinstance diagnostic, and reject assignment to both legitimate extension-array return types. The old Any also allowed the invalid tobytes call; no lost missing-member diagnostic is claimed. In contrast, all to_numpy overloads return one-dimensional NumPy arrays; ndarray[tuple[int], dtype[Any]] is gradual in dtype and is assignable to both timestamp and timedelta ndarray controls. The original empty Series output and the 12-case dtype matrix are consistent with that return type.",
+  "limitations": "The 12 dtype examples and invalid unique consumers are constructed controls; the original numeric unique() and empty-Series to_numpy() tests themselves pass. The fixture venv uses pandas 3.1.1 although pyproject pins 3.1.0. The additional selected-file diagnostic at test_series.py:694 (ID 1412) is not classified by this audit.",
+  "typing_spec": "https://typing.python.org/en/latest/spec/overload.html#overload-call-evaluation",
+  "static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-ndarray-static.json",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-ndarray-runtime.json"
+}

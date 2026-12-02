@@ -1,0 +1,197 @@
+{
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\pandas-stubs",
+  "fixture_commit": "75ca4afe808084c1e41659bf91564fd0efb5bbec",
+  "records": [
+    {
+      "id": 1359,
+      "file": "tests/series/test_floordiv.py",
+      "line": 178,
+      "expression": "left_i.floordiv(d)",
+      "control": "array_floor_any",
+      "old_type": "Any",
+      "new_type": "Never",
+      "original_integer_runtime": "_UFuncBinaryResolutionError",
+      "timedelta_series_runtime": {
+        "outcome": "returned",
+        "result_type": "Series",
+        "dtype": "int64",
+        "values": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "downstream_error_newly_hidden": true
+    },
+    {
+      "id": 1362,
+      "file": "tests/series/test_floordiv.py",
+      "line": 210,
+      "expression": "left_i // d",
+      "control": "index_floor_operator_any",
+      "old_type": "Any",
+      "new_type": "Never",
+      "original_integer_runtime": "_UFuncBinaryResolutionError",
+      "timedelta_series_runtime": {
+        "outcome": "returned",
+        "result_type": "Series",
+        "dtype": "int64",
+        "values": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "downstream_error_newly_hidden": false
+    },
+    {
+      "id": 1365,
+      "file": "tests/series/test_floordiv.py",
+      "line": 228,
+      "expression": "left_i.floordiv(d)",
+      "control": "index_floor_method_any",
+      "old_type": "Any",
+      "new_type": "Never",
+      "original_integer_runtime": "_UFuncBinaryResolutionError",
+      "timedelta_series_runtime": {
+        "outcome": "returned",
+        "result_type": "Series",
+        "dtype": "int64",
+        "values": [
+          "1",
+          "1",
+          "1"
+        ]
+      },
+      "downstream_error_newly_hidden": true
+    },
+    {
+      "id": 1505,
+      "file": "tests/series/test_truediv.py",
+      "line": 195,
+      "expression": "left_i.truediv(d)",
+      "control": "array_truediv_any",
+      "old_type": "Any",
+      "new_type": "Never",
+      "original_integer_runtime": "_UFuncBinaryResolutionError",
+      "timedelta_series_runtime": {
+        "outcome": "returned",
+        "result_type": "Series",
+        "dtype": "float64",
+        "values": [
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "downstream_error_newly_hidden": true
+    },
+    {
+      "id": 1507,
+      "file": "tests/series/test_truediv.py",
+      "line": 205,
+      "expression": "left_i.div(d)",
+      "control": "array_div_any",
+      "old_type": "Any",
+      "new_type": "Never",
+      "original_integer_runtime": "_UFuncBinaryResolutionError",
+      "timedelta_series_runtime": {
+        "outcome": "returned",
+        "result_type": "Series",
+        "dtype": "float64",
+        "values": [
+          "1.0",
+          "1.0",
+          "1.0"
+        ]
+      },
+      "downstream_error_newly_hidden": true
+    },
+    {
+      "id": 1511,
+      "file": "tests/series/test_truediv.py",
+      "line": 241,
+      "expression": "left_i / d",
+      "control": "index_operator_any",
+      "old_type": "Any",
+      "new_type": "Never",
+      "original_integer_runtime": "_UFuncBinaryResolutionError",
+      "timedelta_series_runtime": {
+        "outcome": "returned",
+        "result_type": "Series",
+        "dtype": "float64",
+        "values": [
+          "inf",
+          "2.0",
+          "1.5"
+        ]
+      },
+      "downstream_error_newly_hidden": false
+    },
+    {
+      "id": 1514,
+      "file": "tests/series/test_truediv.py",
+      "line": 261,
+      "expression": "left_i.truediv(d)",
+      "control": "index_truediv_any",
+      "old_type": "Any",
+      "new_type": "Never",
+      "original_integer_runtime": "_UFuncBinaryResolutionError",
+      "timedelta_series_runtime": {
+        "outcome": "returned",
+        "result_type": "Series",
+        "dtype": "float64",
+        "values": [
+          "inf",
+          "2.0",
+          "1.5"
+        ]
+      },
+      "downstream_error_newly_hidden": true
+    },
+    {
+      "id": 1516,
+      "file": "tests/series/test_truediv.py",
+      "line": 272,
+      "expression": "left_i.div(d)",
+      "control": "index_div_any",
+      "old_type": "Any",
+      "new_type": "Never",
+      "original_integer_runtime": "_UFuncBinaryResolutionError",
+      "timedelta_series_runtime": {
+        "outcome": "returned",
+        "result_type": "Series",
+        "dtype": "float64",
+        "values": [
+          "inf",
+          "2.0",
+          "1.5"
+        ]
+      },
+      "downstream_error_newly_hidden": true
+    }
+  ],
+  "recommendation": "verified-regression",
+  "static_evidence": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-never-static.json",
+  "original_runtime_evidence": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-never-runtime.json",
+  "control_runtime_evidence": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-never-control-runtime.json",
+  "reproduction_scripts": [
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_never_runtime.py",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_never_static.py",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_never_type_probe.py",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_never_control_runtime.py",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_never_audit.py"
+  ],
+  "observations": [
+    "All eight original assert_type mismatches disappear as Series[Any] operations change from Any to Never. Original target diagnostics exactly match their cached sweeps at release, commit, and main; the exact parent has no cached sweep. All original-file reveal overlays preserve their complete ordinary diagnostic multisets.",
+    "The original tests use an int64 Series: explicitly executing the otherwise uncalled nested functions and the guarded expression raises a TypeError. Replacing only the Series with a valid timedelta-valued Series returns normally in all eight expressions, so Never is not justified by the Series[Any] annotation.",
+    "On six method-call controls, candidate Never suppresses the type error in a following reachable return statement, and executing that statement with the valid timedelta Series raises TypeError. Both operator controls still report that downstream error despite inferring Never; their assert_type(Never) is nevertheless incorrectly accepted.",
+    "Explicit Series[Timedelta] controls retain Series[int] or Series[float] and the downstream error on all builds; explicit Series[int] invalid method calls keep their overload errors. assert_never accepts the Any argument even on the older builds, so the runtime assertion failure alone is not a newly introduced diagnostic loss.",
+    "The NumPy-array floor-operator assertion at line 142 already infers Never on every build and is a pre-existing control, not an additional newly changed record."
+  ],
+  "limitations": [
+    "The valid timedelta Series and downstream type error are constructed controls; the original tests intentionally use an integer Series.",
+    "The exact parent snapshot was replayed but has no cached project sweep.",
+    "No evaluator-internal mechanism or product fix is claimed."
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "python_executable": "Q:\\src\\primer-cmp\\base\\projects\\_spack_venv\\Scripts\\python.exe",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\spack\\lib\\spack\\spack\\cmd\\__init__.py": "2ff23e651bc7254d957d53a9bd0b2c0db2ff1d4f3bd3e069819ffe9fcb0fa8dc",
+    "Q:\\src\\primer-cmp\\base\\projects\\spack\\lib\\spack\\spack\\util\\tty\\colify.py": "3310f56068a1e6af9888c2a6c39c74ae513bea7fd4c079184887a50880930bb6",
+    "Q:\\src\\primer-cmp\\base\\projects\\spack\\lib\\spack\\spack\\operating_systems\\windows_os.py": "e8accde5e7d3bdda1b08c008ff099f015e7b54e4a41da6f4ead774edaf9c28fb",
+    "Q:\\src\\primer-cmp\\base\\projects\\spack\\lib\\spack\\spack\\test\\cmd\\find.py": "5349d6d4d31c8df5d86f28179b6663814311ae04364fb4c5847419d4e298af93"
+  },
+  "display_results": [
+    {
+      "case": "default",
+      "output": "/foobar\n"
+    },
+    {
+      "case": "explicit-two",
+      "output": "  /foobar\n"
+    },
+    {
+      "case": "namespace-three",
+      "output": "   /foobar\n"
+    },
+    {
+      "case": "keyword-overrides-namespace",
+      "output": "    /foobar\n"
+    },
+    {
+      "case": "invalid-none",
+      "error_type": "TypeError",
+      "error": "unsupported operand type(s) for -: 'int' and 'NoneType'"
+    },
+    {
+      "case": "invalid-string",
+      "error_type": "TypeError",
+      "error": "unsupported operand type(s) for -: 'int' and 'str'"
+    }
+  ],
+  "original_display_test": "test_display_abstract_hash passed using its original body",
+  "vswhere_calls": [
+    {
+      "command": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\vswhere.exe",
+        "-prerelease",
+        "-requires",
+        "Microsoft.VisualStudio.Component.VC.Tools.x86.x64",
+        "-property",
+        "installationPath",
+        "-products",
+        "*"
+      ],
+      "kwargs": {
+        "encoding": "mbcs",
+        "errors": "strict"
+      }
+    },
+    {
+      "command": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\vswhere.exe",
+        "-prerelease",
+        "-requires",
+        "Microsoft.VisualStudio.Component.VC.Tools.ARM",
+        "-property",
+        "installationPath",
+        "-products",
+        "*"
+      ],
+      "kwargs": {
+        "encoding": "mbcs",
+        "errors": "strict"
+      }
+    },
+    {
+      "command": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Installer\\vswhere.exe",
+        "-prerelease",
+        "-requires",
+        "Microsoft.VisualStudio.Component.VC.Tools.ARM64",
+        "-property",
+        "installationPath",
+        "-products",
+        "*"
+      ],
+      "kwargs": {
+        "encoding": "mbcs",
+        "errors": "strict"
+      }
+    }
+  ],
+  "vswhere_detected": [
+    "C:\\Visual Studio\\2022"
+  ],
+  "real_subprocess_encoding_output": "spack-encoding-control\n",
+  "invalid_subprocess": {
+    "stdin": {
+      "type": "AttributeError",
+      "message": "'str' object has no attribute 'fileno'"
+    },
+    "stderr": {
+      "type": "AttributeError",
+      "message": "'str' object has no attribute 'fileno'"
+    }
+  },
+  "limitations": [
+    "vswhere output and failure were simulated; no real Visual Studio installation was inspected.",
+    "The original test body was run outside the full Spack pytest suite."
+  ]
+}

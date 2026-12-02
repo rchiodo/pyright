@@ -1,0 +1,496 @@
+{
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+  "probe_sha256": "1ddb1e30d3d12f398d0ee27220e65acfa033ab971ff05f3b39a07f755044bb55",
+  "config": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+  "config_sha256": "6655ea65c7b6ce08a3b4307a9b8a5ff3403ffcda51dfdc9527aa1b355ce3e49d",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 0,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796182983280",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"same_node\" is \"Apply[DerivedComposite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 12
+              },
+              "end": {
+                "line": 11,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"changed_node\" is \"Apply[DerivedComposite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 12
+              },
+              "end": {
+                "line": 12,
+                "character": 24
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 0,
+          "warningCount": 0,
+          "informationCount": 2,
+          "timeInSec": 1.745
+        }
+      }
+    },
+    "bcdd89225": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796182985991",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"same_node\" is \"Apply[DerivedComposite] | Apply[Composite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 12
+              },
+              "end": {
+                "line": 11,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"changed_node\" is \"Apply[DerivedComposite] | Apply[Composite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 12
+              },
+              "end": {
+                "line": 12,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "error",
+            "message": "Type \"DerivedComposite | Composite | Unknown\" is not assignable to declared type \"DerivedComposite\"\n  Type \"DerivedComposite | Composite | Unknown\" is not assignable to type \"DerivedComposite\"\n    \"Composite\" is not assignable to \"DerivedComposite\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 33
+              },
+              "end": {
+                "line": 14,
+                "character": 45
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "error",
+            "message": "Type \"DerivedComposite | Composite | Unknown\" is not assignable to declared type \"DerivedComposite\"\n  Type \"DerivedComposite | Composite | Unknown\" is not assignable to type \"DerivedComposite\"\n    \"Composite\" is not assignable to \"DerivedComposite\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 36
+              },
+              "end": {
+                "line": 15,
+                "character": 51
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 2,
+          "timeInSec": 1.701
+        }
+      }
+    },
+    "3c6d80ab9": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796182988633",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"same_node\" is \"Apply[DerivedComposite] | Apply[Composite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 12
+              },
+              "end": {
+                "line": 11,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"changed_node\" is \"Apply[DerivedComposite] | Apply[Composite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 12
+              },
+              "end": {
+                "line": 12,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "error",
+            "message": "Type \"DerivedComposite | Composite | Unknown\" is not assignable to declared type \"DerivedComposite\"\n  Type \"DerivedComposite | Composite | Unknown\" is not assignable to type \"DerivedComposite\"\n    \"Composite\" is not assignable to \"DerivedComposite\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 33
+              },
+              "end": {
+                "line": 14,
+                "character": 45
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "error",
+            "message": "Type \"DerivedComposite | Composite | Unknown\" is not assignable to declared type \"DerivedComposite\"\n  Type \"DerivedComposite | Composite | Unknown\" is not assignable to type \"DerivedComposite\"\n    \"Composite\" is not assignable to \"DerivedComposite\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 36
+              },
+              "end": {
+                "line": 15,
+                "character": 51
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 2,
+          "timeInSec": 1.339
+        }
+      }
+    },
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 0,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796182991454",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"same_node\" is \"Apply[DerivedComposite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 12
+              },
+              "end": {
+                "line": 11,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"changed_node\" is \"Apply[DerivedComposite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 12
+              },
+              "end": {
+                "line": 12,
+                "character": 24
+              }
+            }
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 0,
+          "warningCount": 0,
+          "informationCount": 2,
+          "timeInSec": 1.797
+        }
+      }
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796182994308",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"same_node\" is \"Apply[DerivedComposite] | Apply[Composite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 12
+              },
+              "end": {
+                "line": 11,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"changed_node\" is \"Apply[DerivedComposite] | Apply[Composite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 12
+              },
+              "end": {
+                "line": 12,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "error",
+            "message": "Type \"DerivedComposite | Composite | Unknown\" is not assignable to declared type \"DerivedComposite\"\n  Type \"DerivedComposite | Composite | Unknown\" is not assignable to type \"DerivedComposite\"\n    \"Composite\" is not assignable to \"DerivedComposite\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 33
+              },
+              "end": {
+                "line": 14,
+                "character": 45
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "error",
+            "message": "Type \"DerivedComposite | Composite | Unknown\" is not assignable to declared type \"DerivedComposite\"\n  Type \"DerivedComposite | Composite | Unknown\" is not assignable to type \"DerivedComposite\"\n    \"Composite\" is not assignable to \"DerivedComposite\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 36
+              },
+              "end": {
+                "line": 15,
+                "character": 51
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 2,
+          "timeInSec": 1.665
+        }
+      }
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor-composite-subtensor-static\\probe-config.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\pytensor",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.415",
+        "time": "1796182997083",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"same_node\" is \"Apply[DerivedComposite] | Apply[Composite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 12
+              },
+              "end": {
+                "line": 11,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "information",
+            "message": "Type of \"changed_node\" is \"Apply[DerivedComposite] | Apply[Composite] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 12
+              },
+              "end": {
+                "line": 12,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "error",
+            "message": "Type \"DerivedComposite | Composite | Unknown\" is not assignable to declared type \"DerivedComposite\"\n  Type \"DerivedComposite | Composite | Unknown\" is not assignable to type \"DerivedComposite\"\n    \"Composite\" is not assignable to \"DerivedComposite\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 33
+              },
+              "end": {
+                "line": 14,
+                "character": 45
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pytensor_composite_static_probe.py",
+            "severity": "error",
+            "message": "Type \"DerivedComposite | Composite | Unknown\" is not assignable to declared type \"DerivedComposite\"\n  Type \"DerivedComposite | Composite | Unknown\" is not assignable to type \"DerivedComposite\"\n    \"Composite\" is not assignable to \"DerivedComposite\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 36
+              },
+              "end": {
+                "line": 15,
+                "character": 51
+              }
+            },
+            "rule": "reportAssignmentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 2,
+          "timeInSec": 1.657
+        }
+      }
+    }
+  }
+}

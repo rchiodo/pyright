@@ -1,0 +1,638 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\sqrtdenest.py": "29e7ecb349371b660b5d0cc20a42e71b02b2e69720f8d265365c26e80eb435e3",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_sqrtdenest.py": "19299cac8bd757ddc6437ede37af281ed3ade5be6a2f1b8d559791f0947a4c27",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\radsimp.py": "d1e65d27fa0f30b89be187fb105b32a29c9a2cfd2ad53f27dd1108a202dc9382"
+  },
+  "original_tests": {
+    "names": [
+      "test_sqrtdenest",
+      "test_sqrtdenest2",
+      "test_sqrtdenest_rec",
+      "test_sqrtdenest3",
+      "test_sqrtdenest4"
+    ],
+    "untraced_seconds": {
+      "test_sqrtdenest": 0.101,
+      "test_sqrtdenest2": 0.343,
+      "test_sqrtdenest_rec": 0.726,
+      "test_sqrtdenest3": 0.357,
+      "test_sqrtdenest4": 0.295
+    },
+    "traced_seconds": {
+      "test_sqrtdenest": 0.1,
+      "test_sqrtdenest2": 0.651,
+      "test_sqrtdenest_rec": 1.455,
+      "test_sqrtdenest3": 0.587,
+      "test_sqrtdenest4": 0.768
+    }
+  },
+  "line_observations": {
+    "206": {
+      "count": 26,
+      "sample": [
+        {
+          "test": "test_sqrtdenest",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[2]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.Integer"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(6)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[4]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.Integer"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(3)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[4]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.Integer"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(3)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[1]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.One"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(2*sqrt(7) + 5)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[1]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.One"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(2*sqrt(7) + 5)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[2]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.Integer"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(55 - 10*sqrt(29))",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[2]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.Integer"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(55 - 10*sqrt(29))",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[1]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.One"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(sqrt(7) + 1)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[2]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.Integer"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(sqrt(2) + sqrt(5) + 3)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[2]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.Integer"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(2*sqrt(sqrt(2) + sqrt(5) + 3) + 1)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[2]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.Integer"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(sqrt(2) + sqrt(5) + 3)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b1": {
+              "type": "builtins.list",
+              "value": "[2]",
+              "is_none": false,
+              "item_types": [
+                "sympy.core.numbers.Integer"
+              ]
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(sqrt(2) + sqrt(5) + 3)",
+              "is_none": false
+            }
+          }
+        }
+      ],
+      "kinds": {
+        "{\"b1\": \"builtins.list\", \"r\": \"sympy.core.power.Pow\"}": 26
+      }
+    },
+    "207": {
+      "count": 26,
+      "sample": [
+        {
+          "test": "test_sqrtdenest",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(6)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "4",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(3)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "4",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(3)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.One",
+              "value": "1",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(2*sqrt(7) + 5)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.One",
+              "value": "1",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(2*sqrt(7) + 5)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(55 - 10*sqrt(29))",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(55 - 10*sqrt(29))",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.One",
+              "value": "1",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(sqrt(7) + 1)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(sqrt(2) + sqrt(5) + 3)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(2*sqrt(sqrt(2) + sqrt(5) + 3) + 1)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(sqrt(2) + sqrt(5) + 3)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "b": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            },
+            "r": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(sqrt(2) + sqrt(5) + 3)",
+              "is_none": false
+            }
+          }
+        }
+      ],
+      "kinds": {
+        "{\"b\": \"sympy.core.numbers.Integer\", \"r\": \"sympy.core.power.Pow\"}": 13,
+        "{\"b\": \"sympy.core.numbers.One\", \"r\": \"sympy.core.power.Pow\"}": 4,
+        "{\"b\": \"sympy.core.add.Add\", \"r\": \"sympy.core.power.Pow\"}": 7,
+        "{\"b\": \"sympy.core.mul.Mul\", \"r\": \"sympy.core.power.Pow\"}": 2
+      }
+    },
+    "303": {
+      "count": 2,
+      "sample": [
+        {
+          "test": "test_sqrtdenest_rec",
+          "locals": {
+            "num": {
+              "type": "sympy.core.add.Add",
+              "value": "-169869312*sqrt(30) - 169869312*sqrt(42) - 169869312*sqrt(6)",
+              "is_none": false
+            },
+            "den": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "-84934656",
+              "is_none": false
+            },
+            "d_1": {
+              "type": "sympy.core.add.Add",
+              "value": "2*sqrt(10) + 2*sqrt(14) + 14*sqrt(2) + 2*sqrt(70)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest_rec",
+          "locals": {
+            "num": {
+              "type": "sympy.core.add.Add",
+              "value": "-3686400*sqrt(14) - 18432000*sqrt(2)",
+              "is_none": false
+            },
+            "den": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "-921600",
+              "is_none": false
+            },
+            "d_1": {
+              "type": "sympy.core.add.Add",
+              "value": "4*sqrt(10) + 4*sqrt(70)",
+              "is_none": false
+            }
+          }
+        }
+      ],
+      "kinds": {
+        "{\"d_1\": \"sympy.core.add.Add\", \"den\": \"sympy.core.numbers.Integer\", \"num\": \"sympy.core.add.Add\"}": 2
+      }
+    },
+    "625": {
+      "count": 24,
+      "sample": [
+        {
+          "test": "test_sqrtdenest",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(14)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.power.Pow",
+              "value": "sqrt(58)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest2",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.mul.Mul",
+              "value": "5*sqrt(10)",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest_rec",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.numbers.Integer",
+              "value": "2",
+              "is_none": false
+            }
+          }
+        },
+        {
+          "test": "test_sqrtdenest3",
+          "locals": {
+            "sqvad": {
+              "type": "sympy.core.mul.Mul",
+              "value": "11*sqrt(2)",
+              "is_none": false
+            }
+          }
+        }
+      ],
+      "kinds": {
+        "{\"sqvad\": \"sympy.core.power.Pow\"}": 2,
+        "{\"sqvad\": \"sympy.core.numbers.Integer\"}": 15,
+        "{\"sqvad\": \"sympy.core.mul.Mul\"}": 5,
+        "{\"sqvad\": \"sympy.core.add.Add\"}": 2
+      }
+    }
+  },
+  "invalid_none_denominator": {
+    "exception": "AttributeError",
+    "message": "'NoneType' object has no attribute 'is_Add'"
+  },
+  "limitations": [
+    "The pinned checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test functions are called directly, not through the whole pytest suite.",
+    "Python line tracing observes original product code without modifying functions or test inputs.",
+    "Recorded samples are capped; counts and type-signature totals cover every observed event.",
+    "The invalid None input is a constructed control, not an actual tested square-root expression."
+  ]
+}

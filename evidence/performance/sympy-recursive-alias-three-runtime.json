@@ -1,0 +1,94 @@
+{
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\holonomic\\holonomic.py": "53506843cd196343ea1778d42d9cbd7b39e5876ba6674fdf1e4914348aba959f",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polyclasses.py": "eb50cadbcde4b84a5225ff3157da64b5ac878c6693d97f8b035a7fd0eee1dba3",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\densebasic.py": "be390b9d8a3a6a6b152ebbdebb31baa7f9a4e2cf1b86a0a052740ef78b74db32",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\holonomic\\tests\\test_holonomic.py": "c1894e8ca0b2cab856a77fb53c0fa5636fe3ebf94c1b11cda03d9841f4f22edd",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyclasses.py": "d74d9a84827999c846d02ea2e97e07477d777a2b8a5907c397b633762276a4b8"
+  },
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "python_flint_available": false,
+  "pytest_arguments": [
+    "-m",
+    "not slow and not tooslow",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\holonomic\\tests\\test_holonomic.py::test_extended_domain_in_expr_to_holonomic",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyclasses.py::test_ANP_arithmetics",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\tests\\test_polyclasses.py::test_DMP_to_dict"
+  ],
+  "pytest_exit_code": 0,
+  "pytest_outcomes": [
+    {
+      "nodeid": "sympy/holonomic/tests/test_holonomic.py::test_extended_domain_in_expr_to_holonomic",
+      "outcome": "passed"
+    },
+    {
+      "nodeid": "sympy/polys/tests/test_polyclasses.py::test_ANP_arithmetics",
+      "outcome": "passed"
+    },
+    {
+      "nodeid": "sympy/polys/tests/test_polyclasses.py::test_DMP_to_dict",
+      "outcome": "passed"
+    }
+  ],
+  "events": [
+    {
+      "case": "original tests",
+      "test": "sympy/holonomic/tests/test_holonomic.py::test_extended_domain_in_expr_to_holonomic (call)",
+      "line": 2609,
+      "source": "holonomic",
+      "coefficient": {
+        "value": "a",
+        "type": "sympy.polys.fields.FracElement"
+      },
+      "container_type": "list"
+    },
+    {
+      "case": "constructed ANP coefficient control",
+      "test": "",
+      "line": 3227,
+      "source": "ANP",
+      "coefficient": {
+        "value": "1",
+        "type": "sympy.external.pythonmpq.PythonMPQ"
+      },
+      "domain": {
+        "value": "QQ",
+        "type": "sympy.polys.domains.rationalfield.RationalField"
+      }
+    },
+    {
+      "case": "constructed ANP coefficient control",
+      "test": "",
+      "line": 3227,
+      "source": "ANP",
+      "coefficient": {
+        "value": "2",
+        "type": "sympy.external.pythonmpq.PythonMPQ"
+      },
+      "domain": {
+        "value": "QQ",
+        "type": "sympy.polys.domains.rationalfield.RationalField"
+      }
+    }
+  ],
+  "constructed_controls": {
+    "ANP_to_sympy_list": [
+      "1",
+      "2"
+    ],
+    "DMP_Python_level_zero": [
+      "2",
+      "1"
+    ]
+  },
+  "limitations": [
+    "Original tests ran with a synthetic version module because generated metadata is missing.",
+    "ANP and DMP controls are constructed, not original test executions.",
+    "DUP_Flint.to_DMP_Python cannot run without the unavailable optional python-flint backend.",
+    "The recursive dmp alias intentionally uses helper casts to represent finite scalar leaves."
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "ids": [
+    324,
+    325,
+    326
+  ],
+  "verdict": "expected warnings under the explicitly cast IOBase contract",
+  "parent_to_commit_original_error_counts": [
+    0,
+    3
+  ],
+  "python_310_minimal_error_counts": [
+    0,
+    1
+  ],
+  "python_312_minimal_error_counts": [
+    0,
+    0
+  ],
+  "runtime_command": [
+    "Q:\\src\\primer-cmp\\base\\projects\\_operator_venv\\Scripts\\python.exe",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\operator_iobase_minimal.py"
+  ],
+  "runtime_exit_code": 0,
+  "evidence": [
+    "operator-iobase-independent-static.json",
+    "operator-iobase-runtime.json"
+  ],
+  "limitations": [
+    "Windows lacks grp and pwd; empty import stubs were used but the selected tests do not call them.",
+    "The pinned operator environment lacks PyYAML and pytest; existing cloud-init dependencies were appended.",
+    "The tests use the in-process testing harness, not a live Pebble service.",
+    "The warnings are correct for the declared cast, but impose a compatibility cost on the tested concrete streams.",
+    "The IOBase stub models a hypothetical read and changes its signature by Python target; its broader design is not adjudicated.",
+    "No full-project diagnostic JSON exists, and the exact parent has no cached sweep."
+  ]
+}

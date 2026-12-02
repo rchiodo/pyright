@@ -1,0 +1,736 @@
+{
+  "ids": [
+    3529,
+    3530,
+    3531,
+    3532,
+    3533,
+    3534,
+    3535,
+    3536,
+    3537,
+    3538,
+    3539,
+    3540,
+    3541,
+    3542,
+    3543,
+    3544,
+    3545,
+    3546,
+    3547,
+    3548
+  ],
+  "spark_revision": "0bcfe02d3cad22a9fd4c22a48cf0ae346498dffe",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+  "source_sha256": "12052b87a1d79a125ba4c03fe2cd7155beb23cab1aa8f553551136b31ad5e0d6",
+  "runtime_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark-datetime-callback-runtime.json",
+  "runtime_sha256": "4c0fbbe9d6548f9bfe09806cfc6f96e8048892451dae34cb5476137724b8930d",
+  "runtime_matches_coordinator": true,
+  "runtime_command": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-arrow11-venv\\Scripts\\python.exe -c \"import pathlib; p=pathlib.Path(r'C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark_datetime_callback_audit.py'); exec(compile(p.read_text(encoding='utf-8'),str(p),'exec'),{'__file__':str(p),'__name__':'__main__'})\"",
+  "snapshots": {
+    "a28cce407": {
+      "path": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\spark.json",
+      "sha256": "f5a986237321373d73608c337be01a9ea952c11ffaf456a505479c9b1a736c6b",
+      "files_analyzed": 25
+    },
+    "e4967c79c": {
+      "path": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\spark-datetimes-parent-replay.json",
+      "sha256": "69a7dd330a06c26cc678632d5ba9be150dda6cee44ab444f201f9407dd34d711",
+      "files_analyzed": 25
+    },
+    "a07bbdeae": {
+      "path": "Q:\\src\\primer-cmp\\sweep\\a07bbdeae\\spark.json",
+      "sha256": "7ba594ce288f406cba8a553223c5c6287920e0dca21932c5176431a5dc234ed6",
+      "files_analyzed": 25
+    },
+    "2981f9f1c": {
+      "path": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\spark.json",
+      "sha256": "9e80076a6d19ab4d58be4b8cb27765d7d0ec9b0c52e739af8cdce0cda650fd15",
+      "files_analyzed": 25
+    }
+  },
+  "scope": "The snapshot results cover the same 25 selected Spark files, not a full-project replay. Callback runtime evidence uses real pandas/NumPy with stand-in Spark schema annotations and batch accessors; isocalendar stops after callback capture. No Spark engine, actual schema conversion, or Spark integration test was run.",
+  "records": [
+    {
+      "id": 3529,
+      "line": 115,
+      "outer_method": "microsecond",
+      "callback": "pandas_microsecond",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[np.int32]",
+      "return_expression": "s.dt.microsecond",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[int]\" is not assignable to return type \"Series[int32]\"\n\u00a0\u00a0\"Series[int]\" is not assignable to \"Series[int32]\"",
+        "range": {
+          "start": {
+            "line": 114,
+            "character": 19
+          },
+          "end": {
+            "line": 114,
+            "character": 35
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3530,
+      "line": 161,
+      "outer_method": "isocalendar",
+      "callback": "pandas_isocalendar",
+      "input_annotation": "pd.DataFrame",
+      "return_annotation": "ps.DataFrame[return_types]",
+      "return_expression": "pdf[pdf.columns[0]].dt.isocalendar().astype(np.int64).reset_index()",
+      "runtime_return_class": "pandas.core.frame.DataFrame",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"DataFrame\" is not assignable to return type \"DataFrame[Unknown]\"\n\u00a0\u00a0\"DataFrame\" is not assignable to \"DataFrame[Unknown]\"",
+        "range": {
+          "start": {
+            "line": 160,
+            "character": 19
+          },
+          "end": {
+            "line": 160,
+            "character": 86
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3531,
+      "line": 215,
+      "outer_method": "dayofweek",
+      "callback": "pandas_dayofweek",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[np.int32]",
+      "return_expression": "s.dt.dayofweek",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[int]\" is not assignable to return type \"Series[int32]\"\n\u00a0\u00a0\"Series[int]\" is not assignable to \"Series[int32]\"",
+        "range": {
+          "start": {
+            "line": 214,
+            "character": 19
+          },
+          "end": {
+            "line": 214,
+            "character": 33
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3532,
+      "line": 232,
+      "outer_method": "dayofyear",
+      "callback": "pandas_dayofyear",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[np.int32]",
+      "return_expression": "s.dt.dayofyear",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[int]\" is not assignable to return type \"Series[int32]\"\n\u00a0\u00a0\"Series[int]\" is not assignable to \"Series[int32]\"",
+        "range": {
+          "start": {
+            "line": 231,
+            "character": 19
+          },
+          "end": {
+            "line": 231,
+            "character": 33
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3533,
+      "line": 243,
+      "outer_method": "quarter",
+      "callback": "pandas_quarter",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[np.int32]",
+      "return_expression": "s.dt.quarter",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[int]\" is not assignable to return type \"Series[int32]\"\n\u00a0\u00a0\"Series[int]\" is not assignable to \"Series[int32]\"",
+        "range": {
+          "start": {
+            "line": 242,
+            "character": 19
+          },
+          "end": {
+            "line": 242,
+            "character": 31
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3534,
+      "line": 282,
+      "outer_method": "is_month_start",
+      "callback": "pandas_is_month_start",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[bool]",
+      "return_expression": "s.dt.is_month_start",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[bool]\" is not assignable to return type \"Series[bool]\"\n\u00a0\u00a0\"pandas.core.series.Series\" is not assignable to \"python.pyspark.pandas.series.Series\"",
+        "range": {
+          "start": {
+            "line": 281,
+            "character": 19
+          },
+          "end": {
+            "line": 281,
+            "character": 38
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3535,
+      "line": 321,
+      "outer_method": "is_month_end",
+      "callback": "pandas_is_month_end",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[bool]",
+      "return_expression": "s.dt.is_month_end",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[bool]\" is not assignable to return type \"Series[bool]\"\n\u00a0\u00a0\"pandas.core.series.Series\" is not assignable to \"python.pyspark.pandas.series.Series\"",
+        "range": {
+          "start": {
+            "line": 320,
+            "character": 19
+          },
+          "end": {
+            "line": 320,
+            "character": 36
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3536,
+      "line": 371,
+      "outer_method": "is_quarter_start",
+      "callback": "pandas_is_quarter_start",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[bool]",
+      "return_expression": "s.dt.is_quarter_start",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[bool]\" is not assignable to return type \"Series[bool]\"\n\u00a0\u00a0\"pandas.core.series.Series\" is not assignable to \"python.pyspark.pandas.series.Series\"",
+        "range": {
+          "start": {
+            "line": 370,
+            "character": 19
+          },
+          "end": {
+            "line": 370,
+            "character": 40
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3537,
+      "line": 421,
+      "outer_method": "is_quarter_end",
+      "callback": "pandas_is_quarter_end",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[bool]",
+      "return_expression": "s.dt.is_quarter_end",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[bool]\" is not assignable to return type \"Series[bool]\"\n\u00a0\u00a0\"pandas.core.series.Series\" is not assignable to \"python.pyspark.pandas.series.Series\"",
+        "range": {
+          "start": {
+            "line": 420,
+            "character": 19
+          },
+          "end": {
+            "line": 420,
+            "character": 38
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3538,
+      "line": 460,
+      "outer_method": "is_year_start",
+      "callback": "pandas_is_year_start",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[bool]",
+      "return_expression": "s.dt.is_year_start",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[bool]\" is not assignable to return type \"Series[bool]\"\n\u00a0\u00a0\"pandas.core.series.Series\" is not assignable to \"python.pyspark.pandas.series.Series\"",
+        "range": {
+          "start": {
+            "line": 459,
+            "character": 19
+          },
+          "end": {
+            "line": 459,
+            "character": 37
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3539,
+      "line": 499,
+      "outer_method": "is_year_end",
+      "callback": "pandas_is_year_end",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[bool]",
+      "return_expression": "s.dt.is_year_end",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[bool]\" is not assignable to return type \"Series[bool]\"\n\u00a0\u00a0\"pandas.core.series.Series\" is not assignable to \"python.pyspark.pandas.series.Series\"",
+        "range": {
+          "start": {
+            "line": 498,
+            "character": 19
+          },
+          "end": {
+            "line": 498,
+            "character": 35
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3540,
+      "line": 538,
+      "outer_method": "is_leap_year",
+      "callback": "pandas_is_leap_year",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[bool]",
+      "return_expression": "s.dt.is_leap_year",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[bool]\" is not assignable to return type \"Series[bool]\"\n\u00a0\u00a0\"pandas.core.series.Series\" is not assignable to \"python.pyspark.pandas.series.Series\"",
+        "range": {
+          "start": {
+            "line": 537,
+            "character": 19
+          },
+          "end": {
+            "line": 537,
+            "character": 36
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3541,
+      "line": 549,
+      "outer_method": "daysinmonth",
+      "callback": "pandas_daysinmonth",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[np.int32]",
+      "return_expression": "s.dt.daysinmonth",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[int]\" is not assignable to return type \"Series[int32]\"\n\u00a0\u00a0\"Series[int]\" is not assignable to \"Series[int32]\"",
+        "range": {
+          "start": {
+            "line": 548,
+            "character": 19
+          },
+          "end": {
+            "line": 548,
+            "character": 35
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3542,
+      "line": 616,
+      "outer_method": "normalize",
+      "callback": "pandas_normalize",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[ret_dtype]",
+      "return_expression": "s.dt.normalize()",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[Timestamp]\" is not assignable to return type \"Series[Unknown]\"\n\u00a0\u00a0\"Series[Timestamp]\" is not assignable to \"Series[Unknown]\"",
+        "range": {
+          "start": {
+            "line": 615,
+            "character": 19
+          },
+          "end": {
+            "line": 615,
+            "character": 35
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3543,
+      "line": 664,
+      "outer_method": "strftime",
+      "callback": "pandas_strftime",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[str]",
+      "return_expression": "s.dt.strftime(date_format)",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[str]\" is not assignable to return type \"Series[str]\"\n\u00a0\u00a0\"pandas.core.series.Series\" is not assignable to \"python.pyspark.pandas.series.Series\"",
+        "range": {
+          "start": {
+            "line": 663,
+            "character": 19
+          },
+          "end": {
+            "line": 663,
+            "character": 45
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3544,
+      "line": 722,
+      "outer_method": "round",
+      "callback": "pandas_round",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[ret_dtype]",
+      "return_expression": "s.dt.round(freq, *args, **kwargs)",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[Any]\" is not assignable to return type \"Series[Unknown]\"\n\u00a0\u00a0\"Series[Any]\" is not assignable to \"Series[Unknown]\"",
+        "range": {
+          "start": {
+            "line": 721,
+            "character": 19
+          },
+          "end": {
+            "line": 721,
+            "character": 52
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3545,
+      "line": 780,
+      "outer_method": "floor",
+      "callback": "pandas_floor",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[ret_dtype]",
+      "return_expression": "s.dt.floor(freq, *args, **kwargs)",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[Any]\" is not assignable to return type \"Series[Unknown]\"\n\u00a0\u00a0\"Series[Any]\" is not assignable to \"Series[Unknown]\"",
+        "range": {
+          "start": {
+            "line": 779,
+            "character": 19
+          },
+          "end": {
+            "line": 779,
+            "character": 52
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3546,
+      "line": 838,
+      "outer_method": "ceil",
+      "callback": "pandas_ceil",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[ret_dtype]",
+      "return_expression": "s.dt.ceil(freq, *args, **kwargs)",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[Any]\" is not assignable to return type \"Series[Unknown]\"\n\u00a0\u00a0\"Series[Any]\" is not assignable to \"Series[Unknown]\"",
+        "range": {
+          "start": {
+            "line": 837,
+            "character": 19
+          },
+          "end": {
+            "line": 837,
+            "character": 51
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3547,
+      "line": 874,
+      "outer_method": "month_name",
+      "callback": "pandas_month_name",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[str]",
+      "return_expression": "s.dt.month_name(locale=locale)",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[str]\" is not assignable to return type \"Series[str]\"\n\u00a0\u00a0\"pandas.core.series.Series\" is not assignable to \"python.pyspark.pandas.series.Series\"",
+        "range": {
+          "start": {
+            "line": 873,
+            "character": 19
+          },
+          "end": {
+            "line": 873,
+            "character": 49
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    },
+    {
+      "id": 3548,
+      "line": 910,
+      "outer_method": "day_name",
+      "callback": "pandas_day_name",
+      "input_annotation": "pd.Series",
+      "return_annotation": "ps.Series[str]",
+      "return_expression": "s.dt.day_name(locale=locale)",
+      "runtime_return_class": "pandas.core.series.Series",
+      "diagnostic": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\pandas\\datetimes.py",
+        "severity": "error",
+        "message": "Type \"Series[str]\" is not assignable to return type \"Series[str]\"\n\u00a0\u00a0\"pandas.core.series.Series\" is not assignable to \"python.pyspark.pandas.series.Series\"",
+        "range": {
+          "start": {
+            "line": 909,
+            "character": 19
+          },
+          "end": {
+            "line": 909,
+            "character": 47
+          }
+        },
+        "rule": "reportReturnType"
+      },
+      "absent_at_start": [
+        "a28cce407",
+        "e4967c79c"
+      ],
+      "identical_full_range_and_message": [
+        "a07bbdeae",
+        "2981f9f1c"
+      ]
+    }
+  ]
+}

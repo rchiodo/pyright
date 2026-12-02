@@ -1,0 +1,780 @@
+{
+  "description": "dmp_normal's recursive alias source/target details agree with its explicitly annotated target.",
+  "source_revision": "9b056230e0dba5ba4b2ce3dd4f8bea513a0963dc",
+  "source_sha256": {
+    "sympy\\polys\\densebasic.py": "be390b9d8a3a6a6b152ebbdebb31baa7f9a4e2cf1b86a0a052740ef78b74db32",
+    "sympy\\polys\\tests\\test_densearith.py": "34b6fed9faac18cd785fb29f485e2fbbb202548b93c653e8635f886b8635efaa",
+    "sympy\\polys\\tests\\test_densebasic.py": "a2c42ed74f933b3a195a3e189bbeb1aa1661df5c68c4ea99343ef34f5154ff7e",
+    "sympy\\polys\\tests\\test_densetools.py": "f0fbde9790c9b0ae3e98714d4283fd52776474cdb43949acde785081188c3976"
+  },
+  "snapshots_sha256": {
+    "release": "3b2a4497aac6a4161ab3ae18984a65555c680a5d1b372283fa113d646b4b8416",
+    "main": "561d02019d0c7e45ad93b3a572a4f3437570c0cb9a63d52888a001c2d9e983c1",
+    "parent": "a36dd2fba7b954535f0d1901c96cd8e173eb712830e1218754976daabddd99a0",
+    "commit": "e0dd89a42ff18c7a3893114955064f447dd3f7b0e85a291e0ef463c6bd9480d0"
+  },
+  "alias_probe_evidence": "sympy-recursive-alias-audit.json",
+  "contextual_probe": {
+    "fixture_sha256": "2da1da76262e35fde518b08c9d514155e992d0c16681a5a206750d6a1e5c4943",
+    "config_sha256": "29cc23fb2507c67fd1ef6049a3f069ec2e637be95e3466f91f118957713ecf53",
+    "messages_by_revision_and_line": {
+      "a28cce407": {
+        "21": "Argument of type \"list[list[int] | list[idmp[_T@idmp]]]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present",
+        "22": "Argument of type \"list[list[int] | list[idmp[_T@idmp]]]\" cannot be assigned to parameter \"value\" of type \"idmp[str | MPZ]\" in function \"text\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present",
+        "23": "Argument of type \"list[list[int] | list[idmp[_T@idmp]]]\" cannot be assigned to parameter \"value\" of type \"idmp[bytes]\" in function \"binary\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present",
+        "24": "Argument of type \"list[list[int] | list[idmp[_T@idmp]]]\" cannot be assigned to parameter \"f\" of type \"idmp[int | MPZ]\" in function \"dmp_normal\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present",
+        "29": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"list[list[int]]\" is not assignable to \"Iterable[idmp]\"\n    Type parameter \"_T_co@Iterable\" is covariant, but \"list[int]\" is not a subtype of \"idmp\"\n      \"list[int]\" is not assignable to \"Iterable[idmp]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"int\" is not a subtype of \"idmp\"\n          \"int\" is incompatible with protocol \"Iterable[idmp]\"",
+        "30": "Argument of type \"list[int]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"Literal[3]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present"
+      },
+      "fbaf3ddc8": {
+        "21": "Argument of type \"list[list[int] | list[idmp[_T@idmp]]]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present",
+        "22": "Argument of type \"list[list[int] | list[idmp[_T@idmp]]]\" cannot be assigned to parameter \"value\" of type \"idmp[str | MPZ]\" in function \"text\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present",
+        "23": "Argument of type \"list[list[int] | list[idmp[_T@idmp]]]\" cannot be assigned to parameter \"value\" of type \"idmp[bytes]\" in function \"binary\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present",
+        "24": "Argument of type \"list[list[int] | list[idmp[_T@idmp]]]\" cannot be assigned to parameter \"f\" of type \"idmp[int | MPZ]\" in function \"dmp_normal\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present",
+        "29": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"list[list[int]]\" is not assignable to \"Iterable[idmp]\"\n    Type parameter \"_T_co@Iterable\" is covariant, but \"list[int]\" is not a subtype of \"idmp\"\n      \"list[int]\" is not assignable to \"Iterable[idmp]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"int\" is not a subtype of \"idmp\"\n          \"int\" is incompatible with protocol \"Iterable[idmp]\"",
+        "30": "Argument of type \"list[int]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"Literal[3]\" is incompatible with protocol \"Iterable[idmp]\"\n    \"__iter__\" is not present"
+      },
+      "02c7b9480": {
+        "21": "Argument of type \"list[list[int] | list[idmp[int | MPZ]]]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"\n    \"__iter__\" is not present",
+        "22": "Argument of type \"list[list[int] | list[idmp[str | MPZ]]]\" cannot be assigned to parameter \"value\" of type \"idmp[str | MPZ]\" in function \"text\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[str | MPZ]]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[str | MPZ]]\"\n    \"__iter__\" is not present",
+        "23": "Argument of type \"list[list[int] | list[idmp[bytes]]]\" cannot be assigned to parameter \"value\" of type \"idmp[bytes]\" in function \"binary\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[bytes]]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[bytes]]\"\n    \"__iter__\" is not present",
+        "24": "Argument of type \"list[list[int] | list[idmp[int | MPZ]]]\" cannot be assigned to parameter \"f\" of type \"idmp[int | MPZ]\" in function \"dmp_normal\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"\n    \"__iter__\" is not present",
+        "29": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"list[list[int]]\" is not assignable to \"Iterable[idmp[int | MPZ]]\"\n    Type parameter \"_T_co@Iterable\" is covariant, but \"list[int]\" is not a subtype of \"idmp[int | MPZ]\"\n      \"list[int]\" is not assignable to \"Iterable[idmp[int | MPZ]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"int\" is not a subtype of \"idmp[int | MPZ]\"\n          \"int\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"",
+        "30": "Argument of type \"list[int]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"Literal[3]\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"\n    \"__iter__\" is not present"
+      },
+      "2981f9f1c": {
+        "21": "Argument of type \"list[list[int] | list[idmp[int | MPZ]]]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"\n    \"__iter__\" is not present",
+        "22": "Argument of type \"list[list[int] | list[idmp[str | MPZ]]]\" cannot be assigned to parameter \"value\" of type \"idmp[str | MPZ]\" in function \"text\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[str | MPZ]]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[str | MPZ]]\"\n    \"__iter__\" is not present",
+        "23": "Argument of type \"list[list[int] | list[idmp[bytes]]]\" cannot be assigned to parameter \"value\" of type \"idmp[bytes]\" in function \"binary\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[bytes]]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[bytes]]\"\n    \"__iter__\" is not present",
+        "24": "Argument of type \"list[list[int] | list[idmp[int | MPZ]]]\" cannot be assigned to parameter \"f\" of type \"idmp[int | MPZ]\" in function \"dmp_normal\"\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"\n    \"__iter__\" is not present\n  \"Literal[2]\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"\n    \"__iter__\" is not present",
+        "29": "Argument of type \"list[list[int]]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"list[list[int]]\" is not assignable to \"Iterable[idmp[int | MPZ]]\"\n    Type parameter \"_T_co@Iterable\" is covariant, but \"list[int]\" is not a subtype of \"idmp[int | MPZ]\"\n      \"list[int]\" is not assignable to \"Iterable[idmp[int | MPZ]]\"\n        Type parameter \"_T_co@Iterable\" is covariant, but \"int\" is not a subtype of \"idmp[int | MPZ]\"\n          \"int\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"",
+        "30": "Argument of type \"list[int]\" cannot be assigned to parameter \"value\" of type \"idmp[int | MPZ]\" in function \"integer\"\n  \"Literal[3]\" is incompatible with protocol \"Iterable[idmp[int | MPZ]]\"\n    \"__iter__\" is not present"
+      }
+    }
+  },
+  "expected_ids": [
+    1924,
+    2003,
+    2007,
+    2012,
+    2016,
+    2020,
+    2023,
+    2025,
+    2027,
+    2076,
+    2106,
+    2108,
+    2195,
+    2214,
+    2215,
+    2216,
+    2217
+  ],
+  "records": [
+    {
+      "id": 1924,
+      "file": "sympy/polys/tests/test_densearith.py",
+      "line": 261,
+      "col": 48,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[2], [], [2]], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 260,
+          "character": 47
+        },
+        "end": {
+          "line": 260,
+          "character": 61
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2003,
+      "file": "sympy/polys/tests/test_densearith.py",
+      "line": 884,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[1], [], [1, 0, 0]], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 883,
+          "character": 19
+        },
+        "end": {
+          "line": 883,
+          "character": 39
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2007,
+      "file": "sympy/polys/tests/test_densearith.py",
+      "line": 896,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[1], [], [1, 0, 0]], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 895,
+          "character": 19
+        },
+        "end": {
+          "line": 895,
+          "character": 39
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2012,
+      "file": "sympy/polys/tests/test_densearith.py",
+      "line": 923,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[1], [], [1, 0, 0]], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 922,
+          "character": 19
+        },
+        "end": {
+          "line": 922,
+          "character": 39
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2016,
+      "file": "sympy/polys/tests/test_densearith.py",
+      "line": 931,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[1], [], [1, 0, 0]], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 930,
+          "character": 19
+        },
+        "end": {
+          "line": 930,
+          "character": 39
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2020,
+      "file": "sympy/polys/tests/test_densearith.py",
+      "line": 939,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[1], [], [1, 0, 0]], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 938,
+          "character": 19
+        },
+        "end": {
+          "line": 938,
+          "character": 39
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2023,
+      "file": "sympy/polys/tests/test_densearith.py",
+      "line": 977,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "QQ",
+      "call": "dmp_normal([[1], [], [1, 0, 0]], 1, QQ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 976,
+          "character": 19
+        },
+        "end": {
+          "line": 976,
+          "character": 39
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2025,
+      "file": "sympy/polys/tests/test_densearith.py",
+      "line": 985,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "QQ",
+      "call": "dmp_normal([[1], [], [1, 0, 0]], 1, QQ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 984,
+          "character": 19
+        },
+        "end": {
+          "line": 984,
+          "character": 39
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2027,
+      "file": "sympy/polys/tests/test_densearith.py",
+      "line": 993,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "QQ",
+      "call": "dmp_normal([[1], [], [1, 0, 0]], 1, QQ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 992,
+          "character": 19
+        },
+        "end": {
+          "line": 992,
+          "character": 39
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2076,
+      "file": "sympy/polys/tests/test_densebasic.py",
+      "line": 216,
+      "col": 23,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[0], [], [0, 2, 1], [0], [11], []], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 215,
+          "character": 22
+        },
+        "end": {
+          "line": 215,
+          "character": 57
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2106,
+      "file": "sympy/polys/tests/test_densebasic.py",
+      "line": 413,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[1, 0, 0], [], [1, 0], [], [1]], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 412,
+          "character": 19
+        },
+        "end": {
+          "line": 412,
+          "character": 51
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2108,
+      "file": "sympy/polys/tests/test_densebasic.py",
+      "line": 425,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[1, 0, 0], [], [1, 0], [], [1]], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 424,
+          "character": 19
+        },
+        "end": {
+          "line": 424,
+          "character": 51
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2195,
+      "file": "sympy/polys/tests/test_densetools.py",
+      "line": 341,
+      "col": 13,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[[1, -1, 0], [-1]], [[]], [[1, -1, 0], [1, -1, 1], [1]]], 2, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 340,
+          "character": 12
+        },
+        "end": {
+          "line": 340,
+          "character": 69
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2214,
+      "file": "sympy/polys/tests/test_densetools.py",
+      "line": 502,
+      "col": 9,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[2930944], [], [2198208], [], [549552], [], [45796]], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 501,
+          "character": 8
+        },
+        "end": {
+          "line": 501,
+          "character": 61
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2215,
+      "file": "sympy/polys/tests/test_densetools.py",
+      "line": 503,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[17585664], [], [8792832], [], [1099104], []], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 502,
+          "character": 19
+        },
+        "end": {
+          "line": 502,
+          "character": 65
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2216,
+      "file": "sympy/polys/tests/test_densetools.py",
+      "line": 505,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[64], [], [48], [], [12], [], [1]], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 504,
+          "character": 19
+        },
+        "end": {
+          "line": 504,
+          "character": 54
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2217,
+      "file": "sympy/polys/tests/test_densetools.py",
+      "line": 506,
+      "col": 20,
+      "function": "dmp_normal",
+      "target_annotation": "idmp[int | MPZ]",
+      "domain": "ZZ",
+      "call": "dmp_normal([[384], [], [192], [], [24], []], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 505,
+          "character": 19
+        },
+        "end": {
+          "line": 505,
+          "character": 51
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    }
+  ],
+  "limitations": [
+    "Only printed source/target alias specializations are judged, not the pre-existing diagnostics.",
+    "The original alias is purely recursive; accepted empty inputs and rejected integer-bearing lists reflect that annotation, not a judgment of the underlying runtime API.",
+    "Contextual alias specializations match the declared target and integer literals, but line hits alone do not prove every subexpression executed.",
+    "Immediate parent/commit replays analyze selected original files, not the complete project.",
+    "A same-range/rule alternative makes a primer old/new pairing non-unique."
+  ]
+}

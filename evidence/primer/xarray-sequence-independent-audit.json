@@ -1,0 +1,40 @@
+{
+ "verdict": "expected continuation-only message changes (3); first line, range, severity, rule and same-line reportCallIssue unchanged",
+ "commit": "3c6d80ab96eb0d197479157e1ffaca3d757dc9c5 (#11973, cyclic protocol matching hang fix)",
+ "selected_replay": "duck_array_ops.py + tests/test_concat.py with _xarray_venv (Python 3.11.15) on four snapshots; normalized paths; exactly one diagnostic per record in both cached sweep and selected replay; each equals the cached sweep exactly on every build; parent/commit messages equal coordinator old/new text; release==parent, commit==main",
+ "same_line_call_issue": {
+  "161": [
+   16,
+   451,
+   68,
+   "error",
+   "reportCallIssue",
+   "No overloads for \"concatenate\" match the provided arguments"
+  ],
+  "162": [
+   16,
+   453,
+   73,
+   "error",
+   "reportCallIssue",
+   "No overloads for \"concatenate\" match the provided arguments"
+  ],
+  "178": [
+   21,
+   143,
+   84,
+   "error",
+   "reportCallIssue",
+   "No overloads for \"reshape\" match the provided arguments"
+  ]
+ },
+ "probe": "coordinator xarray_sequence_type_probe.py (extraPaths=xarray fixture): revealed types and diagnostic first lines/rules identical on all builds; full messages change only at 27:56, 32:70, 33:25 (continuations); no error at valid lines 26, 28, 29, 31",
+ "signature_challenge": [
+  "list[T].__getitem__ resolves to Overload[(i: SupportsIndex) -> T, (s: slice[...]) -> list[T]] on all builds (probe reveals 22/24)",
+  "SupportsLenAndGetItem[ArrayLike].__getitem__ is (k: int, /) -> ArrayLike-union; _NestedSequence[_SupportsArray[dtype[Any]]].__getitem__ is (index: int, /) -> _SupportsArray | _NestedSequence (probe reveals 23/25)",
+  "Overloaded source vs callable dest needs one overload to match. Overload 1 accepts int via SupportsIndex but its return fails: for 161/162 duckarray includes arrayapi, which is not ArrayLike (probe 30 errors; arrayfunction and PandasExtensionArray are ArrayLike, probe 28/29 clean); for 178 Timedelta lacks __array__/__buffer__ and is not a nested sequence. Overload 2 takes slice, not int. So the mismatch is correct",
+  "old detail printed the unspecialized target `_T_co@SupportsLenAndGetItem` / `_T_co@_NestedSequence | _NestedSequence[_T_co@_NestedSequence]`; new detail prints the specialized source overload set and specialized target (`ArrayLike`; `_SupportsArray[dtype[Any]] | _NestedSequence[...]`)",
+  "tradeoff: new detail drops the 'No overloaded function matches' wording and is printed at sibling indentation of '\"__getitem__\" is an incompatible type' rather than as its child (asserted for 161 and 178)"
+ ],
+ "runtime": "not rerun; coordinator's Python 3.12/numpy 2.5.5/pandas 3.1.1 evidence cited only. np.reshape accepting list[Timedelta] at runtime is outside the primer numpy ArrayLike stub contract and does not affect this continuation-only classification"
+}

@@ -1,0 +1,15 @@
+{
+  "ids": [1851, 1854, 1861, 1862, 1863],
+  "handoff": "sympy-polynomial-messages-handoff.json",
+  "original_site_overlays": "sympy-polynomial-messages-overlay-replay.json",
+  "independent_runtime_script": "sympy_polynomial_messages_independent_runtime.py",
+  "independent_runtime": "sympy-polynomial-messages-runtime.json",
+  "independent_static_controls": "sympy-polynomial-messages-independent-controls.json",
+  "classification": "Bounded expected message-only changes; no new warning is asserted, and the correctness of all inferred alternatives or arbitrary custom domains is not established.",
+  "limitations": [
+    "The coefficient test actually uses integers, but its existing static type is incorrectly a recursive-list type on both endpoints. The inferred type parameter changes to Unknown; this review does not assert that the pre-existing warning is correct or that all consumers retain precision.",
+    "For polynomial representations, selected real operations satisfy their actual runtime domain and level invariants, but those examples do not establish all possible custom-domain representations. The static flat-list warning predates this comparison, and the identity marker is a typing convention.",
+    "The original-file overlays used the 187-file sweep, not the entire project; the stored full and sweep target messages agree at the release, immediate parent, commit and candidate.",
+    "The 81d8253e1 and 02c7b9480 snapshots are sweep-only. The changes pass through intermediate message variants, so the two-commit interaction labels are retained."
+  ]
+}

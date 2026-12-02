@@ -1,0 +1,10 @@
+{
+  "incorrect_detail_ids": [1584, 1592, 1622, 1672, 1673, 1674, 2873, 2875],
+  "removed_true_override_id": 1560,
+  "limitations": [
+    "The eight changed details belong to pre-existing override diagnostics, not eight new errors.",
+    "The new missed string-method errors reproduce only when the original 187-file sweep is analyzed with the probe; the standalone probe retains the old errors on all four builds.",
+    "Partition's override returns three entries where Basic's inferred result has four. The unsafe Basic-typed unpack is unchecked by both parent and commit; only the override warning itself is newly lost.",
+    "Partition's documented homogeneous sort works; the heterogeneous-sort failure and subtype mismatch are separate from that working use."
+  ]
+}

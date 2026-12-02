@@ -1,0 +1,803 @@
+{
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "ordinary_tuple": {
+      "type": "bool",
+      "value": true
+    },
+    "non_tuple": {
+      "type": "tuple",
+      "value": [
+        3,
+        10
+      ]
+    },
+    "custom_reflected_comparison": {
+      "type": "str",
+      "value": "rich-result"
+    },
+    "one_element_tuple_error": "ValueError: Can only compare to tuples of length 2."
+  },
+  "static": {
+    "original": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\parso",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 5,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.949
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "No overloads for \"match\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 94,
+                "character": 26
+              },
+              "end": {
+                "line": 94,
+                "character": 79
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Argument of type \"str | bytes\" cannot be assigned to parameter \"string\" of type \"ReadableBuffer\" in function \"match\"\n  Type \"str | bytes\" is not assignable to type \"ReadableBuffer\"\n    \"str\" is incompatible with protocol \"Buffer\"\n      \"__buffer__\" is not present",
+            "range": {
+              "start": {
+                "line": 94,
+                "character": 72
+              },
+              "end": {
+                "line": 94,
+                "character": 78
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Method \"__gt__\" overrides class \"tuple\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"bool | tuple[int, int]\"\n    Type \"bool | tuple[int, int]\" is not assignable to type \"bool\"\n      \"tuple[int, int]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 141,
+                "character": 8
+              },
+              "end": {
+                "line": 141,
+                "character": 14
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Method \"__eq__\" overrides class \"_PythonVersionInfo\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"bool | None\"\n    Type \"bool | None\" is not assignable to type \"bool\"\n      \"None\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 150,
+                "character": 8
+              },
+              "end": {
+                "line": 150,
+                "character": 14
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Expression of type \"None\" cannot be assigned to parameter of type \"str\"\n  \"None\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 182,
+                "character": 40
+              },
+              "end": {
+                "line": 182,
+                "character": 44
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "e55d93481": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\e55d93481\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\e55d93481\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\parso",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 5,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.952
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "No overloads for \"match\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 94,
+                "character": 26
+              },
+              "end": {
+                "line": 94,
+                "character": 79
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Argument of type \"str | bytes\" cannot be assigned to parameter \"string\" of type \"ReadableBuffer\" in function \"match\"\n  Type \"str | bytes\" is not assignable to type \"ReadableBuffer\"\n    \"str\" is incompatible with protocol \"Buffer\"\n      \"__buffer__\" is not present",
+            "range": {
+              "start": {
+                "line": 94,
+                "character": 72
+              },
+              "end": {
+                "line": 94,
+                "character": 78
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Method \"__gt__\" overrides class \"tuple\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"bool | tuple[int, int]\"\n    Type \"bool | tuple[int, int]\" is not assignable to type \"bool\"\n      \"tuple[int, int]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 141,
+                "character": 8
+              },
+              "end": {
+                "line": 141,
+                "character": 14
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Method \"__eq__\" overrides class \"_PythonVersionInfo\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"bool | None\"\n    Type \"bool | None\" is not assignable to type \"bool\"\n      \"None\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 150,
+                "character": 8
+              },
+              "end": {
+                "line": 150,
+                "character": 14
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Expression of type \"None\" cannot be assigned to parameter of type \"str\"\n  \"None\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 182,
+                "character": 40
+              },
+              "end": {
+                "line": 182,
+                "character": 44
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "e6d4bda98": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\e6d4bda98\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\e6d4bda98\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\parso",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 5,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.917
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "No overloads for \"match\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 94,
+                "character": 26
+              },
+              "end": {
+                "line": 94,
+                "character": 79
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Argument of type \"str | bytes\" cannot be assigned to parameter \"string\" of type \"ReadableBuffer\" in function \"match\"\n  Type \"str | bytes\" is not assignable to type \"ReadableBuffer\"\n    \"str\" is incompatible with protocol \"Buffer\"\n      \"__buffer__\" is not present",
+            "range": {
+              "start": {
+                "line": 94,
+                "character": 72
+              },
+              "end": {
+                "line": 94,
+                "character": 78
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Method \"__gt__\" overrides class \"tuple\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"Unknown | bool | tuple[int, int]\"\n    Type \"Unknown | bool | tuple[int, int]\" is not assignable to type \"bool\"\n      \"tuple[int, int]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 141,
+                "character": 8
+              },
+              "end": {
+                "line": 141,
+                "character": 14
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Method \"__eq__\" overrides class \"_PythonVersionInfo\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"bool | None\"\n    Type \"bool | None\" is not assignable to type \"bool\"\n      \"None\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 150,
+                "character": 8
+              },
+              "end": {
+                "line": 150,
+                "character": 14
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Expression of type \"None\" cannot be assigned to parameter of type \"str\"\n  \"None\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 182,
+                "character": 40
+              },
+              "end": {
+                "line": 182,
+                "character": 44
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "Q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\parso",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 5,
+          "warningCount": 0,
+          "informationCount": 0,
+          "timeInSec": 0.776
+        },
+        "diagnostics_match_cached_sweep": true,
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "No overloads for \"match\" match the provided arguments",
+            "range": {
+              "start": {
+                "line": 94,
+                "character": 26
+              },
+              "end": {
+                "line": 94,
+                "character": 79
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Argument of type \"str | bytes\" cannot be assigned to parameter \"string\" of type \"ReadableBuffer\" in function \"match\"\n  Type \"str | bytes\" is not assignable to type \"ReadableBuffer\"\n    \"str\" is incompatible with protocol \"Buffer\"\n      \"__buffer__\" is not present",
+            "range": {
+              "start": {
+                "line": 94,
+                "character": 72
+              },
+              "end": {
+                "line": 94,
+                "character": 78
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Method \"__gt__\" overrides class \"tuple\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"Unknown | bool | tuple[int, int]\"\n    Type \"Unknown | bool | tuple[int, int]\" is not assignable to type \"bool\"\n      \"tuple[int, int]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 141,
+                "character": 8
+              },
+              "end": {
+                "line": 141,
+                "character": 14
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Method \"__eq__\" overrides class \"_PythonVersionInfo\" in an incompatible manner\n  Return type mismatch: base method returns type \"bool\", override returns type \"bool | None\"\n    Type \"bool | None\" is not assignable to type \"bool\"\n      \"None\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 150,
+                "character": 8
+              },
+              "end": {
+                "line": 150,
+                "character": 14
+              }
+            },
+            "rule": "reportIncompatibleMethodOverride"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\parso\\parso\\utils.py",
+            "severity": "error",
+            "message": "Expression of type \"None\" cannot be assigned to parameter of type \"str\"\n  \"None\" is not assignable to \"str\"",
+            "range": {
+              "start": {
+                "line": 182,
+                "character": 40
+              },
+              "end": {
+                "line": 182,
+                "character": 44
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      }
+    },
+    "probe": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\parso",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 0.43
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"bool | tuple[int, int]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "error",
+            "message": "Operator \">\" not supported for types \"tuple[Literal[3], Literal[10]]\" and \"tuple[RichComparison, Literal[0]]\"",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 13
+              },
+              "end": {
+                "line": 19,
+                "character": 44
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Unknown\"",
+            "range": {
+              "start": {
+                "line": 20,
+                "character": 16
+              },
+              "end": {
+                "line": 20,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "error",
+            "message": "Operator \">\" not supported for types \"tuple[Literal[3], Literal[10]]\" and \"tuple[Literal[3], Literal[9]]\"",
+            "range": {
+              "start": {
+                "line": 24,
+                "character": 13
+              },
+              "end": {
+                "line": 24,
+                "character": 29
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Unknown\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 22
+              }
+            }
+          }
+        ]
+      },
+      "e55d93481": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\e55d93481\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\e55d93481\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\parso",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 2,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 0.468
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"bool | tuple[int, int]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "error",
+            "message": "Operator \">\" not supported for types \"tuple[Literal[3], Literal[10]]\" and \"tuple[RichComparison, Literal[0]]\"",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 13
+              },
+              "end": {
+                "line": 19,
+                "character": 44
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Unknown\"",
+            "range": {
+              "start": {
+                "line": 20,
+                "character": 16
+              },
+              "end": {
+                "line": 20,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "error",
+            "message": "Operator \">\" not supported for types \"tuple[Literal[3], Literal[10]]\" and \"tuple[Literal[3], Literal[9]]\"",
+            "range": {
+              "start": {
+                "line": 24,
+                "character": 13
+              },
+              "end": {
+                "line": 24,
+                "character": 29
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Unknown\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 22
+              }
+            }
+          }
+        ]
+      },
+      "e6d4bda98": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\e6d4bda98\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\e6d4bda98\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\parso",
+        "exit_code": 0,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 0,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 0.517
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Unknown | bool | tuple[int, int]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"str | bool\"",
+            "range": {
+              "start": {
+                "line": 20,
+                "character": 16
+              },
+              "end": {
+                "line": 20,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"bool\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 22
+              }
+            }
+          }
+        ]
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_pyrightconfig.json",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\parso",
+        "exit_code": 0,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 0,
+          "warningCount": 0,
+          "informationCount": 3,
+          "timeInSec": 0.452
+        },
+        "diagnostics_match_cached_sweep": null,
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Unknown | bool | tuple[int, int]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"str | bool\"",
+            "range": {
+              "start": {
+                "line": 20,
+                "character": 16
+              },
+              "end": {
+                "line": 20,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\parso_tuple_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"bool\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 22
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "limitations": [
+    "The custom reflected comparison is a constructed operand, not a fixture value from Parso's version parsing tests.",
+    "Returning a tuple for a non-tuple operand is an existing runtime behavior, not introduced by the analyzer change."
+  ]
+}

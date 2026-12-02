@@ -1,0 +1,27 @@
+{
+ "ids": [152, 174],
+ "builds": ["a28cce407", "bd343ad2a", "b57fefae2", "2981f9f1c"],
+ "replay_script": "xarray_weighted_shift_audit.py",
+ "raw_evidence": ["xarray-weighted-shift-independent.json", "xarray-weighted-int-control.json"],
+ "weighted": {
+  "site": "weighted.py:245:17-63",
+  "replay": "Five diagnostics on all builds; each complete selected-file multiset equals its cached sweep. Target reportArgumentType retained; only dtype[Unknown] changes to dtype[Any].",
+  "original_reveals": "self.weights and self.weights.dtype are Unknown on all builds. duck_array_ops.astype(self.weights,dtype=int) is Unknown|ndarray[Unknown,dtype[Unknown]] on release/parent and Unknown|ndarray[Unknown,dtype[Any]] on commit/main.",
+  "causal_control": "With unannotated data, direct np.astype(data,int) returns ndarray[Unknown,dtype[Any]] on ALL builds. The actual-source duck_array_ops.astype(data,int) wrapper returns an extra dtype[Unknown] member on release/parent but dtype[Any] on commit/main. The wrapper now propagates the same dtype as the directly called NumPy stub for that argument, while retaining Unknown for shape/data.",
+  "qualification": "The ndarray alternative is an inference artifact, not proof that this actual weighted call returns ndarray. Coordinator independently observed DataArray at runtime."
+ },
+ "variable": {
+  "site": "variable.py:1455:35-39",
+  "replay": "Release and parent: 147 diagnostics and exact full-file cached matches. Main: 145 and exact cached match, including NDArray[Any] message. Exact commit selected-file: 144 versus 145 cached, with ONLY the target diagnostic absent.",
+  "original_reveals": "self.data and trimmed_data retain Unknown|arrayfunction[Any,Any]|arrayapi[Any,Any]|ndarray[tuple[Any,...],dtype[Any]] on all builds; dtype is DType_co@Variable. Cast result loses the extra ndarray[Unknown,dtype[Unknown]] after the commit. Padding gives ndarray[...,dtype[Unknown]]|Unknown on release/parent, Unknown alone on the exact commit selected-file invocation, and ndarray[...,dtype[Any]]|Unknown on main. _replace.data remains inferred int on all builds due to its unannotated integer default.",
+  "qualification": "The exact-commit selected-file/cached-sweep difference is invocation-scope sensitivity, not a fully reproduced four-build target message. No cause inside evaluator state or inference limits was established. The main and release diagnostic messages and their input dtype change are reproduced.",
+  "coordinator_runtime": "Coordinator separately observed ordinary shift paths pass ndarray int64/float64 data to _replace, despite the inferred int signature; not independently executed here."
+ },
+ "controls": {
+  "unknown": "Unannotated data and dtype remain Unknown on every build. Direct np.astype and np.pad infer dtype[Unknown], and the duck wrappers also retain dtype[Unknown], on every build. This is not a blanket Unknown-to-Any conversion.",
+  "any": "Explicit Any data and dtype remain Any. Direct NumPy calls infer dtype[Any] on every build. The duck wrappers gain matching dtype[Any] results after the commit, instead of dtype[Unknown] inferred without call-site information.",
+  "concrete": "For ndarray[tuple[int,...],dtype[float64]] and type[np.int64], direct NumPy returns int64 casting and float64 padding on every build. Candidate duck casting removes only the extraneous dtype[Unknown] member; candidate duck padding improves dtype[Unknown] to float64. Unknown namespace fallback remains.",
+  "overlay_integrity": "For both selected files on all four builds, overlay reads were confirmed and every ordinary diagnostic was preserved after remapping inserted lines. Weighted int-control rerun also preserves all diagnostics."
+ },
+ "assessment": "152: expected message change, with direct int-cast causal control. 174: expected message change on the reproduced release/main endpoints and consistent with improved wrapper call-site inference; retain explicit exact-commit selected-file replay limitation. No concrete dtype precision loss found in the bounded controls. Runtime and other duck-array semantics remain coordinator-owned."
+}

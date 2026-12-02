@@ -1,0 +1,65 @@
+{
+  "ids": [
+    854,
+    855,
+    856,
+    857,
+    858,
+    867
+  ],
+  "recommended": {
+    "854": "expected",
+    "855": "expected",
+    "856": "expected",
+    "857": "expected",
+    "858": "expected",
+    "867": "expected"
+  },
+  "parent": "56b24ee73e230dc4280278997047c58d37f032ec",
+  "commit": "0da1923409bba26b594ed7fd6652666e073861bb",
+  "selected_file_counts": {
+    "a28cce407": {
+      "filesAnalyzed": 2,
+      "errorCount": 9,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 3.475
+    },
+    "56b24ee73": {
+      "filesAnalyzed": 2,
+      "errorCount": 8,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 2.669
+    },
+    "0da192340": {
+      "filesAnalyzed": 2,
+      "errorCount": 2,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 2.993
+    },
+    "2981f9f1c": {
+      "filesAnalyzed": 2,
+      "errorCount": 2,
+      "warningCount": 0,
+      "informationCount": 0,
+      "timeInSec": 2.447
+    }
+  },
+  "checks": {
+    "all_target_full_messages_ranges_rules_and_severities_match": true,
+    "all_4_selected_file_multisets_match_sweeps": true,
+    "all_4_source_overlays_preserve_ordinary_diagnostics": true,
+    "exact_parent_commit_delta_contains_only_six_targets": true,
+    "all_revealed_original_types_and_negative_controls_match": true,
+    "source_extracted_vertex_test_bodies_pass_traced_and_untraced": true,
+    "actual_launcher_module_cases_pass_traced_and_untraced": true
+  },
+  "vertex_summary": "ErrorDetails has required loc, msg, type entries. Original comprehension uses exactly those keys, so the former Any | None included impossible None for a valid ErrorDetails. Candidate infers tuple[int | str, ...] | str, conservative across list positions; actual msg is str in all five target expressions. Optional ctx control still raises and is diagnosed.",
+  "launcher_summary": "The original normalize_launcher validates and constructs a fresh mapping whose upload and execution entries are list[str]. A literal side union therefore makes get(side) list[str] | None, not BundleLauncherOverride. Missing-side and malformed-input controls confirm the guard and validators.",
+  "runtime_limitations": "The two exact Vertex test bodies and source-extracted original validator were executed with fake template/constructor plumbing, not full Prefect or Google Cloud. The launcher file was imported directly. Python is 3.11.15; Pydantic 2.14.3 in the primer venv differs from fixture lock 2.14.1; jsonpatch 1.33 and jsonpointer 3.0.0 are lock versions.",
+  "static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect-typed-dict-static.json",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect-typed-dict-runtime.json",
+  "fixture_status": " M pyproject.toml\n"
+}

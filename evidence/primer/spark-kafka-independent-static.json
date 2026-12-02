@@ -1,0 +1,1908 @@
+{
+  "ids": [
+    3557
+  ],
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+  "source_sha256": "4c3c18ed906e75ef632dd47c4a9f23ba01189201b66d1e446daf8f62eb342560",
+  "overlay": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\spark-3557-overlay.py",
+  "overlay_sha256": "f05a8ae24ba23ba54c501957141a31d10320e7725e4c6b9239ea8de5e96fd8ba",
+  "runs": {
+    "a28cce407": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 7,
+          "warningCount": 5,
+          "informationCount": 0,
+          "timeInSec": 1.384
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Import \"testcontainers.kafka\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 99,
+                "character": 17
+              },
+              "end": {
+                "line": 99,
+                "character": 37
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 107,
+                "character": 17
+              },
+              "end": {
+                "line": 107,
+                "character": 22
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 17
+              },
+              "end": {
+                "line": 108,
+                "character": 28
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(k: object) -> (bytes | None)\" cannot be assigned to parameter \"key_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(k: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(k: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 133,
+                "character": 31
+              },
+              "end": {
+                "line": 133,
+                "character": 90
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(v: object) -> (bytes | None)\" cannot be assigned to parameter \"value_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(v: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(v: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 134,
+                "character": 33
+              },
+              "end": {
+                "line": 134,
+                "character": 92
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 199,
+                "character": 13
+              },
+              "end": {
+                "line": 199,
+                "character": 24
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 200,
+                "character": 13
+              },
+              "end": {
+                "line": 200,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"create_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 210,
+                "character": 31
+              },
+              "end": {
+                "line": 210,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 226,
+                "character": 13
+              },
+              "end": {
+                "line": 226,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"delete_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 229,
+                "character": 31
+              },
+              "end": {
+                "line": 229,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"send\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 250,
+                "character": 34
+              },
+              "end": {
+                "line": 250,
+                "character": 38
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"flush\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 254,
+                "character": 23
+              },
+              "end": {
+                "line": 254,
+                "character": 28
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          }
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\",{\"source\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\spark\\\\python\\\\pyspark\\\\sql\\\\tests\\\\streaming\\\\kafka_utils.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\spark-3557-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 7,
+          "warningCount": 5,
+          "informationCount": 1,
+          "timeInSec": 1.288
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Import \"testcontainers.kafka\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 99,
+                "character": 17
+              },
+              "end": {
+                "line": 99,
+                "character": 37
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 107,
+                "character": 17
+              },
+              "end": {
+                "line": 107,
+                "character": 22
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 17
+              },
+              "end": {
+                "line": 108,
+                "character": 28
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "information",
+            "message": "Type of \"KafkaAdminClient\" is \"type[KafkaAdminClient]\"",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 66
+              },
+              "end": {
+                "line": 108,
+                "character": 82
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(k: object) -> (bytes | None)\" cannot be assigned to parameter \"key_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(k: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(k: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 133,
+                "character": 31
+              },
+              "end": {
+                "line": 133,
+                "character": 90
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(v: object) -> (bytes | None)\" cannot be assigned to parameter \"value_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(v: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(v: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 134,
+                "character": 33
+              },
+              "end": {
+                "line": 134,
+                "character": 92
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 199,
+                "character": 13
+              },
+              "end": {
+                "line": 199,
+                "character": 24
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 200,
+                "character": 13
+              },
+              "end": {
+                "line": 200,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"create_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 210,
+                "character": 31
+              },
+              "end": {
+                "line": 210,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 226,
+                "character": 13
+              },
+              "end": {
+                "line": 226,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"delete_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 229,
+                "character": 31
+              },
+              "end": {
+                "line": 229,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"send\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 250,
+                "character": 34
+              },
+              "end": {
+                "line": 250,
+                "character": 38
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"flush\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 254,
+                "character": 23
+              },
+              "end": {
+                "line": 254,
+                "character": 28
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          }
+        ]
+      },
+      "matches_handoff": true,
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "overlay_preserves_diagnostics": true,
+      "reveals": [
+        "Type of \"KafkaAdminClient\" is \"type[KafkaAdminClient]\""
+      ]
+    },
+    "361c8ffc3": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 7,
+          "warningCount": 5,
+          "informationCount": 0,
+          "timeInSec": 1.526
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Import \"testcontainers.kafka\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 99,
+                "character": 17
+              },
+              "end": {
+                "line": 99,
+                "character": 37
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 107,
+                "character": 17
+              },
+              "end": {
+                "line": 107,
+                "character": 22
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 17
+              },
+              "end": {
+                "line": 108,
+                "character": 28
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(k: object) -> (bytes | None)\" cannot be assigned to parameter \"key_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(k: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(k: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 133,
+                "character": 31
+              },
+              "end": {
+                "line": 133,
+                "character": 90
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(v: object) -> (bytes | None)\" cannot be assigned to parameter \"value_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(v: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(v: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 134,
+                "character": 33
+              },
+              "end": {
+                "line": 134,
+                "character": 92
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 199,
+                "character": 13
+              },
+              "end": {
+                "line": 199,
+                "character": 24
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 200,
+                "character": 13
+              },
+              "end": {
+                "line": 200,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"create_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 210,
+                "character": 31
+              },
+              "end": {
+                "line": 210,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 226,
+                "character": 13
+              },
+              "end": {
+                "line": 226,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"delete_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 229,
+                "character": 31
+              },
+              "end": {
+                "line": 229,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"send\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 250,
+                "character": 34
+              },
+              "end": {
+                "line": 250,
+                "character": 38
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"flush\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 254,
+                "character": 23
+              },
+              "end": {
+                "line": 254,
+                "character": 28
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          }
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\",{\"source\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\spark\\\\python\\\\pyspark\\\\sql\\\\tests\\\\streaming\\\\kafka_utils.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\spark-3557-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 7,
+          "warningCount": 5,
+          "informationCount": 1,
+          "timeInSec": 1.372
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Import \"testcontainers.kafka\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 99,
+                "character": 17
+              },
+              "end": {
+                "line": 99,
+                "character": 37
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 107,
+                "character": 17
+              },
+              "end": {
+                "line": 107,
+                "character": 22
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 17
+              },
+              "end": {
+                "line": 108,
+                "character": 28
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "information",
+            "message": "Type of \"KafkaAdminClient\" is \"type[KafkaAdminClient]\"",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 66
+              },
+              "end": {
+                "line": 108,
+                "character": 82
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(k: object) -> (bytes | None)\" cannot be assigned to parameter \"key_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(k: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(k: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 133,
+                "character": 31
+              },
+              "end": {
+                "line": 133,
+                "character": 90
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(v: object) -> (bytes | None)\" cannot be assigned to parameter \"value_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(v: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(v: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 134,
+                "character": 33
+              },
+              "end": {
+                "line": 134,
+                "character": 92
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 199,
+                "character": 13
+              },
+              "end": {
+                "line": 199,
+                "character": 24
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 200,
+                "character": 13
+              },
+              "end": {
+                "line": 200,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"create_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 210,
+                "character": 31
+              },
+              "end": {
+                "line": 210,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 226,
+                "character": 13
+              },
+              "end": {
+                "line": 226,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"delete_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 229,
+                "character": 31
+              },
+              "end": {
+                "line": 229,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"send\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 250,
+                "character": 34
+              },
+              "end": {
+                "line": 250,
+                "character": 38
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"flush\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 254,
+                "character": 23
+              },
+              "end": {
+                "line": 254,
+                "character": 28
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          }
+        ]
+      },
+      "matches_handoff": true,
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "overlay_preserves_diagnostics": true,
+      "reveals": [
+        "Type of \"KafkaAdminClient\" is \"type[KafkaAdminClient]\""
+      ]
+    },
+    "81d8253e1": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 5,
+          "informationCount": 0,
+          "timeInSec": 1.385
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Import \"testcontainers.kafka\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 99,
+                "character": 17
+              },
+              "end": {
+                "line": 99,
+                "character": 37
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 107,
+                "character": 17
+              },
+              "end": {
+                "line": 107,
+                "character": 22
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 17
+              },
+              "end": {
+                "line": 108,
+                "character": 28
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "No parameter named \"api_version_auto_timeout_ms\"",
+            "range": {
+              "start": {
+                "line": 127,
+                "character": 16
+              },
+              "end": {
+                "line": 127,
+                "character": 43
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(k: object) -> (bytes | None)\" cannot be assigned to parameter \"key_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(k: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(k: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 133,
+                "character": 31
+              },
+              "end": {
+                "line": 133,
+                "character": 90
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(v: object) -> (bytes | None)\" cannot be assigned to parameter \"value_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(v: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(v: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 134,
+                "character": 33
+              },
+              "end": {
+                "line": 134,
+                "character": 92
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 199,
+                "character": 13
+              },
+              "end": {
+                "line": 199,
+                "character": 24
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 200,
+                "character": 13
+              },
+              "end": {
+                "line": 200,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"create_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 210,
+                "character": 31
+              },
+              "end": {
+                "line": 210,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 226,
+                "character": 13
+              },
+              "end": {
+                "line": 226,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"delete_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 229,
+                "character": 31
+              },
+              "end": {
+                "line": 229,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"send\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 250,
+                "character": 34
+              },
+              "end": {
+                "line": 250,
+                "character": 38
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"flush\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 254,
+                "character": 23
+              },
+              "end": {
+                "line": 254,
+                "character": 28
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          }
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\",{\"source\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\spark\\\\python\\\\pyspark\\\\sql\\\\tests\\\\streaming\\\\kafka_utils.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\spark-3557-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 5,
+          "informationCount": 1,
+          "timeInSec": 1.6
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Import \"testcontainers.kafka\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 99,
+                "character": 17
+              },
+              "end": {
+                "line": 99,
+                "character": 37
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 107,
+                "character": 17
+              },
+              "end": {
+                "line": 107,
+                "character": 22
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 17
+              },
+              "end": {
+                "line": 108,
+                "character": 28
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "information",
+            "message": "Type of \"KafkaAdminClient\" is \"type[KafkaAdminClient]\"",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 66
+              },
+              "end": {
+                "line": 108,
+                "character": 82
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "No parameter named \"api_version_auto_timeout_ms\"",
+            "range": {
+              "start": {
+                "line": 127,
+                "character": 16
+              },
+              "end": {
+                "line": 127,
+                "character": 43
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(k: object) -> (bytes | None)\" cannot be assigned to parameter \"key_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(k: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(k: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 133,
+                "character": 31
+              },
+              "end": {
+                "line": 133,
+                "character": 90
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(v: object) -> (bytes | None)\" cannot be assigned to parameter \"value_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(v: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(v: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 134,
+                "character": 33
+              },
+              "end": {
+                "line": 134,
+                "character": 92
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 199,
+                "character": 13
+              },
+              "end": {
+                "line": 199,
+                "character": 24
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 200,
+                "character": 13
+              },
+              "end": {
+                "line": 200,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"create_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 210,
+                "character": 31
+              },
+              "end": {
+                "line": 210,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 226,
+                "character": 13
+              },
+              "end": {
+                "line": 226,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"delete_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 229,
+                "character": 31
+              },
+              "end": {
+                "line": 229,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"send\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 250,
+                "character": 34
+              },
+              "end": {
+                "line": 250,
+                "character": 38
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"flush\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 254,
+                "character": 23
+              },
+              "end": {
+                "line": 254,
+                "character": 28
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          }
+        ]
+      },
+      "matches_handoff": true,
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "overlay_preserves_diagnostics": true,
+      "reveals": [
+        "Type of \"KafkaAdminClient\" is \"type[KafkaAdminClient]\""
+      ]
+    },
+    "2981f9f1c": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 5,
+          "informationCount": 0,
+          "timeInSec": 1.603
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Import \"testcontainers.kafka\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 99,
+                "character": 17
+              },
+              "end": {
+                "line": 99,
+                "character": 37
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 107,
+                "character": 17
+              },
+              "end": {
+                "line": 107,
+                "character": 22
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 17
+              },
+              "end": {
+                "line": 108,
+                "character": 28
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "No parameter named \"api_version_auto_timeout_ms\"",
+            "range": {
+              "start": {
+                "line": 127,
+                "character": 16
+              },
+              "end": {
+                "line": 127,
+                "character": 43
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(k: object) -> (bytes | None)\" cannot be assigned to parameter \"key_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(k: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(k: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 133,
+                "character": 31
+              },
+              "end": {
+                "line": 133,
+                "character": 90
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(v: object) -> (bytes | None)\" cannot be assigned to parameter \"value_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(v: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(v: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 134,
+                "character": 33
+              },
+              "end": {
+                "line": 134,
+                "character": 92
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 199,
+                "character": 13
+              },
+              "end": {
+                "line": 199,
+                "character": 24
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 200,
+                "character": 13
+              },
+              "end": {
+                "line": 200,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"create_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 210,
+                "character": 31
+              },
+              "end": {
+                "line": 210,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 226,
+                "character": 13
+              },
+              "end": {
+                "line": 226,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"delete_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 229,
+                "character": 31
+              },
+              "end": {
+                "line": 229,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"send\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 250,
+                "character": 34
+              },
+              "end": {
+                "line": 250,
+                "character": 38
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"flush\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 254,
+                "character": 23
+              },
+              "end": {
+                "line": 254,
+                "character": 28
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          }
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\",{\"source\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\spark\\\\python\\\\pyspark\\\\sql\\\\tests\\\\streaming\\\\kafka_utils.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\spark-3557-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 5,
+          "informationCount": 1,
+          "timeInSec": 1.635
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Import \"testcontainers.kafka\" could not be resolved",
+            "range": {
+              "start": {
+                "line": 99,
+                "character": 17
+              },
+              "end": {
+                "line": 99,
+                "character": 37
+              }
+            },
+            "rule": "reportMissingImports"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 107,
+                "character": 17
+              },
+              "end": {
+                "line": 107,
+                "character": 22
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 17
+              },
+              "end": {
+                "line": 108,
+                "character": 28
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "information",
+            "message": "Type of \"KafkaAdminClient\" is \"type[KafkaAdminClient]\"",
+            "range": {
+              "start": {
+                "line": 108,
+                "character": 66
+              },
+              "end": {
+                "line": 108,
+                "character": 82
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "No parameter named \"api_version_auto_timeout_ms\"",
+            "range": {
+              "start": {
+                "line": 127,
+                "character": 16
+              },
+              "end": {
+                "line": 127,
+                "character": 43
+              }
+            },
+            "rule": "reportCallIssue"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(k: object) -> (bytes | None)\" cannot be assigned to parameter \"key_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(k: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(k: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 133,
+                "character": 31
+              },
+              "end": {
+                "line": 133,
+                "character": 90
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "Argument of type \"(v: object) -> (bytes | None)\" cannot be assigned to parameter \"value_serializer\" of type \"_ProducerSerializer | None\" in function \"__init__\"\n  Type \"(v: object) -> (bytes | None)\" is not assignable to type \"_ProducerSerializer | None\"\n    \"FunctionType\" is not assignable to \"Serializer\"\n    Type \"(v: object) -> (bytes | None)\" is not assignable to type \"(object) -> bytes\"\n      Function return type \"bytes | None\" is incompatible with type \"bytes\"\n        Type \"bytes | None\" is not assignable to type \"bytes\"\n          \"None\" is not assignable to \"bytes\"\n    \"FunctionType\" is not assignable to \"None\"",
+            "range": {
+              "start": {
+                "line": 134,
+                "character": 33
+              },
+              "end": {
+                "line": 134,
+                "character": 92
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.admin\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 199,
+                "character": 13
+              },
+              "end": {
+                "line": 199,
+                "character": 24
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 200,
+                "character": 13
+              },
+              "end": {
+                "line": 200,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"create_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 210,
+                "character": 31
+              },
+              "end": {
+                "line": 210,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "warning",
+            "message": "Import \"kafka.errors\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 226,
+                "character": 13
+              },
+              "end": {
+                "line": 226,
+                "character": 25
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"delete_topics\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 229,
+                "character": 31
+              },
+              "end": {
+                "line": 229,
+                "character": 44
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"send\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 250,
+                "character": 34
+              },
+              "end": {
+                "line": 250,
+                "character": 38
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\streaming\\kafka_utils.py",
+            "severity": "error",
+            "message": "\"flush\" is not a known attribute of \"None\"",
+            "range": {
+              "start": {
+                "line": 254,
+                "character": 23
+              },
+              "end": {
+                "line": 254,
+                "character": 28
+              }
+            },
+            "rule": "reportOptionalMemberAccess"
+          }
+        ]
+      },
+      "matches_handoff": true,
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "overlay_preserves_diagnostics": true,
+      "reveals": [
+        "Type of \"KafkaAdminClient\" is \"type[KafkaAdminClient]\""
+      ]
+    }
+  },
+  "parent_to_change_exactly_ids": true
+}

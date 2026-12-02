@@ -1,0 +1,90 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "interpreter": "Q:\\src\\primer-cmp\\base\\projects\\_cloud-init_venv\\Scripts\\python.exe",
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\cloud-init",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\cloud-init\\cloudinit\\distros\\networking.py": "8a4e6dd166f79f1050e4e7d8beb14cb412e991481c3f8fa261fedfca33c310b3",
+    "Q:\\src\\primer-cmp\\base\\projects\\cloud-init\\tests\\unittests\\net\\test_init.py": "3e738e3f201be4525e95b3c534e3d79fadbc9b072b75e1dda0a01bdd0a38c845",
+    "Q:\\src\\primer-cmp\\base\\projects\\cloud-init\\cloudinit\\sources\\DataSourceSmartOS.py": "9b86d5a595a9639010c8469e712b7159fbdf18e8b2074e4cadb8b3fc460fd9c9",
+    "Q:\\src\\primer-cmp\\base\\projects\\cloud-init\\cloudinit\\sources\\helpers\\openstack.py": "05570632d0912c2a586c26270214e9524f7acc3bcd1cae3e8ce1c156b1cd1553"
+  },
+  "network": {
+    "original_test_bodies_passed": [
+      "test_is_up_true",
+      "test_is_up_false"
+    ],
+    "wrapper_states": {
+      "up": true,
+      "unknown": true,
+      "down": false,
+      "incomprehensible": false,
+      "missing": false
+    }
+  },
+  "smartos": {
+    "encoded_text": {
+      "result_type": "str",
+      "result": "'Hello'",
+      "exception": null
+    },
+    "plain_text_stripped": {
+      "result_type": "str",
+      "result": "'hello'",
+      "exception": null
+    },
+    "binary_stripped": {
+      "result_type": "bytes",
+      "result": "b'\\xff'",
+      "exception": null
+    },
+    "missing": {
+      "result_type": "str",
+      "result": "'fallback'",
+      "exception": null
+    },
+    "binary_encoded": {
+      "exception": "AttributeError",
+      "message": "'bytes' object has no attribute 'encode'",
+      "line": 710
+    },
+    "none_subclass_encode": {
+      "exception": "AttributeError",
+      "message": "'NoneType' object has no attribute 'encode'",
+      "line": 710
+    },
+    "none_subclass_strip": {
+      "exception": "AttributeError",
+      "message": "'NoneType' object has no attribute 'strip'",
+      "line": 715
+    }
+  },
+  "openstack": {
+    "versions": [
+      "2012-08-10",
+      "2015-10-15",
+      "other-file"
+    ],
+    "types": [
+      "str",
+      "str",
+      "str"
+    ],
+    "cached_identity_preserved": true,
+    "selected_version": "2015-10-15",
+    "accepted_subclass_bytes_path": {
+      "versions": [
+        "b'2012-08-10'",
+        "b'2015-10-15'",
+        "b'other-file'"
+      ],
+      "types": [
+        "bytes",
+        "bytes",
+        "bytes"
+      ],
+      "consumer_exception": "AttributeError",
+      "consumer_message": "'bytes' object has no attribute 'casefold'"
+    }
+  },
+  "limitations": "The original networking wrapper, selected test bodies, SmartOS classes and OpenStack classes were source-extracted to avoid missing configobj and Unix-only modules on Windows. The original cloudinit.net and atomic_helper modules ran with grp, pwd and fcntl stubbed; tests used temporary local files and a synthetic Joyent protocol transport, not real Linux sysfs or a SmartOS serial device. OpenStack version names came from a constructed local directory, not a real config drive."
+}

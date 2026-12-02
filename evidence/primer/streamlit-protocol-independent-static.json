@@ -1,0 +1,912 @@
+{
+  "ids": [
+    1276
+  ],
+  "project": "streamlit",
+  "revision": "bad186f46d3b9bf6884c791b41988c8b1dcc53e5",
+  "status": " M pyproject.toml\n",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+  "source_sha256": "bc3aad09869325f747feb9d06f714b50f622cddbcdcb590a90476433588c439d",
+  "runs": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\streamlit",
+        "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\streamlit",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 12,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.295
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Import \"parameterized\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 5
+            },
+            "end": {
+              "line": 19,
+              "character": 18
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[1]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"Literal[1]\" is not assignable to type \"str | Iterable[str]\"\n    \"Literal[1]\" is not assignable to \"str\"\n    \"Literal[1]\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 77,
+              "character": 8
+            },
+            "end": {
+              "line": 77,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"float\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"float\" is not assignable to type \"str | Iterable[str]\"\n    \"float\" is not assignable to \"str\"\n    \"float\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 8
+            },
+            "end": {
+              "line": 83,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[Literal[1], Literal[2], Literal[3]]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to type \"str | Iterable[str]\"\n    \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to \"str\"\n    \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Literal[1, 2, 3]\" is not a subtype of \"str\"\n        Type \"Literal[1, 2, 3]\" is not assignable to type \"str\"\n          \"Literal[1]\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 109,
+              "character": 8
+            },
+            "end": {
+              "line": 109,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[int]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"set[int]\" is not assignable to type \"str | Iterable[str]\"\n    \"set[int]\" is not assignable to \"str\"\n    \"set[int]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"int\" is not a subtype of \"str\"\n        \"int\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 115,
+              "character": 8
+            },
+            "end": {
+              "line": 115,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[True]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"Literal[True]\" is not assignable to type \"str | Iterable[str]\"\n    \"Literal[True]\" is not assignable to \"str\"\n    \"Literal[True]\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 132,
+              "character": 12
+            },
+            "end": {
+              "line": 132,
+              "character": 38
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"list[str | int | float]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"list[str | int | float]\" is not assignable to type \"str | Iterable[str]\"\n    \"list[str | int | float]\" is not assignable to \"str\"\n    \"list[str | int | float]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"str | int | float\" is not a subtype of \"str\"\n        Type \"str | int | float\" is not assignable to type \"str\"\n          \"float\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 225,
+              "character": 8
+            },
+            "end": {
+              "line": 225,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[tuple[str, int], tuple[str, int]]\" cannot be assigned to parameter \"_dict\" of type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\" in function \"from_dict\"\n  Type \"tuple[tuple[str, int], tuple[str, int]]\" is not assignable to type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n    \"tuple[tuple[str, int], tuple[str, int]]\" is not assignable to \"Iterable[tuple[str, str | Iterable[str]]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"tuple[str, int]\" is not a subtype of \"tuple[str, str | Iterable[str]]\"\n        \"tuple[str, int]\" is not assignable to \"tuple[str, str | Iterable[str]]\"\n          Tuple entry 2 is incorrect type\n    \"tuple[tuple[str, int], tuple[str, int]]\" is incompatible with protocol \"SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n      \"keys\" is not present\n        \"__getitem__\" is an incompatible type\n  ...",
+          "range": {
+            "start": {
+              "line": 279,
+              "character": 36
+            },
+            "end": {
+              "line": 279,
+              "character": 62
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"dict[str, str | bool]\" cannot be assigned to parameter \"_dict\" of type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\" in function \"from_dict\"\n  Type \"dict[str, str | bool]\" is not assignable to type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n    \"dict[str, str | bool]\" is not assignable to \"Iterable[tuple[str, str | Iterable[str]]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"str\" is not a subtype of \"tuple[str, str | Iterable[str]]\"\n        \"str\" is not assignable to \"tuple[str, str | Iterable[str]]\"\n    \"dict[str, str | bool]\" is incompatible with protocol \"SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n      \"__getitem__\" is an incompatible type\n        Type \"(key: str, /) -> (str | bool)\" is not assignable to type \"(key: _KT@SupportsKeysAndGetItem, /) -> _VT_co@SupportsKeysAndGetItem\"\n          Function return type \"str | bool\" is incompatible with type \"_VT_co@SupportsKeysAndGetItem\"",
+          "range": {
+            "start": {
+              "line": 309,
+              "character": 40
+            },
+            "end": {
+              "line": 309,
+              "character": 66
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1589,
+              "character": 66
+            },
+            "end": {
+              "line": 1589,
+              "character": 83
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1640,
+              "character": 30
+            },
+            "end": {
+              "line": 1640,
+              "character": 47
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1684,
+              "character": 30
+            },
+            "end": {
+              "line": 1684,
+              "character": 52
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "1276": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "bcdd89225": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bcdd89225\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\streamlit",
+        "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\streamlit",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 12,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.307
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Import \"parameterized\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 5
+            },
+            "end": {
+              "line": 19,
+              "character": 18
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[1]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"Literal[1]\" is not assignable to type \"str | Iterable[str]\"\n    \"Literal[1]\" is not assignable to \"str\"\n    \"Literal[1]\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 77,
+              "character": 8
+            },
+            "end": {
+              "line": 77,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"float\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"float\" is not assignable to type \"str | Iterable[str]\"\n    \"float\" is not assignable to \"str\"\n    \"float\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 8
+            },
+            "end": {
+              "line": 83,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[Literal[1], Literal[2], Literal[3]]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to type \"str | Iterable[str]\"\n    \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to \"str\"\n    \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Literal[1, 2, 3]\" is not a subtype of \"str\"\n        Type \"Literal[1, 2, 3]\" is not assignable to type \"str\"\n          \"Literal[1]\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 109,
+              "character": 8
+            },
+            "end": {
+              "line": 109,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[int]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"set[int]\" is not assignable to type \"str | Iterable[str]\"\n    \"set[int]\" is not assignable to \"str\"\n    \"set[int]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"int\" is not a subtype of \"str\"\n        \"int\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 115,
+              "character": 8
+            },
+            "end": {
+              "line": 115,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[True]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"Literal[True]\" is not assignable to type \"str | Iterable[str]\"\n    \"Literal[True]\" is not assignable to \"str\"\n    \"Literal[True]\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 132,
+              "character": 12
+            },
+            "end": {
+              "line": 132,
+              "character": 38
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"list[str | int | float]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"list[str | int | float]\" is not assignable to type \"str | Iterable[str]\"\n    \"list[str | int | float]\" is not assignable to \"str\"\n    \"list[str | int | float]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"str | int | float\" is not a subtype of \"str\"\n        Type \"str | int | float\" is not assignable to type \"str\"\n          \"float\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 225,
+              "character": 8
+            },
+            "end": {
+              "line": 225,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" cannot be assigned to parameter \"_dict\" of type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\" in function \"from_dict\"\n  Type \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" is not assignable to type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n    \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" is not assignable to \"Iterable[tuple[str, str | Iterable[str]]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"tuple[str, int]\" is not a subtype of \"tuple[str, str | Iterable[str]]\"\n        \"tuple[str, int]\" is not assignable to \"tuple[str, str | Iterable[str]]\"\n          Tuple entry 2 is incorrect type\n    \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" is incompatible with protocol \"SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n      \"keys\" is not present\n        \"__getitem__\" is an incompatible type\n  ...",
+          "range": {
+            "start": {
+              "line": 279,
+              "character": 36
+            },
+            "end": {
+              "line": 279,
+              "character": 62
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"dict[str, str | bool]\" cannot be assigned to parameter \"_dict\" of type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\" in function \"from_dict\"\n  Type \"dict[str, str | bool]\" is not assignable to type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n    \"dict[str, str | bool]\" is not assignable to \"Iterable[tuple[str, str | Iterable[str]]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"str\" is not a subtype of \"tuple[str, str | Iterable[str]]\"\n        \"str\" is not assignable to \"tuple[str, str | Iterable[str]]\"\n    \"dict[str, str | bool]\" is incompatible with protocol \"SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n      \"__getitem__\" is an incompatible type\n        Type \"(key: str, /) -> (str | bool)\" is not assignable to type \"(key: _KT@SupportsKeysAndGetItem, /) -> _VT_co@SupportsKeysAndGetItem\"\n          Function return type \"str | bool\" is incompatible with type \"_VT_co@SupportsKeysAndGetItem\"",
+          "range": {
+            "start": {
+              "line": 309,
+              "character": 40
+            },
+            "end": {
+              "line": 309,
+              "character": 66
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1589,
+              "character": 66
+            },
+            "end": {
+              "line": 1589,
+              "character": 83
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1640,
+              "character": 30
+            },
+            "end": {
+              "line": 1640,
+              "character": 47
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1684,
+              "character": 30
+            },
+            "end": {
+              "line": 1684,
+              "character": 52
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "1276": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "3c6d80ab9": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\3c6d80ab9\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\streamlit",
+        "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\streamlit",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 12,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.321
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Import \"parameterized\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 5
+            },
+            "end": {
+              "line": 19,
+              "character": 18
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[1]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"Literal[1]\" is not assignable to type \"str | Iterable[str]\"\n    \"Literal[1]\" is not assignable to \"str\"\n    \"Literal[1]\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 77,
+              "character": 8
+            },
+            "end": {
+              "line": 77,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"float\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"float\" is not assignable to type \"str | Iterable[str]\"\n    \"float\" is not assignable to \"str\"\n    \"float\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 8
+            },
+            "end": {
+              "line": 83,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[Literal[1], Literal[2], Literal[3]]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to type \"str | Iterable[str]\"\n    \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to \"str\"\n    \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Literal[1, 2, 3]\" is not a subtype of \"str\"\n        Type \"Literal[1, 2, 3]\" is not assignable to type \"str\"\n          \"Literal[1]\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 109,
+              "character": 8
+            },
+            "end": {
+              "line": 109,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[int]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"set[int]\" is not assignable to type \"str | Iterable[str]\"\n    \"set[int]\" is not assignable to \"str\"\n    \"set[int]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"int\" is not a subtype of \"str\"\n        \"int\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 115,
+              "character": 8
+            },
+            "end": {
+              "line": 115,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[True]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"Literal[True]\" is not assignable to type \"str | Iterable[str]\"\n    \"Literal[True]\" is not assignable to \"str\"\n    \"Literal[True]\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 132,
+              "character": 12
+            },
+            "end": {
+              "line": 132,
+              "character": 38
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"list[str | int | float]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"list[str | int | float]\" is not assignable to type \"str | Iterable[str]\"\n    \"list[str | int | float]\" is not assignable to \"str\"\n    \"list[str | int | float]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"str | int | float\" is not a subtype of \"str\"\n        Type \"str | int | float\" is not assignable to type \"str\"\n          \"float\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 225,
+              "character": 8
+            },
+            "end": {
+              "line": 225,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" cannot be assigned to parameter \"_dict\" of type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\" in function \"from_dict\"\n  Type \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" is not assignable to type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n    \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" is not assignable to \"Iterable[tuple[str, str | Iterable[str]]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"tuple[str, int]\" is not a subtype of \"tuple[str, str | Iterable[str]]\"\n        \"tuple[str, int]\" is not assignable to \"tuple[str, str | Iterable[str]]\"\n          Tuple entry 2 is incorrect type\n    \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" is incompatible with protocol \"SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n      \"keys\" is not present\n        \"__getitem__\" is an incompatible type\n  ...",
+          "range": {
+            "start": {
+              "line": 279,
+              "character": 36
+            },
+            "end": {
+              "line": 279,
+              "character": 62
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"dict[str, str | bool]\" cannot be assigned to parameter \"_dict\" of type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\" in function \"from_dict\"\n  Type \"dict[str, str | bool]\" is not assignable to type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n    \"dict[str, str | bool]\" is not assignable to \"Iterable[tuple[str, str | Iterable[str]]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"str\" is not a subtype of \"tuple[str, str | Iterable[str]]\"\n        \"str\" is not assignable to \"tuple[str, str | Iterable[str]]\"\n    \"dict[str, str | bool]\" is incompatible with protocol \"SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"(key: str, /) -> (str | bool)\" is not assignable to type \"(key: str, /) -> (str | Iterable[str])\"",
+          "range": {
+            "start": {
+              "line": 309,
+              "character": 40
+            },
+            "end": {
+              "line": 309,
+              "character": 66
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1589,
+              "character": 66
+            },
+            "end": {
+              "line": 1589,
+              "character": 83
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1640,
+              "character": 30
+            },
+            "end": {
+              "line": 1640,
+              "character": 47
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1684,
+              "character": 30
+            },
+            "end": {
+              "line": 1684,
+              "character": 52
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "1276": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\streamlit",
+        "Q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\streamlit",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 12,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.386
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Import \"parameterized\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 19,
+              "character": 5
+            },
+            "end": {
+              "line": 19,
+              "character": 18
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[1]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"Literal[1]\" is not assignable to type \"str | Iterable[str]\"\n    \"Literal[1]\" is not assignable to \"str\"\n    \"Literal[1]\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 77,
+              "character": 8
+            },
+            "end": {
+              "line": 77,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"float\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"float\" is not assignable to type \"str | Iterable[str]\"\n    \"float\" is not assignable to \"str\"\n    \"float\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 8
+            },
+            "end": {
+              "line": 83,
+              "character": 34
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[Literal[1], Literal[2], Literal[3]]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to type \"str | Iterable[str]\"\n    \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to \"str\"\n    \"tuple[Literal[1], Literal[2], Literal[3]]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"Literal[1, 2, 3]\" is not a subtype of \"str\"\n        Type \"Literal[1, 2, 3]\" is not assignable to type \"str\"\n          \"Literal[1]\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 109,
+              "character": 8
+            },
+            "end": {
+              "line": 109,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[int]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"set[int]\" is not assignable to type \"str | Iterable[str]\"\n    \"set[int]\" is not assignable to \"str\"\n    \"set[int]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"int\" is not a subtype of \"str\"\n        \"int\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 115,
+              "character": 8
+            },
+            "end": {
+              "line": 115,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal[True]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"Literal[True]\" is not assignable to type \"str | Iterable[str]\"\n    \"Literal[True]\" is not assignable to \"str\"\n    \"Literal[True]\" is incompatible with protocol \"Iterable[str]\"\n      \"__iter__\" is not present",
+          "range": {
+            "start": {
+              "line": 132,
+              "character": 12
+            },
+            "end": {
+              "line": 132,
+              "character": 38
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"list[str | int | float]\" cannot be assigned to parameter \"value\" of type \"str | Iterable[str]\" in function \"__setitem__\"\n  Type \"list[str | int | float]\" is not assignable to type \"str | Iterable[str]\"\n    \"list[str | int | float]\" is not assignable to \"str\"\n    \"list[str | int | float]\" is not assignable to \"Iterable[str]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"str | int | float\" is not a subtype of \"str\"\n        Type \"str | int | float\" is not assignable to type \"str\"\n          \"float\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 225,
+              "character": 8
+            },
+            "end": {
+              "line": 225,
+              "character": 33
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" cannot be assigned to parameter \"_dict\" of type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\" in function \"from_dict\"\n  Type \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" is not assignable to type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n    \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" is not assignable to \"Iterable[tuple[str, str | Iterable[str]]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"tuple[str, int]\" is not a subtype of \"tuple[str, str | Iterable[str]]\"\n        \"tuple[str, int]\" is not assignable to \"tuple[str, str | Iterable[str]]\"\n          Tuple entry 2 is incorrect type\n    \"tuple[tuple[Literal['key1'], Literal[5]], tuple[Literal['key2'], Literal[6]]]\" is incompatible with protocol \"SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n      \"keys\" is not present\n        \"__getitem__\" is an incompatible type\n  ...",
+          "range": {
+            "start": {
+              "line": 279,
+              "character": 36
+            },
+            "end": {
+              "line": 279,
+              "character": 62
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"dict[str, str | bool]\" cannot be assigned to parameter \"_dict\" of type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\" in function \"from_dict\"\n  Type \"dict[str, str | bool]\" is not assignable to type \"Iterable[tuple[str, str | Iterable[str]]] | SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n    \"dict[str, str | bool]\" is not assignable to \"Iterable[tuple[str, str | Iterable[str]]]\"\n      Type parameter \"_T_co@Iterable\" is covariant, but \"str\" is not a subtype of \"tuple[str, str | Iterable[str]]\"\n        \"str\" is not assignable to \"tuple[str, str | Iterable[str]]\"\n    \"dict[str, str | bool]\" is incompatible with protocol \"SupportsKeysAndGetItem[str, str | Iterable[str]]\"\n      \"__getitem__\" is an incompatible type\n      Type \"(key: str, /) -> (str | bool)\" is not assignable to type \"(key: str, /) -> (str | Iterable[str])\"",
+          "range": {
+            "start": {
+              "line": 309,
+              "character": 40
+            },
+            "end": {
+              "line": 309,
+              "character": 66
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1589,
+              "character": 66
+            },
+            "end": {
+              "line": 1589,
+              "character": 83
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1640,
+              "character": 30
+            },
+            "end": {
+              "line": 1640,
+              "character": 47
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\streamlit\\lib\\tests\\streamlit\\runtime\\state\\query_params_test.py",
+          "severity": "error",
+          "message": "Argument of type \"set[str]\" cannot be assigned to parameter \"active_widget_ids\" of type \"frozenset[str]\" in function \"remove_stale_bindings\"\n  \"set[str]\" is not assignable to \"frozenset[str]\"",
+          "range": {
+            "start": {
+              "line": 1684,
+              "character": 30
+            },
+            "end": {
+              "line": 1684,
+              "character": 52
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "1276": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    }
+  },
+  "parent_to_change": {
+    "removed": 1,
+    "added": 1
+  }
+}

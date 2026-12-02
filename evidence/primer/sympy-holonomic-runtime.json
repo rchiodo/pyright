@@ -1,0 +1,116 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\holonomic\\tests\\test_holonomic.py": "c1894e8ca0b2cab856a77fb53c0fa5636fe3ebf94c1b11cda03d9841f4f22edd",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\holonomic\\holonomic.py": "53506843cd196343ea1778d42d9cbd7b39e5876ba6674fdf1e4914348aba959f",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\hyperexpand.py": "21c7a50c807c19e34037c6dc71b1e47d6d0da3deb6a81b468863cbc94281ada5"
+  },
+  "original_tests": {
+    "test_to_expr": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 5.235,
+      "instrumented": "passed",
+      "instrumented_seconds": 2.313
+    },
+    "test_to_meijerg": {
+      "uninstrumented": "passed",
+      "uninstrumented_seconds": 10.158,
+      "instrumented": "passed",
+      "instrumented_seconds": 7.397
+    }
+  },
+  "subtractions": [
+    {
+      "line": 627,
+      "left": {
+        "type": "sympy.core.add.Add",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "8*x**2 + 12*x + 1"
+      },
+      "right": {
+        "type": "sympy.core.add.Add",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "8*x**2 + 12*x + 1"
+      },
+      "result": {
+        "type": "sympy.core.numbers.Zero",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "0"
+      }
+    },
+    {
+      "line": 748,
+      "left": {
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "(x - 2)/(2*(1 - x)*(x - 1))"
+      },
+      "right": {
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "(x - 2)/((1 - x)*(2*x - 2))"
+      },
+      "result": {
+        "type": "sympy.core.add.Add",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "(x - 2)/(2*(1 - x)*(x - 1)) - (x - 2)/((1 - x)*(2*x - 2))"
+      }
+    },
+    {
+      "line": 754,
+      "left": {
+        "type": "sympy.core.add.Add",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "8*x**2 + 12*x + 1"
+      },
+      "right": {
+        "type": "sympy.core.add.Add",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "8*x**2 + 12*x + 1"
+      },
+      "result": {
+        "type": "sympy.core.numbers.Zero",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "0"
+      }
+    },
+    {
+      "line": 756,
+      "left": {
+        "type": "sympy.core.add.Add",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "8*x**2 + 12*x + 1"
+      },
+      "right": {
+        "type": "sympy.core.add.Add",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "8*x**2 + 12*x + 1"
+      },
+      "result": {
+        "type": "sympy.core.numbers.Zero",
+        "is_basic": true,
+        "is_expr": true,
+        "value": "0"
+      }
+    }
+  ],
+  "plain_basic_control": "unsupported operand type(s) for -: 'Basic' and 'Basic'",
+  "limitations": [
+    "The pinned SymPy checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test functions are called directly, not through the whole pytest suite.",
+    "Expr.__sub__ is wrapped in memory only for the instrumented run; the wrapper calls the original implementation and does not reevaluate the operands.",
+    "The plain Basic control is constructed; it does not demonstrate that either original fixed test fixture produces a plain Basic operand.",
+    "The evidence concerns these fixed test expressions, not all inputs to the holonomic or hyperexpand APIs."
+  ]
+}

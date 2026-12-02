@@ -1,0 +1,101 @@
+{
+  "lie-group": {
+    "expected_ids": [
+      2602
+    ],
+    "precision_regression_ids": [
+      2598,
+      2605,
+      2617,
+      2624,
+      2638,
+      2651,
+      2659
+    ],
+    "undetermined_ids": [
+      2637,
+      2658
+    ],
+    "cross_rule_pair": {
+      "index_id": 2602,
+      "operator_id": 2605
+    },
+    "first_line_deltas": {
+      "expected": {
+        "added": 1,
+        "removed": 1
+      },
+      "precision_regression": {
+        "added": 6,
+        "removed": 7
+      },
+      "undetermined": {
+        "added": 0,
+        "removed": 2
+      },
+      "all": {
+        "added": 7,
+        "removed": 10
+      }
+    },
+    "runtime_event_counts": {
+      "468": 1,
+      "679": 1,
+      "880": 2,
+      "881": 2,
+      "885": 1,
+      "454": 1,
+      "104": 1
+    }
+  },
+  "single-ode": {
+    "expected_ids": [
+      2691
+    ],
+    "precision_regression_ids": [
+      2694,
+      2701,
+      2715,
+      2718
+    ],
+    "undetermined_ids": [
+      2714,
+      2717
+    ],
+    "cross_rule_pair": {
+      "index_id": 2691,
+      "operator_id": 2694
+    },
+    "first_line_deltas": {
+      "expected": {
+        "added": 1,
+        "removed": 1
+      },
+      "precision_regression": {
+        "added": 3,
+        "removed": 4
+      },
+      "undetermined": {
+        "added": 0,
+        "removed": 2
+      },
+      "all": {
+        "added": 4,
+        "removed": 7
+      }
+    },
+    "runtime_event_counts": {
+      "1277": 4,
+      "1279": 8,
+      "1650": 4,
+      "1523": 5
+    }
+  },
+  "limitations": [
+    "The paired Expr indexing complaints are false for the pinned project implementations; the apparent new operator warnings are continuations of the paired old operator warnings.",
+    "The operator-message regressions are lost inferred precision, not new top-level diagnostics. Selected ordinary ODE runtime values are Expr or int and the existing warnings can be false.",
+    "The removed operator/attribute warnings remain undetermined because selected successes do not establish every admitted ODE path; direct Basic controls are outside the documented expression input.",
+    "The false-negative expression/dictionary consumers demonstrate the shared inference loss but are not additional primer records or evidence that unusual Basic reaches a valid ODE.",
+    "External overrides of the separable match method are not covered."
+  ]
+}

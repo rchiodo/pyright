@@ -1,0 +1,1341 @@
+{
+  "ids": [
+    854,
+    855,
+    856,
+    857,
+    858,
+    867
+  ],
+  "fixture_status": " M pyproject.toml\n",
+  "versions": {
+    "a28cce407": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            6,
+            6,
+            6,
+            49,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.custom_job\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            7,
+            6,
+            7,
+            48,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.job_state\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            75,
+            16,
+            75,
+            48,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/maximum_run_time_hours']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/maximum_run_time_hours']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            76,
+            16,
+            76,
+            43,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            103,
+            16,
+            103,
+            70,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/container_spec/image_uri']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/container_spec/image_uri']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            104,
+            16,
+            104,
+            55,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/disk_spec']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/disk_spec']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            105,
+            16,
+            105,
+            71,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/machine_spec/machine_type']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/machine_spec/machine_type']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            65,
+            17,
+            65,
+            31,
+            "error",
+            "reportTypedDictNotRequiredAccess",
+            "Could not access item in TypedDict\n  \"upload\" is not a required key in \"BundleLauncherOverride\", so access may result in runtime exception\n  \"execution\" is not a required key in \"BundleLauncherOverride\", so access may result in runtime exception"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            81,
+            12,
+            81,
+            61,
+            "error",
+            "reportReturnType",
+            "Type \"BundleLauncher | None\" is not assignable to return type \"list[str] | None\"\n  Type \"BundleLauncher | None\" is not assignable to type \"list[str] | None\"\n    Type \"BundleLauncherOverride\" is not assignable to type \"list[str] | None\"\n      \"BundleLauncherOverride\" is not assignable to \"list[str]\"\n      \"BundleLauncherOverride\" is not assignable to \"None\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\mkdocs_weak_property_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\",{\"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\prefect\\\\src\\\\integrations\\\\prefect-gcp\\\\tests\\\\test_vertex_worker.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\prefect-typed-dict\\\\vertex-overlay.py\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\prefect\\\\src\\\\prefect\\\\_internal\\\\launchers.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\prefect-typed-dict\\\\launchers-overlay.py\"})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            6,
+            6,
+            6,
+            49,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.custom_job\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            7,
+            6,
+            7,
+            48,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.job_state\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            89,
+            72,
+            96,
+            "information",
+            null,
+            "Type of \"errs[0]\" is \"ErrorDetails\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            111,
+            72,
+            114,
+            "information",
+            null,
+            "Type of \"msg\" is \"Any | None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            129,
+            72,
+            134,
+            "information",
+            null,
+            "Type of \"type_\" is \"Any | None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            75,
+            16,
+            75,
+            48,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/maximum_run_time_hours']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/maximum_run_time_hours']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            76,
+            16,
+            76,
+            43,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            89,
+            100,
+            96,
+            "information",
+            null,
+            "Type of \"errs[0]\" is \"ErrorDetails\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            111,
+            100,
+            114,
+            "information",
+            null,
+            "Type of \"msg\" is \"Any | None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            129,
+            100,
+            134,
+            "information",
+            null,
+            "Type of \"type_\" is \"Any | None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            103,
+            16,
+            103,
+            70,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/container_spec/image_uri']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/container_spec/image_uri']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            104,
+            16,
+            104,
+            55,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/disk_spec']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/disk_spec']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            105,
+            16,
+            105,
+            71,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/machine_spec/machine_type']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/machine_spec/machine_type']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            65,
+            17,
+            65,
+            31,
+            "error",
+            "reportTypedDictNotRequiredAccess",
+            "Could not access item in TypedDict\n  \"upload\" is not a required key in \"BundleLauncherOverride\", so access may result in runtime exception\n  \"execution\" is not a required key in \"BundleLauncherOverride\", so access may result in runtime exception"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            50,
+            80,
+            54,
+            "information",
+            null,
+            "Type of \"side\" is \"Literal['upload', 'execution']\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            69,
+            80,
+            79,
+            "information",
+            null,
+            "Type of \"normalized\" is \"BundleLauncherOverride\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            94,
+            80,
+            102,
+            "information",
+            null,
+            "Type of \"launcher\" is \"list[str] | BundleLauncherOverride | None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            81,
+            12,
+            81,
+            61,
+            "error",
+            "reportReturnType",
+            "Type \"BundleLauncher | None\" is not assignable to return type \"list[str] | None\"\n  Type \"BundleLauncher | None\" is not assignable to type \"list[str] | None\"\n    Type \"BundleLauncherOverride\" is not assignable to type \"list[str] | None\"\n      \"BundleLauncherOverride\" is not assignable to \"list[str]\"\n      \"BundleLauncherOverride\" is not assignable to \"None\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect-typed-dict\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            11,
+            21,
+            11,
+            26,
+            "information",
+            null,
+            "Type of \"value\" is \"Any | None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            17,
+            21,
+            17,
+            26,
+            "information",
+            null,
+            "Type of \"value\" is \"Any | None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            18,
+            15,
+            18,
+            20,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"upper\" is not a known attribute of \"None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            25,
+            17,
+            25,
+            22,
+            "information",
+            null,
+            "Type of \"value\" is \"Any | None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            32,
+            12,
+            32,
+            30,
+            "error",
+            "reportReturnType",
+            "Type \"Any | None\" is not assignable to return type \"list[str]\"\n  Type \"Any | None\" is not assignable to type \"list[str]\"\n    \"None\" is not assignable to \"list[str]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            38,
+            44,
+            38,
+            48,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"str\" cannot be assigned to parameter \"side\" of type \"BundleLauncherSide\" in function \"get_launcher_for_side\"\n  Type \"str\" is not assignable to type \"BundleLauncherSide\"\n    \"str\" is not assignable to type \"Literal['upload']\"\n    \"str\" is not assignable to type \"Literal['execution']\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            42,
+            24,
+            42,
+            25,
+            "error",
+            "reportReturnType",
+            "Type \"dict[str, list[int]]\" is not assignable to return type \"BundleLauncherOverride\"\n  \"Literal[1]\" is not assignable to \"str\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      }
+    },
+    "56b24ee73": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\56b24ee73\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\56b24ee73\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            6,
+            6,
+            6,
+            49,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.custom_job\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            7,
+            6,
+            7,
+            48,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.job_state\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            75,
+            16,
+            75,
+            48,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/maximum_run_time_hours']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/maximum_run_time_hours']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            76,
+            16,
+            76,
+            43,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            103,
+            16,
+            103,
+            70,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/container_spec/image_uri']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/container_spec/image_uri']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            104,
+            16,
+            104,
+            55,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/disk_spec']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/disk_spec']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            105,
+            16,
+            105,
+            71,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/machine_spec/machine_type']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/machine_spec/machine_type']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            81,
+            12,
+            81,
+            61,
+            "error",
+            "reportReturnType",
+            "Type \"BundleLauncher | None\" is not assignable to return type \"list[str] | None\"\n  Type \"BundleLauncher | None\" is not assignable to type \"list[str] | None\"\n    Type \"BundleLauncherOverride\" is not assignable to type \"list[str] | None\"\n      \"BundleLauncherOverride\" is not assignable to \"list[str]\"\n      \"BundleLauncherOverride\" is not assignable to \"None\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\mkdocs_weak_property_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\56b24ee73\",{\"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\prefect\\\\src\\\\integrations\\\\prefect-gcp\\\\tests\\\\test_vertex_worker.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\prefect-typed-dict\\\\vertex-overlay.py\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\prefect\\\\src\\\\prefect\\\\_internal\\\\launchers.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\prefect-typed-dict\\\\launchers-overlay.py\"})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\56b24ee73\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            6,
+            6,
+            6,
+            49,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.custom_job\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            7,
+            6,
+            7,
+            48,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.job_state\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            89,
+            72,
+            96,
+            "information",
+            null,
+            "Type of \"errs[0]\" is \"ErrorDetails\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            111,
+            72,
+            114,
+            "information",
+            null,
+            "Type of \"msg\" is \"Any | None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            129,
+            72,
+            134,
+            "information",
+            null,
+            "Type of \"type_\" is \"Any | None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            75,
+            16,
+            75,
+            48,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/maximum_run_time_hours']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/maximum_run_time_hours']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            76,
+            16,
+            76,
+            43,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            89,
+            100,
+            96,
+            "information",
+            null,
+            "Type of \"errs[0]\" is \"ErrorDetails\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            111,
+            100,
+            114,
+            "information",
+            null,
+            "Type of \"msg\" is \"Any | None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            129,
+            100,
+            134,
+            "information",
+            null,
+            "Type of \"type_\" is \"Any | None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            103,
+            16,
+            103,
+            70,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/container_spec/image_uri']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/container_spec/image_uri']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            104,
+            16,
+            104,
+            55,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/disk_spec']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/disk_spec']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            105,
+            16,
+            105,
+            71,
+            "error",
+            "reportOperatorIssue",
+            "Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/machine_spec/machine_type']\" and \"Any | None\"\n  Operator \"in\" not supported for types \"Literal['/worker_pool_specs/0/machine_spec/machine_type']\" and \"None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            50,
+            80,
+            54,
+            "information",
+            null,
+            "Type of \"side\" is \"Literal['upload', 'execution']\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            69,
+            80,
+            79,
+            "information",
+            null,
+            "Type of \"normalized\" is \"BundleLauncherOverride\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            94,
+            80,
+            102,
+            "information",
+            null,
+            "Type of \"launcher\" is \"list[str] | BundleLauncherOverride | None\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            81,
+            12,
+            81,
+            61,
+            "error",
+            "reportReturnType",
+            "Type \"BundleLauncher | None\" is not assignable to return type \"list[str] | None\"\n  Type \"BundleLauncher | None\" is not assignable to type \"list[str] | None\"\n    Type \"BundleLauncherOverride\" is not assignable to type \"list[str] | None\"\n      \"BundleLauncherOverride\" is not assignable to \"list[str]\"\n      \"BundleLauncherOverride\" is not assignable to \"None\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\56b24ee73\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\56b24ee73\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect-typed-dict\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            11,
+            21,
+            11,
+            26,
+            "information",
+            null,
+            "Type of \"value\" is \"Any | None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            17,
+            21,
+            17,
+            26,
+            "information",
+            null,
+            "Type of \"value\" is \"Any | None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            18,
+            15,
+            18,
+            20,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"upper\" is not a known attribute of \"None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            25,
+            17,
+            25,
+            22,
+            "information",
+            null,
+            "Type of \"value\" is \"Any | None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            32,
+            12,
+            32,
+            30,
+            "error",
+            "reportReturnType",
+            "Type \"Any | None\" is not assignable to return type \"list[str]\"\n  Type \"Any | None\" is not assignable to type \"list[str]\"\n    \"None\" is not assignable to \"list[str]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            38,
+            44,
+            38,
+            48,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"str\" cannot be assigned to parameter \"side\" of type \"BundleLauncherSide\" in function \"get_launcher_for_side\"\n  Type \"str\" is not assignable to type \"BundleLauncherSide\"\n    \"str\" is not assignable to type \"Literal['upload']\"\n    \"str\" is not assignable to type \"Literal['execution']\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            42,
+            24,
+            42,
+            25,
+            "error",
+            "reportReturnType",
+            "Type \"dict[str, list[int]]\" is not assignable to return type \"BundleLauncherOverride\"\n  \"Literal[1]\" is not assignable to \"str\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      }
+    },
+    "0da192340": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\0da192340\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\0da192340\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            6,
+            6,
+            6,
+            49,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.custom_job\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            7,
+            6,
+            7,
+            48,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.job_state\" could not be resolved"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\mkdocs_weak_property_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\0da192340\",{\"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\prefect\\\\src\\\\integrations\\\\prefect-gcp\\\\tests\\\\test_vertex_worker.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\prefect-typed-dict\\\\vertex-overlay.py\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\prefect\\\\src\\\\prefect\\\\_internal\\\\launchers.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\prefect-typed-dict\\\\launchers-overlay.py\"})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\0da192340\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            6,
+            6,
+            6,
+            49,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.custom_job\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            7,
+            6,
+            7,
+            48,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.job_state\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            89,
+            72,
+            96,
+            "information",
+            null,
+            "Type of \"errs[0]\" is \"ErrorDetails\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            111,
+            72,
+            114,
+            "information",
+            null,
+            "Type of \"msg\" is \"tuple[int | str, ...] | str\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            129,
+            72,
+            134,
+            "information",
+            null,
+            "Type of \"type_\" is \"tuple[int | str, ...] | str\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            89,
+            100,
+            96,
+            "information",
+            null,
+            "Type of \"errs[0]\" is \"ErrorDetails\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            111,
+            100,
+            114,
+            "information",
+            null,
+            "Type of \"msg\" is \"tuple[int | str, ...] | str\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            129,
+            100,
+            134,
+            "information",
+            null,
+            "Type of \"type_\" is \"tuple[int | str, ...] | str\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            50,
+            80,
+            54,
+            "information",
+            null,
+            "Type of \"side\" is \"Literal['upload', 'execution']\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            69,
+            80,
+            79,
+            "information",
+            null,
+            "Type of \"normalized\" is \"BundleLauncherOverride\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            94,
+            80,
+            102,
+            "information",
+            null,
+            "Type of \"launcher\" is \"list[str] | None\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\0da192340\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\0da192340\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect-typed-dict\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            11,
+            21,
+            11,
+            26,
+            "information",
+            null,
+            "Type of \"value\" is \"tuple[int | str, ...] | str\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            17,
+            21,
+            17,
+            26,
+            "information",
+            null,
+            "Type of \"value\" is \"str | dict[str, Any] | None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            18,
+            15,
+            18,
+            20,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"upper\" for class \"dict[str, Any]\"\n  Attribute \"upper\" is unknown"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            18,
+            15,
+            18,
+            20,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"upper\" is not a known attribute of \"None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            25,
+            17,
+            25,
+            22,
+            "information",
+            null,
+            "Type of \"value\" is \"list[str] | None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            32,
+            12,
+            32,
+            30,
+            "error",
+            "reportReturnType",
+            "Type \"list[str] | None\" is not assignable to return type \"list[str]\"\n  Type \"list[str] | None\" is not assignable to type \"list[str]\"\n    \"None\" is not assignable to \"list[str]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            38,
+            44,
+            38,
+            48,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"str\" cannot be assigned to parameter \"side\" of type \"BundleLauncherSide\" in function \"get_launcher_for_side\"\n  Type \"str\" is not assignable to type \"BundleLauncherSide\"\n    \"str\" is not assignable to type \"Literal['upload']\"\n    \"str\" is not assignable to type \"Literal['execution']\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            42,
+            24,
+            42,
+            25,
+            "error",
+            "reportReturnType",
+            "Type \"dict[str, list[int]]\" is not assignable to return type \"BundleLauncherOverride\"\n  \"Literal[1]\" is not assignable to \"str\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      }
+    },
+    "2981f9f1c": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            6,
+            6,
+            6,
+            49,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.custom_job\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            7,
+            6,
+            7,
+            48,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.job_state\" could not be resolved"
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\mkdocs_weak_property_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\",{\"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\prefect\\\\src\\\\integrations\\\\prefect-gcp\\\\tests\\\\test_vertex_worker.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\prefect-typed-dict\\\\vertex-overlay.py\", \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\prefect\\\\src\\\\prefect\\\\_internal\\\\launchers.py\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\prefect-typed-dict\\\\launchers-overlay.py\"})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+          "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            6,
+            6,
+            6,
+            49,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.custom_job\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            7,
+            6,
+            7,
+            48,
+            "error",
+            "reportMissingImports",
+            "Import \"google.cloud.aiplatform_v1.types.job_state\" could not be resolved"
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            89,
+            72,
+            96,
+            "information",
+            null,
+            "Type of \"errs[0]\" is \"ErrorDetails\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            111,
+            72,
+            114,
+            "information",
+            null,
+            "Type of \"msg\" is \"tuple[int | str, ...] | str\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            72,
+            129,
+            72,
+            134,
+            "information",
+            null,
+            "Type of \"type_\" is \"tuple[int | str, ...] | str\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            89,
+            100,
+            96,
+            "information",
+            null,
+            "Type of \"errs[0]\" is \"ErrorDetails\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            111,
+            100,
+            114,
+            "information",
+            null,
+            "Type of \"msg\" is \"tuple[int | str, ...] | str\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\integrations\\prefect-gcp\\tests\\test_vertex_worker.py",
+            100,
+            129,
+            100,
+            134,
+            "information",
+            null,
+            "Type of \"type_\" is \"tuple[int | str, ...] | str\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            50,
+            80,
+            54,
+            "information",
+            null,
+            "Type of \"side\" is \"Literal['upload', 'execution']\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            69,
+            80,
+            79,
+            "information",
+            null,
+            "Type of \"normalized\" is \"BundleLauncherOverride\""
+          ],
+          [
+            "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\launchers.py",
+            80,
+            94,
+            80,
+            102,
+            "information",
+            null,
+            "Type of \"launcher\" is \"list[str] | None\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      },
+      "probe": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect-typed-dict\\probe-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "exit": 1,
+        "diagnostics": [
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            11,
+            21,
+            11,
+            26,
+            "information",
+            null,
+            "Type of \"value\" is \"tuple[int | str, ...] | str\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            17,
+            21,
+            17,
+            26,
+            "information",
+            null,
+            "Type of \"value\" is \"str | dict[str, Any] | None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            18,
+            15,
+            18,
+            20,
+            "error",
+            "reportAttributeAccessIssue",
+            "Cannot access attribute \"upper\" for class \"dict[str, Any]\"\n  Attribute \"upper\" is unknown"
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            18,
+            15,
+            18,
+            20,
+            "error",
+            "reportOptionalMemberAccess",
+            "\"upper\" is not a known attribute of \"None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            25,
+            17,
+            25,
+            22,
+            "information",
+            null,
+            "Type of \"value\" is \"list[str] | None\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            32,
+            12,
+            32,
+            30,
+            "error",
+            "reportReturnType",
+            "Type \"list[str] | None\" is not assignable to return type \"list[str]\"\n  Type \"list[str] | None\" is not assignable to type \"list[str]\"\n    \"None\" is not assignable to \"list[str]\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            38,
+            44,
+            38,
+            48,
+            "error",
+            "reportArgumentType",
+            "Argument of type \"str\" cannot be assigned to parameter \"side\" of type \"BundleLauncherSide\" in function \"get_launcher_for_side\"\n  Type \"str\" is not assignable to type \"BundleLauncherSide\"\n    \"str\" is not assignable to type \"Literal['upload']\"\n    \"str\" is not assignable to type \"Literal['execution']\""
+          ],
+          [
+            "c:\\users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_typed_dict_probe.py",
+            42,
+            24,
+            42,
+            25,
+            "error",
+            "reportReturnType",
+            "Type \"dict[str, list[int]]\" is not assignable to return type \"BundleLauncherOverride\"\n  \"Literal[1]\" is not assignable to \"str\""
+          ]
+        ],
+        "matches_coordinator_complete_multiset": true
+      }
+    }
+  },
+  "all_original_files_match_cached_sweeps": true,
+  "all_overlays_preserve_original_diagnostics": true,
+  "parent_commit_delta_exactly_six_removals": true,
+  "preexisting_pyproject_modification_preserved": true
+}

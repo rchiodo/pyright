@@ -1,0 +1,66 @@
+{
+  "mode": "urllib3",
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_urllib3_venv\\Scripts\\python.exe",
+  "command": [
+    "Q:\\src\\primer-cmp\\base\\projects\\_urllib3_venv\\Scripts\\python.exe",
+    "-B",
+    "-c",
+    "import runpy;runpy.run_path('C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\iobase_remaining_runtime.py',run_name='__main__')",
+    "urllib3"
+  ],
+  "project_revision": "d9f9b0ad5b99247e06aa9a50b7a5747aa5c2e35d",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\urllib3\\src\\urllib3\\contrib\\emscripten\\response.py",
+  "source_sha256": "083a58d0616896e47723110290cda01f9b837d80ccd042f5156afb07beb0b603",
+  "iobase_has_read": false,
+  "detail": {
+    "bytes_result": [
+      "he",
+      "llo"
+    ],
+    "stream_result": [
+      "wo",
+      "rld"
+    ],
+    "no_size_error": {
+      "type": "TypeError",
+      "message": "NoSizedRead.read() takes 1 positional argument but 2 were given"
+    },
+    "no_read_error": {
+      "type": "AttributeError",
+      "message": "'NoRead' object has no attribute 'read'"
+    }
+  },
+  "events": [
+    {
+      "case": "bytes converted to BytesIO",
+      "line": 163,
+      "type": "_io.BytesIO",
+      "is_IOBase": true
+    },
+    {
+      "case": "BytesIO stream",
+      "line": 163,
+      "type": "_io.BytesIO",
+      "is_IOBase": true
+    },
+    {
+      "case": "IOBase subclass with no sized read",
+      "line": 163,
+      "type": "__main__.NoSizedRead",
+      "is_IOBase": true
+    },
+    {
+      "case": "IOBase subclass without read",
+      "line": 163,
+      "type": "__main__.NoRead",
+      "is_IOBase": true
+    }
+  ],
+  "limitations": [
+    "The original response and request modules executed on CPython; the package initializer and fetch module were replaced with local import shims because browser JavaScript/Pyodide are unavailable.",
+    "For urllib3 only, the missing generated _version module was supplied locally.",
+    "The fetch shim only supplies exception classes for the response error catcher; no browser, network, streaming worker, or WebAssembly environment was exercised.",
+    "BytesIO, raw bytes and invalid IOBase subclasses are constructed controls; the repository's browser tests were not run."
+  ]
+}

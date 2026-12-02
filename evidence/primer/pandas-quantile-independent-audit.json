@@ -1,0 +1,23 @@
+{
+  "ids": [
+    1412
+  ],
+  "parent": "e4967c79c",
+  "commit": "a07bbdeae",
+  "checks": {
+    "original_overlay_witness_complete_multisets_match_coordinator_all_builds": true,
+    "three_cached_sweeps_match_and_parent_has_no_cached_sweep": true,
+    "parent_commit_file_delta_target_and_separate_1413": true,
+    "original_overlays_preserve_non_information_diagnostics": true,
+    "record_identity_fields_match_parent_removal": true,
+    "typed_integer_float_and_linear_controls_confirmed": true,
+    "original_test_and_dtype_interpolation_matrix_replayed": true,
+    "minimal_quantile_runtime_failure_replayed": true
+  },
+  "static": "pandas-quantile-independent-static.json",
+  "runtime": "pandas-quantile-independent-runtime.json",
+  "minimal": "pandas_quantile_minimal.py",
+  "typing_spec": "https://typing.python.org/en/latest/spec/overload.html#overload-call-evaluation",
+  "classification": "verified-regression",
+  "qualification": "The original float result really is floating. Old Any already accepted the invalid float-only method; only the exact-type assertion mismatch is newly lost. The integer frame and consumer are constructed controls. Runtime pandas 3.1.1 differs from the project's 3.1.0 pin."
+}

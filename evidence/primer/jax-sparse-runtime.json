@@ -1,0 +1,1162 @@
+{
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "jax": "0.12.2.dev20261124+0ff5798",
+  "jax_file": "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\__init__.py",
+  "jaxlib": "0.12.1",
+  "numpy": "2.4.6",
+  "backend": "cpu",
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\jax",
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\jax\\jax\\experimental\\sparse\\bcoo.py": "53fee14d2f75f330ac47cebf68c00eae7ebb358815198c88d48b617151d3f8a6",
+    "Q:\\src\\primer-cmp\\base\\projects\\jax\\tests\\sparse_bcoo_bcsr_test.py": "a15b6900b3c5aefe5b5184182151c5fa592e2f17024f4419809048e2924660aa"
+  },
+  "original_tests": [
+    {
+      "name": "test_bcoo_extract_duplicate_indices",
+      "traced": false,
+      "result": "passed"
+    },
+    {
+      "name": "test_bcoo_extract_duplicate_indices_n_sparse_0",
+      "traced": false,
+      "result": "passed"
+    },
+    {
+      "name": "test_bcoo_sum_duplicates_inferred_nse",
+      "traced": false,
+      "result": "passed"
+    },
+    {
+      "name": "test_bcoo_sum_duplicates_remove_zeros",
+      "traced": false,
+      "result": "passed"
+    },
+    {
+      "name": "test_bcoo_sum_duplicates_padding",
+      "traced": false,
+      "result": "passed"
+    },
+    {
+      "name": "test_bcoo_extract_duplicate_indices",
+      "traced": true,
+      "result": "passed"
+    },
+    {
+      "name": "test_bcoo_extract_duplicate_indices_n_sparse_0",
+      "traced": true,
+      "result": "passed"
+    },
+    {
+      "name": "test_bcoo_sum_duplicates_inferred_nse",
+      "traced": true,
+      "result": "passed"
+    },
+    {
+      "name": "test_bcoo_sum_duplicates_remove_zeros",
+      "traced": true,
+      "result": "passed"
+    },
+    {
+      "name": "test_bcoo_sum_duplicates_padding",
+      "traced": true,
+      "result": "passed"
+    }
+  ],
+  "test_scope": "Five unchanged JAX test method bodies were source-extracted and run with NumPy-based stand-ins for self.assertArraysEqual and self.assertEqual; this is not the full pytest or JAX test harness.",
+  "target_line_hits": {
+    "418": 3,
+    "737": 2,
+    "1418": 10,
+    "1534": 2
+  },
+  "unique_observations": [
+    {
+      "caller": "_bcoo_extract_impl",
+      "flags": {
+        "return_index": true,
+        "return_inverse": false,
+        "return_true_size": false
+      },
+      "length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          1
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "caller": "_bcoo_extract_impl",
+      "flags": {
+        "return_index": true,
+        "return_inverse": false,
+        "return_true_size": false
+      },
+      "length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "caller": "_bcoo_sum_duplicates_impl",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          2
+        ],
+        [
+          6
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "_bcoo_sum_duplicates_impl",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          4,
+          1
+        ],
+        [
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "_bcoo_sum_duplicates_impl",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          4,
+          1
+        ],
+        [
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "_bcoo_sum_duplicates_impl",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          3,
+          1
+        ],
+        [
+          3
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "_bcoo_extract_impl",
+      "flags": {
+        "return_index": true,
+        "return_inverse": false,
+        "return_true_size": false
+      },
+      "length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          1
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "caller": "_bcoo_extract_impl",
+      "flags": {
+        "return_index": true,
+        "return_inverse": false,
+        "return_true_size": false
+      },
+      "length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          3,
+          1,
+          0
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "caller": "_bcoo_sum_duplicates_impl",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          2
+        ],
+        [
+          6
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "_bcoo_sum_duplicates_impl",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          4,
+          1
+        ],
+        [
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "_bcoo_sum_duplicates_impl",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          4,
+          1
+        ],
+        [
+          4
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "_bcoo_sum_duplicates_impl",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          3,
+          1
+        ],
+        [
+          3
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "_bcoo_extract_impl",
+      "flags": {
+        "return_index": true,
+        "return_inverse": false,
+        "return_true_size": false
+      },
+      "length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          1
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "caller": "_bcoo_sum_duplicates_impl",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          1
+        ],
+        [
+          6
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "_bcoo_sum_duplicates_jvp",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          1
+        ],
+        [
+          6
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "_bcoo_sum_duplicates_jvp",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          1
+        ],
+        [
+          6
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "int"
+      ],
+      "shapes": [
+        [
+          1,
+          0
+        ],
+        [
+          1
+        ],
+        null
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          1
+        ],
+        [
+          6
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": false,
+        "return_true_size": false
+      },
+      "length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          1
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": false,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          1
+        ],
+        [
+          6
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": true,
+        "return_true_size": false
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          1
+        ],
+        [
+          6
+        ],
+        [
+          6
+        ]
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 4,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          6,
+          1
+        ],
+        [
+          6
+        ],
+        [
+          6
+        ],
+        []
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "int"
+      ],
+      "shapes": [
+        [
+          1,
+          0
+        ],
+        [
+          1
+        ],
+        null
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": false,
+        "return_true_size": false
+      },
+      "length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          1,
+          0
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": false,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "int"
+      ],
+      "shapes": [
+        [
+          1,
+          0
+        ],
+        [
+          1
+        ],
+        null
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": true,
+        "return_true_size": false
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          1,
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 4,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl",
+        "int"
+      ],
+      "shapes": [
+        [
+          1,
+          0
+        ],
+        [
+          1
+        ],
+        [
+          1
+        ],
+        null
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": false,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": false,
+        "return_true_size": false
+      },
+      "length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": false,
+        "return_true_size": true
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": true,
+        "return_true_size": false
+      },
+      "length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ]
+      ]
+    },
+    {
+      "caller": "<module>",
+      "flags": {
+        "return_index": true,
+        "return_inverse": true,
+        "return_true_size": true
+      },
+      "length": 4,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ],
+      "shapes": [
+        [
+          2,
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          2
+        ]
+      ]
+    }
+  ],
+  "wrapped_observations": [
+    {
+      "count": 0,
+      "original_signature": "(out_array, lhs_data, lhs_indices, rhs)",
+      "wrapped_signature": "(out_array, lhs_data, lhs_indices, rhs)",
+      "wrapped_provides_original": false
+    },
+    {
+      "count": 1,
+      "original_signature": "(out_array, lhs_data, lhs_indices, rhs)",
+      "wrapped_signature": "(*args)",
+      "wrapped_provides_original": true,
+      "keywords_error": "_bcoo_dot_general_impl.<locals>.result() got an unexpected keyword argument 'out_array'"
+    }
+  ],
+  "scalar_nse_type": "int",
+  "flag_results": [
+    {
+      "case": "vector",
+      "return_index": false,
+      "return_inverse": false,
+      "return_true_size": false,
+      "output_length": 1,
+      "element_types": [
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "vector",
+      "return_index": false,
+      "return_inverse": false,
+      "return_true_size": true,
+      "output_length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "vector",
+      "return_index": false,
+      "return_inverse": true,
+      "return_true_size": false,
+      "output_length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "vector",
+      "return_index": false,
+      "return_inverse": true,
+      "return_true_size": true,
+      "output_length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "vector",
+      "return_index": true,
+      "return_inverse": false,
+      "return_true_size": false,
+      "output_length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "vector",
+      "return_index": true,
+      "return_inverse": false,
+      "return_true_size": true,
+      "output_length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "vector",
+      "return_index": true,
+      "return_inverse": true,
+      "return_true_size": false,
+      "output_length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "vector",
+      "return_index": true,
+      "return_inverse": true,
+      "return_true_size": true,
+      "output_length": 4,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "scalar",
+      "return_index": false,
+      "return_inverse": false,
+      "return_true_size": false,
+      "output_length": 1,
+      "element_types": [
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "scalar",
+      "return_index": false,
+      "return_inverse": false,
+      "return_true_size": true,
+      "output_length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "int"
+      ]
+    },
+    {
+      "case": "scalar",
+      "return_index": false,
+      "return_inverse": true,
+      "return_true_size": false,
+      "output_length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "scalar",
+      "return_index": false,
+      "return_inverse": true,
+      "return_true_size": true,
+      "output_length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "int"
+      ]
+    },
+    {
+      "case": "scalar",
+      "return_index": true,
+      "return_inverse": false,
+      "return_true_size": false,
+      "output_length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "scalar",
+      "return_index": true,
+      "return_inverse": false,
+      "return_true_size": true,
+      "output_length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "int"
+      ]
+    },
+    {
+      "case": "scalar",
+      "return_index": true,
+      "return_inverse": true,
+      "return_true_size": false,
+      "output_length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "scalar",
+      "return_index": true,
+      "return_inverse": true,
+      "return_true_size": true,
+      "output_length": 4,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl",
+        "int"
+      ]
+    },
+    {
+      "case": "batched",
+      "return_index": false,
+      "return_inverse": false,
+      "return_true_size": false,
+      "output_length": 1,
+      "element_types": [
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "batched",
+      "return_index": false,
+      "return_inverse": false,
+      "return_true_size": true,
+      "output_length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "batched",
+      "return_index": false,
+      "return_inverse": true,
+      "return_true_size": false,
+      "output_length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "batched",
+      "return_index": false,
+      "return_inverse": true,
+      "return_true_size": true,
+      "output_length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "batched",
+      "return_index": true,
+      "return_inverse": false,
+      "return_true_size": false,
+      "output_length": 2,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "batched",
+      "return_index": true,
+      "return_inverse": false,
+      "return_true_size": true,
+      "output_length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "batched",
+      "return_index": true,
+      "return_inverse": true,
+      "return_true_size": false,
+      "output_length": 3,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    },
+    {
+      "case": "batched",
+      "return_index": true,
+      "return_inverse": true,
+      "return_true_size": true,
+      "output_length": 4,
+      "element_types": [
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl",
+        "ArrayImpl"
+      ]
+    }
+  ],
+  "direct_extract_sum_jvp_dot": "passed",
+  "high_level_jvp": "passed"
+}

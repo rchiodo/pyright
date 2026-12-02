@@ -1,0 +1,21 @@
+{
+ "ids": [
+  151,
+  176
+ ],
+ "probes": {
+  "xarray_astype_type_probe.py": "xarray-astype-probe-independent.json",
+  "xarray_astype_namespace_type_probe.py": "xarray-astype-namespace-probe-independent.json"
+ },
+ "trace": "xarray_astype_trace.py -> xarray-astype-trace.json (overlay reveals in real duck_array_ops.astype, overlay read verified; annotated body copy)",
+ "findings": [
+  "Namespace probe: release/bd343ad2a reveal ArrayWithNamespace|ndarray[Unknown,dtype[Unknown]]|Unknown and Variable[...]|ndarray[...]|Unknown with where 36:16 and pad 37:19 errors; b57fefae2/main reveal ArrayWithNamespace|Unknown and Variable[...]|Unknown, no errors",
+  "All four builds: get_array_namespace returns Unknown|Module('cupy')|Module('numpy'); x.__array_namespace__() on unannotated x is Unknown, so the custom Namespace.astype->ndarray is never visible statically",
+  "All four builds: xp at line 270 stays Unknown|Module(cupy)|Module(numpy) (no narrowing of module by 'xp is np'); with Unknown data, xp.astype is ndarray[Unknown,dtype[Unknown]]|Unknown, which is the source of the declared return's ndarray member",
+  "At runtime the numpy module never reaches line 270 ('xp is np' returns data.astype); statically np.astype(x: ndarray) rejects DataArray/ArrayWithNamespace (annotated copy: reportCallIssue+reportArgumentType, all builds)",
+  "An explicitly annotated copy of the body (data: ArrayWithNamespace) yields ArrayWithNamespace|Unknown on ALL four builds, identical to candidate call-site inference; release call-site result retained the Unknown-argument np.astype ndarray member"
+ ],
+ "assessment": "Removed ndarray member came from numpy-module np.astype evaluated as though applied to the argument; that path is runtime-unreachable and statically rejects DataArray/Variable. The coordinator's custom-namespace hazard is represented by Unknown on every build and was never what the old warning modeled; its detection by the release was coincidental",
+ "verdict": "expected (call-site inference now matches explicit annotation); qualify that the unusual namespace-subclass hazard is undetected on both builds (Unknown), a pre-existing limitation, not a regression",
+ "cause": "b57fefae2 (#11953), direct parent bd343ad2a; internal mechanism inside call-site inference not traced"
+}

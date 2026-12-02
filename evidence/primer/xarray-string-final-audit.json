@@ -1,0 +1,19 @@
+{
+  "expected_ids": [
+    153,
+    154,
+    155,
+    156
+  ],
+  "exact_parent_candidate_sweeps_and_single_hunk_sensitivity_verified": true,
+  "generic_annotation_and_typed_namespace_replayed": true,
+  "ordinary_numpy_and_custom_namespace_runtime_controls_replayed": true,
+  "dynamic_namespace_behavior_was_gradual_in_all_builds": true,
+  "limitations": [
+    "The single-hunk engine mutation shows causal sensitivity, not correctness by itself.",
+    "The copied annotated helper has an unchanged unreachable NumPy overload diagnostic.",
+    "The removed concrete ndarray alternative coincidentally caught an unusual dynamic metadata namespace; Unknown remained on both builds.",
+    "Runtime uses Python 3.12 and separate dependencies, whereas primer targeted Python 3.11.",
+    "The original comparison covers 16 changed files; no full-project sweep is claimed."
+  ]
+}

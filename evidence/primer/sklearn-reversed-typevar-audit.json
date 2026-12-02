@@ -1,0 +1,172 @@
+{
+  "record": {
+    "id": 606,
+    "proj": "scikit-learn",
+    "file": "sklearn/multiclass.py",
+    "line": 499,
+    "col": 44,
+    "attr": "81d8253e1",
+    "kind": "changed",
+    "old": "Argument of type \"Generator[Unknown | None, Any, None] | list[Unknown | None] | Generator[Unknown | None, Unknown, None] | list[Unknown | dict[Unknown, Unknown] | frozenset[Unknown] | list[Unknown] | set[Unknown] | tuple[Unknown, ...] | type]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T@reversed]\" in function \"__new__\"\n  Type \"Generator[Unknown | None, Any, None] | list[Unknown | None] | Generator[Unknown | None, Unknown, None] | list[Unknown | dict[Unknown, Unknown] | frozenset[Unknown] | list[Unknown] | set[Unknown] | tuple[Unknown, ...] | type]\" is not assignable to type \"SupportsLenAndGetItem[_T@reversed]\"\n    \"Generator[Unknown | None, Any, None]\" is incompatible with protocol \"SupportsLenAndGetItem[_T@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+    "new": "Argument of type \"Generator[Unknown | None, Any, None] | list[Unknown | None] | Generator[Unknown | None, Unknown, None] | list[Unknown | dict[Unknown, Unknown] | frozenset[Unknown] | list[Unknown] | set[Unknown] | tuple[Unknown, ...] | type]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  Type \"Generator[Unknown | None, Any, None] | list[Unknown | None] | Generator[Unknown | None, Unknown, None] | list[Unknown | dict[Unknown, Unknown] | frozenset[Unknown] | list[Unknown] | set[Unknown] | tuple[Unknown, ...] | type]\" is not assignable to type \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"Generator[Unknown | None, Any, None]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+    "category": "unverified",
+    "reason": "group sampled only",
+    "attribution": "exact"
+  },
+  "source_sha256": {
+    "sklearn\\multiclass.py": "033fad9e4ce4abe7a25e007df5608102ab048198c4cf8c87d1bc9158656e1ee7",
+    "sklearn\\utils\\parallel.py": "e79ca24ce50aeb937a60ebb3fd24c2b21ef3fac8056c39a07a34db9af90059a7"
+  },
+  "stub_classes": {
+    "361c8ffc3": {
+      "sha256": "3f13f3d2d990428af595f1f04d8525965bd71429539da3d6bff7eae110c21abb",
+      "reversed_definition": "class reversed(Generic[_T]):\n    @overload\n    def __new__(cls, sequence: Reversible[_T], /) -> Iterator[_T]: ...  # type: ignore[misc]\n    @overload\n    def __new__(cls, sequence: SupportsLenAndGetItem[_T], /) -> Iterator[_T]: ...  # type: ignore[misc]\n\n    def __iter__(self) -> Self: ...\n    def __next__(self) -> _T: ...\n    def __length_hint__(self) -> int: ...\n"
+    },
+    "81d8253e1": {
+      "sha256": "fe3a144dc74ca43e13adde23596b0ba72f53ed97c7b0ae48a43a98d686cda728",
+      "reversed_definition": "class reversed(Generic[_T_co]):\n    @overload\n    def __new__(cls, sequence: _SupportsReversed[_T], /) -> _T: ...  # type: ignore[misc]\n    @overload\n    def __new__(cls, sequence: SupportsLenAndGetItem[_T_co], /) -> Self: ...\n\n    def __iter__(self) -> Self: ...\n    def __next__(self) -> _T_co: ...\n    def __length_hint__(self) -> int: ...\n"
+    }
+  },
+  "full_project_endpoints": {
+    "a28cce407": {
+      "sha256": "c9ecd3aad01b2f920df4c9597ed8286e8fb00241cc0db90d276bc6ca4c8d184e",
+      "side": "old",
+      "range": {
+        "start": {
+          "line": 498,
+          "character": 43
+        },
+        "end": {
+          "line": 498,
+          "character": 59
+        }
+      },
+      "severity": "error",
+      "rule": "reportArgumentType",
+      "same_range_and_rule_count": 1
+    },
+    "2981f9f1c": {
+      "sha256": "fe8cd38e5256a86cd9fa9d422b34a50ac03c04e5adecb9e8bb143df958ba92fb",
+      "side": "new",
+      "range": {
+        "start": {
+          "line": 498,
+          "character": 43
+        },
+        "end": {
+          "line": 498,
+          "character": 59
+        }
+      },
+      "severity": "error",
+      "rule": "reportArgumentType",
+      "same_range_and_rule_count": 1
+    }
+  },
+  "selected_file": {
+    "361c8ffc3": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\multiclass.py"
+      ],
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 71,
+        "warningCount": 1,
+        "informationCount": 0,
+        "timeInSec": 3.198
+      },
+      "stderr": "",
+      "old_exact": 1,
+      "new_exact": 0,
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\multiclass.py",
+          "severity": "error",
+          "message": "Argument of type \"Generator[Unknown | None, Any, None] | list[Unknown | None] | Generator[Unknown | None, Unknown, None] | list[Unknown | dict[Unknown, Unknown] | frozenset[Unknown] | list[Unknown] | set[Unknown] | tuple[Unknown, ...] | type]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T@reversed]\" in function \"__new__\"\n  Type \"Generator[Unknown | None, Any, None] | list[Unknown | None] | Generator[Unknown | None, Unknown, None] | list[Unknown | dict[Unknown, Unknown] | frozenset[Unknown] | list[Unknown] | set[Unknown] | tuple[Unknown, ...] | type]\" is not assignable to type \"SupportsLenAndGetItem[_T@reversed]\"\n    \"Generator[Unknown | None, Any, None]\" is incompatible with protocol \"SupportsLenAndGetItem[_T@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+          "range": {
+            "start": {
+              "line": 498,
+              "character": 43
+            },
+            "end": {
+              "line": 498,
+              "character": 59
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    },
+    "81d8253e1": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\81d8253e1\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\81d8253e1\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\multiclass.py"
+      ],
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 71,
+        "warningCount": 1,
+        "informationCount": 0,
+        "timeInSec": 3.16
+      },
+      "stderr": "",
+      "old_exact": 0,
+      "new_exact": 1,
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\multiclass.py",
+          "severity": "error",
+          "message": "Argument of type \"Generator[Unknown | None, Any, None] | list[Unknown | None] | Generator[Unknown | None, Unknown, None] | list[Unknown | dict[Unknown, Unknown] | frozenset[Unknown] | list[Unknown] | set[Unknown] | tuple[Unknown, ...] | type]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  Type \"Generator[Unknown | None, Any, None] | list[Unknown | None] | Generator[Unknown | None, Unknown, None] | list[Unknown | dict[Unknown, Unknown] | frozenset[Unknown] | list[Unknown] | set[Unknown] | tuple[Unknown, ...] | type]\" is not assignable to type \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"Generator[Unknown | None, Any, None]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+          "range": {
+            "start": {
+              "line": 498,
+              "character": 43
+            },
+            "end": {
+              "line": 498,
+              "character": 59
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ]
+    }
+  },
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0",
+    "parallel_return_type": "list",
+    "prediction": [
+      "first",
+      "second",
+      "third"
+    ],
+    "generator_reversed_type_error": "'generator' object is not reversible"
+  },
+  "limitations": [
+    "The original predict method and Parallel subclass were extracted; estimator instances and fitting, fitted-state checking, configuration, and delayed-task wrapping were synthetic.",
+    "The Parallel subclass actually ran against the pinned joblib with its default list return, but full sklearn import and pytest were not run.",
+    "The full messages differ only by a generic type-variable name, while the actual typeshed update also changes variance and overloads; this evidence does not judge those broader changes.",
+    "The generator warning is already present before the update and the selected estimator list does not prove arbitrary mutated estimator state."
+  ]
+}

@@ -1,0 +1,135 @@
+{
+  "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+  "jax": "0.12.2.dev20261124+0ff5798",
+  "jaxlib": "0.12.1",
+  "numpy": "2.4.6",
+  "backend": "cpu",
+  "results": [
+    "dot-0-int32",
+    "dot-0-float32",
+    "dot-1-int32",
+    "dot-1-float32",
+    "dot-2-int32",
+    "dot-2-float32",
+    "test_mpmd_map_with_memory_space_and_captured_ref",
+    "test_mpmd_map_with_memory_space_and_input_output_aliases"
+  ],
+  "events": [
+    {
+      "case": "dot-0-int32",
+      "line": 517,
+      "lhs": [
+        7,
+        1,
+        6
+      ],
+      "rhs": [
+        7,
+        6,
+        5
+      ]
+    },
+    {
+      "case": "dot-0-float32",
+      "line": 517,
+      "lhs": [
+        7,
+        1,
+        6
+      ],
+      "rhs": [
+        7,
+        6,
+        5
+      ]
+    },
+    {
+      "case": "dot-1-int32",
+      "line": 517,
+      "lhs": [
+        7,
+        1,
+        6
+      ],
+      "rhs": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "case": "dot-1-float32",
+      "line": 517,
+      "lhs": [
+        7,
+        1,
+        6
+      ],
+      "rhs": [
+        6,
+        7,
+        5
+      ]
+    },
+    {
+      "case": "dot-2-int32",
+      "line": 517,
+      "lhs": [
+        9,
+        10,
+        8,
+        3
+      ],
+      "rhs": [
+        9,
+        10,
+        6,
+        8
+      ]
+    },
+    {
+      "case": "dot-2-float32",
+      "line": 517,
+      "lhs": [
+        9,
+        10,
+        8,
+        3
+      ],
+      "rhs": [
+        9,
+        10,
+        6,
+        8
+      ]
+    },
+    {
+      "case": "test_mpmd_map_with_memory_space_and_captured_ref",
+      "line": 342,
+      "updated": "DynamicJaxprTracer"
+    },
+    {
+      "case": "test_mpmd_map_with_memory_space_and_captured_ref",
+      "line": 342,
+      "updated": "DynamicJaxprTracer"
+    },
+    {
+      "case": "test_mpmd_map_with_memory_space_and_captured_ref",
+      "returned": [
+        "DynamicJaxprTracer"
+      ]
+    },
+    {
+      "case": "test_mpmd_map_with_memory_space_and_input_output_aliases",
+      "returned": [
+        "NoneType"
+      ]
+    }
+  ],
+  "none_axis_error": "TypeError: each subscript must be either an integer or an ellipsis",
+  "limitations": [
+    "The original MPMD method bodies ran with assertion shims and without TPU-only class setup.",
+    "MPMD trace/discharge ran on CPU; no TPU kernel was executed.",
+    "Runtime is Python 3.12; primer analysis targeted Python 3.11."
+  ]
+}

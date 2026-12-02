@@ -1,0 +1,437 @@
+{
+  "ids": [
+    864,
+    865
+  ],
+  "project": "prefect",
+  "revision": "6bc6ba28868ca67d99d42329361fbda60cdbe85a",
+  "status": " M pyproject.toml\n",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+  "source_sha256": "f4cb90d22710553c70c4286e8e7f669efd165d1ab04e8cac432f46582dec2518",
+  "runs": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.173
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"wait_for_call_in_new_thread\" overrides class \"_base\" in an incompatible manner\n  Parameter 1 type mismatch: base parameter is type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread] | Call[T@wait_for_call_in_new_thread]\", override parameter is type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n  Return type mismatch: base method returns type \"T@wait_for_call_in_new_thread\", override returns type \"CoroutineType[Any, Any, T@wait_for_call_in_new_thread]\"\n    Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread] | Call[T@wait_for_call_in_new_thread]\" is not assignable to type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n      Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread]\" is not assignable to type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n        \"FunctionType\" is not assignable to \"Call[T@wait_for_call_in_new_thread]\"\n        Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread]\" is not assignable to type \"() -> T@wait_for_call_in_new_thread\"\n          Function return type \"T@wait_for_call_in_new_thread | Awaitable[T@wait_for_call_in_new_thread]\" is incompatible with type \"T@wait_for_call_in_new_thread\"\n    Type \"CoroutineType[Any, Any, T@wait_for_call_in_new_thread]\" is not assignable to type \"T@wait_for_call_in_new_thread\"",
+          "range": {
+            "start": {
+              "line": 148,
+              "character": 14
+            },
+            "end": {
+              "line": 148,
+              "character": 41
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_new_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_new_thread\", override returns type \"Awaitable[T@call_in_new_thread]\"\n    Type \"Awaitable[T@call_in_new_thread]\" is not assignable to type \"T@call_in_new_thread\"",
+          "range": {
+            "start": {
+              "line": 162,
+              "character": 8
+            },
+            "end": {
+              "line": 162,
+              "character": 26
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_loop_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_loop_thread\", override returns type \"Awaitable[T@call_in_loop_thread]\"\n    Type \"Awaitable[T@call_in_loop_thread]\" is not assignable to type \"T@call_in_loop_thread\"",
+          "range": {
+            "start": {
+              "line": 169,
+              "character": 8
+            },
+            "end": {
+              "line": 169,
+              "character": 27
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"wait_for_call_in_new_thread\" overrides class \"_base\" in an incompatible manner\n  Parameter 1 type mismatch: base parameter is type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread] | Call[T@wait_for_call_in_new_thread]\", override parameter is type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n    Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread] | Call[T@wait_for_call_in_new_thread]\" is not assignable to type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n      Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread]\" is not assignable to type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n        \"FunctionType\" is not assignable to \"Call[T@wait_for_call_in_new_thread]\"\n        Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread]\" is not assignable to type \"() -> T@wait_for_call_in_new_thread\"\n          Function return type \"T@wait_for_call_in_new_thread | Awaitable[T@wait_for_call_in_new_thread]\" is incompatible with type \"T@wait_for_call_in_new_thread\"",
+          "range": {
+            "start": {
+              "line": 200,
+              "character": 8
+            },
+            "end": {
+              "line": 200,
+              "character": 35
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_loop_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_loop_thread\", override returns type \"Awaitable[T@call_in_loop_thread] | T@call_in_loop_thread\"\n    Type \"Awaitable[T@call_in_loop_thread] | T@call_in_loop_thread\" is not assignable to type \"T@call_in_loop_thread\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 8
+            },
+            "end": {
+              "line": 222,
+              "character": 27
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "target_matches": {
+        "864": 1,
+        "865": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "74f48de21": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.239
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"wait_for_call_in_new_thread\" overrides class \"_base\" in an incompatible manner\n  Parameter 1 type mismatch: base parameter is type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread] | Call[T@wait_for_call_in_new_thread]\", override parameter is type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n  Return type mismatch: base method returns type \"T@wait_for_call_in_new_thread\", override returns type \"CoroutineType[Any, Any, T@wait_for_call_in_new_thread]\"\n    Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread] | Call[T@wait_for_call_in_new_thread]\" is not assignable to type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n      Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread]\" is not assignable to type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n        \"FunctionType\" is not assignable to \"Call[T@wait_for_call_in_new_thread]\"\n        Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread]\" is not assignable to type \"() -> T@wait_for_call_in_new_thread\"\n          Function return type \"T@wait_for_call_in_new_thread | Awaitable[T@wait_for_call_in_new_thread]\" is incompatible with type \"T@wait_for_call_in_new_thread\"\n    Type \"CoroutineType[Any, Any, T@wait_for_call_in_new_thread]\" is not assignable to type \"T@wait_for_call_in_new_thread\"",
+          "range": {
+            "start": {
+              "line": 148,
+              "character": 14
+            },
+            "end": {
+              "line": 148,
+              "character": 41
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_new_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_new_thread\", override returns type \"Awaitable[T@call_in_new_thread]\"\n    Type \"Awaitable[T@call_in_new_thread]\" is not assignable to type \"T@call_in_new_thread\"",
+          "range": {
+            "start": {
+              "line": 162,
+              "character": 8
+            },
+            "end": {
+              "line": 162,
+              "character": 26
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_loop_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_loop_thread\", override returns type \"Awaitable[T@call_in_loop_thread]\"\n    Type \"Awaitable[T@call_in_loop_thread]\" is not assignable to type \"T@call_in_loop_thread\"",
+          "range": {
+            "start": {
+              "line": 169,
+              "character": 8
+            },
+            "end": {
+              "line": 169,
+              "character": 27
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"wait_for_call_in_new_thread\" overrides class \"_base\" in an incompatible manner\n  Parameter 1 type mismatch: base parameter is type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread] | Call[T@wait_for_call_in_new_thread]\", override parameter is type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n    Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread] | Call[T@wait_for_call_in_new_thread]\" is not assignable to type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n      Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread]\" is not assignable to type \"(() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread]\"\n        \"FunctionType\" is not assignable to \"Call[T@wait_for_call_in_new_thread]\"\n        Type \"_SyncOrAsyncCallable[(), T@wait_for_call_in_new_thread]\" is not assignable to type \"() -> T@wait_for_call_in_new_thread\"\n          Function return type \"T@wait_for_call_in_new_thread | Awaitable[T@wait_for_call_in_new_thread]\" is incompatible with type \"T@wait_for_call_in_new_thread\"",
+          "range": {
+            "start": {
+              "line": 200,
+              "character": 8
+            },
+            "end": {
+              "line": 200,
+              "character": 35
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_loop_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_loop_thread\", override returns type \"Awaitable[T@call_in_loop_thread] | T@call_in_loop_thread\"\n    Type \"Awaitable[T@call_in_loop_thread] | T@call_in_loop_thread\" is not assignable to type \"T@call_in_loop_thread\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 8
+            },
+            "end": {
+              "line": 222,
+              "character": 27
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "target_matches": {
+        "864": 1,
+        "865": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "fbaf3ddc8": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.089
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"wait_for_call_in_new_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@wait_for_call_in_new_thread\", override returns type \"CoroutineType[Any, Any, T@wait_for_call_in_new_thread | Awaitable[T@wait_for_call_in_new_thread]]\"\n    Type \"CoroutineType[Any, Any, T@wait_for_call_in_new_thread | Awaitable[T@wait_for_call_in_new_thread]]\" is not assignable to type \"T@wait_for_call_in_new_thread\"",
+          "range": {
+            "start": {
+              "line": 148,
+              "character": 14
+            },
+            "end": {
+              "line": 148,
+              "character": 41
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_new_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_new_thread\", override returns type \"Awaitable[T@call_in_new_thread]\"\n    Type \"Awaitable[T@call_in_new_thread]\" is not assignable to type \"T@call_in_new_thread\"",
+          "range": {
+            "start": {
+              "line": 162,
+              "character": 8
+            },
+            "end": {
+              "line": 162,
+              "character": 26
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_loop_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_loop_thread\", override returns type \"Awaitable[T@call_in_loop_thread]\"\n    Type \"Awaitable[T@call_in_loop_thread]\" is not assignable to type \"T@call_in_loop_thread\"",
+          "range": {
+            "start": {
+              "line": 169,
+              "character": 8
+            },
+            "end": {
+              "line": 169,
+              "character": 27
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_loop_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_loop_thread\", override returns type \"Awaitable[T@call_in_loop_thread] | T@call_in_loop_thread\"\n    Type \"Awaitable[T@call_in_loop_thread] | T@call_in_loop_thread\" is not assignable to type \"T@call_in_loop_thread\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 8
+            },
+            "end": {
+              "line": 222,
+              "character": 27
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "target_matches": {
+        "864": 1,
+        "865": 0
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.331
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"wait_for_call_in_new_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@wait_for_call_in_new_thread\", override returns type \"CoroutineType[Any, Any, T@wait_for_call_in_new_thread | Awaitable[T@wait_for_call_in_new_thread]]\"\n    Type \"CoroutineType[Any, Any, T@wait_for_call_in_new_thread | Awaitable[T@wait_for_call_in_new_thread]]\" is not assignable to type \"T@wait_for_call_in_new_thread\"",
+          "range": {
+            "start": {
+              "line": 148,
+              "character": 14
+            },
+            "end": {
+              "line": 148,
+              "character": 41
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_new_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_new_thread\", override returns type \"Awaitable[T@call_in_new_thread]\"\n    Type \"Awaitable[T@call_in_new_thread]\" is not assignable to type \"T@call_in_new_thread\"",
+          "range": {
+            "start": {
+              "line": 162,
+              "character": 8
+            },
+            "end": {
+              "line": 162,
+              "character": 26
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_loop_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_loop_thread\", override returns type \"Awaitable[T@call_in_loop_thread]\"\n    Type \"Awaitable[T@call_in_loop_thread]\" is not assignable to type \"T@call_in_loop_thread\"",
+          "range": {
+            "start": {
+              "line": 169,
+              "character": 8
+            },
+            "end": {
+              "line": 169,
+              "character": 27
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\_internal\\concurrency\\api.py",
+          "severity": "error",
+          "message": "Method \"call_in_loop_thread\" overrides class \"_base\" in an incompatible manner\n  Return type mismatch: base method returns type \"T@call_in_loop_thread\", override returns type \"Awaitable[T@call_in_loop_thread] | T@call_in_loop_thread\"\n    Type \"Awaitable[T@call_in_loop_thread] | T@call_in_loop_thread\" is not assignable to type \"T@call_in_loop_thread\"",
+          "range": {
+            "start": {
+              "line": 222,
+              "character": 8
+            },
+            "end": {
+              "line": 222,
+              "character": 27
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        }
+      ],
+      "target_matches": {
+        "864": 1,
+        "865": 0
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    }
+  },
+  "parent_to_change": {
+    "removed": 2,
+    "added": 1
+  }
+}

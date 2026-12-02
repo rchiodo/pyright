@@ -1,0 +1,818 @@
+{
+  "a28cce407": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "diagnostics_match_coordinator": true,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "information",
+        "message": "Type of \"d\" is \"dict[str, Expr | Abs | Unknown | Basic] | dict[Unknown | Basic, list[Unknown]] | Expr | Abs | Unknown | Basic | None\"",
+        "range": {
+          "start": {
+            "line": 6,
+            "character": 12
+          },
+          "end": {
+            "line": 6,
+            "character": 13
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"dict[str, Expr | Abs | Unknown | Basic] | dict[Unknown | Basic, list[Unknown]] | Expr | Abs | Unknown | Basic | None\" and \"Unknown | Expr\"\n  Operator \"+\" not supported for types \"dict[str, Expr | Abs | Unknown | Basic]\" and \"Expr\"\n  Operator \"+\" not supported for types \"None\" and \"Expr\"\n  Operator \"+\" not supported for types \"dict[Unknown | Basic, list[Unknown]]\" and \"Expr\"\n  Operator \"+\" not supported for types \"Basic\" and \"Expr\"",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 0
+          },
+          "end": {
+            "line": 7,
+            "character": 7
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 0
+          },
+          "end": {
+            "line": 7,
+            "character": 7
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Symbol\" and \"dict[str, Expr | Abs | Unknown | Basic] | dict[Unknown | Basic, list[Unknown]] | Expr | Abs | Unknown | Basic | None\"\n  Operator \"*\" not supported for types \"Symbol\" and \"dict[str, Expr | Abs | Unknown | Basic]\"\n  Operator \"*\" not supported for types \"Symbol\" and \"None\"\n  Operator \"*\" not supported for types \"Symbol\" and \"dict[Unknown | Basic, list[Unknown]]\"\n  Operator \"*\" not supported for types \"Symbol\" and \"Basic\"",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 4
+          },
+          "end": {
+            "line": 7,
+            "character": 7
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 12
+          },
+          "end": {
+            "line": 11,
+            "character": 22
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Expr\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 12
+          },
+          "end": {
+            "line": 11,
+            "character": 19
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Abs\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 12
+          },
+          "end": {
+            "line": 11,
+            "character": 19
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Basic\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 12
+          },
+          "end": {
+            "line": 11,
+            "character": 19
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"-\" not supported for type \"Expr | Abs | Unknown | Basic | list[Unknown]\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 4
+          },
+          "end": {
+            "line": 12,
+            "character": 10
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 4
+          },
+          "end": {
+            "line": 12,
+            "character": 10
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Expr | Abs | Unknown | Basic\" and \"Symbol\"\n  Operator \"+\" not supported for types \"Basic\" and \"Symbol\"",
+        "range": {
+          "start": {
+            "line": 16,
+            "character": 4
+          },
+          "end": {
+            "line": 16,
+            "character": 11
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 16,
+            "character": 4
+          },
+          "end": {
+            "line": 16,
+            "character": 11
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 0
+          },
+          "end": {
+            "line": 18,
+            "character": 13
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 0
+          },
+          "end": {
+            "line": 18,
+            "character": 13
+          }
+        },
+        "rule": "reportUnusedExpression"
+      }
+    ]
+  },
+  "543798c27": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\543798c27\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\543798c27\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "diagnostics_match_coordinator": true,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "information",
+        "message": "Type of \"d\" is \"dict[str, Expr | Abs | Unknown | Basic] | dict[Unknown | Basic, list[Unknown]] | Expr | Abs | Unknown | Basic | None\"",
+        "range": {
+          "start": {
+            "line": 6,
+            "character": 12
+          },
+          "end": {
+            "line": 6,
+            "character": 13
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"dict[str, Expr | Abs | Unknown | Basic] | dict[Unknown | Basic, list[Unknown]] | Expr | Abs | Unknown | Basic | None\" and \"Unknown | Expr\"\n  Operator \"+\" not supported for types \"dict[str, Expr | Abs | Unknown | Basic]\" and \"Expr\"\n  Operator \"+\" not supported for types \"None\" and \"Expr\"\n  Operator \"+\" not supported for types \"dict[Unknown | Basic, list[Unknown]]\" and \"Expr\"\n  Operator \"+\" not supported for types \"Basic\" and \"Expr\"",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 0
+          },
+          "end": {
+            "line": 7,
+            "character": 7
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 0
+          },
+          "end": {
+            "line": 7,
+            "character": 7
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Symbol\" and \"dict[str, Expr | Abs | Unknown | Basic] | dict[Unknown | Basic, list[Unknown]] | Expr | Abs | Unknown | Basic | None\"\n  Operator \"*\" not supported for types \"Symbol\" and \"dict[str, Expr | Abs | Unknown | Basic]\"\n  Operator \"*\" not supported for types \"Symbol\" and \"None\"\n  Operator \"*\" not supported for types \"Symbol\" and \"dict[Unknown | Basic, list[Unknown]]\"\n  Operator \"*\" not supported for types \"Symbol\" and \"Basic\"",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 4
+          },
+          "end": {
+            "line": 7,
+            "character": 7
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 12
+          },
+          "end": {
+            "line": 11,
+            "character": 22
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Expr\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 12
+          },
+          "end": {
+            "line": 11,
+            "character": 19
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Abs\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 12
+          },
+          "end": {
+            "line": 11,
+            "character": 19
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "\"__getitem__\" method not defined on type \"Basic\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 12
+          },
+          "end": {
+            "line": 11,
+            "character": 19
+          }
+        },
+        "rule": "reportIndexIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"-\" not supported for type \"Expr | Abs | Unknown | Basic | list[Unknown]\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 4
+          },
+          "end": {
+            "line": 12,
+            "character": 10
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 4
+          },
+          "end": {
+            "line": 12,
+            "character": 10
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Expr | Abs | Unknown | Basic\" and \"Symbol\"\n  Operator \"+\" not supported for types \"Basic\" and \"Symbol\"",
+        "range": {
+          "start": {
+            "line": 16,
+            "character": 4
+          },
+          "end": {
+            "line": 16,
+            "character": 11
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 16,
+            "character": 4
+          },
+          "end": {
+            "line": 16,
+            "character": 11
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 0
+          },
+          "end": {
+            "line": 18,
+            "character": 13
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 0
+          },
+          "end": {
+            "line": 18,
+            "character": 13
+          }
+        },
+        "rule": "reportUnusedExpression"
+      }
+    ]
+  },
+  "cd578624f": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\cd578624f\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\cd578624f\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "diagnostics_match_coordinator": true,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "information",
+        "message": "Type of \"d\" is \"dict[str, Unknown] | dict[Unknown, list[Unknown]] | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 6,
+            "character": 12
+          },
+          "end": {
+            "line": 6,
+            "character": 13
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 0
+          },
+          "end": {
+            "line": 7,
+            "character": 7
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Symbol\" and \"dict[str, Unknown] | dict[Unknown, list[Unknown]] | Unknown | None\"\n  Operator \"*\" not supported for types \"Symbol\" and \"dict[str, Unknown]\"\n  Operator \"*\" not supported for types \"Symbol\" and \"None\"\n  Operator \"*\" not supported for types \"Symbol\" and \"dict[Unknown, list[Unknown]]\"",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 4
+          },
+          "end": {
+            "line": 7,
+            "character": 7
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 12
+          },
+          "end": {
+            "line": 11,
+            "character": 22
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"-\" not supported for type \"Unknown | list[Unknown]\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 4
+          },
+          "end": {
+            "line": 12,
+            "character": 10
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 4
+          },
+          "end": {
+            "line": 12,
+            "character": 10
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 16,
+            "character": 4
+          },
+          "end": {
+            "line": 16,
+            "character": 11
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 0
+          },
+          "end": {
+            "line": 18,
+            "character": 13
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 0
+          },
+          "end": {
+            "line": 18,
+            "character": 13
+          }
+        },
+        "rule": "reportUnusedExpression"
+      }
+    ]
+  },
+  "2981f9f1c": {
+    "command": [
+      "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+      "-e",
+      "require(process.env.PYRIGHT_ENTRY).main()",
+      "--",
+      "--outputjson",
+      "--typeshedpath",
+      "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+      "--project",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py"
+    ],
+    "pyright_entry": "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\out\\packages\\pyright-internal\\src\\pyright.js",
+    "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+    "exit_code": 1,
+    "stderr": "",
+    "diagnostics_match_coordinator": true,
+    "diagnostics": [
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "information",
+        "message": "Type of \"d\" is \"dict[str, Unknown] | dict[Unknown, list[Unknown]] | Unknown | None\"",
+        "range": {
+          "start": {
+            "line": 6,
+            "character": 12
+          },
+          "end": {
+            "line": 6,
+            "character": 13
+          }
+        }
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 0
+          },
+          "end": {
+            "line": 7,
+            "character": 7
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"*\" not supported for types \"Symbol\" and \"dict[str, Unknown] | dict[Unknown, list[Unknown]] | Unknown | None\"\n  Operator \"*\" not supported for types \"Symbol\" and \"dict[str, Unknown]\"\n  Operator \"*\" not supported for types \"Symbol\" and \"None\"\n  Operator \"*\" not supported for types \"Symbol\" and \"dict[Unknown, list[Unknown]]\"",
+        "range": {
+          "start": {
+            "line": 7,
+            "character": 4
+          },
+          "end": {
+            "line": 7,
+            "character": 7
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Argument of type \"Symbol\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  \"Symbol\" is not assignable to \"str\"",
+        "range": {
+          "start": {
+            "line": 11,
+            "character": 12
+          },
+          "end": {
+            "line": 11,
+            "character": 22
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"-\" not supported for type \"Unknown | list[Unknown]\"",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 4
+          },
+          "end": {
+            "line": 12,
+            "character": 10
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 12,
+            "character": 4
+          },
+          "end": {
+            "line": 12,
+            "character": 10
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 16,
+            "character": 4
+          },
+          "end": {
+            "line": 16,
+            "character": 11
+          }
+        },
+        "rule": "reportUnusedExpression"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "error",
+        "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\"",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 0
+          },
+          "end": {
+            "line": 18,
+            "character": 13
+          }
+        },
+        "rule": "reportOperatorIssue"
+      },
+      {
+        "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_single_ode_type_probe.py",
+        "severity": "warning",
+        "message": "Expression value is unused",
+        "range": {
+          "start": {
+            "line": 18,
+            "character": 0
+          },
+          "end": {
+            "line": 18,
+            "character": 13
+          }
+        },
+        "rule": "reportUnusedExpression"
+      }
+    ]
+  }
+}

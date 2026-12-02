@@ -1,0 +1,52 @@
+{
+  "source_sha256": "2be5348cd63f25253b31034a9137f1b4fc311a13388c142003a0dc1cc8b73aa0",
+  "probe_sha256": "640d8df563fbce0bcfb5826e42aaa6f220eb53091125d492ab885b317925a26a",
+  "runtime_python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+  "slice_type": "SpecializedPipeline",
+  "slice_marker": "present",
+  "integer_index_returns_estimator": true,
+  "invalid_member_error": "'SpecializedPipeline' object has no attribute 'missing_member'",
+  "static": {
+    "a28cce407": {
+      "sha256": "69540630df62390965a1562d3c504b2956580c8f5f594aab34123373ecb0f83e",
+      "subclass_slice_reveal": "Self@Pipeline | Unknown",
+      "checked_error_lines": [
+        36,
+        41,
+        42,
+        46
+      ]
+    },
+    "bd343ad2a": {
+      "sha256": "68e5087f5f1c2c730ae362334a8a713dc887c77d62713d6a7708a23e70cbecb0",
+      "subclass_slice_reveal": "Self@Pipeline | Unknown",
+      "checked_error_lines": [
+        36,
+        41,
+        42,
+        46
+      ]
+    },
+    "b57fefae2": {
+      "sha256": "a831ccc76049e0086155cb7e6eb39ddd69dfe7b6bc3d207311fc4319b6bff426",
+      "subclass_slice_reveal": "SpecializedPipeline | Unknown",
+      "checked_error_lines": [
+        42,
+        46
+      ]
+    },
+    "2981f9f1c": {
+      "sha256": "883e259dcf124616bd2320c13ddfa6f058a19f432b3c8c90cf752a04bc77ed92",
+      "subclass_slice_reveal": "SpecializedPipeline | Unknown",
+      "checked_error_lines": [
+        42,
+        46
+      ]
+    }
+  },
+  "limitations": [
+    "Only the original __getitem__ method was extracted; initialization and the estimator are synthetic.",
+    "The original source-backed static probe runs in its own project configuration, not as a full-project analysis.",
+    "The selected original Pipeline warnings are already false on their witnessed integer-index paths."
+  ]
+}

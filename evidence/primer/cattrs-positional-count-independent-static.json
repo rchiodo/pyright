@@ -1,0 +1,661 @@
+{
+  "ids": [
+    1279,
+    1281
+  ],
+  "project": "cattrs",
+  "revision": "e9239b7082206f18e3cec873b11451aff35beb9c",
+  "status": "",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+  "source_sha256": "41cb4922c81f859aa07402dd0fe2fd154117d64dae354a49416e0d6dc18b5564",
+  "runs": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 8,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.056
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 42,
+              "character": 22
+            },
+            "end": {
+              "line": 42,
+              "character": 26
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 2 but received 0",
+          "range": {
+            "start": {
+              "line": 47,
+              "character": 26
+            },
+            "end": {
+              "line": 47,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 49,
+              "character": 26
+            },
+            "end": {
+              "line": 49,
+              "character": 30
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 53,
+              "character": 30
+            },
+            "end": {
+              "line": 53,
+              "character": 34
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Argument of type \"Overload[(factory: () -> _T@Factory) -> _T@Factory, (factory: (Any) -> _T@Factory, takes_self: Literal[True]) -> _T@Factory, (factory: () -> _T@Factory, takes_self: Literal[False]) -> _T@Factory]\" cannot be assigned to parameter \"class_or_tuple\" of type \"_ClassInfo\" in function \"isinstance\"\n  Type \"Overload[(factory: () -> _T@Factory) -> _T@Factory, (factory: (Any) -> _T@Factory, takes_self: Literal[True]) -> _T@Factory, (factory: () -> _T@Factory, takes_self: Literal[False]) -> _T@Factory]\" is not assignable to type \"_ClassInfo\"\n    \"FunctionType\" is not assignable to \"type\"\n    \"FunctionType\" is not assignable to \"UnionType\"\n    \"FunctionType\" is not assignable to \"tuple[_ClassInfo, ...]\"",
+          "range": {
+            "start": {
+              "line": 58,
+              "character": 46
+            },
+            "end": {
+              "line": 58,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Unknown | Any]) -> (Unknown | Any)\" is not assignable to declared type \"(v: Unknown, _: Unknown) -> Unknown\"\n  Type \"(Any, TypeForm[Unknown | Any]) -> (Unknown | Any)\" is not assignable to type \"(v: Unknown, _: Unknown) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 2 but received 0",
+          "range": {
+            "start": {
+              "line": 63,
+              "character": 26
+            },
+            "end": {
+              "line": 63,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 2 but received 0",
+          "range": {
+            "start": {
+              "line": 73,
+              "character": 26
+            },
+            "end": {
+              "line": 73,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(obj: UnstructuredValue, cl: TypeForm[T@structure]) -> T@structure\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(obj: UnstructuredValue, cl: TypeForm[T@structure]) -> T@structure\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Parameter name mismatch: \"v\" versus \"obj\"\n      Parameter name mismatch: \"_\" versus \"cl\"",
+          "range": {
+            "start": {
+              "line": 75,
+              "character": 22
+            },
+            "end": {
+              "line": 75,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "target_matches": {
+        "1279": 1,
+        "1281": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "9bf95be56": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\9bf95be56\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\9bf95be56\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 8,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 0.807
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 42,
+              "character": 22
+            },
+            "end": {
+              "line": 42,
+              "character": 26
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 2 but received 0",
+          "range": {
+            "start": {
+              "line": 47,
+              "character": 26
+            },
+            "end": {
+              "line": 47,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 49,
+              "character": 26
+            },
+            "end": {
+              "line": 49,
+              "character": 30
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 53,
+              "character": 30
+            },
+            "end": {
+              "line": 53,
+              "character": 34
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Argument of type \"Overload[(factory: () -> _T@Factory) -> _T@Factory, (factory: (Any) -> _T@Factory, takes_self: Literal[True]) -> _T@Factory, (factory: () -> _T@Factory, takes_self: Literal[False]) -> _T@Factory]\" cannot be assigned to parameter \"class_or_tuple\" of type \"_ClassInfo\" in function \"isinstance\"\n  Type \"Overload[(factory: () -> _T@Factory) -> _T@Factory, (factory: (Any) -> _T@Factory, takes_self: Literal[True]) -> _T@Factory, (factory: () -> _T@Factory, takes_self: Literal[False]) -> _T@Factory]\" is not assignable to type \"_ClassInfo\"\n    \"FunctionType\" is not assignable to \"type\"\n    \"FunctionType\" is not assignable to \"UnionType\"\n    \"FunctionType\" is not assignable to \"tuple[_ClassInfo, ...]\"",
+          "range": {
+            "start": {
+              "line": 58,
+              "character": 46
+            },
+            "end": {
+              "line": 58,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Unknown | Any]) -> (Unknown | Any)\" is not assignable to declared type \"(v: Unknown, _: Unknown) -> Unknown\"\n  Type \"(Any, TypeForm[Unknown | Any]) -> (Unknown | Any)\" is not assignable to type \"(v: Unknown, _: Unknown) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 2 but received 0",
+          "range": {
+            "start": {
+              "line": 63,
+              "character": 26
+            },
+            "end": {
+              "line": 63,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 2 but received 0",
+          "range": {
+            "start": {
+              "line": 73,
+              "character": 26
+            },
+            "end": {
+              "line": 73,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(obj: UnstructuredValue, cl: TypeForm[T@structure]) -> T@structure\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(obj: UnstructuredValue, cl: TypeForm[T@structure]) -> T@structure\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Parameter name mismatch: \"v\" versus \"obj\"\n      Parameter name mismatch: \"_\" versus \"cl\"",
+          "range": {
+            "start": {
+              "line": 75,
+              "character": 22
+            },
+            "end": {
+              "line": 75,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "target_matches": {
+        "1279": 1,
+        "1281": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "f85f4b28c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\f85f4b28c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\f85f4b28c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 8,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 0.903
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 42,
+              "character": 22
+            },
+            "end": {
+              "line": 42,
+              "character": 26
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 0 but received 2",
+          "range": {
+            "start": {
+              "line": 47,
+              "character": 26
+            },
+            "end": {
+              "line": 47,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 49,
+              "character": 26
+            },
+            "end": {
+              "line": 49,
+              "character": 30
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 53,
+              "character": 30
+            },
+            "end": {
+              "line": 53,
+              "character": 34
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Argument of type \"Overload[(factory: () -> _T@Factory) -> _T@Factory, (factory: (Any) -> _T@Factory, takes_self: Literal[True]) -> _T@Factory, (factory: () -> _T@Factory, takes_self: Literal[False]) -> _T@Factory]\" cannot be assigned to parameter \"class_or_tuple\" of type \"_ClassInfo\" in function \"isinstance\"\n  Type \"Overload[(factory: () -> _T@Factory) -> _T@Factory, (factory: (Any) -> _T@Factory, takes_self: Literal[True]) -> _T@Factory, (factory: () -> _T@Factory, takes_self: Literal[False]) -> _T@Factory]\" is not assignable to type \"_ClassInfo\"\n    \"FunctionType\" is not assignable to \"type\"\n    \"FunctionType\" is not assignable to \"UnionType\"\n    \"FunctionType\" is not assignable to \"tuple[_ClassInfo, ...]\"",
+          "range": {
+            "start": {
+              "line": 58,
+              "character": 46
+            },
+            "end": {
+              "line": 58,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Unknown | Any]) -> (Unknown | Any)\" is not assignable to declared type \"(v: Unknown, _: Unknown) -> Unknown\"\n  Type \"(Any, TypeForm[Unknown | Any]) -> (Unknown | Any)\" is not assignable to type \"(v: Unknown, _: Unknown) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 0 but received 2",
+          "range": {
+            "start": {
+              "line": 63,
+              "character": 26
+            },
+            "end": {
+              "line": 63,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 0 but received 2",
+          "range": {
+            "start": {
+              "line": 73,
+              "character": 26
+            },
+            "end": {
+              "line": 73,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(obj: UnstructuredValue, cl: TypeForm[T@structure]) -> T@structure\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(obj: UnstructuredValue, cl: TypeForm[T@structure]) -> T@structure\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Parameter name mismatch: \"v\" versus \"obj\"\n      Parameter name mismatch: \"_\" versus \"cl\"",
+          "range": {
+            "start": {
+              "line": 75,
+              "character": 22
+            },
+            "end": {
+              "line": 75,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "target_matches": {
+        "1279": 1,
+        "1281": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 8,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.382
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 42,
+              "character": 22
+            },
+            "end": {
+              "line": 42,
+              "character": 26
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 0 but received 2",
+          "range": {
+            "start": {
+              "line": 47,
+              "character": 26
+            },
+            "end": {
+              "line": 47,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 49,
+              "character": 26
+            },
+            "end": {
+              "line": 49,
+              "character": 30
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"None\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"None\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"",
+          "range": {
+            "start": {
+              "line": 53,
+              "character": 30
+            },
+            "end": {
+              "line": 53,
+              "character": 34
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Argument of type \"Overload[(factory: () -> _T@Factory) -> _T@Factory, (factory: (Any) -> _T@Factory, takes_self: Literal[True]) -> _T@Factory, (factory: () -> _T@Factory, takes_self: Literal[False]) -> _T@Factory]\" cannot be assigned to parameter \"class_or_tuple\" of type \"_ClassInfo\" in function \"isinstance\"\n  Type \"Overload[(factory: () -> _T@Factory) -> _T@Factory, (factory: (Any) -> _T@Factory, takes_self: Literal[True]) -> _T@Factory, (factory: () -> _T@Factory, takes_self: Literal[False]) -> _T@Factory]\" is not assignable to type \"_ClassInfo\"\n    \"FunctionType\" is not assignable to \"type\"\n    \"FunctionType\" is not assignable to \"UnionType\"\n    \"FunctionType\" is not assignable to \"tuple[_ClassInfo, ...]\"",
+          "range": {
+            "start": {
+              "line": 58,
+              "character": 46
+            },
+            "end": {
+              "line": 58,
+              "character": 53
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Unknown | Any]) -> (Unknown | Any)\" is not assignable to declared type \"(v: Unknown, _: Unknown) -> Unknown\"\n  Type \"(Any, TypeForm[Unknown | Any]) -> (Unknown | Any)\" is not assignable to type \"(v: Unknown, _: Unknown) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 0 but received 2",
+          "range": {
+            "start": {
+              "line": 63,
+              "character": 26
+            },
+            "end": {
+              "line": 63,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(Any, TypeForm[Any]) -> Any\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Missing keyword parameter \"v\"\n    Missing keyword parameter \"_\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Position-only parameter mismatch; parameter \"v\" is not position-only\n      Position-only parameter mismatch; parameter \"_\" is not position-only\n      Position-only parameter mismatch; expected 0 but received 2",
+          "range": {
+            "start": {
+              "line": 73,
+              "character": 26
+            },
+            "end": {
+              "line": 73,
+              "character": 72
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\gen\\_shared.py",
+          "severity": "error",
+          "message": "Type \"(obj: UnstructuredValue, cl: TypeForm[T@structure]) -> T@structure\" is not assignable to declared type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n  Type \"(obj: UnstructuredValue, cl: TypeForm[T@structure]) -> T@structure\" is not assignable to type \"(v: Unknown, _: Unknown, _h: Unknown = handler) -> Unknown\"\n    Function accepts too few positional parameters; expected 3 but received 2\n      Parameter name mismatch: \"v\" versus \"obj\"\n      Parameter name mismatch: \"_\" versus \"cl\"",
+          "range": {
+            "start": {
+              "line": 75,
+              "character": 22
+            },
+            "end": {
+              "line": 75,
+              "character": 33
+            }
+          },
+          "rule": "reportAssignmentType"
+        }
+      ],
+      "target_matches": {
+        "1279": 1,
+        "1281": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    }
+  },
+  "parent_to_change": {
+    "removed": 3,
+    "added": 3
+  }
+}

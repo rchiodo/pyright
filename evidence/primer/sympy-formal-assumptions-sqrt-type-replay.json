@@ -1,0 +1,3380 @@
+{
+  "formal-assumptions": {
+    "source_sha256": {
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py": "1d0d39bcabc340748794071d45eef13c86913a2d5149f2d4a3b3ccb0322081ec",
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py": "7a558ea1e75b5fd3dcd784d430ef11cff1d5fd192fd17e025917de19e146883f"
+    },
+    "builds": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 7,
+          "warningCount": 0,
+          "informationCount": 8,
+          "timeInSec": 7.803
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"satask\" is \"(proposition: Unknown, assumptions: bool = True, use_known_facts: bool = True, iterations: Infinity = oo, early_return: bool = False) -> (bool | None)\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"lra_satask\" is \"(proposition: Unknown, assumptions: bool = True) -> (bool | None)\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"logical\" is \"Any\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"relational\" is \"Boolean\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Boolean\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"lra_satask\"\n  \"Boolean\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 34
+              },
+              "end": {
+                "line": 13,
+                "character": 44
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"satask\"\n  \"Literal[42]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 37
+              },
+              "end": {
+                "line": 14,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"lra_satask\"\n  \"Literal[42]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 34
+              },
+              "end": {
+                "line": 15,
+                "character": 36
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"compute_fps\" is partially unknown\n  Type of \"compute_fps\" is \"(f: Unknown, x: Unknown, x0: int = 0, dir: int = 1, hyper: bool = True, order: int = 4, rational: bool = True, full: bool = False) -> (tuple[Unknown | SeqPer | SeqFormula, Basic | Unknown, Unknown] | tuple[Unknown, Unknown, Unknown] | tuple[SeqPer | SeqFormula, SeqPer | SeqFormula, Unknown] | tuple[SeqPer | SeqFormula | Unknown, Unknown | None, Zero | Unknown | Expr] | None)\"",
+            "range": {
+              "start": {
+                "line": 2,
+                "character": 32
+              },
+              "end": {
+                "line": 2,
+                "character": 43
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"sequence\" is partially unknown\n  Type of \"sequence\" is \"(seq: Unknown, limits: Unknown | None = None) -> (SeqPer | SeqFormula)\"",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 35
+              },
+              "end": {
+                "line": 3,
+                "character": 43
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"nonempty\" is \"SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"empty\" is \"SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"variables\" is partially unknown\n  Type of \"variables\" is \"tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 34
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"nonempty.variables\" is \"tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 34
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"variables\" is partially unknown\n  Type of \"variables\" is \"tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 31
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"empty.variables\" is \"tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 31
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      },
+      "bd343ad2a": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 7,
+          "warningCount": 0,
+          "informationCount": 8,
+          "timeInSec": 8.313
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"satask\" is \"(proposition: Unknown, assumptions: bool = True, use_known_facts: bool = True, iterations: Infinity = oo, early_return: bool = False) -> (bool | None)\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"lra_satask\" is \"(proposition: Unknown, assumptions: bool = True) -> (bool | None)\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"logical\" is \"Any\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"relational\" is \"Boolean\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Boolean\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"lra_satask\"\n  \"Boolean\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 34
+              },
+              "end": {
+                "line": 13,
+                "character": 44
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"satask\"\n  \"Literal[42]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 37
+              },
+              "end": {
+                "line": 14,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"lra_satask\"\n  \"Literal[42]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 34
+              },
+              "end": {
+                "line": 15,
+                "character": 36
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"compute_fps\" is partially unknown\n  Type of \"compute_fps\" is \"(f: Unknown, x: Unknown, x0: int = 0, dir: int = 1, hyper: bool = True, order: int = 4, rational: bool = True, full: bool = False) -> (tuple[Unknown | SeqPer | SeqFormula, Basic | Unknown, Unknown] | tuple[Unknown, Unknown, Unknown] | tuple[SeqPer | SeqFormula, SeqPer | SeqFormula, Unknown] | tuple[SeqPer | SeqFormula | Unknown, Unknown | None, Zero | Unknown | Expr] | None)\"",
+            "range": {
+              "start": {
+                "line": 2,
+                "character": 32
+              },
+              "end": {
+                "line": 2,
+                "character": 43
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"sequence\" is partially unknown\n  Type of \"sequence\" is \"(seq: Unknown, limits: Unknown | None = None) -> (SeqPer | SeqFormula)\"",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 35
+              },
+              "end": {
+                "line": 3,
+                "character": 43
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"nonempty\" is \"SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"empty\" is \"SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"variables\" is partially unknown\n  Type of \"variables\" is \"tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 34
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"nonempty.variables\" is \"tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 34
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"variables\" is partially unknown\n  Type of \"variables\" is \"tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 31
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"empty.variables\" is \"tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 31
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      },
+      "b57fefae2": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 9,
+          "warningCount": 0,
+          "informationCount": 8,
+          "timeInSec": 9.093
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"satask\" is \"(proposition: Unknown, assumptions: bool = True, use_known_facts: bool = True, iterations: Infinity = oo, early_return: bool = False) -> (bool | None)\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"lra_satask\" is \"(proposition: Unknown, assumptions: bool = True) -> (bool | None)\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"logical\" is \"Any\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"relational\" is \"Boolean\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Boolean\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"lra_satask\"\n  \"Boolean\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 34
+              },
+              "end": {
+                "line": 13,
+                "character": 44
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"satask\"\n  \"Literal[42]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 37
+              },
+              "end": {
+                "line": 14,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"lra_satask\"\n  \"Literal[42]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 34
+              },
+              "end": {
+                "line": 15,
+                "character": 36
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"compute_fps\" is partially unknown\n  Type of \"compute_fps\" is \"(f: Unknown, x: Unknown, x0: int = 0, dir: int = 1, hyper: bool = True, order: int = 4, rational: bool = True, full: bool = False) -> (tuple[Unknown | SeqPer | SeqFormula, Basic | Unknown, Unknown] | tuple[Unknown, Unknown, Unknown] | tuple[Unknown | SeqPer | SeqFormula, Unknown | SeqPer | SeqFormula, Unknown] | tuple[Unknown | SeqPer | SeqFormula, Unknown | None, Zero | Unknown | Expr] | None)\"",
+            "range": {
+              "start": {
+                "line": 2,
+                "character": 32
+              },
+              "end": {
+                "line": 2,
+                "character": 43
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"sequence\" is partially unknown\n  Type of \"sequence\" is \"(seq: Unknown, limits: Unknown | None = None) -> (Unknown | SeqPer | SeqFormula)\"",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 35
+              },
+              "end": {
+                "line": 3,
+                "character": 43
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"nonempty\" is partially unknown\n  Type of \"nonempty\" is \"Unknown | SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 4
+              },
+              "end": {
+                "line": 7,
+                "character": 12
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"empty\" is partially unknown\n  Type of \"empty\" is \"Unknown | SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 4
+              },
+              "end": {
+                "line": 8,
+                "character": 9
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"nonempty\" is \"Unknown | SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"empty\" is \"Unknown | SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"variables\" is partially unknown\n  Type of \"variables\" is \"Unknown | tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 34
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"nonempty.variables\" is \"Unknown | tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 34
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"variables\" is partially unknown\n  Type of \"variables\" is \"Unknown | tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 31
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"empty.variables\" is \"Unknown | tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 31
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 2,
+          "errorCount": 9,
+          "warningCount": 0,
+          "informationCount": 8,
+          "timeInSec": 8.245
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"satask\" is \"(proposition: Unknown, assumptions: bool = True, use_known_facts: bool = True, iterations: Infinity = oo, early_return: bool = False) -> (bool | None)\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"lra_satask\" is \"(proposition: Unknown, assumptions: bool = True) -> (bool | None)\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"logical\" is \"Any\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"relational\" is \"Boolean\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 26
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Boolean\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"lra_satask\"\n  \"Boolean\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 34
+              },
+              "end": {
+                "line": 13,
+                "character": 44
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"satask\"\n  \"Literal[42]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 37
+              },
+              "end": {
+                "line": 14,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_assumptions_type_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"Literal[42]\" cannot be assigned to parameter \"assumptions\" of type \"bool\" in function \"lra_satask\"\n  \"Literal[42]\" is not assignable to \"bool\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 34
+              },
+              "end": {
+                "line": 15,
+                "character": 36
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"compute_fps\" is partially unknown\n  Type of \"compute_fps\" is \"(f: Unknown, x: Unknown, x0: int = 0, dir: int = 1, hyper: bool = True, order: int = 4, rational: bool = True, full: bool = False) -> (tuple[Unknown | SeqPer | SeqFormula, Basic | Unknown, Unknown] | tuple[Unknown, Unknown, Unknown] | tuple[Unknown | SeqPer | SeqFormula, Unknown | SeqPer | SeqFormula, Unknown] | tuple[Unknown | SeqPer | SeqFormula, Unknown | None, Zero | Unknown | Expr] | None)\"",
+            "range": {
+              "start": {
+                "line": 2,
+                "character": 32
+              },
+              "end": {
+                "line": 2,
+                "character": 43
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"sequence\" is partially unknown\n  Type of \"sequence\" is \"(seq: Unknown, limits: Unknown | None = None) -> (Unknown | SeqPer | SeqFormula)\"",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 35
+              },
+              "end": {
+                "line": 3,
+                "character": 43
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"nonempty\" is partially unknown\n  Type of \"nonempty\" is \"Unknown | SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 4
+              },
+              "end": {
+                "line": 7,
+                "character": 12
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"empty\" is partially unknown\n  Type of \"empty\" is \"Unknown | SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 4
+              },
+              "end": {
+                "line": 8,
+                "character": 9
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"nonempty\" is \"Unknown | SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 9,
+                "character": 16
+              },
+              "end": {
+                "line": 9,
+                "character": 24
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"empty\" is \"Unknown | SeqPer | SeqFormula\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"variables\" is partially unknown\n  Type of \"variables\" is \"Unknown | tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 34
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"nonempty.variables\" is \"Unknown | tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 11,
+                "character": 16
+              },
+              "end": {
+                "line": 11,
+                "character": 34
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "error",
+            "message": "Type of \"variables\" is partially unknown\n  Type of \"variables\" is \"Unknown | tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 31
+              }
+            },
+            "rule": "reportUnknownMemberType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_formal_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"empty.variables\" is \"Unknown | tuple[Unknown]\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 31
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      }
+    }
+  },
+  "sqrtdenest-precision": {
+    "source_sha256": {
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py": "efb56b792179e29089709a6a0342b72ebd990797a1b53f709bfe04f23f89e2d1"
+    },
+    "builds": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 12,
+          "warningCount": 0,
+          "informationCount": 15,
+          "timeInSec": 6.483
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"sqrt\" is partially unknown\n  Type of \"sqrt\" is \"(arg: Unknown, evaluate: Unknown | None = None) -> Expr\"",
+            "range": {
+              "start": {
+                "line": 1,
+                "character": 27
+              },
+              "end": {
+                "line": 1,
+                "character": 31
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"rad_rationalize\" is partially unknown\n  Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 2,
+                "character": 35
+              },
+              "end": {
+                "line": 2,
+                "character": 50
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "\"_sqrtdenest1\" is private and used outside of the module in which it is declared",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 38
+              },
+              "end": {
+                "line": 3,
+                "character": 50
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"_sqrtdenest1\" is partially unknown\n  Type of \"_sqrtdenest1\" is \"(expr: Unknown, denester: bool = True) -> (Unknown | Expr | Self@AssocOp)\"",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 38
+              },
+              "end": {
+                "line": 3,
+                "character": 50
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"sqrt\" is \"(arg: Unknown, evaluate: Unknown | None = None) -> Expr\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 16
+              },
+              "end": {
+                "line": 7,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"S.One\" is \"One\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"root\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 16
+              },
+              "end": {
+                "line": 13,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"tuple[One, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 4
+              },
+              "end": {
+                "line": 14,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"tuple[One, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 16
+              },
+              "end": {
+                "line": 19,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"tuple[Expr, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 20,
+                "character": 4
+              },
+              "end": {
+                "line": 20,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"tuple[Expr, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 21,
+                "character": 16
+              },
+              "end": {
+                "line": 21,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"numerator\" is partially unknown\n  Type of \"numerator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 4
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"denominator\" is partially unknown\n  Type of \"denominator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 15
+              },
+              "end": {
+                "line": 22,
+                "character": 26
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"numerator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 25
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 24,
+                "character": 16
+              },
+              "end": {
+                "line": 24,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator * 2\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"_sqrtdenest1\" is \"(expr: Unknown, denester: bool = True) -> (Unknown | Expr | Self@AssocOp)\"",
+            "range": {
+              "start": {
+                "line": 29,
+                "character": 16
+              },
+              "end": {
+                "line": 29,
+                "character": 28
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"Unknown | Expr | Self@AssocOp\"",
+            "range": {
+              "start": {
+                "line": 30,
+                "character": 4
+              },
+              "end": {
+                "line": 30,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Unknown | Expr | Self@AssocOp\"",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 16
+              },
+              "end": {
+                "line": 31,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"as_expr\" is partially unknown\n  Type of \"as_expr\" is \"Unknown | Expr | Self@AssocOp\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 4
+              },
+              "end": {
+                "line": 32,
+                "character": 11
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type \"Unknown | Expr | Self@AssocOp\" is not assignable to declared type \"Expr\"\n  Type \"Unknown | Expr | AssocOp*\" is not assignable to type \"Expr\"\n    \"AssocOp*\" is not assignable to \"Expr\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 20
+              },
+              "end": {
+                "line": 32,
+                "character": 26
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"as_expr\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 33,
+                "character": 16
+              },
+              "end": {
+                "line": 33,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Unknown | Expr | Self@AssocOp\" and \"Literal[2]\"\n  Operator \"/\" not supported for types \"AssocOp*\" and \"Literal[2]\"",
+            "range": {
+              "start": {
+                "line": 34,
+                "character": 16
+              },
+              "end": {
+                "line": 34,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result / 2\" is \"Unknown | Expr\"",
+            "range": {
+              "start": {
+                "line": 34,
+                "character": 16
+              },
+              "end": {
+                "line": 34,
+                "character": 26
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      },
+      "bd343ad2a": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 12,
+          "warningCount": 0,
+          "informationCount": 15,
+          "timeInSec": 9.43
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"sqrt\" is partially unknown\n  Type of \"sqrt\" is \"(arg: Unknown, evaluate: Unknown | None = None) -> Expr\"",
+            "range": {
+              "start": {
+                "line": 1,
+                "character": 27
+              },
+              "end": {
+                "line": 1,
+                "character": 31
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"rad_rationalize\" is partially unknown\n  Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 2,
+                "character": 35
+              },
+              "end": {
+                "line": 2,
+                "character": 50
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "\"_sqrtdenest1\" is private and used outside of the module in which it is declared",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 38
+              },
+              "end": {
+                "line": 3,
+                "character": 50
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"_sqrtdenest1\" is partially unknown\n  Type of \"_sqrtdenest1\" is \"(expr: Unknown, denester: bool = True) -> (Unknown | Expr | Self@AssocOp)\"",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 38
+              },
+              "end": {
+                "line": 3,
+                "character": 50
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"sqrt\" is \"(arg: Unknown, evaluate: Unknown | None = None) -> Expr\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 16
+              },
+              "end": {
+                "line": 7,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"S.One\" is \"One\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"root\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 16
+              },
+              "end": {
+                "line": 13,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"tuple[One, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 4
+              },
+              "end": {
+                "line": 14,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"tuple[One, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 16
+              },
+              "end": {
+                "line": 19,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"tuple[Expr, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 20,
+                "character": 4
+              },
+              "end": {
+                "line": 20,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"tuple[Expr, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 21,
+                "character": 16
+              },
+              "end": {
+                "line": 21,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"numerator\" is partially unknown\n  Type of \"numerator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 4
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"denominator\" is partially unknown\n  Type of \"denominator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 15
+              },
+              "end": {
+                "line": 22,
+                "character": 26
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"numerator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 25
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 24,
+                "character": 16
+              },
+              "end": {
+                "line": 24,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator * 2\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"_sqrtdenest1\" is \"(expr: Unknown, denester: bool = True) -> (Unknown | Expr | Self@AssocOp)\"",
+            "range": {
+              "start": {
+                "line": 29,
+                "character": 16
+              },
+              "end": {
+                "line": 29,
+                "character": 28
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"Unknown | Expr | Self@AssocOp\"",
+            "range": {
+              "start": {
+                "line": 30,
+                "character": 4
+              },
+              "end": {
+                "line": 30,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Unknown | Expr | Self@AssocOp\"",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 16
+              },
+              "end": {
+                "line": 31,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"as_expr\" is partially unknown\n  Type of \"as_expr\" is \"Unknown | Expr | Self@AssocOp\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 4
+              },
+              "end": {
+                "line": 32,
+                "character": 11
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type \"Unknown | Expr | Self@AssocOp\" is not assignable to declared type \"Expr\"\n  Type \"Unknown | Expr | AssocOp*\" is not assignable to type \"Expr\"\n    \"AssocOp*\" is not assignable to \"Expr\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 20
+              },
+              "end": {
+                "line": 32,
+                "character": 26
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"as_expr\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 33,
+                "character": 16
+              },
+              "end": {
+                "line": 33,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Unknown | Expr | Self@AssocOp\" and \"Literal[2]\"\n  Operator \"/\" not supported for types \"AssocOp*\" and \"Literal[2]\"",
+            "range": {
+              "start": {
+                "line": 34,
+                "character": 16
+              },
+              "end": {
+                "line": 34,
+                "character": 26
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result / 2\" is \"Unknown | Expr\"",
+            "range": {
+              "start": {
+                "line": 34,
+                "character": 16
+              },
+              "end": {
+                "line": 34,
+                "character": 26
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      },
+      "b57fefae2": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 10,
+          "warningCount": 0,
+          "informationCount": 15,
+          "timeInSec": 8.34
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"sqrt\" is partially unknown\n  Type of \"sqrt\" is \"(arg: Unknown, evaluate: Unknown | None = None) -> Expr\"",
+            "range": {
+              "start": {
+                "line": 1,
+                "character": 27
+              },
+              "end": {
+                "line": 1,
+                "character": 31
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"rad_rationalize\" is partially unknown\n  Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 2,
+                "character": 35
+              },
+              "end": {
+                "line": 2,
+                "character": 50
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "\"_sqrtdenest1\" is private and used outside of the module in which it is declared",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 38
+              },
+              "end": {
+                "line": 3,
+                "character": 50
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"_sqrtdenest1\" is partially unknown\n  Type of \"_sqrtdenest1\" is \"(expr: Unknown, denester: bool = True) -> (Unknown | Expr | Mul)\"",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 38
+              },
+              "end": {
+                "line": 3,
+                "character": 50
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"sqrt\" is \"(arg: Unknown, evaluate: Unknown | None = None) -> Expr\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 16
+              },
+              "end": {
+                "line": 7,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"S.One\" is \"One\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"root\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 16
+              },
+              "end": {
+                "line": 13,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"tuple[One, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 4
+              },
+              "end": {
+                "line": 14,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"tuple[One, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 16
+              },
+              "end": {
+                "line": 19,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"tuple[Expr, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 20,
+                "character": 4
+              },
+              "end": {
+                "line": 20,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"tuple[Expr, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 21,
+                "character": 16
+              },
+              "end": {
+                "line": 21,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"numerator\" is partially unknown\n  Type of \"numerator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 4
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"denominator\" is partially unknown\n  Type of \"denominator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 15
+              },
+              "end": {
+                "line": 22,
+                "character": 26
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"numerator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 25
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 24,
+                "character": 16
+              },
+              "end": {
+                "line": 24,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator * 2\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"_sqrtdenest1\" is \"(expr: Unknown, denester: bool = True) -> (Unknown | Expr | Mul)\"",
+            "range": {
+              "start": {
+                "line": 29,
+                "character": 16
+              },
+              "end": {
+                "line": 29,
+                "character": 28
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"Unknown | Expr | Mul\"",
+            "range": {
+              "start": {
+                "line": 30,
+                "character": 4
+              },
+              "end": {
+                "line": 30,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Unknown | Expr | Mul\"",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 16
+              },
+              "end": {
+                "line": 31,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"as_expr\" is partially unknown\n  Type of \"as_expr\" is \"Unknown | Expr | Mul\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 4
+              },
+              "end": {
+                "line": 32,
+                "character": 11
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"as_expr\" is \"Unknown | Expr | Mul\"",
+            "range": {
+              "start": {
+                "line": 33,
+                "character": 16
+              },
+              "end": {
+                "line": 33,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result / 2\" is \"Unknown | Expr\"",
+            "range": {
+              "start": {
+                "line": 34,
+                "character": 16
+              },
+              "end": {
+                "line": 34,
+                "character": 26
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 10,
+          "warningCount": 0,
+          "informationCount": 15,
+          "timeInSec": 8.457
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"sqrt\" is partially unknown\n  Type of \"sqrt\" is \"(arg: Unknown, evaluate: Unknown | None = None) -> Expr\"",
+            "range": {
+              "start": {
+                "line": 1,
+                "character": 27
+              },
+              "end": {
+                "line": 1,
+                "character": 31
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"rad_rationalize\" is partially unknown\n  Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 2,
+                "character": 35
+              },
+              "end": {
+                "line": 2,
+                "character": 50
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "\"_sqrtdenest1\" is private and used outside of the module in which it is declared",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 38
+              },
+              "end": {
+                "line": 3,
+                "character": 50
+              }
+            },
+            "rule": "reportPrivateUsage"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"_sqrtdenest1\" is partially unknown\n  Type of \"_sqrtdenest1\" is \"(expr: Unknown, denester: bool = True) -> (Unknown | Expr | Mul)\"",
+            "range": {
+              "start": {
+                "line": 3,
+                "character": 38
+              },
+              "end": {
+                "line": 3,
+                "character": 50
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"sqrt\" is \"(arg: Unknown, evaluate: Unknown | None = None) -> Expr\"",
+            "range": {
+              "start": {
+                "line": 7,
+                "character": 16
+              },
+              "end": {
+                "line": 7,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"S.One\" is \"One\"",
+            "range": {
+              "start": {
+                "line": 8,
+                "character": 16
+              },
+              "end": {
+                "line": 8,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"root\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 10,
+                "character": 16
+              },
+              "end": {
+                "line": 10,
+                "character": 20
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 12,
+                "character": 16
+              },
+              "end": {
+                "line": 12,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 13,
+                "character": 16
+              },
+              "end": {
+                "line": 13,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"tuple[One, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 14,
+                "character": 4
+              },
+              "end": {
+                "line": 14,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"tuple[One, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 16
+              },
+              "end": {
+                "line": 15,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"rad_rationalize\" is \"(num: Unknown, den: Unknown) -> (tuple[Unknown, Unknown] | Unknown)\"",
+            "range": {
+              "start": {
+                "line": 19,
+                "character": 16
+              },
+              "end": {
+                "line": 19,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"tuple[Expr, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 20,
+                "character": 4
+              },
+              "end": {
+                "line": 20,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"tuple[Expr, Expr] | Unknown\"",
+            "range": {
+              "start": {
+                "line": 21,
+                "character": 16
+              },
+              "end": {
+                "line": 21,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"numerator\" is partially unknown\n  Type of \"numerator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 4
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"denominator\" is partially unknown\n  Type of \"denominator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 15
+              },
+              "end": {
+                "line": 22,
+                "character": 26
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"numerator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 16
+              },
+              "end": {
+                "line": 23,
+                "character": 25
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 24,
+                "character": 16
+              },
+              "end": {
+                "line": 24,
+                "character": 27
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"denominator * 2\" is \"Expr | Unknown\"",
+            "range": {
+              "start": {
+                "line": 25,
+                "character": 16
+              },
+              "end": {
+                "line": 25,
+                "character": 31
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"_sqrtdenest1\" is \"(expr: Unknown, denester: bool = True) -> (Unknown | Expr | Mul)\"",
+            "range": {
+              "start": {
+                "line": 29,
+                "character": 16
+              },
+              "end": {
+                "line": 29,
+                "character": 28
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"result\" is partially unknown\n  Type of \"result\" is \"Unknown | Expr | Mul\"",
+            "range": {
+              "start": {
+                "line": 30,
+                "character": 4
+              },
+              "end": {
+                "line": 30,
+                "character": 10
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result\" is \"Unknown | Expr | Mul\"",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 16
+              },
+              "end": {
+                "line": 31,
+                "character": 22
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "error",
+            "message": "Type of \"as_expr\" is partially unknown\n  Type of \"as_expr\" is \"Unknown | Expr | Mul\"",
+            "range": {
+              "start": {
+                "line": 32,
+                "character": 4
+              },
+              "end": {
+                "line": 32,
+                "character": 11
+              }
+            },
+            "rule": "reportUnknownVariableType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"as_expr\" is \"Unknown | Expr | Mul\"",
+            "range": {
+              "start": {
+                "line": 33,
+                "character": 16
+              },
+              "end": {
+                "line": 33,
+                "character": 23
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_precision_probe.py",
+            "severity": "information",
+            "message": "Type of \"result / 2\" is \"Unknown | Expr\"",
+            "range": {
+              "start": {
+                "line": 34,
+                "character": 16
+              },
+              "end": {
+                "line": 34,
+                "character": 26
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      }
+    }
+  },
+  "sqrtdenest-types": {
+    "source_sha256": {
+      "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py": "9d799465b3eee50eb4e97d05c42da1bf9b1fdb5558e2438ac21be0cf9f62078f"
+    },
+    "builds": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 3,
+          "informationCount": 1,
+          "timeInSec": 6.98
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 4
+              },
+              "end": {
+                "line": 15,
+                "character": 8
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 4
+              },
+              "end": {
+                "line": 15,
+                "character": 8
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"**\" not supported for types \"AssocOp\" and \"Literal[2]\"",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 4
+              },
+              "end": {
+                "line": 16,
+                "character": 8
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 4
+              },
+              "end": {
+                "line": 16,
+                "character": 8
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"AssocOp\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 9
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 9
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"z ** 2\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 16
+              },
+              "end": {
+                "line": 18,
+                "character": 20
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      },
+      "bd343ad2a": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 3,
+          "informationCount": 1,
+          "timeInSec": 8.482
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 4
+              },
+              "end": {
+                "line": 15,
+                "character": 8
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 4
+              },
+              "end": {
+                "line": 15,
+                "character": 8
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"**\" not supported for types \"AssocOp\" and \"Literal[2]\"",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 4
+              },
+              "end": {
+                "line": 16,
+                "character": 8
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 4
+              },
+              "end": {
+                "line": 16,
+                "character": 8
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"AssocOp\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 9
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 9
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"z ** 2\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 16
+              },
+              "end": {
+                "line": 18,
+                "character": 20
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      },
+      "b57fefae2": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 3,
+          "informationCount": 1,
+          "timeInSec": 7.054
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 4
+              },
+              "end": {
+                "line": 15,
+                "character": 8
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 4
+              },
+              "end": {
+                "line": 15,
+                "character": 8
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"**\" not supported for types \"AssocOp\" and \"Literal[2]\"",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 4
+              },
+              "end": {
+                "line": 16,
+                "character": 8
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 4
+              },
+              "end": {
+                "line": 16,
+                "character": 8
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"AssocOp\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 9
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 9
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"z ** 2\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 16
+              },
+              "end": {
+                "line": 18,
+                "character": 20
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_index_pyrightconfig.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 3,
+          "warningCount": 3,
+          "informationCount": 1,
+          "timeInSec": 7.26
+        },
+        "diagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 4
+              },
+              "end": {
+                "line": 15,
+                "character": 8
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 15,
+                "character": 4
+              },
+              "end": {
+                "line": 15,
+                "character": 8
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"**\" not supported for types \"AssocOp\" and \"Literal[2]\"",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 4
+              },
+              "end": {
+                "line": 16,
+                "character": 8
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 16,
+                "character": 4
+              },
+              "end": {
+                "line": 16,
+                "character": 8
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "error",
+            "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"AssocOp\"",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 9
+              }
+            },
+            "rule": "reportOperatorIssue"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "warning",
+            "message": "Expression value is unused",
+            "range": {
+              "start": {
+                "line": 17,
+                "character": 4
+              },
+              "end": {
+                "line": 17,
+                "character": 9
+              }
+            },
+            "rule": "reportUnusedExpression"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_sqrtdenest_type_probe.py",
+            "severity": "information",
+            "message": "Type of \"z ** 2\" is \"Expr\"",
+            "range": {
+              "start": {
+                "line": 18,
+                "character": 16
+              },
+              "end": {
+                "line": 18,
+                "character": 20
+              }
+            }
+          }
+        ],
+        "matches_coordinator": true
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "records": [
+    {
+      "id": 1693,
+      "proj": "sympy",
+      "file": "sympy/matrices/expressions/kronecker.py",
+      "line": 157,
+      "col": 9,
+      "attr": "bcdd89225",
+      "kind": "changed",
+      "old": "Method \"_eval_adjoint\" overrides class \"MatrixExpr\" in an incompatible manner\n  Return type mismatch: base method returns type \"Adjoint\", override returns type \"Expr | Unknown | ImmutableDenseMatrix\"\n    Type \"Expr | Unknown | ImmutableDenseMatrix\" is not assignable to type \"Adjoint\"\n      \"Expr\" is not assignable to \"Adjoint\"",
+      "new": "Method \"_eval_adjoint\" overrides class \"MatrixExpr\" in an incompatible manner\n  Return type mismatch: base method returns type \"Adjoint\", override returns type \"ImmutableDenseMatrix | Expr | Unknown\"\n    Type \"ImmutableDenseMatrix | Expr | Unknown\" is not assignable to type \"Adjoint\"\n      \"Expr\" is not assignable to \"Adjoint\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1694,
+      "proj": "sympy",
+      "file": "sympy/matrices/expressions/kronecker.py",
+      "line": 160,
+      "col": 9,
+      "attr": "bcdd89225",
+      "kind": "changed",
+      "old": "Method \"_eval_conjugate\" overrides class \"MatrixExpr\" in an incompatible manner\n  Return type mismatch: base method returns type \"Conjugate\", override returns type \"Expr | Unknown | ImmutableDenseMatrix\"\n    Type \"Expr | Unknown | ImmutableDenseMatrix\" is not assignable to type \"Conjugate\"\n      \"Expr\" is not assignable to \"Conjugate\"",
+      "new": "Method \"_eval_conjugate\" overrides class \"MatrixExpr\" in an incompatible manner\n  Return type mismatch: base method returns type \"Conjugate\", override returns type \"ImmutableDenseMatrix | Expr | Unknown\"\n    Type \"ImmutableDenseMatrix | Expr | Unknown\" is not assignable to type \"Conjugate\"\n      \"Expr\" is not assignable to \"Conjugate\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1695,
+      "proj": "sympy",
+      "file": "sympy/matrices/expressions/kronecker.py",
+      "line": 163,
+      "col": 9,
+      "attr": "bcdd89225",
+      "kind": "changed",
+      "old": "Method \"_eval_transpose\" overrides class \"MatrixExpr\" in an incompatible manner\n  Return type mismatch: base method returns type \"Transpose\", override returns type \"Expr | Unknown | ImmutableDenseMatrix\"\n    Type \"Expr | Unknown | ImmutableDenseMatrix\" is not assignable to type \"Transpose\"\n      \"Expr\" is not assignable to \"Transpose\"",
+      "new": "Method \"_eval_transpose\" overrides class \"MatrixExpr\" in an incompatible manner\n  Return type mismatch: base method returns type \"Transpose\", override returns type \"ImmutableDenseMatrix | Expr | Unknown\"\n    Type \"ImmutableDenseMatrix | Expr | Unknown\" is not assignable to type \"Transpose\"\n      \"Expr\" is not assignable to \"Transpose\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1696,
+      "proj": "sympy",
+      "file": "sympy/matrices/expressions/kronecker.py",
+      "line": 452,
+      "col": 34,
+      "attr": "bcdd89225",
+      "kind": "changed",
+      "old": "Argument of type \"(kron: KroneckerProduct) -> (ImmutableDenseMatrix | Identity | KroneckerProduct)\" cannot be assigned to parameter \"rules\" of type \"(_T@do_one) -> _T@do_one\" in function \"do_one\"\n  Type \"(kron: KroneckerProduct) -> (ImmutableDenseMatrix | Identity | KroneckerProduct)\" is not assignable to type \"(_T@do_one) -> _T@do_one\"\n    Parameter 1: type \"_T@do_one\" is incompatible with type \"KroneckerProduct\"\n      Type \"Expr | Unknown\" is not assignable to type \"KroneckerProduct\"\n        \"Expr\" is not assignable to \"KroneckerProduct\"",
+      "new": "Argument of type \"(kron: KroneckerProduct) -> (ImmutableDenseMatrix | Identity | KroneckerProduct)\" cannot be assigned to parameter \"rules\" of type \"(_T@do_one) -> _T@do_one\" in function \"do_one\"\n  Type \"(kron: KroneckerProduct) -> (ImmutableDenseMatrix | Identity | KroneckerProduct)\" is not assignable to type \"(_T@do_one) -> _T@do_one\"\n    Parameter 1: type \"_T@do_one\" is incompatible with type \"KroneckerProduct\"\n      Type \"ImmutableDenseMatrix | Expr | Unknown\" is not assignable to type \"KroneckerProduct\"\n        \"Expr\" is not assignable to \"KroneckerProduct\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "static_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-kronecker-static.json",
+  "static_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_kronecker_static.py",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-kronecker-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_kronecker_runtime.py",
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_kronecker_type_probe.py",
+  "recommendations": {
+    "1693": "expected message-detail change",
+    "1694": "expected message-detail change",
+    "1695": "expected message-detail change",
+    "1696": "expected message-detail change"
+  },
+  "observations": [
+    "All four selected original-file diagnostic multisets match their complete cached sweeps (32 each). Exact parent c2b4c6d71 and commit bcdd89225 differ only in the four requested messages. All overlays preserve every ordinary diagnostic; their one extra conjugate-attribute error duplicates the original error at the inserted reveal expression.",
+    "Records 1693-1695 preserve the range, rule, severity, base/override warning, and every union member; only union order changes. In original tests, each evaluated method returned both a MatMul and an ImmutableDenseMatrix. Controls continue rejecting the three results as a KroneckerProduct on every build.",
+    "For 1696 the existing generic do_one callback incompatibility remains; the changed nested explanation adds ImmutableDenseMatrix. The rules tuple reveals that extract_commutative's return changes from Expr | Unknown to ImmutableDenseMatrix | Expr | Unknown. A typed direct call similarly changes from Expr | KroneckerProduct to ImmutableDenseMatrix | Expr | KroneckerProduct and still fails assignment to KroneckerProduct. In a constructed unevaluated scaled-identity control, the real extract_commutative rule returned an ImmutableDenseMatrix through canonicalize; this confirms the added return alternative is possible, not that it is frequent in normal usage.",
+    "Ten original Kronecker tests passed both without and with tracing. In those tests, the conditioned strategy received ImmutableDenseMatrix results from explicit transformations, but do_one and the traced rules received KroneckerProduct inputs only. A direct canonicalize(matrix) control returned that same matrix. These observations support the guard on tested paths, not a proof over all custom objects. The generic do_one signature itself still requires endomorphic callbacks and the warning is not claimed to be universally false.",
+    "The unchanged controls reject a matrix passed directly to the singleton rule and an incompatible matrix-only callback passed to do_one, while accepting matching typed KroneckerProduct callbacks. SymPy's missing _version was supplied in memory, and both runtime and static probes used the fixture's Python 3.11.15 environment."
+  ]
+}

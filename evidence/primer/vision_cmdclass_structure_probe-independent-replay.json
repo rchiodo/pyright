@@ -1,0 +1,572 @@
+{
+  "probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+  "probe_sha256": "2c1ced07b6233bf0a1a5cb9e2553dfc62ed3f2796196a8b47233c1c610cbc8a1",
+  "config": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_pyrightconfig.json",
+  "config_sha256": "e0e06290dd1217142b18d110a6e61e337f5808f6ab0d00263f53aa71ba60550f",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\vision",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796180955048",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 30,
+                "character": 19
+              },
+              "end": {
+                "line": 30,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, type[bdist_wheel] | type[clean]]\" is not assignable to parameter \"self\"\n      \"dict[str, type[bdist_wheel] | type[clean]]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"type[bdist_wheel] | type[clean]\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: type[bdist_wheel] | type[clean], /) -> (type[bdist_wheel] | type[clean])\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"type[bdist_wheel] | type[clean]\" is incompatible with type \"type[Command]\"\n          Type \"type[bdist_wheel] | type[clean]\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 20
+              },
+              "end": {
+                "line": 31,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, str]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, str]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 35,
+                "character": 19
+              },
+              "end": {
+                "line": 35,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, str]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, str]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, str]\" is not assignable to parameter \"self\"\n      \"dict[str, str]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"str\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: str, /) -> str\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"str\" is incompatible with type \"type[Command]\"\n          Type \"str\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 36,
+                "character": 20
+              },
+              "end": {
+                "line": 36,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "information",
+            "message": "Type of \"value\" is \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\"",
+            "range": {
+              "start": {
+                "line": 41,
+                "character": 16
+              },
+              "end": {
+                "line": 41,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 19
+              },
+              "end": {
+                "line": 42,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is not assignable to parameter \"self\"\n      \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"Unknown | type[bdist_wheel] | type[clean]\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: Unknown | type[bdist_wheel] | type[clean], /) -> (Unknown | type[bdist_wheel] | type[clean])\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"Unknown | type[bdist_wheel] | type[clean]\" is incompatible with type \"type[Command]\"\n          Type \"Unknown | type[bdist_wheel] | type[clean]\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 43,
+                "character": 20
+              },
+              "end": {
+                "line": 43,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.456
+        }
+      }
+    },
+    "bcdd89225": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bcdd89225\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\vision",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796180956669",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 30,
+                "character": 19
+              },
+              "end": {
+                "line": 30,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, type[bdist_wheel] | type[clean]]\" is not assignable to parameter \"self\"\n      \"dict[str, type[bdist_wheel] | type[clean]]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"type[bdist_wheel] | type[clean]\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: type[bdist_wheel] | type[clean], /) -> (type[bdist_wheel] | type[clean])\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"type[bdist_wheel] | type[clean]\" is incompatible with type \"type[Command]\"\n          Type \"type[bdist_wheel] | type[clean]\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 20
+              },
+              "end": {
+                "line": 31,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, str]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, str]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 35,
+                "character": 19
+              },
+              "end": {
+                "line": 35,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, str]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, str]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, str]\" is not assignable to parameter \"self\"\n      \"dict[str, str]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"str\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: str, /) -> str\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"str\" is incompatible with type \"type[Command]\"\n          Type \"str\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 36,
+                "character": 20
+              },
+              "end": {
+                "line": 36,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "information",
+            "message": "Type of \"value\" is \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\"",
+            "range": {
+              "start": {
+                "line": 41,
+                "character": 16
+              },
+              "end": {
+                "line": 41,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 19
+              },
+              "end": {
+                "line": 42,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is not assignable to parameter \"self\"\n      \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"Unknown | type[bdist_wheel] | type[clean]\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: Unknown | type[bdist_wheel] | type[clean], /) -> (Unknown | type[bdist_wheel] | type[clean])\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"Unknown | type[bdist_wheel] | type[clean]\" is incompatible with type \"type[Command]\"\n          Type \"Unknown | type[bdist_wheel] | type[clean]\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 43,
+                "character": 20
+              },
+              "end": {
+                "line": 43,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.43
+        }
+      }
+    },
+    "3c6d80ab9": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\3c6d80ab9\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\vision",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.414",
+        "time": "1796180958468",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 30,
+                "character": 19
+              },
+              "end": {
+                "line": 30,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, type[bdist_wheel] | type[clean]]\" is not assignable to parameter \"self\"\n      \"dict[str, type[bdist_wheel] | type[clean]]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"type[bdist_wheel] | type[clean]\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: type[bdist_wheel] | type[clean], /) -> (type[bdist_wheel] | type[clean])\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"type[bdist_wheel] | type[clean]\" is incompatible with type \"type[Command]\"\n          Type \"type[bdist_wheel] | type[clean]\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 20
+              },
+              "end": {
+                "line": 31,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, str]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, str]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 35,
+                "character": 19
+              },
+              "end": {
+                "line": 35,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, str]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, str]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, str]\" is not assignable to parameter \"self\"\n      \"dict[str, str]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"str\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: str, /) -> str\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"str\" is incompatible with type \"type[Command]\"\n          Type \"str\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 36,
+                "character": 20
+              },
+              "end": {
+                "line": 36,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "information",
+            "message": "Type of \"value\" is \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\"",
+            "range": {
+              "start": {
+                "line": 41,
+                "character": 16
+              },
+              "end": {
+                "line": 41,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 19
+              },
+              "end": {
+                "line": 42,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is not assignable to parameter \"self\"\n      \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"Unknown | type[bdist_wheel] | type[clean]\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: Unknown | type[bdist_wheel] | type[clean], /) -> (Unknown | type[bdist_wheel] | type[clean])\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"Unknown | type[bdist_wheel] | type[clean]\" is incompatible with type \"type[Command]\"\n          Type \"Unknown | type[bdist_wheel] | type[clean]\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 43,
+                "character": 20
+              },
+              "end": {
+                "line": 43,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.671
+        }
+      }
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\.nodejs\\node.EXE",
+        "-e",
+        "require(process.env.PYRIGHT_ENTRY).main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\vision",
+      "exit_code": 1,
+      "stderr": "",
+      "result": {
+        "version": "1.1.415",
+        "time": "1796180960474",
+        "generalDiagnostics": [
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 30,
+                "character": 19
+              },
+              "end": {
+                "line": 30,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, type[bdist_wheel] | type[clean]]\" is not assignable to parameter \"self\"\n      \"dict[str, type[bdist_wheel] | type[clean]]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"type[bdist_wheel] | type[clean]\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: type[bdist_wheel] | type[clean], /) -> (type[bdist_wheel] | type[clean])\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"type[bdist_wheel] | type[clean]\" is incompatible with type \"type[Command]\"\n          Type \"type[bdist_wheel] | type[clean]\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 31,
+                "character": 20
+              },
+              "end": {
+                "line": 31,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, str]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, str]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 35,
+                "character": 19
+              },
+              "end": {
+                "line": 35,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, str]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, str]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, str]\" is not assignable to parameter \"self\"\n      \"dict[str, str]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"str\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: str, /) -> str\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"str\" is incompatible with type \"type[Command]\"\n          Type \"str\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 36,
+                "character": 20
+              },
+              "end": {
+                "line": 36,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "information",
+            "message": "Type of \"value\" is \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\"",
+            "range": {
+              "start": {
+                "line": 41,
+                "character": 16
+              },
+              "end": {
+                "line": 41,
+                "character": 21
+              }
+            }
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"CommandLookup\" in function \"consume_lookup\"\n  \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"CommandLookup\"\n    \"get\" is an incompatible type\n      No overloaded function matches type \"(key: str, default: Any | None = None, /) -> (type[Command] | None)\"",
+            "range": {
+              "start": {
+                "line": 42,
+                "character": 19
+              },
+              "end": {
+                "line": 42,
+                "character": 24
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\vision_cmdclass_structure_probe.py",
+            "severity": "error",
+            "message": "Argument of type \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" cannot be assigned to parameter \"value\" of type \"MutableCommandLookup\" in function \"consume_mutable\"\n  \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is incompatible with protocol \"MutableCommandLookup\"\n    Could not bind method \"setdefault\" because \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is not assignable to parameter \"self\"\n      \"dict[str, Unknown | type[bdist_wheel] | type[clean]]\" is not assignable to \"MutableMapping[str, _T@setdefault | None]\"\n        Type parameter \"_VT@MutableMapping\" is invariant, but \"Unknown | type[bdist_wheel] | type[clean]\" is not the same as \"_T@setdefault | None\"\n    \"setdefault\" is an incompatible type\n      Type \"(key: str, default: Unknown | type[bdist_wheel] | type[clean], /) -> (Unknown | type[bdist_wheel] | type[clean])\" is not assignable to type \"(key: str, default: Any, /) -> type[Command]\"\n        Function return type \"Unknown | type[bdist_wheel] | type[clean]\" is incompatible with type \"type[Command]\"\n          Type \"Unknown | type[bdist_wheel] | type[clean]\" is not assignable to type \"type[Command]\"\n  ...",
+            "range": {
+              "start": {
+                "line": 43,
+                "character": 20
+              },
+              "end": {
+                "line": 43,
+                "character": 25
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ],
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 6,
+          "warningCount": 0,
+          "informationCount": 1,
+          "timeInSec": 0.575
+        }
+      }
+    }
+  }
+}

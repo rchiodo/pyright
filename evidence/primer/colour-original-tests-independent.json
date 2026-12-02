@@ -1,0 +1,23 @@
+{
+  "command": [
+    "Q:\\src\\primer-cmp\\base\\projects\\_colour_venv\\Scripts\\python.exe",
+    "-B",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-o",
+    "addopts=",
+    "colour\\io\\tests\\test_tm2714.py::TestIES_TM2714_Sd::test_read",
+    "colour\\io\\tests\\test_tm2714.py::TestIES_TM2714_Sd::test_raise_exception_read"
+  ],
+  "cwd": "Q:\\src\\primer-cmp\\base\\projects\\colour",
+  "exit_code": 0,
+  "stdout": "..                                                                       [100%]\n============================== warnings summary ===============================\ncolour\\utilities\\verbose.py:340\n  Q:\\src\\primer-cmp\\base\\projects\\colour\\colour\\utilities\\verbose.py:340: ColourUsageWarning: \"SciPy\" related API features are not available: \"No module named 'scipy'\".\n  See the installation guide for more information: https://www.colour-science.org/installation-guide/\n    warn(*args, **kwargs)\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n2 passed, 1 warning in 0.18s\n",
+  "stderr": "",
+  "limits": [
+    "Two selected original tests only; pytest-xdist addopts were disabled because xdist is absent.",
+    "SciPy is absent and emits a warning; the full project suite was not run."
+  ]
+}

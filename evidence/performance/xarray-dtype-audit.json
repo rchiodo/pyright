@@ -1,0 +1,544 @@
+{
+  "records": [
+    {
+      "id": 152,
+      "proj": "xarray",
+      "file": "xarray/computation/weighted.py",
+      "line": 245,
+      "col": 17,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"T_DataArray@_sum_of_weights\"",
+      "new": "Argument of type \"Unknown | ndarray[Unknown, dtype[Any]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Any]]\" is not assignable to type \"T_DataArray@_sum_of_weights\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 174,
+      "proj": "xarray",
+      "file": "xarray/core/variable.py",
+      "line": 1455,
+      "col": 35,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"Unknown | NDArray[Unknown]\" cannot be assigned to parameter \"data\" of type \"int\" in function \"_replace\"\n  Type \"Unknown | NDArray[Unknown]\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Unknown]]\" is not assignable to \"int\"",
+      "new": "Argument of type \"Unknown | NDArray[Any]\" cannot be assigned to parameter \"data\" of type \"int\" in function \"_replace\"\n  Type \"Unknown | NDArray[Any]\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"int\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "source_files": [
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py",
+      "sha256": "af338a35d20e2c2da09b6f1b7651a54a6ddda8383c225248552f0a0e7e6a3314"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\variable.py",
+      "sha256": "b1e837791ad75c3fbb5adc0ac178c9e2c21c8c7562dde2e7d6c99efc5e14b9e6"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_weighted.py",
+      "sha256": "085a581290a546a223fa70680002681dc0bcc041aee824dda0191303eac7591a"
+    },
+    {
+      "path": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\tests\\test_variable.py",
+      "sha256": "d69996462209f70d8609ae4c7019a133b3db2be3c613292ad31514194b9b8284"
+    }
+  ],
+  "cached_sweeps": {
+    "a28cce407": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\xarray.json",
+    "bd343ad2a": "Q:\\src\\primer-cmp\\sweep\\bd343ad2a\\xarray.json",
+    "b57fefae2": "Q:\\src\\primer-cmp\\sweep\\b57fefae2\\xarray.json",
+    "2981f9f1c": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\xarray.json"
+  },
+  "diagnostics": {
+    "152": {
+      "a28cce407": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"T_DataArray@_sum_of_weights\"",
+        "range": {
+          "start": {
+            "line": 244,
+            "character": 16
+          },
+          "end": {
+            "line": 244,
+            "character": 62
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "bd343ad2a": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"T_DataArray@_sum_of_weights\"",
+        "range": {
+          "start": {
+            "line": 244,
+            "character": 16
+          },
+          "end": {
+            "line": 244,
+            "character": 62
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "b57fefae2": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | ndarray[Unknown, dtype[Any]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Any]]\" is not assignable to type \"T_DataArray@_sum_of_weights\"",
+        "range": {
+          "start": {
+            "line": 244,
+            "character": 16
+          },
+          "end": {
+            "line": 244,
+            "character": 62
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "2981f9f1c": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | ndarray[Unknown, dtype[Any]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Any]]\" is not assignable to type \"T_DataArray@_sum_of_weights\"",
+        "range": {
+          "start": {
+            "line": 244,
+            "character": 16
+          },
+          "end": {
+            "line": 244,
+            "character": 62
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    },
+    "174": {
+      "a28cce407": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\variable.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | NDArray[Unknown]\" cannot be assigned to parameter \"data\" of type \"int\" in function \"_replace\"\n  Type \"Unknown | NDArray[Unknown]\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Unknown]]\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 1454,
+            "character": 34
+          },
+          "end": {
+            "line": 1454,
+            "character": 38
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "bd343ad2a": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\variable.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | NDArray[Unknown]\" cannot be assigned to parameter \"data\" of type \"int\" in function \"_replace\"\n  Type \"Unknown | NDArray[Unknown]\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Unknown]]\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 1454,
+            "character": 34
+          },
+          "end": {
+            "line": 1454,
+            "character": 38
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "b57fefae2": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\variable.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | NDArray[Any]\" cannot be assigned to parameter \"data\" of type \"int\" in function \"_replace\"\n  Type \"Unknown | NDArray[Any]\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 1454,
+            "character": 34
+          },
+          "end": {
+            "line": 1454,
+            "character": 38
+          }
+        },
+        "rule": "reportArgumentType"
+      },
+      "2981f9f1c": {
+        "file": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\core\\variable.py",
+        "severity": "error",
+        "message": "Argument of type \"Unknown | NDArray[Any]\" cannot be assigned to parameter \"data\" of type \"int\" in function \"_replace\"\n  Type \"Unknown | NDArray[Any]\" is not assignable to type \"int\"\n    \"ndarray[_AnyShape, dtype[Any]]\" is not assignable to \"int\"",
+        "range": {
+          "start": {
+            "line": 1454,
+            "character": 34
+          },
+          "end": {
+            "line": 1454,
+            "character": 38
+          }
+        },
+        "rule": "reportArgumentType"
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.12.13 (main, Mar  3 2026, 15:01:35) [MSC v.1944 64 bit (AMD64)]",
+    "executable": "C:\\Users\\rchiodo\\AppData\\Roaming\\uv\\python\\cpython-3.12.13-windows-x86_64-none\\python.exe",
+    "xarray_source": "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\__init__.py",
+    "versions": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "dask": "2026.11.0"
+    },
+    "original_tests": {
+      "test_weighted_sum_of_weights_bool": "passed",
+      "test_shift[default,int,float]": "passed",
+      "test_shift2d": "passed",
+      "calls_at_diagnostic_locations": [
+        {
+          "scenario": "weighted_bool",
+          "file": "weighted.py",
+          "line": 243,
+          "weights_expression_line": 245,
+          "mask_type": "xarray.core.dataarray.DataArray",
+          "weights_type": "xarray.core.dataarray.DataArray",
+          "weights_dtype": "int64",
+          "weights_values": [
+            1,
+            1
+          ]
+        },
+        {
+          "scenario": "shift_default",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_default",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_default",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_default",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_default",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_default",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_default",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_default",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_default",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_int",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_int",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_int",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_int",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "int64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_int",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "int64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_int",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "int64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_int",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "int64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_int",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_int",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "int64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_float",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_float",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_float",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_float",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "int64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_float",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "int64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_float",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "int64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_float",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "int64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_float",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_float",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "int64",
+          "data_shape": [
+            5
+          ]
+        },
+        {
+          "scenario": "shift_2d",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            2,
+            2
+          ]
+        },
+        {
+          "scenario": "shift_2d",
+          "file": "variable.py",
+          "line": 1455,
+          "data_type": "numpy.ndarray",
+          "data_dtype": "float64",
+          "data_shape": [
+            2,
+            2
+          ]
+        }
+      ]
+    },
+    "scope": "Runs original test functions and methods directly in an isolated Python 3.12 process, not pytest. The actual DaskManager is registered in memory because the source checkout lacks installed xarray entry-point metadata. Runtime dependencies differ from the primer's Python 3.11 and pandas-stubs-only environment. Results cover these test inputs, not every possible duck-array implementation."
+  },
+  "runtime_path": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray-dtype-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\xarray_dtype_runtime.py",
+  "independent_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-weighted-shift-independent.json",
+  "independent_assessment": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-weighted-shift-assessment.json",
+  "independent_int_control": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\xarray-weighted-int-control.json",
+  "selected_file_counts": {
+    "a28cce407": {
+      "weighted": 5,
+      "variable": 147
+    },
+    "bd343ad2a": {
+      "weighted": 5,
+      "variable": 147
+    },
+    "b57fefae2": {
+      "weighted": 5,
+      "variable": 144
+    },
+    "2981f9f1c": {
+      "weighted": 5,
+      "variable": 145
+    }
+  },
+  "observations": [
+    "Each complete release message and full range matches parent, and each complete candidate message matches the commit; severity and rule remain unchanged. In these two diagnostics the only text changes are the ndarray dtype from Unknown to Any, including the NDArray alias rendering.",
+    "The original boolean weighted test passes. The reduce call receives a DataArray of int64 [1, 1], not an ndarray, for the cast weights argument.",
+    "Original one- and two-dimensional Variable shift tests pass. The data argument to _replace at line 1455 is an ndarray for these tests, with both int64 and float64 observed; its inferred int parameter is inconsistent with the executed calls.",
+    "Independent selected-file replays match the complete cached multisets except variable.py on the exact commit: that invocation omits the target error and shows only Unknown for its pad result, with no established evaluator-level explanation. Release, parent and main reproduce their complete selected-file diagnostics.",
+    "Independent controls show Unknown is retained for Unknown inputs; the post-commit wrappers instead propagate Any where direct NumPy typing did so already. Known float64 and int64 controls retain or improve precision. The real weighted ndarray alternative is an inference artifact, not a runtime observation.",
+    "Runtime libraries differ from the primer environment; the samples do not prove behavior for all duck arrays."
+  ]
+}

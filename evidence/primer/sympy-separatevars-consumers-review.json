@@ -1,0 +1,52 @@
+{
+  "value_precision_regression_ids": [
+    2583,
+    2589,
+    2732
+  ],
+  "key_precision_regression_ids": [
+    2584,
+    2590,
+    2733
+  ],
+  "factor_precision_regression_ids": [
+    2585
+  ],
+  "undetermined_ids": [
+    2586,
+    2591,
+    2686
+  ],
+  "first_line_deltas": {
+    "precision_regression": {
+      "added": 7,
+      "removed": 7
+    },
+    "undetermined": {
+      "added": 1,
+      "removed": 3
+    },
+    "all": {
+      "added": 8,
+      "removed": 10
+    }
+  },
+  "runtime_line_events": {
+    "sympy/solvers/solvers.py:1029": 169,
+    "sympy/solvers/bivariate.py:115": 10,
+    "sympy/solvers/ode/ode.py:2347": 82,
+    "sympy/solvers/ode/ode.py:2350": 13,
+    "sympy/simplify/trigsimp.py:786": 9,
+    "sympy/simplify/trigsimp.py:787": 9,
+    "sympy/simplify/trigsimp.py:789": 9,
+    "sympy/simplify/trigsimp.py:788": 1,
+    "sympy/simplify/trigsimp.py:794": 3,
+    "sympy/simplify/trigsimp.py:799": 3
+  },
+  "limitations": [
+    "The six dictionary-attribute warnings already existed and are false for selected dict=False calls; their regression verdict concerns lost key/value inference precision.",
+    "The expand_mul warning already existed; the changed source-importing value union independently reproduces the precision loss.",
+    "ID 2586 retains Expr and Any and loses Basic/Abs in a later trigsimp result; the consequences at that specific accumulator remain undetermined. A direct Basic input fails earlier in expand_mul.",
+    "Removed Basic.as_independent warnings have a direct runtime failure for Basic, but that input is outside the documented expression input and is not shown at the original call sites."
+  ]
+}

@@ -1,0 +1,154 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "domain": {
+    "type": "sympy.polys.domains.rationalfield.RationalField",
+    "value": "QQ"
+  },
+  "sympify_controls": {
+    "float": {
+      "type": "sympy.core.numbers.Float",
+      "value": "0.750000000000000"
+    },
+    "rational": {
+      "type": "sympy.core.numbers.Rational",
+      "value": "3/4"
+    },
+    "basic": {
+      "type": "sympy.core.basic.Basic",
+      "value": "Basic()"
+    },
+    "bool": {
+      "type": "sympy.logic.boolalg.BooleanTrue",
+      "value": "True"
+    }
+  },
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\matrices\\repmatrix.py": "7d54eb894978d01faedf3dc00d7a08dbeda9cb9f5bcafeb1d270a1824e266012",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\matrices\\tests\\test_repmatrix.py": "7fdf6dcaef0d22a531912267bced9039e09529c02a1cfa24d65664bd280fa76f",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\sympify.py": "003af5ba13dc39d9066d1087706768ea8abb91f351847846fa9006d2cf3fd1f4",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\domains\\rationalfield.py": "5c34b6d004e80a227cfcb1d2f2a0caf0402eb5f15b3dd2a865676b9a407d1b17"
+  },
+  "original_tests": [
+    "test_lll"
+  ],
+  "line_observations": {
+    "488": {
+      "count": 6,
+      "inputs": [
+        {
+          "scenario": "test_lll",
+          "converted": {
+            "type": "sympy.core.numbers.Float",
+            "value": "0.750000000000000"
+          }
+        },
+        {
+          "scenario": "lll-rational",
+          "converted": {
+            "type": "sympy.core.numbers.Rational",
+            "value": "3/4"
+          }
+        },
+        {
+          "scenario": "lll-basic",
+          "converted": {
+            "type": "sympy.core.basic.Basic",
+            "value": "Basic()"
+          }
+        },
+        {
+          "scenario": "lll-bool",
+          "converted": {
+            "type": "sympy.logic.boolalg.BooleanTrue",
+            "value": "True"
+          }
+        },
+        {
+          "scenario": "lll-symbol",
+          "converted": {
+            "type": "sympy.core.symbol.Symbol",
+            "value": "d"
+          }
+        },
+        {
+          "scenario": "lll-one",
+          "converted": {
+            "type": "sympy.core.numbers.One",
+            "value": "1"
+          }
+        }
+      ]
+    },
+    "535": {
+      "count": 6,
+      "inputs": [
+        {
+          "scenario": "test_lll",
+          "converted": {
+            "type": "sympy.core.numbers.Float",
+            "value": "0.750000000000000"
+          }
+        },
+        {
+          "scenario": "lll_transform-rational",
+          "converted": {
+            "type": "sympy.core.numbers.Rational",
+            "value": "3/4"
+          }
+        },
+        {
+          "scenario": "lll_transform-basic",
+          "converted": {
+            "type": "sympy.core.basic.Basic",
+            "value": "Basic()"
+          }
+        },
+        {
+          "scenario": "lll_transform-bool",
+          "converted": {
+            "type": "sympy.logic.boolalg.BooleanTrue",
+            "value": "True"
+          }
+        },
+        {
+          "scenario": "lll_transform-symbol",
+          "converted": {
+            "type": "sympy.core.symbol.Symbol",
+            "value": "d"
+          }
+        },
+        {
+          "scenario": "lll_transform-one",
+          "converted": {
+            "type": "sympy.core.numbers.One",
+            "value": "1"
+          }
+        }
+      ]
+    }
+  },
+  "constructed_controls": {
+    "lll-rational": {
+      "type": "sympy.matrices.dense.MutableDenseMatrix",
+      "value": "Matrix([\n[0, -1],\n[1,  0]])"
+    },
+    "lll-basic": "CoercionFailed: expected `Rational` object, got Basic()",
+    "lll-bool": "CoercionFailed: expected `Rational` object, got True",
+    "lll-symbol": "CoercionFailed: expected `Rational` object, got d",
+    "lll-one": "DMValueError: delta must lie in range (0.25, 1)",
+    "lll_transform-rational": {
+      "type": "builtins.tuple",
+      "value": "(Matrix([\n[0, -1],\n[1,  0]]), Matrix([\n[-3, 1],\n[-5, 2]]))"
+    },
+    "lll_transform-basic": "CoercionFailed: expected `Rational` object, got Basic()",
+    "lll_transform-bool": "CoercionFailed: expected `Rational` object, got True",
+    "lll_transform-symbol": "CoercionFailed: expected `Rational` object, got d",
+    "lll_transform-one": "DMValueError: delta must lie in range (0.25, 1)"
+  },
+  "limitations": [
+    "The pinned checkout lacks sympy._version; a temporary in-memory module supplies version metadata.",
+    "The original test is called directly, not through the whole pytest suite.",
+    "The active QQ implementation is RationalField; other backends were not tested.",
+    "Invalid delta controls test rejection, not supported LLL inputs."
+  ]
+}

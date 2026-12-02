@@ -1,0 +1,111 @@
+{
+  "records": [
+    {
+      "id": 1525,
+      "proj": "pandas-stubs",
+      "file": "pandas-stubs/core/frame.pyi",
+      "line": 1327,
+      "col": 37,
+      "attr": "fbaf3ddc8",
+      "kind": "added",
+      "old": null,
+      "new": "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1526,
+      "proj": "pandas-stubs",
+      "file": "pandas-stubs/core/frame.pyi",
+      "line": 1375,
+      "col": 37,
+      "attr": "fbaf3ddc8",
+      "kind": "added",
+      "old": null,
+      "new": "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1527,
+      "proj": "pandas-stubs",
+      "file": "pandas-stubs/core/frame.pyi",
+      "line": 1399,
+      "col": 37,
+      "attr": "fbaf3ddc8",
+      "kind": "added",
+      "old": null,
+      "new": "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1528,
+      "proj": "pandas-stubs",
+      "file": "pandas-stubs/core/frame.pyi",
+      "line": 1423,
+      "col": 37,
+      "attr": "fbaf3ddc8",
+      "kind": "added",
+      "old": null,
+      "new": "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1529,
+      "proj": "pandas-stubs",
+      "file": "pandas-stubs/core/frame.pyi",
+      "line": 1447,
+      "col": 54,
+      "attr": "fbaf3ddc8",
+      "kind": "added",
+      "old": null,
+      "new": "Unnecessary \"# type: ignore\" comment",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1530,
+      "proj": "pandas-stubs",
+      "file": "pandas-stubs/core/frame.pyi",
+      "line": 1471,
+      "col": 37,
+      "attr": "fbaf3ddc8",
+      "kind": "added",
+      "old": null,
+      "new": "Unnecessary \"# pyright: ignore\" rule: \"reportOverlappingOverload\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "static_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-groupby-static.json",
+  "static_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_static.py",
+  "individual_replay": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-groupby-individual.json",
+  "individual_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_individual.py",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-groupby-runtime.json",
+  "runtime_script": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_runtime.py",
+  "witness": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas_groupby_alias_witness.py",
+  "recommendations": {
+    "1525": "regression",
+    "1526": "regression",
+    "1527": "regression",
+    "1528": "regression",
+    "1529": "regression",
+    "1530": "regression"
+  },
+  "observations": [
+    "Original selected-file diagnostic multisets match cached sweeps: 0/0/6/6 for release, exact parent 74f48de21, commit fbaf3ddc8 and main. The complete parent-to-commit file delta is exactly the six added unnecessary-ignore diagnostics.",
+    "Removing each ignore separately in an in-memory original-file overlay yields the corresponding reportOverlappingOverload on the parent and none on the commit. Removing all six together produces the same six old errors and no new errors on the commit. The old warnings identify overload pairs 1/2, 5/6, 7/8, 9/10, 11/12 and 13/14. No fixture files were modified.",
+    "The pairs have the same by parameter and differ by as_index Literal[True] = True versus Literal[False] = False. Because both arguments have defaults, a callable consumer accepting just by can select the False-returning overload despite the real method default being True. The six records map respectively to scalar, TimedeltaIndex, PeriodIndex, IntervalIndex, MultiIndex and Series groupers.",
+    "The exact witness passes each bound frame.groupby method to a consumer annotated Callable[[key], DataFrameGroupBy[..., Literal[False]]], calls size(), and returns it as a DataFrame. All four builds accept every groupby witness because the original stub already suppresses the overlap warnings. Runtime instead returns pandas.Series for all seven tested groupers, including the six affected categories; using columns raises AttributeError. This latent incorrect callable use is not newly introduced by the candidate, but it establishes that the suppressed pairs are unsafe.",
+    "A separate minimal pair of int/str overloads reproduces the same behavior: the parent reports reportOverlappingOverload, the commit and main report no error, and a Callable[[int], str] consumer raises AttributeError on the returned int. Direct groupby calls keep their revealed types on all four builds, so direct-call success alone does not establish safety of the overload declarations.",
+    "The new unnecessary-ignore warnings reflect an underlying loss of overlap detection, not six independently newly broken direct groupby calls. Runtime used Python 3.11.15, pandas 3.1.1 and NumPy 2.4.6 in the original fixture's venv."
+  ]
+}

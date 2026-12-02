@@ -1,0 +1,38 @@
+{
+  "ids": [
+    1408,
+    1409,
+    1410,
+    1411
+  ],
+  "recommendations": {
+    "1408": "regression; removed assert_type mismatch after incorrect overload selection",
+    "1409": "regression; removed assert_type mismatch after incorrect overload selection",
+    "1410": "regression; removed assert_type mismatch after incorrect overload selection",
+    "1411": "regression; removed assert_type mismatch after incorrect overload selection"
+  },
+  "parent": "e4967c79c",
+  "commit": "a07bbdeae",
+  "checks": {
+    "all_target_full_messages_ranges_rules_and_severities_match": true,
+    "three_cached_sweeps_match_complete_selected_file_multisets": true,
+    "exact_parent_has_no_cached_sweep": true,
+    "all_four_source_overlays_preserve_ordinary_diagnostics": true,
+    "exact_parent_commit_delta_contains_only_four_target_removals": true,
+    "explicit_and_implicit_descriptor_calls_show_same_ambiguous_result_change": true,
+    "concrete_series_do_not_match_series_never_on_all_four_builds": true,
+    "new_false_isinstance_and_argument_diagnostics_reproduced": true,
+    "invalid_accessor_assert_type_mismatches_disappear_on_commit_and_main": true,
+    "original_test_passes_traced_and_untraced": true,
+    "actual_accessors_are_not_combined_instances": true,
+    "valid_typed_consumers_succeed_and_invalid_assertions_raise_at_runtime": true,
+    "wrong_branch_return_diagnostics_remain_in_all_builds": true
+  },
+  "analysis": "Both DataFrame columns reveal Series[Any]. The descriptor overloads return distinct CombinedDatetimelikeProperties, TimestampProperties, TimedeltaProperties, and PeriodProperties types. Series[Timestamp] and Series[Timedelta] are not assignable to the first overload's Series[Never]. The Python typing overload rule requires ambiguity to retain a gradual result assignable to the competing returns, rather than selecting the incompatible first return. Parent/release infer Any; commit/main select Combined. The original assertions at 1410/1411 do produce the asserted element types in their concrete runtime inputs, but equivalent assertions on the wrong column now also pass statically even though the attribute accesses raise. Old Any also allowed the accesses; the new loss is the assert_type mismatch, not a previously emitted missing-member warning.",
+  "runtime_limitations": "Original project test and constructed consumers ran in the primer Python 3.11.15 venv with pandas 3.1.1, while the project's pyproject specifies pandas 3.1.0. The pandas stub intentionally uses CombinedDatetimelikeProperties as an approximate fallback for Series[Never], and the original test explicitly expects that approximation. The two runtime branch witnesses are constructed; both builds still report the invalid return 42, so no return-type suppression is claimed.",
+  "typing_spec": "https://typing.python.org/en/latest/spec/overload.html#overload-call-evaluation",
+  "static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-datetime-static.json",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-datetime-runtime.json",
+  "witness_static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-datetime-witness-static.json",
+  "witness_runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-datetime-witness-runtime.json"
+}

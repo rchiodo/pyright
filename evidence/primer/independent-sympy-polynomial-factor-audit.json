@@ -1,0 +1,1621 @@
+{
+  "static": [
+    {
+      "id": 1889,
+      "range": {
+        "start": {
+          "line": 7033,
+          "character": 35
+        },
+        "end": {
+          "line": 7033,
+          "character": 39
+        }
+      },
+      "expression": "r**n",
+      "old": "Operator \"**\" not supported for types \"Unknown | None\" and \"int | NegativeInfinity\"\n  Operator \"**\" not supported for types \"None\" and \"int\"\n  Operator \"**\" not supported for types \"None\" and \"NegativeInfinity\"",
+      "new": "Operator \"**\" not supported for types \"Poly | Expr | None\" and \"int | NegativeInfinity\"\n  Operator \"**\" not supported for types \"None\" and \"int\"\n  Operator \"**\" not supported for types \"None\" and \"NegativeInfinity\"",
+      "counts": {
+        "a28cce407": 1,
+        "bd343ad2a": 1,
+        "b57fefae2": 1,
+        "2981f9f1c": 1
+      }
+    },
+    {
+      "id": 1890,
+      "range": {
+        "start": {
+          "line": 7034,
+          "character": 22
+        },
+        "end": {
+          "line": 7034,
+          "character": 25
+        }
+      },
+      "expression": "1/r",
+      "old": "Operator \"/\" not supported for types \"Literal[1]\" and \"Unknown | None\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"None\" when expected type is \"Expr\"",
+      "new": "Operator \"/\" not supported for types \"Literal[1]\" and \"Poly | Expr | None\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"None\" when expected type is \"Expr\"",
+      "counts": {
+        "a28cce407": 1,
+        "bd343ad2a": 1,
+        "b57fefae2": 1,
+        "2981f9f1c": 1
+      }
+    },
+    {
+      "id": 3022,
+      "range": {
+        "start": {
+          "line": 6980,
+          "character": 24
+        },
+        "end": {
+          "line": 6980,
+          "character": 25
+        }
+      },
+      "expression": "q",
+      "old": null,
+      "new": "Cannot access attribute \"q\" for class \"int\"\n  Attribute \"q\" is unknown",
+      "counts": {
+        "a28cce407": 0,
+        "bd343ad2a": 0,
+        "b57fefae2": 1,
+        "2981f9f1c": 1
+      }
+    },
+    {
+      "id": 3023,
+      "range": {
+        "start": {
+          "line": 6981,
+          "character": 39
+        },
+        "end": {
+          "line": 6981,
+          "character": 50
+        }
+      },
+      "expression": "is_Rational",
+      "old": null,
+      "new": "Cannot access attribute \"is_Rational\" for class \"int\"\n  Attribute \"is_Rational\" is unknown",
+      "counts": {
+        "a28cce407": 0,
+        "bd343ad2a": 0,
+        "b57fefae2": 1,
+        "2981f9f1c": 1
+      }
+    },
+    {
+      "id": 3024,
+      "range": {
+        "start": {
+          "line": 6981,
+          "character": 58
+        },
+        "end": {
+          "line": 6981,
+          "character": 59
+        }
+      },
+      "expression": "q",
+      "old": null,
+      "new": "Cannot access attribute \"q\" for class \"int\"\n  Attribute \"q\" is unknown",
+      "counts": {
+        "a28cce407": 0,
+        "bd343ad2a": 0,
+        "b57fefae2": 1,
+        "2981f9f1c": 1
+      }
+    }
+  ],
+  "unmodified_and_instrumented_cases": [
+    "test_to_rational_coeffs",
+    "test_torational_factor_list",
+    "documented_translation",
+    "documented_rescaling",
+    "ordinary_coefficients"
+  ],
+  "factor_events": [
+    {
+      "case": "test_to_rational_coeffs",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "test_to_rational_coeffs",
+      "expression": "y",
+      "pairs": [
+        {
+          "base": {
+            "repr": "y",
+            "type": "sympy.core.symbol.Symbol",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": false
+          },
+          "base_is_number": false,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "test_to_rational_coeffs",
+      "expression": "sqrt(y)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "y",
+            "type": "sympy.core.symbol.Symbol",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": false
+          },
+          "base_is_number": false,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "test_to_rational_coeffs",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "test_to_rational_coeffs",
+      "expression": "sqrt(2)*sin(x)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "sin(x)",
+            "type": "sympy.functions.elementary.trigonometric.sin",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": false
+          },
+          "base_is_number": false,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "test_to_rational_coeffs",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "test_torational_factor_list",
+      "expression": "7",
+      "pairs": [
+        {
+          "base": {
+            "repr": "7",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "test_torational_factor_list",
+      "expression": "5*sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "5",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "test_torational_factor_list",
+      "expression": "-6",
+      "pairs": [
+        {
+          "base": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "6",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "test_torational_factor_list",
+      "expression": "-4*sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "4",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "test_torational_factor_list",
+      "expression": "-1",
+      "pairs": [
+        {
+          "base": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "test_torational_factor_list",
+      "expression": "-sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "test_torational_factor_list",
+      "expression": "2",
+      "pairs": [
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "test_torational_factor_list",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "test_torational_factor_list",
+      "expression": "2**(3/4)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "3/4",
+            "type": "sympy.core.numbers.Rational",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_translation",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "documented_translation",
+      "expression": "-2",
+      "pairs": [
+        {
+          "base": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_translation",
+      "expression": "3*sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "3",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_translation",
+      "expression": "5",
+      "pairs": [
+        {
+          "base": {
+            "repr": "5",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_translation",
+      "expression": "-4*sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "4",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_translation",
+      "expression": "-2",
+      "pairs": [
+        {
+          "base": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_translation",
+      "expression": "sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_rescaling",
+      "expression": "7",
+      "pairs": [
+        {
+          "base": {
+            "repr": "7",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_rescaling",
+      "expression": "5*sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "5",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_rescaling",
+      "expression": "-6",
+      "pairs": [
+        {
+          "base": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "6",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_rescaling",
+      "expression": "-4*sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "4",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_rescaling",
+      "expression": "-1",
+      "pairs": [
+        {
+          "base": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_rescaling",
+      "expression": "-sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "documented_rescaling",
+      "expression": "2",
+      "pairs": [
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "2*sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "3/2",
+            "type": "sympy.core.numbers.Rational",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "sqrt(2)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "sqrt(3)",
+      "pairs": [
+        {
+          "base": {
+            "repr": "3",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "1",
+      "pairs": []
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "sqrt(2)/3",
+      "pairs": [
+        {
+          "base": {
+            "repr": "2",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1/2",
+            "type": "sympy.core.numbers.Half",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "1",
+            "type": "sympy.core.numbers.One",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        },
+        {
+          "base": {
+            "repr": "3",
+            "type": "sympy.core.numbers.Integer",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          },
+          "base_is_number": true,
+          "exponent": {
+            "repr": "-1",
+            "type": "sympy.core.numbers.NegativeOne",
+            "is_builtin_int": false,
+            "is_expr": true,
+            "has_is_Rational": true,
+            "has_q": true
+          }
+        }
+      ]
+    },
+    {
+      "case": "ordinary_coefficients",
+      "expression": "1",
+      "pairs": []
+    }
+  ],
+  "numeric_exponent_types": {
+    "sympy.core.numbers.Half": 14,
+    "sympy.core.numbers.One": 27,
+    "sympy.core.numbers.Rational": 2,
+    "sympy.core.numbers.NegativeOne": 1
+  },
+  "ratio_events": [
+    {
+      "case": "test_torational_factor_list",
+      "line": 7034,
+      "ratio": {
+        "repr": "2 - 2*sqrt(2)",
+        "type": "sympy.core.add.Add",
+        "is_builtin_int": false,
+        "is_expr": true,
+        "has_is_Rational": true,
+        "has_q": false
+      },
+      "degree": "3",
+      "coefficient": {
+        "repr": "5*sqrt(2) + 7",
+        "type": "sympy.core.add.Add",
+        "is_builtin_int": false,
+        "is_expr": true,
+        "has_is_Rational": true,
+        "has_q": false
+      }
+    },
+    {
+      "case": "test_torational_factor_list",
+      "line": 7035,
+      "ratio": {
+        "repr": "2 - 2*sqrt(2)",
+        "type": "sympy.core.add.Add",
+        "is_builtin_int": false,
+        "is_expr": true,
+        "has_is_Rational": true,
+        "has_q": false
+      },
+      "degree": "3",
+      "coefficient": {
+        "repr": "5*sqrt(2) + 7",
+        "type": "sympy.core.add.Add",
+        "is_builtin_int": false,
+        "is_expr": true,
+        "has_is_Rational": true,
+        "has_q": false
+      }
+    },
+    {
+      "case": "documented_rescaling",
+      "line": 7034,
+      "ratio": {
+        "repr": "2 - 2*sqrt(2)",
+        "type": "sympy.core.add.Add",
+        "is_builtin_int": false,
+        "is_expr": true,
+        "has_is_Rational": true,
+        "has_q": false
+      },
+      "degree": "3",
+      "coefficient": {
+        "repr": "5*sqrt(2) + 7",
+        "type": "sympy.core.add.Add",
+        "is_builtin_int": false,
+        "is_expr": true,
+        "has_is_Rational": true,
+        "has_q": false
+      }
+    },
+    {
+      "case": "documented_rescaling",
+      "line": 7035,
+      "ratio": {
+        "repr": "2 - 2*sqrt(2)",
+        "type": "sympy.core.add.Add",
+        "is_builtin_int": false,
+        "is_expr": true,
+        "has_is_Rational": true,
+        "has_q": false
+      },
+      "degree": "3",
+      "coefficient": {
+        "repr": "5*sqrt(2) + 7",
+        "type": "sympy.core.add.Add",
+        "is_builtin_int": false,
+        "is_expr": true,
+        "has_is_Rational": true,
+        "has_q": false
+      }
+    }
+  ],
+  "controls": {
+    "custom_int": {
+      "polynomial": "Poly(x**2 + 2*NativeNumericFactor()*x + 1, x, domain='EX')",
+      "error": "AttributeError: 'int' object has no attribute 'is_Rational'",
+      "frames": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_polynomial_factor_audit.py",
+          "line": 198,
+          "function": "<module>"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polytools.py",
+          "line": 6991,
+          "function": "to_rational_coeffs"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polytools.py",
+          "line": 6981,
+          "function": "_has_square_roots"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polytools.py",
+          "line": 6982,
+          "function": "<listcomp>"
+        }
+      ]
+    },
+    "custom_marked_int": {
+      "polynomial": "Poly(x**2 + 2*MarkedNumericFactor()*x + 1, x, domain='EX')",
+      "error": "AttributeError: 'RationalMarkedInt' object has no attribute 'q'",
+      "frames": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_polynomial_factor_audit.py",
+          "line": 198,
+          "function": "<module>"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polytools.py",
+          "line": 6991,
+          "function": "to_rational_coeffs"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polytools.py",
+          "line": 6981,
+          "function": "_has_square_roots"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polytools.py",
+          "line": 6982,
+          "function": "<listcomp>"
+        }
+      ]
+    },
+    "non_atomic_generator": {
+      "generator": "sin(x)",
+      "error": "IndexError: tuple index out of range",
+      "frames": [
+        {
+          "file": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy_polynomial_factor_audit.py",
+          "line": 220,
+          "function": "<module>"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polytools.py",
+          "line": 7028,
+          "function": "_torational_factor_list"
+        },
+        {
+          "file": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\polys\\polytools.py",
+          "line": 6995,
+          "function": "to_rational_coeffs"
+        }
+      ]
+    }
+  },
+  "probe_results": {
+    "a28cce407": {
+      "CUSTOM_CALL": [],
+      "CUSTOM_Q_CALL": [],
+      "RATIO_TYPE": [
+        {
+          "severity": "information",
+          "rule": null,
+          "message": "Type of \"ratio\" is \"Unknown | None\""
+        }
+      ],
+      "RATIO_POWER": [
+        {
+          "severity": "error",
+          "rule": "reportOptionalOperand",
+          "message": "Operator \"**\" not supported for \"None\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ],
+      "RATIO_DIVISION": [
+        {
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Unknown | None\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"None\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ],
+      "INVALID_CONTROL": [
+        {
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ]
+    },
+    "bd343ad2a": {
+      "CUSTOM_CALL": [],
+      "CUSTOM_Q_CALL": [],
+      "RATIO_TYPE": [
+        {
+          "severity": "information",
+          "rule": null,
+          "message": "Type of \"ratio\" is \"Unknown | None\""
+        }
+      ],
+      "RATIO_POWER": [
+        {
+          "severity": "error",
+          "rule": "reportOptionalOperand",
+          "message": "Operator \"**\" not supported for \"None\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ],
+      "RATIO_DIVISION": [
+        {
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Unknown | None\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"None\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ],
+      "INVALID_CONTROL": [
+        {
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ]
+    },
+    "b57fefae2": {
+      "CUSTOM_CALL": [],
+      "CUSTOM_Q_CALL": [],
+      "RATIO_TYPE": [
+        {
+          "severity": "information",
+          "rule": null,
+          "message": "Type of \"ratio\" is \"Poly | Expr | None\""
+        }
+      ],
+      "RATIO_POWER": [
+        {
+          "severity": "error",
+          "rule": "reportOptionalOperand",
+          "message": "Operator \"**\" not supported for \"None\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ],
+      "RATIO_DIVISION": [
+        {
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Poly | Expr | None\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"None\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ],
+      "INVALID_CONTROL": [
+        {
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "CUSTOM_CALL": [],
+      "CUSTOM_Q_CALL": [],
+      "RATIO_TYPE": [
+        {
+          "severity": "information",
+          "rule": null,
+          "message": "Type of \"ratio\" is \"Poly | Expr | None\""
+        }
+      ],
+      "RATIO_POWER": [
+        {
+          "severity": "error",
+          "rule": "reportOptionalOperand",
+          "message": "Operator \"**\" not supported for \"None\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ],
+      "RATIO_DIVISION": [
+        {
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "message": "Operator \"/\" not supported for types \"Literal[1]\" and \"Poly | Expr | None\"\n  Operator \"/\" not supported for types \"Literal[1]\" and \"None\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ],
+      "INVALID_CONTROL": [
+        {
+          "severity": "error",
+          "rule": "reportOperatorIssue",
+          "message": "Operator \"+\" not supported for types \"Literal[1]\" and \"Literal['invalid']\""
+        },
+        {
+          "severity": "warning",
+          "rule": "reportUnusedExpression",
+          "message": "Expression value is unused"
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "The complete test_to_rational_coeffs and test_torational_factor_list functions pass unmodified and with same-object wrappers; the other examples are bounded.",
+    "All selected numeric-base factor exponents had the SymPy is_Rational and q attributes, including Half(1/2). No selected ordinary case produced a native-int exponent.",
+    "The new warnings 3022-3024 may nevertheless describe a real failure if a custom Expr returns native ints from as_powers_dict. Both custom classes and calls are accepted by all four analyzers, but may violate an implicit SymPy factor invariant; the marked subclass additionally claims is_Rational without defining q.",
+    "The native-int control fails on the is_Rational test at line 6982; the marked-int control passes that test and fails on q at line 6982. Neither establishes that the line-6981 q expression itself fails.",
+    "Both versions already warn at the ratio operations. In selected rescaling paths r is an Expr and both operations succeed; this does not prove the full return contract or the correctness of every newly inferred alternative.",
+    "With a non-atomic generator, _try_rescale returns a short tuple containing a Poly and to_rational_coeffs raises IndexError before _torational_factor_list receives a ratio; this control is not a successful Poly-ratio witness.",
+    "All identities match four full-project snapshots; runtime is Python 3.11 and the static project configuration can differ."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "investigated": "2026-12-02",
+  "environment": "Benchmark environment without aioesphomeapi/tellduslive (PYTHONPATH unset), project Q:\\perfbench\\projects\\homeassistant, snapshot typeshed per build. Reveal probes ran on temporary copies of the component directories, which were deleted afterward.",
+  "esphome": {
+    "records": [
+      "esphome/climate.py:139:14",
+      "esphome/climate.py:149:14",
+      "esphome/number.py:54:31"
+    ],
+    "reveal": {
+      "a28cce407": {
+        "_CLIMATE_MODES": "EsphomeEnumMapper[Unknown, HVACMode]",
+        "hvac list": "list[HVACMode]",
+        "NUMBER_MODES.from_esphome(mode)": "NumberMode"
+      },
+      "2981f9f1c": {
+        "_CLIMATE_MODES": "EsphomeEnumMapper[Unknown, HVACMode]",
+        "hvac list": "list[HVACMode | None]",
+        "NUMBER_MODES.from_esphome(mode)": "NumberMode | None"
+      }
+    },
+    "bisection": {
+      "last_old": "e4967c79c",
+      "first_new": "a07bbdeae",
+      "commit": "https://github.com/microsoft/pyright/commit/a07bbdeae085f59396acee8739c7d862dd3a1ff1",
+      "subject": "Revert nested overload materialization and dependent checker fixes (#11739)"
+    },
+    "portable_repro": "ha-esphome-min/probe2.py with copied enum_mapper.py and unresolved aioesphomeapi: from_esphome(info.mode) is HVACMode on a28cce407/e4967c79c and HVACMode | None on a07bbdeae/2981f9f1c, with a new declared-type assignment error.",
+    "control": "ha-esphome-min/probe3.py: Mapper[Any, HVACMode].get(a: Any) returns HVACMode | None on all four builds. The candidate therefore restored long-standing Pyright behavior that 1.1.414 had temporarily fixed for the nested Unknown case.",
+    "spec": "Typing spec overload Step 5 (https://typing.python.org/en/latest/spec/overload.html#step-5): every materialization of the Any argument is assignable to overload 1's parameter (_EnumT specialized to Unknown), so later overloads are eliminated and the result is _ValT. Even if treated as ambiguous, the spec requires a result assignable to each remaining return type; HVACMode | None is not assignable to HVACMode.",
+    "verdict": "verified false positive (regression versus 1.1.414; reproduces only when aioesphomeapi is unresolved)"
+  },
+  "telldus": {
+    "record": "tellduslive/__init__.py:69:20 removed",
+    "reveal": {
+      "a28cce407": {
+        "Session": "Module(\"tellduslive\")",
+        "session after executor job": "_T@partial",
+        "session at use": "_T@partial | Unknown"
+      },
+      "2981f9f1c": {
+        "Session": "Module(\"tellduslive\")",
+        "session after executor job": "Unknown",
+        "session at use": "Unknown"
+      }
+    },
+    "retained_primary_errors_both_builds": [
+      "63:61 Argument of type Module(\"tellduslive\") cannot be assigned to parameter func of partial.__new__",
+      "66:19 Module is not callable"
+    ],
+    "bisection": {
+      "last_old": "bd343ad2a",
+      "first_new": "b57fefae2",
+      "commit": "b57fefae2",
+      "subject": "Preserve bound receivers during contextual return inference (#11953)"
+    },
+    "verdict": "verified expected: removal of a cascade from a leaked unsolved _T@partial after the retained primary partial() error"
+  }
+}

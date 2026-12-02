@@ -1,0 +1,19 @@
+{
+  "ids": [
+    1279,
+    1281
+  ],
+  "verdict": "expected correction of the positional-only count detail",
+  "exact_parent": "9bf95be56",
+  "commit": "f85f4b28c",
+  "selected_file_equals_sweep_all_four_builds": true,
+  "source_sha256": "41cb4922c81f859aa07402dd0fe2fd154117d64dae354a49416e0d6dc18b5564",
+  "static": "cattrs-positional-count-independent-static.json",
+  "runtime": "cattrs-positional-count-runtime.json",
+  "limitations": [
+    "The control models the displayed callable signatures; actual dispatched hooks need not be positional-only.",
+    "The cattrs interpreter lacks typing_extensions; an existing altair environment was appended.",
+    "This checks the changed count, not the overall correctness of each pre-existing assignment warning.",
+    "No full-project diagnostic JSON is available."
+  ]
+}

@@ -1,0 +1,192 @@
+{
+  "project_revision": "cdf6c4b49603cc1d70a09cabe74e0f786df1e13f",
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source_sha256": {
+    "manticore\\native\\cpu\\arm.py": "f62405303a36a21988695be95437403a80f416de907e0f6aaccb332ca5ec0f18",
+    "manticore\\native\\cpu\\bitwise.py": "ed0c0f4ff945ea079a4f02d12a616c55558898874f963cd55fc7174b793d2a75",
+    "manticore\\core\\smtlib\\expression.py": "9484a88baa4df8f51f57deb7e67c06f9f40e44c37e22f363892976758b4e9a56",
+    "manticore\\core\\smtlib\\operators.py": "0845aab95497f3415f65210efef5e1eb3322f737d0f70147e99a9e48e06dc5dd",
+    "manticore\\exceptions.py": "9e21df93065e4c6219a4847533f050932cb520059f7288b6b16faff148745508",
+    "tests\\native\\test_armv7_bitwise.py": "4929e77ccab8613e3988640cd8b3a2954b567c0fdda5e4fd977cc838464c234e"
+  },
+  "test_names": [
+    "test_lsl_nocarry",
+    "test_lsl_carry",
+    "test_lsr_nocarry",
+    "test_lsr_carry",
+    "test_asr_nocarry",
+    "test_asr_carry",
+    "test_ror_nocarry",
+    "test_ror_carry"
+  ],
+  "unittest_output": "........\n----------------------------------------------------------------------\nRan 8 tests in 0.001s\n\nOK\n",
+  "test_events": [
+    {
+      "function": "LSL_C",
+      "caller": "tests\\native\\test_armv7_bitwise.py",
+      "line": 20,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "function": "LSL_C",
+      "caller": "tests\\native\\test_armv7_bitwise.py",
+      "line": 26,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "function": "LSR_C",
+      "caller": "tests\\native\\test_armv7_bitwise.py",
+      "line": 33,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "function": "LSR_C",
+      "caller": "tests\\native\\test_armv7_bitwise.py",
+      "line": 39,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "function": "ASR_C",
+      "caller": "tests\\native\\test_armv7_bitwise.py",
+      "line": 45,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "function": "ASR_C",
+      "caller": "tests\\native\\test_armv7_bitwise.py",
+      "line": 51,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "function": "LSR_C",
+      "caller": "manticore\\native\\cpu\\bitwise.py",
+      "line": 222,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "function": "LSL_C",
+      "caller": "manticore\\native\\cpu\\bitwise.py",
+      "line": 223,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "function": "LSR_C",
+      "caller": "manticore\\native\\cpu\\bitwise.py",
+      "line": 222,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "function": "LSL_C",
+      "caller": "manticore\\native\\cpu\\bitwise.py",
+      "line": 223,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    }
+  ],
+  "arm_events": [
+    {
+      "caller_line": 1615,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "caller_line": 1618,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "caller_line": 1621,
+      "result_type": "tuple",
+      "element_types": [
+        "int",
+        "int"
+      ]
+    },
+    {
+      "caller_line": 1615,
+      "result_type": "tuple",
+      "element_types": [
+        "BitVecExtract",
+        "BitVecExtract"
+      ]
+    },
+    {
+      "caller_line": 1618,
+      "result_type": "tuple",
+      "element_types": [
+        "BitVecExtract",
+        "BitVecExtract"
+      ]
+    },
+    {
+      "caller_line": 1621,
+      "result_type": "tuple",
+      "element_types": [
+        "BitVecShiftRight",
+        "BitVecExtract"
+      ]
+    }
+  ],
+  "controls": {
+    "integer": {
+      "default_type": "tuple",
+      "false_flag_type": "int"
+    },
+    "symbolic": {
+      "default_type": "tuple",
+      "false_flag_type": "BitVecExtract"
+    },
+    "override_failure": "TypeError: cannot unpack non-iterable int object"
+  },
+  "limitations": [
+    "Original bitwise test methods and actual source modules ran with synthetic package parents; the complete Manticore package was not imported.",
+    "The original ARM _shift, _SR and HighBit methods were extracted; CPU, registers, operands and Capstone constants were synthetic.",
+    "Integer and real Manticore BitVecVariable operands were exercised, but no complete ARM emulator or solver ran.",
+    "A deliberately invalid subclass override demonstrates that arbitrary overrides can break the shared _SR method."
+  ]
+}

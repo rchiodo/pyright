@@ -1,0 +1,529 @@
+{
+ "builds": {
+  "a28cce407": {
+   "weighted": {
+    "normal_cmd": [
+     "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+     "-e",
+     "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+     "--",
+     "--outputjson",
+     "--typeshedpath",
+     "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+     "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py"
+    ],
+    "original": [
+     [
+      4,
+      50,
+      4,
+      58,
+      "error",
+      "reportAttributeAccessIssue",
+      "\"override\" is unknown import symbol"
+     ],
+     [
+      135,
+      15,
+      135,
+      47,
+      "error",
+      null,
+      "Class type parameter syntax requires Python 3.12 or newer"
+     ],
+     [
+      149,
+      48,
+      149,
+      59,
+      "warning",
+      "reportInvalidTypeVarUse",
+      "TypeVar \"T_DataArray\" appears only once in generic function signature\n  Use \"DataArray\" instead"
+     ],
+     [
+      191,
+      23,
+      191,
+      34,
+      "error",
+      "reportGeneralTypeIssues",
+      "Attribute type cannot use type variable \"T_DataArray@__init__\" scoped to local method"
+     ],
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "site": [
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "cached_equal_full_file": true,
+    "cached_only": [],
+    "selected_only": [],
+    "cached_site": [
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "overlay_cmd": [
+     "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+     "-e",
+     "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\",{\"weighted\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\xarray\\\\xarray\\\\computation\\\\weighted.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\AppData\\\\Local\\\\Temp\\\\xarray_ws_48hv_qgq\\\\weighted.py\"}})",
+     "--",
+     "--outputjson",
+     "--typeshedpath",
+     "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+     "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py"
+    ],
+    "overlay_reads": [
+     [
+      {
+       "name": "weighted",
+       "filename": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py",
+       "target": true,
+       "replaced": true
+      }
+     ]
+    ],
+    "reveals": {
+     "WEIGHTS": "Type of \"self.weights\" is \"Unknown\"",
+     "WEIGHTS_DTYPE": "Type of \"self.weights.dtype\" is \"Unknown\"",
+     "WEIGHTS_CAST": "Type of \"duck_array_ops.astype(self.weights, dtype=int)\" is \"Unknown | ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_UNKNOWN_INPUT": "Type of \"data\" is \"Unknown\"",
+     "CONTROL_UNKNOWN_DTYPE": "Type of \"dtype\" is \"Unknown\"",
+     "CONTROL_NUMPY_UNKNOWN_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_NUMPY_UNKNOWN_INT_CAST": "Type of \"np.astype(data, int)\" is \"ndarray[Unknown, dtype[Any]]\"",
+     "CONTROL_NUMPY_UNKNOWN_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]]\"",
+     "CONTROL_DUCK_UNKNOWN_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"Unknown | ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_DUCK_UNKNOWN_INT_CAST": "Type of \"duck_array_ops.astype(data, int)\" is \"Unknown | ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_DUCK_UNKNOWN_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]] | Unknown\"",
+     "CONTROL_ANY_INPUT": "Type of \"data\" is \"Any\"",
+     "CONTROL_ANY_DTYPE": "Type of \"dtype\" is \"Any\"",
+     "CONTROL_NUMPY_ANY_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[Any, dtype[Any]]\"",
+     "CONTROL_NUMPY_ANY_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Any]]\"",
+     "CONTROL_DUCK_ANY_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"Any | ndarray[Unknown, dtype[Unknown]] | Unknown\"",
+     "CONTROL_DUCK_ANY_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]] | Unknown\"",
+     "CONTROL_NUMPY_TYPED_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[tuple[int, ...], dtype[signedinteger[_64Bit]]]\"",
+     "CONTROL_NUMPY_TYPED_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[float64]]\"",
+     "CONTROL_DUCK_TYPED_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"ndarray[tuple[int, ...], dtype[signedinteger[_64Bit]]] | ndarray[Unknown, dtype[Unknown]] | Unknown\"",
+     "CONTROL_DUCK_TYPED_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]] | Unknown\""
+    },
+    "overlay_preserves_diagnostics": true,
+    "overlay_extra_diagnostics": []
+   }
+  },
+  "bd343ad2a": {
+   "weighted": {
+    "normal_cmd": [
+     "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+     "-e",
+     "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+     "--",
+     "--outputjson",
+     "--typeshedpath",
+     "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+     "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py"
+    ],
+    "original": [
+     [
+      4,
+      50,
+      4,
+      58,
+      "error",
+      "reportAttributeAccessIssue",
+      "\"override\" is unknown import symbol"
+     ],
+     [
+      135,
+      15,
+      135,
+      47,
+      "error",
+      null,
+      "Class type parameter syntax requires Python 3.12 or newer"
+     ],
+     [
+      149,
+      48,
+      149,
+      59,
+      "warning",
+      "reportInvalidTypeVarUse",
+      "TypeVar \"T_DataArray\" appears only once in generic function signature\n  Use \"DataArray\" instead"
+     ],
+     [
+      191,
+      23,
+      191,
+      34,
+      "error",
+      "reportGeneralTypeIssues",
+      "Attribute type cannot use type variable \"T_DataArray@__init__\" scoped to local method"
+     ],
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "site": [
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "cached_equal_full_file": true,
+    "cached_only": [],
+    "selected_only": [],
+    "cached_site": [
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Unknown]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "overlay_cmd": [
+     "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+     "-e",
+     "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\",{\"weighted\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\xarray\\\\xarray\\\\computation\\\\weighted.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\AppData\\\\Local\\\\Temp\\\\xarray_ws_48hv_qgq\\\\weighted.py\"}})",
+     "--",
+     "--outputjson",
+     "--typeshedpath",
+     "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+     "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py"
+    ],
+    "overlay_reads": [
+     [
+      {
+       "name": "weighted",
+       "filename": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py",
+       "target": true,
+       "replaced": true
+      }
+     ]
+    ],
+    "reveals": {
+     "WEIGHTS": "Type of \"self.weights\" is \"Unknown\"",
+     "WEIGHTS_DTYPE": "Type of \"self.weights.dtype\" is \"Unknown\"",
+     "WEIGHTS_CAST": "Type of \"duck_array_ops.astype(self.weights, dtype=int)\" is \"Unknown | ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_UNKNOWN_INPUT": "Type of \"data\" is \"Unknown\"",
+     "CONTROL_UNKNOWN_DTYPE": "Type of \"dtype\" is \"Unknown\"",
+     "CONTROL_NUMPY_UNKNOWN_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_NUMPY_UNKNOWN_INT_CAST": "Type of \"np.astype(data, int)\" is \"ndarray[Unknown, dtype[Any]]\"",
+     "CONTROL_NUMPY_UNKNOWN_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]]\"",
+     "CONTROL_DUCK_UNKNOWN_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"Unknown | ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_DUCK_UNKNOWN_INT_CAST": "Type of \"duck_array_ops.astype(data, int)\" is \"Unknown | ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_DUCK_UNKNOWN_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]] | Unknown\"",
+     "CONTROL_ANY_INPUT": "Type of \"data\" is \"Any\"",
+     "CONTROL_ANY_DTYPE": "Type of \"dtype\" is \"Any\"",
+     "CONTROL_NUMPY_ANY_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[Any, dtype[Any]]\"",
+     "CONTROL_NUMPY_ANY_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Any]]\"",
+     "CONTROL_DUCK_ANY_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"Any | ndarray[Unknown, dtype[Unknown]] | Unknown\"",
+     "CONTROL_DUCK_ANY_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]] | Unknown\"",
+     "CONTROL_NUMPY_TYPED_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[tuple[int, ...], dtype[signedinteger[_64Bit]]]\"",
+     "CONTROL_NUMPY_TYPED_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[float64]]\"",
+     "CONTROL_DUCK_TYPED_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"ndarray[tuple[int, ...], dtype[signedinteger[_64Bit]]] | ndarray[Unknown, dtype[Unknown]] | Unknown\"",
+     "CONTROL_DUCK_TYPED_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]] | Unknown\""
+    },
+    "overlay_preserves_diagnostics": true,
+    "overlay_extra_diagnostics": []
+   }
+  },
+  "b57fefae2": {
+   "weighted": {
+    "normal_cmd": [
+     "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+     "-e",
+     "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+     "--",
+     "--outputjson",
+     "--typeshedpath",
+     "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+     "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py"
+    ],
+    "original": [
+     [
+      4,
+      50,
+      4,
+      58,
+      "error",
+      "reportAttributeAccessIssue",
+      "\"override\" is unknown import symbol"
+     ],
+     [
+      135,
+      15,
+      135,
+      47,
+      "error",
+      null,
+      "Class type parameter syntax requires Python 3.12 or newer"
+     ],
+     [
+      149,
+      48,
+      149,
+      59,
+      "warning",
+      "reportInvalidTypeVarUse",
+      "TypeVar \"T_DataArray\" appears only once in generic function signature\n  Use \"DataArray\" instead"
+     ],
+     [
+      191,
+      23,
+      191,
+      34,
+      "error",
+      "reportGeneralTypeIssues",
+      "Attribute type cannot use type variable \"T_DataArray@__init__\" scoped to local method"
+     ],
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Any]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Any]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "site": [
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Any]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Any]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "cached_equal_full_file": true,
+    "cached_only": [],
+    "selected_only": [],
+    "cached_site": [
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Any]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Any]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "overlay_cmd": [
+     "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+     "-e",
+     "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\",{\"weighted\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\xarray\\\\xarray\\\\computation\\\\weighted.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\AppData\\\\Local\\\\Temp\\\\xarray_ws_48hv_qgq\\\\weighted.py\"}})",
+     "--",
+     "--outputjson",
+     "--typeshedpath",
+     "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+     "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py"
+    ],
+    "overlay_reads": [
+     [
+      {
+       "name": "weighted",
+       "filename": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py",
+       "target": true,
+       "replaced": true
+      }
+     ]
+    ],
+    "reveals": {
+     "WEIGHTS": "Type of \"self.weights\" is \"Unknown\"",
+     "WEIGHTS_DTYPE": "Type of \"self.weights.dtype\" is \"Unknown\"",
+     "WEIGHTS_CAST": "Type of \"duck_array_ops.astype(self.weights, dtype=int)\" is \"Unknown | ndarray[Unknown, dtype[Any]]\"",
+     "CONTROL_UNKNOWN_INPUT": "Type of \"data\" is \"Unknown\"",
+     "CONTROL_UNKNOWN_DTYPE": "Type of \"dtype\" is \"Unknown\"",
+     "CONTROL_NUMPY_UNKNOWN_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_NUMPY_UNKNOWN_INT_CAST": "Type of \"np.astype(data, int)\" is \"ndarray[Unknown, dtype[Any]]\"",
+     "CONTROL_NUMPY_UNKNOWN_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]]\"",
+     "CONTROL_DUCK_UNKNOWN_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"Unknown | ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_DUCK_UNKNOWN_INT_CAST": "Type of \"duck_array_ops.astype(data, int)\" is \"Unknown | ndarray[Unknown, dtype[Any]]\"",
+     "CONTROL_DUCK_UNKNOWN_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]] | Unknown\"",
+     "CONTROL_ANY_INPUT": "Type of \"data\" is \"Any\"",
+     "CONTROL_ANY_DTYPE": "Type of \"dtype\" is \"Any\"",
+     "CONTROL_NUMPY_ANY_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[Any, dtype[Any]]\"",
+     "CONTROL_NUMPY_ANY_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Any]]\"",
+     "CONTROL_DUCK_ANY_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"Any | ndarray[Any, dtype[Any]] | Unknown\"",
+     "CONTROL_DUCK_ANY_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Any]] | Unknown\"",
+     "CONTROL_NUMPY_TYPED_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[tuple[int, ...], dtype[signedinteger[_64Bit]]]\"",
+     "CONTROL_NUMPY_TYPED_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[float64]]\"",
+     "CONTROL_DUCK_TYPED_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"ndarray[tuple[int, ...], dtype[signedinteger[_64Bit]]] | Unknown\"",
+     "CONTROL_DUCK_TYPED_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[float64]] | Unknown\""
+    },
+    "overlay_preserves_diagnostics": true,
+    "overlay_extra_diagnostics": []
+   }
+  },
+  "2981f9f1c": {
+   "weighted": {
+    "normal_cmd": [
+     "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+     "-e",
+     "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+     "--",
+     "--outputjson",
+     "--typeshedpath",
+     "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+     "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py"
+    ],
+    "original": [
+     [
+      4,
+      50,
+      4,
+      58,
+      "error",
+      "reportAttributeAccessIssue",
+      "\"override\" is unknown import symbol"
+     ],
+     [
+      135,
+      15,
+      135,
+      47,
+      "error",
+      null,
+      "Class type parameter syntax requires Python 3.12 or newer"
+     ],
+     [
+      149,
+      48,
+      149,
+      59,
+      "warning",
+      "reportInvalidTypeVarUse",
+      "TypeVar \"T_DataArray\" appears only once in generic function signature\n  Use \"DataArray\" instead"
+     ],
+     [
+      191,
+      23,
+      191,
+      34,
+      "error",
+      "reportGeneralTypeIssues",
+      "Attribute type cannot use type variable \"T_DataArray@__init__\" scoped to local method"
+     ],
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Any]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Any]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "site": [
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Any]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Any]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "cached_equal_full_file": true,
+    "cached_only": [],
+    "selected_only": [],
+    "cached_site": [
+     [
+      245,
+      17,
+      245,
+      63,
+      "error",
+      "reportArgumentType",
+      "Argument of type \"Unknown | ndarray[Unknown, dtype[Any]]\" cannot be assigned to parameter \"weights\" of type \"T_DataArray@_reduce\" in function \"_reduce\"\n  Type \"Unknown | ndarray[Unknown, dtype[Any]]\" is not assignable to type \"T_DataArray@_sum_of_weights\""
+     ]
+    ],
+    "overlay_cmd": [
+     "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+     "-e",
+     "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\",{\"weighted\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\xarray\\\\xarray\\\\computation\\\\weighted.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\AppData\\\\Local\\\\Temp\\\\xarray_ws_48hv_qgq\\\\weighted.py\"}})",
+     "--",
+     "--outputjson",
+     "--typeshedpath",
+     "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+     "Q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py"
+    ],
+    "overlay_reads": [
+     [
+      {
+       "name": "weighted",
+       "filename": "q:\\src\\primer-cmp\\base\\projects\\xarray\\xarray\\computation\\weighted.py",
+       "target": true,
+       "replaced": true
+      }
+     ]
+    ],
+    "reveals": {
+     "WEIGHTS": "Type of \"self.weights\" is \"Unknown\"",
+     "WEIGHTS_DTYPE": "Type of \"self.weights.dtype\" is \"Unknown\"",
+     "WEIGHTS_CAST": "Type of \"duck_array_ops.astype(self.weights, dtype=int)\" is \"Unknown | ndarray[Unknown, dtype[Any]]\"",
+     "CONTROL_UNKNOWN_INPUT": "Type of \"data\" is \"Unknown\"",
+     "CONTROL_UNKNOWN_DTYPE": "Type of \"dtype\" is \"Unknown\"",
+     "CONTROL_NUMPY_UNKNOWN_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_NUMPY_UNKNOWN_INT_CAST": "Type of \"np.astype(data, int)\" is \"ndarray[Unknown, dtype[Any]]\"",
+     "CONTROL_NUMPY_UNKNOWN_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]]\"",
+     "CONTROL_DUCK_UNKNOWN_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"Unknown | ndarray[Unknown, dtype[Unknown]]\"",
+     "CONTROL_DUCK_UNKNOWN_INT_CAST": "Type of \"duck_array_ops.astype(data, int)\" is \"Unknown | ndarray[Unknown, dtype[Any]]\"",
+     "CONTROL_DUCK_UNKNOWN_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Unknown]] | Unknown\"",
+     "CONTROL_ANY_INPUT": "Type of \"data\" is \"Any\"",
+     "CONTROL_ANY_DTYPE": "Type of \"dtype\" is \"Any\"",
+     "CONTROL_NUMPY_ANY_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[Any, dtype[Any]]\"",
+     "CONTROL_NUMPY_ANY_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Any]]\"",
+     "CONTROL_DUCK_ANY_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"Any | ndarray[Any, dtype[Any]] | Unknown\"",
+     "CONTROL_DUCK_ANY_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[Any]] | Unknown\"",
+     "CONTROL_NUMPY_TYPED_CAST": "Type of \"np.astype(data, dtype)\" is \"ndarray[tuple[int, ...], dtype[signedinteger[_64Bit]]]\"",
+     "CONTROL_NUMPY_TYPED_PAD": "Type of \"np.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[float64]]\"",
+     "CONTROL_DUCK_TYPED_CAST": "Type of \"duck_array_ops.astype(data, dtype)\" is \"ndarray[tuple[int, ...], dtype[signedinteger[_64Bit]]] | Unknown\"",
+     "CONTROL_DUCK_TYPED_PAD": "Type of \"duck_array_ops.pad(data, [(0, 0)])\" is \"ndarray[tuple[Any, ...], dtype[float64]] | Unknown\""
+    },
+    "overlay_preserves_diagnostics": true,
+    "overlay_extra_diagnostics": []
+   }
+  }
+ },
+ "venv": "Q:\\src\\primer-cmp\\base\\projects\\_xarray_venv"
+}

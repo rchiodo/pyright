@@ -1,0 +1,752 @@
+{
+  "records": [
+    {
+      "id": 544,
+      "proj": "scikit-learn",
+      "file": "sklearn/linear_model/_quantile.py",
+      "line": 216,
+      "col": 45,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"list[csc_array[Unknown] | Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC]\" cannot be assigned to parameter \"blocks\" of type \"Sequence[_spbase[Any, tuple[Any, ...]]]\" in function \"hstack\"\n  Type \"Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC\" is not assignable to type \"_spbase[Any, tuple[Any, ...]]\"\n    \"SparseABC\" is not assignable to \"_spbase[Any, tuple[Any, ...]]\"",
+      "new": "Argument of type \"list[csc_array[Unknown] | Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC | csc_array[float64]]\" cannot be assigned to parameter \"blocks\" of type \"Sequence[_spbase[Any, tuple[Any, ...]]]\" in function \"hstack\"\n  Type \"Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC\" is not assignable to type \"_spbase[Any, tuple[Any, ...]]\"\n    \"SparseABC\" is not assignable to \"_spbase[Any, tuple[Any, ...]]\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 545,
+      "proj": "scikit-learn",
+      "file": "sklearn/linear_model/_quantile.py",
+      "line": 218,
+      "col": 39,
+      "attr": "b57fefae2",
+      "kind": "changed",
+      "old": "Argument of type \"list[Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC]\" cannot be assigned to parameter \"blocks\" of type \"Sequence[_spbase[Any, tuple[Any, ...]]]\" in function \"hstack\"\n  Type \"Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC\" is not assignable to type \"_spbase[Any, tuple[Any, ...]]\"\n    \"SparseABC\" is not assignable to \"_spbase[Any, tuple[Any, ...]]\"",
+      "new": "Argument of type \"list[Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC | csc_array[float64]]\" cannot be assigned to parameter \"blocks\" of type \"Sequence[_spbase[Any, tuple[Any, ...]]]\" in function \"hstack\"\n  Type \"Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC\" is not assignable to type \"_spbase[Any, tuple[Any, ...]]\"\n    \"SparseABC\" is not assignable to \"_spbase[Any, tuple[Any, ...]]\"",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "source_sha256": "0c17c034347d507ea67abe8f6e5c8933a9eed3fd9ff5ca47f0c531a770085f3a",
+  "full_project": {
+    "a28cce407": {
+      "sha256": "c9ecd3aad01b2f920df4c9597ed8286e8fb00241cc0db90d276bc6ca4c8d184e",
+      "matches": {
+        "544": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 215,
+              "character": 44
+            },
+            "end": {
+              "line": 215,
+              "character": 45
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "545": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 217,
+              "character": 38
+            },
+            "end": {
+              "line": 217,
+              "character": 39
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        }
+      }
+    },
+    "bd343ad2a": {
+      "sha256": "8085528b7da7dc0c971f9cae6e35c6d111e4a4ad930668c0ae4cfb47ebe2f0be",
+      "matches": {
+        "544": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 215,
+              "character": 44
+            },
+            "end": {
+              "line": 215,
+              "character": 45
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "545": {
+          "side": "old",
+          "range": {
+            "start": {
+              "line": 217,
+              "character": 38
+            },
+            "end": {
+              "line": 217,
+              "character": 39
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        }
+      }
+    },
+    "b57fefae2": {
+      "sha256": "04cd8e22b00167663db6e9c6547ce4e6e4000c0a3461cbf7a8fc8fa8e4eaa480",
+      "matches": {
+        "544": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 215,
+              "character": 44
+            },
+            "end": {
+              "line": 215,
+              "character": 45
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "545": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 217,
+              "character": 38
+            },
+            "end": {
+              "line": 217,
+              "character": 39
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        }
+      }
+    },
+    "2981f9f1c": {
+      "sha256": "fe8cd38e5256a86cd9fa9d422b34a50ac03c04e5adecb9e8bb143df958ba92fb",
+      "matches": {
+        "544": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 215,
+              "character": 44
+            },
+            "end": {
+              "line": 215,
+              "character": 45
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        },
+        "545": {
+          "side": "new",
+          "range": {
+            "start": {
+              "line": 217,
+              "character": 38
+            },
+            "end": {
+              "line": 217,
+              "character": 39
+            }
+          },
+          "severity": "error",
+          "rule": "reportArgumentType",
+          "same_range_and_rule_count": 1
+        }
+      }
+    }
+  },
+  "selected_file": {
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\linear_model\\_quantile.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 24,
+        "warningCount": 3,
+        "informationCount": 0,
+        "timeInSec": 2.679
+      },
+      "matches": {
+        "544": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\linear_model\\_quantile.py",
+              "severity": "error",
+              "message": "Argument of type \"list[csc_array[Unknown] | Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC]\" cannot be assigned to parameter \"blocks\" of type \"Sequence[_spbase[Any, tuple[Any, ...]]]\" in function \"hstack\"\n  Type \"Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC\" is not assignable to type \"_spbase[Any, tuple[Any, ...]]\"\n    \"SparseABC\" is not assignable to \"_spbase[Any, tuple[Any, ...]]\"",
+              "range": {
+                "start": {
+                  "line": 215,
+                  "character": 44
+                },
+                "end": {
+                  "line": 215,
+                  "character": 45
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "545": {
+          "old_exact": 1,
+          "new_exact": 0,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\linear_model\\_quantile.py",
+              "severity": "error",
+              "message": "Argument of type \"list[Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC]\" cannot be assigned to parameter \"blocks\" of type \"Sequence[_spbase[Any, tuple[Any, ...]]]\" in function \"hstack\"\n  Type \"Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC\" is not assignable to type \"_spbase[Any, tuple[Any, ...]]\"\n    \"SparseABC\" is not assignable to \"_spbase[Any, tuple[Any, ...]]\"",
+              "range": {
+                "start": {
+                  "line": 217,
+                  "character": 38
+                },
+                "end": {
+                  "line": 217,
+                  "character": 39
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\linear_model\\_quantile.py"
+      ],
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 24,
+        "warningCount": 3,
+        "informationCount": 0,
+        "timeInSec": 2.816
+      },
+      "matches": {
+        "544": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\linear_model\\_quantile.py",
+              "severity": "error",
+              "message": "Argument of type \"list[csc_array[Unknown] | Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC | csc_array[float64]]\" cannot be assigned to parameter \"blocks\" of type \"Sequence[_spbase[Any, tuple[Any, ...]]]\" in function \"hstack\"\n  Type \"Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC\" is not assignable to type \"_spbase[Any, tuple[Any, ...]]\"\n    \"SparseABC\" is not assignable to \"_spbase[Any, tuple[Any, ...]]\"",
+              "range": {
+                "start": {
+                  "line": 215,
+                  "character": 44
+                },
+                "end": {
+                  "line": 215,
+                  "character": 45
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        },
+        "545": {
+          "old_exact": 0,
+          "new_exact": 1,
+          "diagnostics": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\linear_model\\_quantile.py",
+              "severity": "error",
+              "message": "Argument of type \"list[Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC | csc_array[float64]]\" cannot be assigned to parameter \"blocks\" of type \"Sequence[_spbase[Any, tuple[Any, ...]]]\" in function \"hstack\"\n  Type \"Unknown | NDArray[Unknown] | Any | list[Unknown] | str | SparseABC\" is not assignable to type \"_spbase[Any, tuple[Any, ...]]\"\n    \"SparseABC\" is not assignable to \"_spbase[Any, tuple[Any, ...]]\"",
+              "range": {
+                "start": {
+                  "line": 217,
+                  "character": 38
+                },
+                "end": {
+                  "line": 217,
+                  "character": 39
+                }
+              },
+              "rule": "reportArgumentType"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "controls": [
+      {
+        "input_kind": "dense",
+        "input_dtype": "float64",
+        "fit_intercept": true,
+        "blocks": [
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              1
+            ]
+          },
+          {
+            "type": "numpy.ndarray",
+            "dtype": "float64",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              1
+            ]
+          },
+          {
+            "type": "numpy.ndarray",
+            "dtype": "float64",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              3
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              3
+            ]
+          }
+        ],
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "intercept": 3.0
+      },
+      {
+        "input_kind": "dense",
+        "input_dtype": "float64",
+        "fit_intercept": false,
+        "blocks": [
+          {
+            "type": "numpy.ndarray",
+            "dtype": "float64",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "numpy.ndarray",
+            "dtype": "float64",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              3
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              3
+            ]
+          }
+        ],
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "intercept": 0.0
+      },
+      {
+        "input_kind": "csc",
+        "input_dtype": "float64",
+        "fit_intercept": true,
+        "blocks": [
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              1
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              1
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              3
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              3
+            ]
+          }
+        ],
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "intercept": 3.0
+      },
+      {
+        "input_kind": "csc",
+        "input_dtype": "float64",
+        "fit_intercept": false,
+        "blocks": [
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              3
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float64",
+            "shape": [
+              3,
+              3
+            ]
+          }
+        ],
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "intercept": 0.0
+      },
+      {
+        "input_kind": "dense",
+        "input_dtype": "float32",
+        "fit_intercept": true,
+        "blocks": [
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              1
+            ]
+          },
+          {
+            "type": "numpy.ndarray",
+            "dtype": "float32",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              1
+            ]
+          },
+          {
+            "type": "numpy.ndarray",
+            "dtype": "float32",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              3
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              3
+            ]
+          }
+        ],
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "intercept": 3.0
+      },
+      {
+        "input_kind": "dense",
+        "input_dtype": "float32",
+        "fit_intercept": false,
+        "blocks": [
+          {
+            "type": "numpy.ndarray",
+            "dtype": "float32",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "numpy.ndarray",
+            "dtype": "float32",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              3
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              3
+            ]
+          }
+        ],
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "intercept": 0.0
+      },
+      {
+        "input_kind": "csc",
+        "input_dtype": "float32",
+        "fit_intercept": true,
+        "blocks": [
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              1
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              1
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              3
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              3
+            ]
+          }
+        ],
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "intercept": 3.0
+      },
+      {
+        "input_kind": "csc",
+        "input_dtype": "float32",
+        "fit_intercept": false,
+        "blocks": [
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              2
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              3
+            ]
+          },
+          {
+            "type": "scipy.sparse._csc.csc_array",
+            "dtype": "float32",
+            "shape": [
+              3,
+              3
+            ]
+          }
+        ],
+        "coefficients": [
+          0.0,
+          0.0
+        ],
+        "intercept": 0.0
+      }
+    ]
+  },
+  "limitations": [
+    "Only the added csc_array[float64] union member is evaluated; the validity of the pre-existing hstack warnings and other union members is not judged.",
+    "The original QuantileRegressor.fit method is source-extracted and runs with real NumPy, SciPy sparse operations and scipy.optimize.linprog.",
+    "The fit decorator, validate_data and sample-weight validation are replaced by simple helpers; sklearn is not imported and pytest is not run.",
+    "The controls use standard dense or csc float32/float64 arrays, uniform sample weights and the highs solver; they do not prove every supported input or solver path."
+  ]
+}

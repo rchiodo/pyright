@@ -1,0 +1,386 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "numpy": "2.4.6",
+  "scipy": "1.17.1",
+  "source_sha256": {
+    "config": "26a59532e10f0185b55a80ac011b9d826393f85fc8c33b37c24414c0705bdc43",
+    "base": "ff5dd28da53337f80e92925542e6a07d1aa49cb325b7f5636cd9c56d5f26b44f",
+    "impute": "d79c3e15da4867b9df162ad75096e49b5eb61e32574b4c4b719ec0245e18a4e1",
+    "iterative": "299f2f0e70b43586c46bb56c01c8a2029b48682a5350210d9163bd38ab539c9a",
+    "validation": "212be9ea0c9b5bbf69ffa17b3832c828624b9821484ebcf4abcd5a14ce1553d8",
+    "array_api": "0c81ff6e51f9231260e1591c1cd27f6f63455d86233f96f05bb5dcffed5620e7",
+    "param": "c7750d4f33b2536c10aa5280c006173822b48b4bd6dd2c3065f06a16bd53bbb4",
+    "callback": "2c9b455fed878bcbed1124338003b536dbf7508e6d5fcd0954895a860984eca6"
+  },
+  "cases": {
+    "simple-normal-False": {
+      "result": [
+        [
+          1.0,
+          4.0
+        ],
+        [
+          3.0,
+          4.0
+        ]
+      ]
+    },
+    "simple-marker-False": {
+      "error_type": "TypeError",
+      "error": "'bool' object is not subscriptable"
+    },
+    "simple-normal-True": {
+      "result": [
+        [
+          1.0,
+          4.0
+        ],
+        [
+          3.0,
+          4.0
+        ]
+      ]
+    },
+    "simple-marker-True": {
+      "error_type": "AttributeError",
+      "error": "'bool' object has no attribute 'transpose'"
+    },
+    "iterative-normal": {
+      "result": [
+        [
+          1.0,
+          4.0
+        ],
+        [
+          3.0,
+          4.0
+        ]
+      ]
+    },
+    "iterative-marker": {
+      "error_type": "AttributeError",
+      "error": "'bool' object has no attribute 'copy'"
+    }
+  },
+  "events": [
+    {
+      "case": "simple-normal-False",
+      "event": "validate_parameters",
+      "caller": "SimpleImputer",
+      "marker_type": "float",
+      "global_skip": false
+    },
+    {
+      "case": "simple-normal-False",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-normal-False",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-normal-False",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-normal-False",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-normal-False",
+      "event": "mask",
+      "line": 669,
+      "type": "ndarray"
+    },
+    {
+      "case": "simple-normal-False",
+      "event": "mask",
+      "line": 672,
+      "type": "ndarray"
+    },
+    {
+      "case": "simple-marker-False",
+      "event": "validate_parameters",
+      "caller": "SimpleImputer",
+      "marker_type": "ScalarMarker",
+      "global_skip": false
+    },
+    {
+      "case": "simple-marker-False",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-marker-False",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-marker-False",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-marker-False",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-marker-False",
+      "event": "mask",
+      "line": 669,
+      "type": "bool"
+    },
+    {
+      "case": "simple-normal-True",
+      "event": "validate_parameters",
+      "caller": "SimpleImputer",
+      "marker_type": "float",
+      "global_skip": false
+    },
+    {
+      "case": "simple-normal-True",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-normal-True",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-normal-True",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-normal-True",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-normal-True",
+      "event": "mask",
+      "line": 672,
+      "type": "ndarray"
+    },
+    {
+      "case": "simple-marker-True",
+      "event": "validate_parameters",
+      "caller": "SimpleImputer",
+      "marker_type": "ScalarMarker",
+      "global_skip": false
+    },
+    {
+      "case": "simple-marker-True",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-marker-True",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-marker-True",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-marker-True",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "simple-marker-True",
+      "event": "mask",
+      "line": 672,
+      "type": "bool"
+    },
+    {
+      "case": "iterative-normal",
+      "event": "validate_parameters",
+      "caller": "IterativeImputer",
+      "marker_type": "float",
+      "global_skip": false
+    },
+    {
+      "case": "iterative-normal",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "iterative-normal",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "iterative-normal",
+      "event": "mask",
+      "line": 627,
+      "type": "ndarray"
+    },
+    {
+      "case": "iterative-normal",
+      "event": "validate_parameters",
+      "caller": "SimpleImputer",
+      "marker_type": "float",
+      "global_skip": false
+    },
+    {
+      "case": "iterative-normal",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "iterative-normal",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "iterative-normal",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "iterative-normal",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "iterative-normal",
+      "event": "mask",
+      "line": 672,
+      "type": "ndarray"
+    },
+    {
+      "case": "iterative-marker",
+      "event": "validate_parameters",
+      "caller": "IterativeImputer",
+      "marker_type": "ScalarMarker",
+      "global_skip": false
+    },
+    {
+      "case": "iterative-marker",
+      "event": "check_array",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "iterative-marker",
+      "event": "validate_data",
+      "shape": [
+        2,
+        2
+      ],
+      "dtype": "float64"
+    },
+    {
+      "case": "iterative-marker",
+      "event": "mask",
+      "line": 627,
+      "type": "bool"
+    }
+  ],
+  "limitations": [
+    "The original estimator methods and constraints, fit decorator, parameter validator, configuration context, callback context, validate_data and ndarray check_array code were source-extracted and executed.",
+    "Only NumPy 2D numeric inputs are exercised. Namespace selection and estimator-tag lookup are substituted; the Cython non-finite fallback is not reached for the finite selected arrays.",
+    "Classes contain only methods needed for the scenarios, and the iterative estimator's BayesianRidge, routing and set_output/fit_transform support are synthetic. No full sklearn package import, real estimator fit, or pytest ran.",
+    "A specially constructed float subclass supplies a custom NumPy ufunc override; this is a valid runtime parameter value but is not claimed to be a common user scenario."
+  ]
+}

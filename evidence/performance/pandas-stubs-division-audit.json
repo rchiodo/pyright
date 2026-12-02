@@ -1,0 +1,28 @@
+{
+  "ids": [
+    1317,
+    1503
+  ],
+  "recommendations": {
+    "1317": "expected; Index[Any] is a compatible gradual result for the numeric cases",
+    "1503": "expected; Series[Any] is a compatible gradual result for the numeric cases"
+  },
+  "parent": "e4967c79c",
+  "commit": "a07bbdeae",
+  "checks": {
+    "target_full_messages_ranges_rules_and_severities_match": true,
+    "three_cached_sweeps_match_complete_selected_file_multisets": true,
+    "exact_parent_has_no_cached_sweep": true,
+    "all_four_source_overlays_preserve_ordinary_diagnostics": true,
+    "exact_parent_commit_delta_has_19_removals_including_both_targets": true,
+    "both_original_tests_pass_twice_with_actual_fixtures_and_check": true,
+    "original_results_have_expected_container_type_and_float_values": true,
+    "ambiguous_container_outputs_are_assignable_to_float_and_complex_controls": true,
+    "typed_bool_division_reveals_never_on_all_four_builds": true,
+    "runtime_matrix_confirms_numeric_containers_and_invalid_bool_timedelta_inputs": true
+  },
+  "analysis": "Both source fixtures contain an integer container and the exact bool-array division returns the expected Index or Series with float64 elements. The old result was Any; the new result is Index[Any] or Series[Any], retaining a gradual element type assignable to the concrete float and complex result overloads. Constructed integer, float, and complex operands likewise preserve their container class. Concrete bool/bool operations raise NotImplementedError and timedelta/bool operations raise a NumPy TypeError; typed bool overloads still reveal Never on all builds. This classification covers the specific successful source assertions, not a guarantee that every Series[Any] or Index[Any] can be divided by boolean arrays.",
+  "limitations": "The original fixtures and constructed dtype matrix ran on pandas 3.1.1, although pyproject pins pandas 3.1.0. The exact-parent file delta includes 17 other diagnostic removals, including independently classified Never assertions; this audit classifies only 1317 and 1503.",
+  "static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-division-static.json",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-division-runtime.json"
+}

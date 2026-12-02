@@ -1,0 +1,28 @@
+{
+  "ids": [
+    1412
+  ],
+  "recommendations": {
+    "1412": "regression; Series[Any] nearest quantile incorrectly inferred as always floating"
+  },
+  "parent": "e4967c79c",
+  "commit": "a07bbdeae",
+  "checks": {
+    "target_full_message_range_rule_and_severity_match": true,
+    "three_cached_sweeps_match_complete_selected_file_multisets": true,
+    "exact_parent_has_no_cached_sweep": true,
+    "all_four_source_overlays_preserve_ordinary_diagnostics": true,
+    "exact_parent_commit_delta_has_target_and_separate_1413": true,
+    "original_test_passes_twice_with_actual_check_helper": true,
+    "integer_and_float_typed_overloads_produce_distinct_nearest_results": true,
+    "new_inferred_float_is_not_assignable_to_the_integer_return": true,
+    "false_unnecessary_isinstance_is_new": true,
+    "runtime_ten_case_matrix_matches_typed_controls": true,
+    "constructed_integer_quantile_float_method_raises_attributeerror": true
+  },
+  "analysis": "The original quantile test uses a float Series and actually returns np.float64; however, the DataFrame column is statically Series[Any]. With nearest, lower, or higher interpolation, Series[int] returns np.integer, not np.floating, while Series[float] returns np.floating. Release/parent infer Any and report the target assert_type mismatch; commit/main incorrectly choose the first Series[Never] overload and claim np.floating. A valid integer-result assignment then raises a false diagnostic, a true integer case produces a false unnecessary-isinstance diagnostic, and a candidate-accepted float-only as_integer_ratio call raises AttributeError at runtime. The parent Any also accepted that call, so the newly lost diagnostic is the assert_type mismatch, not a missing-member error. Linear interpolation produces a floating result for both numeric types and was already correctly inferred on all four builds.",
+  "limitations": "The integer DataFrame and consumer are constructed controls; the actual source test uses floats. The fixture runtime uses pandas 3.1.1 although pyproject pins 3.1.0. The independent to_numpy removal at test_series.py:2159 (ID 1413) is not classified by this audit.",
+  "static": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-quantile-static.json",
+  "runtime": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\pandas-stubs-quantile-runtime.json",
+  "typing_spec": "https://typing.python.org/en/latest/spec/overload.html#overload-call-evaluation"
+}

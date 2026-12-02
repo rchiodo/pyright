@@ -1,0 +1,4384 @@
+{
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+  "source_revision": "9b056230e0dba5ba4b2ce3dd4f8bea513a0963dc",
+  "source_sha256": "8b26ca1eead50240548f59a7e2a31f5c39624c7a26cb015526487911e61cb34b",
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "sympy": "0+local",
+    "original_tests_passed": [
+      "test_quadratic_simple_hyperbolic_case",
+      "test_quadratic_elliptical_case",
+      "test_quadratic_parabolic_case",
+      "test_quadratic_perfect_square",
+      "test_quadratic_non_perfect_square",
+      "test_diop_ternary_quadratic_normal",
+      "test_diop_ternary_quadratic",
+      "test_general_pythagorean",
+      "test_ternary_quadratic"
+    ],
+    "complete_expression_opcode_counts": {
+      "3107": 38,
+      "3108": 38,
+      "3109": 38,
+      "3110": 2,
+      "3111": 2,
+      "3112": 380,
+      "3113": 34,
+      "3114": 34,
+      "3115": 34,
+      "3116": 94,
+      "3117": 60,
+      "3118": 5,
+      "3119": 3,
+      "3120": 3,
+      "3121": 3,
+      "3122": 3,
+      "3123": 3,
+      "3124": 3,
+      "3125": 42,
+      "3126": 2,
+      "3127": 40,
+      "3128": 26,
+      "3129": 27,
+      "3130": 27,
+      "3131": 27,
+      "3132": 27,
+      "3133": 27,
+      "3134": 27,
+      "3135": 27,
+      "3136": 27,
+      "3137": 27,
+      "3138": 27,
+      "3139": 27,
+      "3140": 27,
+      "3141": 25,
+      "3142": 25,
+      "3143": 13,
+      "3144": 13,
+      "3145": 2,
+      "3146": 1,
+      "3147": 1,
+      "3148": 8,
+      "3149": 8,
+      "3150": 8,
+      "3151": 34,
+      "3152": 16,
+      "3153": 18,
+      "3154": 34
+    },
+    "none_branch_non_none_counts": {
+      "3141": 25,
+      "3142": 25
+    },
+    "valid_binary_examples": [
+      {
+        "case": "symbol",
+        "free_symbols": [
+          "x",
+          "y"
+        ],
+        "solution": "DiophantineSolutionSet({(0, 0)})"
+      },
+      {
+        "case": "idx",
+        "free_symbols": [
+          "y",
+          "i"
+        ],
+        "solution": "DiophantineSolutionSet({(0, 0)})"
+      },
+      {
+        "case": "indexed",
+        "free_symbols": [
+          "F[0]",
+          "y"
+        ],
+        "solution": "DiophantineSolutionSet({(0, 0)})"
+      }
+    ],
+    "out_of_contract_basic_overrides": [
+      {
+        "case": "binary",
+        "exception": "TypeError",
+        "message": "unsupported operand type(s) for ** or pow(): 'Basic' and 'int'"
+      },
+      {
+        "case": "normal",
+        "exception": "TypeError",
+        "message": "unsupported operand type(s) for ** or pow(): 'Basic' and 'int'"
+      },
+      {
+        "case": "pythagorean",
+        "exception": "TypeError",
+        "message": "unsupported operand type(s) for ** or pow(): 'Basic' and 'int'"
+      }
+    ],
+    "direct_none_insertion": [
+      {
+        "values": "(None, 2, 3)",
+        "exception": "TypeError",
+        "message": "bad operand type for unary -: 'NoneType'"
+      },
+      {
+        "values": "(1, None, 3)",
+        "exception": "TypeError",
+        "message": "bad operand type for unary -: 'NoneType'"
+      },
+      {
+        "values": "(1, 2, None)",
+        "exception": "TypeError",
+        "message": "bad operand type for unary -: 'NoneType'"
+      }
+    ],
+    "synthetic_conversion_to_none": {
+      "stored": "(1, None, 3)",
+      "exception": "TypeError",
+      "message": "unsupported operand type(s) for *: 'int' and 'NoneType'"
+    }
+  },
+  "snapshots": {
+    "a28cce407": {
+      "files_analyzed": 187,
+      "sha256": "847981bbbc0c7b707bf92055b0bfcb3b500efb3739f7c38d5ecd63fe6c6ead65",
+      "exact": {}
+    },
+    "bd343ad2a": {
+      "files_analyzed": 187,
+      "sha256": "f5b0da705a587b1e02d10b509f3ddc45b8763579427d00f08c55f4220cd99871",
+      "exact": {}
+    },
+    "b57fefae2": {
+      "files_analyzed": 187,
+      "sha256": "162ed22111f3e8e2ae92ae322de20ae3b13406e16c5cbd00309c4fb4080629fa",
+      "exact": {
+        "3107": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 503,
+              "character": 18
+            },
+            "end": {
+              "line": 503,
+              "character": 22
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3108": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 504,
+              "character": 18
+            },
+            "end": {
+              "line": 504,
+              "character": 21
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3109": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 505,
+              "character": 18
+            },
+            "end": {
+              "line": 505,
+              "character": 22
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3110": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 568,
+              "character": 41
+            },
+            "end": {
+              "line": 568,
+              "character": 46
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3111": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Expr\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 568,
+              "character": 49
+            },
+            "end": {
+              "line": 568,
+              "character": 56
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3112": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 724,
+              "character": 41
+            },
+            "end": {
+              "line": 724,
+              "character": 45
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3113": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 734,
+              "character": 18
+            },
+            "end": {
+              "line": 734,
+              "character": 22
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3114": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 735,
+              "character": 18
+            },
+            "end": {
+              "line": 735,
+              "character": 22
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3115": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 18
+            },
+            "end": {
+              "line": 736,
+              "character": 22
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3116": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 813,
+              "character": 46
+            },
+            "end": {
+              "line": 813,
+              "character": 50
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3117": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 840,
+              "character": 25
+            },
+            "end": {
+              "line": 840,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3118": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 841,
+              "character": 21
+            },
+            "end": {
+              "line": 841,
+              "character": 24
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3119": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 842,
+              "character": 35
+            },
+            "end": {
+              "line": 842,
+              "character": 47
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3120": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 842,
+              "character": 41
+            },
+            "end": {
+              "line": 842,
+              "character": 44
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3121": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 842,
+              "character": 50
+            },
+            "end": {
+              "line": 842,
+              "character": 62
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3122": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 842,
+              "character": 56
+            },
+            "end": {
+              "line": 842,
+              "character": 59
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3123": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 842,
+              "character": 65
+            },
+            "end": {
+              "line": 842,
+              "character": 68
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3124": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 844,
+              "character": 52
+            },
+            "end": {
+              "line": 844,
+              "character": 55
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3125": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 853,
+              "character": 17
+            },
+            "end": {
+              "line": 853,
+              "character": 21
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3126": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 855,
+              "character": 21
+            },
+            "end": {
+              "line": 855,
+              "character": 25
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3127": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 864,
+              "character": 21
+            },
+            "end": {
+              "line": 864,
+              "character": 24
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3128": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 864,
+              "character": 35
+            },
+            "end": {
+              "line": 864,
+              "character": 38
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3129": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 866,
+              "character": 26
+            },
+            "end": {
+              "line": 866,
+              "character": 30
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3130": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 867,
+              "character": 26
+            },
+            "end": {
+              "line": 867,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3131": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 868,
+              "character": 26
+            },
+            "end": {
+              "line": 868,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3132": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 869,
+              "character": 26
+            },
+            "end": {
+              "line": 869,
+              "character": 30
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3133": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 870,
+              "character": 26
+            },
+            "end": {
+              "line": 870,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3134": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 871,
+              "character": 26
+            },
+            "end": {
+              "line": 871,
+              "character": 30
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3135": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 875,
+              "character": 23
+            },
+            "end": {
+              "line": 875,
+              "character": 27
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3136": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 876,
+              "character": 23
+            },
+            "end": {
+              "line": 876,
+              "character": 27
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3137": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 877,
+              "character": 23
+            },
+            "end": {
+              "line": 877,
+              "character": 27
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3138": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 878,
+              "character": 23
+            },
+            "end": {
+              "line": 878,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3139": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 879,
+              "character": 23
+            },
+            "end": {
+              "line": 879,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3140": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 880,
+              "character": 23
+            },
+            "end": {
+              "line": 880,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3141": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Unknown | None\"\n  Operator \"*\" not supported for types \"int\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 887,
+              "character": 36
+            },
+            "end": {
+              "line": 887,
+              "character": 41
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3142": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Unknown | None\"\n  Operator \"*\" not supported for types \"int\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 887,
+              "character": 44
+            },
+            "end": {
+              "line": 887,
+              "character": 49
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3143": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 890,
+              "character": 23
+            },
+            "end": {
+              "line": 890,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3144": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 891,
+              "character": 25
+            },
+            "end": {
+              "line": 891,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3145": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 892,
+              "character": 29
+            },
+            "end": {
+              "line": 892,
+              "character": 33
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3146": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 894,
+              "character": 34
+            },
+            "end": {
+              "line": 894,
+              "character": 38
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3147": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 895,
+              "character": 34
+            },
+            "end": {
+              "line": 895,
+              "character": 37
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3148": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1075,
+              "character": 22
+            },
+            "end": {
+              "line": 1075,
+              "character": 33
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3149": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1075,
+              "character": 49
+            },
+            "end": {
+              "line": 1075,
+              "character": 60
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3150": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1075,
+              "character": 76
+            },
+            "end": {
+              "line": 1075,
+              "character": 87
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3151": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1084,
+              "character": 26
+            },
+            "end": {
+              "line": 1084,
+              "character": 32
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3152": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1097,
+              "character": 47
+            },
+            "end": {
+              "line": 1097,
+              "character": 53
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3153": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1099,
+              "character": 31
+            },
+            "end": {
+              "line": 1099,
+              "character": 37
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3154": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1103,
+              "character": 53
+            },
+            "end": {
+              "line": 1103,
+              "character": 59
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      }
+    },
+    "2981f9f1c": {
+      "files_analyzed": 187,
+      "sha256": "cae9edb47592387a5911173595d2ef4a964f81f90c9e154d8eca207a2547b4f1",
+      "exact": {
+        "3107": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 503,
+              "character": 18
+            },
+            "end": {
+              "line": 503,
+              "character": 22
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3108": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 504,
+              "character": 18
+            },
+            "end": {
+              "line": 504,
+              "character": 21
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3109": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 505,
+              "character": 18
+            },
+            "end": {
+              "line": 505,
+              "character": 22
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3110": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 568,
+              "character": 41
+            },
+            "end": {
+              "line": 568,
+              "character": 46
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3111": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Expr\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 568,
+              "character": 49
+            },
+            "end": {
+              "line": 568,
+              "character": 56
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3112": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 724,
+              "character": 41
+            },
+            "end": {
+              "line": 724,
+              "character": 45
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3113": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 734,
+              "character": 18
+            },
+            "end": {
+              "line": 734,
+              "character": 22
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3114": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 735,
+              "character": 18
+            },
+            "end": {
+              "line": 735,
+              "character": 22
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3115": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 736,
+              "character": 18
+            },
+            "end": {
+              "line": 736,
+              "character": 22
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3116": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 813,
+              "character": 46
+            },
+            "end": {
+              "line": 813,
+              "character": 50
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3117": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 840,
+              "character": 25
+            },
+            "end": {
+              "line": 840,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3118": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 841,
+              "character": 21
+            },
+            "end": {
+              "line": 841,
+              "character": 24
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3119": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 842,
+              "character": 35
+            },
+            "end": {
+              "line": 842,
+              "character": 47
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3120": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 842,
+              "character": 41
+            },
+            "end": {
+              "line": 842,
+              "character": 44
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3121": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 842,
+              "character": 50
+            },
+            "end": {
+              "line": 842,
+              "character": 62
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3122": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 842,
+              "character": 56
+            },
+            "end": {
+              "line": 842,
+              "character": 59
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3123": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 842,
+              "character": 65
+            },
+            "end": {
+              "line": 842,
+              "character": 68
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3124": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 844,
+              "character": 52
+            },
+            "end": {
+              "line": 844,
+              "character": 55
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3125": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 853,
+              "character": 17
+            },
+            "end": {
+              "line": 853,
+              "character": 21
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3126": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 855,
+              "character": 21
+            },
+            "end": {
+              "line": 855,
+              "character": 25
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3127": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 864,
+              "character": 21
+            },
+            "end": {
+              "line": 864,
+              "character": 24
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3128": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 864,
+              "character": 35
+            },
+            "end": {
+              "line": 864,
+              "character": 38
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3129": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 866,
+              "character": 26
+            },
+            "end": {
+              "line": 866,
+              "character": 30
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3130": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 867,
+              "character": 26
+            },
+            "end": {
+              "line": 867,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3131": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 868,
+              "character": 26
+            },
+            "end": {
+              "line": 868,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3132": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 869,
+              "character": 26
+            },
+            "end": {
+              "line": 869,
+              "character": 30
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3133": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 870,
+              "character": 26
+            },
+            "end": {
+              "line": 870,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3134": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 871,
+              "character": 26
+            },
+            "end": {
+              "line": 871,
+              "character": 30
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3135": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 875,
+              "character": 23
+            },
+            "end": {
+              "line": 875,
+              "character": 27
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3136": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 876,
+              "character": 23
+            },
+            "end": {
+              "line": 876,
+              "character": 27
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3137": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 877,
+              "character": 23
+            },
+            "end": {
+              "line": 877,
+              "character": 27
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3138": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 878,
+              "character": 23
+            },
+            "end": {
+              "line": 878,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3139": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 879,
+              "character": 23
+            },
+            "end": {
+              "line": 879,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3140": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 880,
+              "character": 23
+            },
+            "end": {
+              "line": 880,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3141": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Unknown | None\"\n  Operator \"*\" not supported for types \"int\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 887,
+              "character": 36
+            },
+            "end": {
+              "line": 887,
+              "character": 41
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3142": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"int\" and \"Unknown | None\"\n  Operator \"*\" not supported for types \"int\" and \"None\"",
+          "range": {
+            "start": {
+              "line": 887,
+              "character": 44
+            },
+            "end": {
+              "line": 887,
+              "character": 49
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3143": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 890,
+              "character": 23
+            },
+            "end": {
+              "line": 890,
+              "character": 26
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3144": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 891,
+              "character": 25
+            },
+            "end": {
+              "line": 891,
+              "character": 29
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3145": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 892,
+              "character": 29
+            },
+            "end": {
+              "line": 892,
+              "character": 33
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3146": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 894,
+              "character": 34
+            },
+            "end": {
+              "line": 894,
+              "character": 38
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3147": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+          "range": {
+            "start": {
+              "line": 895,
+              "character": 34
+            },
+            "end": {
+              "line": 895,
+              "character": 37
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3148": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1075,
+              "character": 22
+            },
+            "end": {
+              "line": 1075,
+              "character": 33
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3149": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1075,
+              "character": 49
+            },
+            "end": {
+              "line": 1075,
+              "character": 60
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3150": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1075,
+              "character": 76
+            },
+            "end": {
+              "line": 1075,
+              "character": 87
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3151": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1084,
+              "character": 26
+            },
+            "end": {
+              "line": 1084,
+              "character": 32
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3152": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1097,
+              "character": 47
+            },
+            "end": {
+              "line": 1097,
+              "character": 53
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3153": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1099,
+              "character": 31
+            },
+            "end": {
+              "line": 1099,
+              "character": 37
+            }
+          },
+          "rule": "reportOperatorIssue"
+        },
+        "3154": {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\diophantine\\diophantine.py",
+          "severity": "error",
+          "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+          "range": {
+            "start": {
+              "line": 1103,
+              "character": 53
+            },
+            "end": {
+              "line": 1103,
+              "character": 59
+            }
+          },
+          "rule": "reportOperatorIssue"
+        }
+      }
+    }
+  },
+  "probe": {
+    "source": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+    "config": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-diophantine-independent-config.json",
+    "replays": {
+      "a28cce407": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:/src/primer-cmp/bis/packages/snap/a28cce407/out/packages/pyright-internal/src/pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-diophantine-independent-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "stderr": "",
+        "diagnostics_by_marker": {
+          "binary_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown\"",
+              "range": {
+                "start": {
+                  "line": 11,
+                  "character": 16
+                },
+                "end": {
+                  "line": 11,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "binary_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 12,
+                  "character": 4
+                },
+                "end": {
+                  "line": 12,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "binary_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 13,
+                  "character": 4
+                },
+                "end": {
+                  "line": 13,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "ternary_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown\"",
+              "range": {
+                "start": {
+                  "line": 18,
+                  "character": 16
+                },
+                "end": {
+                  "line": 18,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "ternary_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 19,
+                  "character": 4
+                },
+                "end": {
+                  "line": 19,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "ternary_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 20,
+                  "character": 4
+                },
+                "end": {
+                  "line": 20,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "normal_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown\"",
+              "range": {
+                "start": {
+                  "line": 25,
+                  "character": 16
+                },
+                "end": {
+                  "line": 25,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "normal_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 26,
+                  "character": 4
+                },
+                "end": {
+                  "line": 26,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "pythagorean_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"symbol\" is \"Unknown\"",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 20
+                },
+                "end": {
+                  "line": 31,
+                  "character": 26
+                }
+              }
+            }
+          ],
+          "pythagorean_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 32,
+                  "character": 8
+                },
+                "end": {
+                  "line": 32,
+                  "character": 19
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "basic_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 36,
+                  "character": 4
+                },
+                "end": {
+                  "line": 36,
+                  "character": 14
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 36,
+                  "character": 4
+                },
+                "end": {
+                  "line": 36,
+                  "character": 14
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "basic_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 37,
+                  "character": 4
+                },
+                "end": {
+                  "line": 37,
+                  "character": 17
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 37,
+                  "character": 4
+                },
+                "end": {
+                  "line": 37,
+                  "character": 17
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "integer_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 38,
+                  "character": 4
+                },
+                "end": {
+                  "line": 38,
+                  "character": 13
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 38,
+                  "character": 4
+                },
+                "end": {
+                  "line": 38,
+                  "character": 13
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "expr_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Expr\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 39,
+                  "character": 4
+                },
+                "end": {
+                  "line": 39,
+                  "character": 16
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 39,
+                  "character": 4
+                },
+                "end": {
+                  "line": 39,
+                  "character": 16
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 43,
+                  "character": 4
+                },
+                "end": {
+                  "line": 43,
+                  "character": 15
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 44,
+                  "character": 4
+                },
+                "end": {
+                  "line": 44,
+                  "character": 19
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_integer_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 45,
+                  "character": 4
+                },
+                "end": {
+                  "line": 45,
+                  "character": 14
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_expr_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 46,
+                  "character": 4
+                },
+                "end": {
+                  "line": 46,
+                  "character": 17
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "correlated_y_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"y\" is \"int | None\"",
+              "range": {
+                "start": {
+                  "line": 59,
+                  "character": 16
+                },
+                "end": {
+                  "line": 59,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "correlated_y": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"int | None\"\n  Operator \"*\" not supported for types \"Literal[2]\" and \"None\"",
+              "range": {
+                "start": {
+                  "line": 60,
+                  "character": 4
+                },
+                "end": {
+                  "line": 60,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 60,
+                  "character": 4
+                },
+                "end": {
+                  "line": 60,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "correlated_z": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[3]\" and \"int | None\"\n  Operator \"*\" not supported for types \"Literal[3]\" and \"None\"",
+              "range": {
+                "start": {
+                  "line": 61,
+                  "character": 4
+                },
+                "end": {
+                  "line": 61,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 61,
+                  "character": 4
+                },
+                "end": {
+                  "line": 61,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "guarded_y": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 68,
+                  "character": 4
+                },
+                "end": {
+                  "line": 68,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "guarded_z": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 69,
+                  "character": 4
+                },
+                "end": {
+                  "line": 69,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ]
+        }
+      },
+      "bd343ad2a": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:/src/primer-cmp/bis/packages/snap/bd343ad2a/out/packages/pyright-internal/src/pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-diophantine-independent-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "stderr": "",
+        "diagnostics_by_marker": {
+          "binary_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown\"",
+              "range": {
+                "start": {
+                  "line": 11,
+                  "character": 16
+                },
+                "end": {
+                  "line": 11,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "binary_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 12,
+                  "character": 4
+                },
+                "end": {
+                  "line": 12,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "binary_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 13,
+                  "character": 4
+                },
+                "end": {
+                  "line": 13,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "ternary_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown\"",
+              "range": {
+                "start": {
+                  "line": 18,
+                  "character": 16
+                },
+                "end": {
+                  "line": 18,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "ternary_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 19,
+                  "character": 4
+                },
+                "end": {
+                  "line": 19,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "ternary_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 20,
+                  "character": 4
+                },
+                "end": {
+                  "line": 20,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "normal_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown\"",
+              "range": {
+                "start": {
+                  "line": 25,
+                  "character": 16
+                },
+                "end": {
+                  "line": 25,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "normal_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 26,
+                  "character": 4
+                },
+                "end": {
+                  "line": 26,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "pythagorean_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"symbol\" is \"Unknown\"",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 20
+                },
+                "end": {
+                  "line": 31,
+                  "character": 26
+                }
+              }
+            }
+          ],
+          "pythagorean_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 32,
+                  "character": 8
+                },
+                "end": {
+                  "line": 32,
+                  "character": 19
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "basic_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 36,
+                  "character": 4
+                },
+                "end": {
+                  "line": 36,
+                  "character": 14
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 36,
+                  "character": 4
+                },
+                "end": {
+                  "line": 36,
+                  "character": 14
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "basic_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 37,
+                  "character": 4
+                },
+                "end": {
+                  "line": 37,
+                  "character": 17
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 37,
+                  "character": 4
+                },
+                "end": {
+                  "line": 37,
+                  "character": 17
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "integer_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 38,
+                  "character": 4
+                },
+                "end": {
+                  "line": 38,
+                  "character": 13
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 38,
+                  "character": 4
+                },
+                "end": {
+                  "line": 38,
+                  "character": 13
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "expr_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Expr\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 39,
+                  "character": 4
+                },
+                "end": {
+                  "line": 39,
+                  "character": 16
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 39,
+                  "character": 4
+                },
+                "end": {
+                  "line": 39,
+                  "character": 16
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 43,
+                  "character": 4
+                },
+                "end": {
+                  "line": 43,
+                  "character": 15
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 44,
+                  "character": 4
+                },
+                "end": {
+                  "line": 44,
+                  "character": 19
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_integer_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 45,
+                  "character": 4
+                },
+                "end": {
+                  "line": 45,
+                  "character": 14
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_expr_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 46,
+                  "character": 4
+                },
+                "end": {
+                  "line": 46,
+                  "character": 17
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "correlated_y_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"y\" is \"int | None\"",
+              "range": {
+                "start": {
+                  "line": 59,
+                  "character": 16
+                },
+                "end": {
+                  "line": 59,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "correlated_y": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"int | None\"\n  Operator \"*\" not supported for types \"Literal[2]\" and \"None\"",
+              "range": {
+                "start": {
+                  "line": 60,
+                  "character": 4
+                },
+                "end": {
+                  "line": 60,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 60,
+                  "character": 4
+                },
+                "end": {
+                  "line": 60,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "correlated_z": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[3]\" and \"int | None\"\n  Operator \"*\" not supported for types \"Literal[3]\" and \"None\"",
+              "range": {
+                "start": {
+                  "line": 61,
+                  "character": 4
+                },
+                "end": {
+                  "line": 61,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 61,
+                  "character": 4
+                },
+                "end": {
+                  "line": 61,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "guarded_y": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 68,
+                  "character": 4
+                },
+                "end": {
+                  "line": 68,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "guarded_z": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 69,
+                  "character": 4
+                },
+                "end": {
+                  "line": 69,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ]
+        }
+      },
+      "b57fefae2": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:/src/primer-cmp/bis/packages/snap/b57fefae2/out/packages/pyright-internal/src/pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-diophantine-independent-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "stderr": "",
+        "diagnostics_by_marker": {
+          "binary_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown | Basic\"",
+              "range": {
+                "start": {
+                  "line": 11,
+                  "character": 16
+                },
+                "end": {
+                  "line": 11,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "binary_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 12,
+                  "character": 4
+                },
+                "end": {
+                  "line": 12,
+                  "character": 10
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 12,
+                  "character": 4
+                },
+                "end": {
+                  "line": 12,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "binary_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 13,
+                  "character": 4
+                },
+                "end": {
+                  "line": 13,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 13,
+                  "character": 4
+                },
+                "end": {
+                  "line": 13,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "ternary_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown | Basic\"",
+              "range": {
+                "start": {
+                  "line": 18,
+                  "character": 16
+                },
+                "end": {
+                  "line": 18,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "ternary_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 19,
+                  "character": 4
+                },
+                "end": {
+                  "line": 19,
+                  "character": 10
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 19,
+                  "character": 4
+                },
+                "end": {
+                  "line": 19,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "ternary_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 20,
+                  "character": 4
+                },
+                "end": {
+                  "line": 20,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 20,
+                  "character": 4
+                },
+                "end": {
+                  "line": 20,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "normal_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown | Basic\"",
+              "range": {
+                "start": {
+                  "line": 25,
+                  "character": 16
+                },
+                "end": {
+                  "line": 25,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "normal_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 26,
+                  "character": 4
+                },
+                "end": {
+                  "line": 26,
+                  "character": 10
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 26,
+                  "character": 4
+                },
+                "end": {
+                  "line": 26,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "pythagorean_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"symbol\" is \"Unknown | Basic\"",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 20
+                },
+                "end": {
+                  "line": 31,
+                  "character": 26
+                }
+              }
+            }
+          ],
+          "pythagorean_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 32,
+                  "character": 8
+                },
+                "end": {
+                  "line": 32,
+                  "character": 19
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 32,
+                  "character": 8
+                },
+                "end": {
+                  "line": 32,
+                  "character": 19
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "basic_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 36,
+                  "character": 4
+                },
+                "end": {
+                  "line": 36,
+                  "character": 14
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 36,
+                  "character": 4
+                },
+                "end": {
+                  "line": 36,
+                  "character": 14
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "basic_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 37,
+                  "character": 4
+                },
+                "end": {
+                  "line": 37,
+                  "character": 17
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 37,
+                  "character": 4
+                },
+                "end": {
+                  "line": 37,
+                  "character": 17
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "integer_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 38,
+                  "character": 4
+                },
+                "end": {
+                  "line": 38,
+                  "character": 13
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 38,
+                  "character": 4
+                },
+                "end": {
+                  "line": 38,
+                  "character": 13
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "expr_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Expr\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 39,
+                  "character": 4
+                },
+                "end": {
+                  "line": 39,
+                  "character": 16
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 39,
+                  "character": 4
+                },
+                "end": {
+                  "line": 39,
+                  "character": 16
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 43,
+                  "character": 4
+                },
+                "end": {
+                  "line": 43,
+                  "character": 15
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 44,
+                  "character": 4
+                },
+                "end": {
+                  "line": 44,
+                  "character": 19
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_integer_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 45,
+                  "character": 4
+                },
+                "end": {
+                  "line": 45,
+                  "character": 14
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_expr_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 46,
+                  "character": 4
+                },
+                "end": {
+                  "line": 46,
+                  "character": 17
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "correlated_y_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"y\" is \"int | None\"",
+              "range": {
+                "start": {
+                  "line": 59,
+                  "character": 16
+                },
+                "end": {
+                  "line": 59,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "correlated_y": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"int | None\"\n  Operator \"*\" not supported for types \"Literal[2]\" and \"None\"",
+              "range": {
+                "start": {
+                  "line": 60,
+                  "character": 4
+                },
+                "end": {
+                  "line": 60,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 60,
+                  "character": 4
+                },
+                "end": {
+                  "line": 60,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "correlated_z": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[3]\" and \"int | None\"\n  Operator \"*\" not supported for types \"Literal[3]\" and \"None\"",
+              "range": {
+                "start": {
+                  "line": 61,
+                  "character": 4
+                },
+                "end": {
+                  "line": 61,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 61,
+                  "character": 4
+                },
+                "end": {
+                  "line": 61,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "guarded_y": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 68,
+                  "character": 4
+                },
+                "end": {
+                  "line": 68,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "guarded_z": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 69,
+                  "character": 4
+                },
+                "end": {
+                  "line": 69,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ]
+        }
+      },
+      "2981f9f1c": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:/src/primer-cmp/bis/packages/snap/2981f9f1c/out/packages/pyright-internal/src/pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy-diophantine-independent-config.json",
+          "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+        "exit_code": 1,
+        "stderr": "",
+        "diagnostics_by_marker": {
+          "binary_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown | Basic\"",
+              "range": {
+                "start": {
+                  "line": 11,
+                  "character": 16
+                },
+                "end": {
+                  "line": 11,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "binary_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 12,
+                  "character": 4
+                },
+                "end": {
+                  "line": 12,
+                  "character": 10
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 12,
+                  "character": 4
+                },
+                "end": {
+                  "line": 12,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "binary_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 13,
+                  "character": 4
+                },
+                "end": {
+                  "line": 13,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 13,
+                  "character": 4
+                },
+                "end": {
+                  "line": 13,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "ternary_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown | Basic\"",
+              "range": {
+                "start": {
+                  "line": 18,
+                  "character": 16
+                },
+                "end": {
+                  "line": 18,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "ternary_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 19,
+                  "character": 4
+                },
+                "end": {
+                  "line": 19,
+                  "character": 10
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 19,
+                  "character": 4
+                },
+                "end": {
+                  "line": 19,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "ternary_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 20,
+                  "character": 4
+                },
+                "end": {
+                  "line": 20,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 20,
+                  "character": 4
+                },
+                "end": {
+                  "line": 20,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "normal_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"x\" is \"Unknown | Basic\"",
+              "range": {
+                "start": {
+                  "line": 25,
+                  "character": 16
+                },
+                "end": {
+                  "line": 25,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "normal_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 26,
+                  "character": 4
+                },
+                "end": {
+                  "line": 26,
+                  "character": 10
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 26,
+                  "character": 4
+                },
+                "end": {
+                  "line": 26,
+                  "character": 10
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "pythagorean_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"symbol\" is \"Unknown | Basic\"",
+              "range": {
+                "start": {
+                  "line": 31,
+                  "character": 20
+                },
+                "end": {
+                  "line": 31,
+                  "character": 26
+                }
+              }
+            }
+          ],
+          "pythagorean_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 32,
+                  "character": 8
+                },
+                "end": {
+                  "line": 32,
+                  "character": 19
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 32,
+                  "character": 8
+                },
+                "end": {
+                  "line": 32,
+                  "character": 19
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "basic_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+              "range": {
+                "start": {
+                  "line": 36,
+                  "character": 4
+                },
+                "end": {
+                  "line": 36,
+                  "character": 14
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 36,
+                  "character": 4
+                },
+                "end": {
+                  "line": 36,
+                  "character": 14
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "basic_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 37,
+                  "character": 4
+                },
+                "end": {
+                  "line": 37,
+                  "character": 17
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 37,
+                  "character": 4
+                },
+                "end": {
+                  "line": 37,
+                  "character": 17
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "integer_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 38,
+                  "character": 4
+                },
+                "end": {
+                  "line": 38,
+                  "character": 13
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 38,
+                  "character": 4
+                },
+                "end": {
+                  "line": 38,
+                  "character": 13
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "expr_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Expr\" and \"Basic\"",
+              "range": {
+                "start": {
+                  "line": 39,
+                  "character": 4
+                },
+                "end": {
+                  "line": 39,
+                  "character": 16
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 39,
+                  "character": 4
+                },
+                "end": {
+                  "line": 39,
+                  "character": 16
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_power": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 43,
+                  "character": 4
+                },
+                "end": {
+                  "line": 43,
+                  "character": 15
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 44,
+                  "character": 4
+                },
+                "end": {
+                  "line": 44,
+                  "character": 19
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_integer_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 45,
+                  "character": 4
+                },
+                "end": {
+                  "line": 45,
+                  "character": 14
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "symbol_expr_product": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 46,
+                  "character": 4
+                },
+                "end": {
+                  "line": 46,
+                  "character": 17
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "correlated_y_type": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "information",
+              "message": "Type of \"y\" is \"int | None\"",
+              "range": {
+                "start": {
+                  "line": 59,
+                  "character": 16
+                },
+                "end": {
+                  "line": 59,
+                  "character": 17
+                }
+              }
+            }
+          ],
+          "correlated_y": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[2]\" and \"int | None\"\n  Operator \"*\" not supported for types \"Literal[2]\" and \"None\"",
+              "range": {
+                "start": {
+                  "line": 60,
+                  "character": 4
+                },
+                "end": {
+                  "line": 60,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 60,
+                  "character": 4
+                },
+                "end": {
+                  "line": 60,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "correlated_z": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "error",
+              "message": "Operator \"*\" not supported for types \"Literal[3]\" and \"int | None\"\n  Operator \"*\" not supported for types \"Literal[3]\" and \"None\"",
+              "range": {
+                "start": {
+                  "line": 61,
+                  "character": 4
+                },
+                "end": {
+                  "line": 61,
+                  "character": 9
+                }
+              },
+              "rule": "reportOperatorIssue"
+            },
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 61,
+                  "character": 4
+                },
+                "end": {
+                  "line": 61,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "guarded_y": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 68,
+                  "character": 4
+                },
+                "end": {
+                  "line": 68,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ],
+          "guarded_z": [
+            {
+              "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\sympy_diophantine_independent_probe.py",
+              "severity": "warning",
+              "message": "Expression value is unused",
+              "range": {
+                "start": {
+                  "line": 69,
+                  "character": 4
+                },
+                "end": {
+                  "line": 69,
+                  "character": 9
+                }
+              },
+              "rule": "reportUnusedExpression"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "records": [
+    {
+      "id": 3107,
+      "line": 504,
+      "col": 19,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "x**2"
+    },
+    {
+      "id": 3108,
+      "line": 505,
+      "col": 19,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "x*y"
+    },
+    {
+      "id": 3109,
+      "line": 506,
+      "col": 19,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "y**2"
+    },
+    {
+      "id": 3110,
+      "line": 569,
+      "col": 42,
+      "new": "Operator \"*\" not supported for types \"int\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+      "expression": "sqa*x"
+    },
+    {
+      "id": 3111,
+      "line": 569,
+      "col": 50,
+      "new": "Operator \"*\" not supported for types \"Expr\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Expr\" and \"Basic\"",
+      "expression": "e*sqc*y"
+    },
+    {
+      "id": 3112,
+      "line": 725,
+      "col": 42,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "i**2"
+    },
+    {
+      "id": 3113,
+      "line": 735,
+      "col": 19,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "x**2"
+    },
+    {
+      "id": 3114,
+      "line": 736,
+      "col": 19,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "y**2"
+    },
+    {
+      "id": 3115,
+      "line": 737,
+      "col": 19,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "z**2"
+    },
+    {
+      "id": 3116,
+      "line": 814,
+      "col": 47,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "i**2"
+    },
+    {
+      "id": 3117,
+      "line": 841,
+      "col": 26,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "i**2"
+    },
+    {
+      "id": 3118,
+      "line": 842,
+      "col": 22,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "x*z"
+    },
+    {
+      "id": 3119,
+      "line": 843,
+      "col": 36,
+      "new": "Operator \"*\" not supported for types \"int\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+      "expression": "coeff[x*y]*x"
+    },
+    {
+      "id": 3120,
+      "line": 843,
+      "col": 42,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "x*y"
+    },
+    {
+      "id": 3121,
+      "line": 843,
+      "col": 51,
+      "new": "Operator \"*\" not supported for types \"int\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"int\" and \"Basic\"",
+      "expression": "coeff[y*z]*z"
+    },
+    {
+      "id": 3122,
+      "line": 843,
+      "col": 57,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "y*z"
+    },
+    {
+      "id": 3123,
+      "line": 843,
+      "col": 66,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "x*z"
+    },
+    {
+      "id": 3124,
+      "line": 845,
+      "col": 53,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "x*z"
+    },
+    {
+      "id": 3125,
+      "line": 854,
+      "col": 18,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "x**2"
+    },
+    {
+      "id": 3126,
+      "line": 856,
+      "col": 22,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "y**2"
+    },
+    {
+      "id": 3127,
+      "line": 865,
+      "col": 22,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "x*y"
+    },
+    {
+      "id": 3128,
+      "line": 865,
+      "col": 36,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "x*z"
+    },
+    {
+      "id": 3129,
+      "line": 867,
+      "col": 27,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "x**2"
+    },
+    {
+      "id": 3130,
+      "line": 868,
+      "col": 27,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "x*y"
+    },
+    {
+      "id": 3131,
+      "line": 869,
+      "col": 27,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "x*z"
+    },
+    {
+      "id": 3132,
+      "line": 870,
+      "col": 27,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "y**2"
+    },
+    {
+      "id": 3133,
+      "line": 871,
+      "col": 27,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "y*z"
+    },
+    {
+      "id": 3134,
+      "line": 872,
+      "col": 27,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "z**2"
+    },
+    {
+      "id": 3135,
+      "line": 876,
+      "col": 24,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "x**2"
+    },
+    {
+      "id": 3136,
+      "line": 877,
+      "col": 24,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "y**2"
+    },
+    {
+      "id": 3137,
+      "line": 878,
+      "col": 24,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "z**2"
+    },
+    {
+      "id": 3138,
+      "line": 879,
+      "col": 24,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "y*z"
+    },
+    {
+      "id": 3139,
+      "line": 880,
+      "col": 24,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "x*y"
+    },
+    {
+      "id": 3140,
+      "line": 881,
+      "col": 24,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "x*z"
+    },
+    {
+      "id": 3141,
+      "line": 888,
+      "col": 37,
+      "new": "Operator \"*\" not supported for types \"int\" and \"Unknown | None\"\n  Operator \"*\" not supported for types \"int\" and \"None\"",
+      "expression": "B*y_0"
+    },
+    {
+      "id": 3142,
+      "line": 888,
+      "col": 45,
+      "new": "Operator \"*\" not supported for types \"int\" and \"Unknown | None\"\n  Operator \"*\" not supported for types \"int\" and \"None\"",
+      "expression": "C*z_0"
+    },
+    {
+      "id": 3143,
+      "line": 891,
+      "col": 24,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "z*y"
+    },
+    {
+      "id": 3144,
+      "line": 892,
+      "col": 26,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "y**2"
+    },
+    {
+      "id": 3145,
+      "line": 893,
+      "col": 30,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "z**2"
+    },
+    {
+      "id": 3146,
+      "line": 895,
+      "col": 35,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "x**2"
+    },
+    {
+      "id": 3147,
+      "line": 896,
+      "col": 35,
+      "new": "Operator \"*\" not supported for types \"Unknown | Basic\" and \"Unknown | Basic\"\n  Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "expression": "y*z"
+    },
+    {
+      "id": 3148,
+      "line": 1076,
+      "col": 23,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "var[0] ** 2"
+    },
+    {
+      "id": 3149,
+      "line": 1076,
+      "col": 50,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "var[1] ** 2"
+    },
+    {
+      "id": 3150,
+      "line": 1076,
+      "col": 77,
+      "new": "Operator \"**\" not supported for types \"Unknown | Basic\" and \"Literal[2]\"\n  Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "var[2] ** 2"
+    },
+    {
+      "id": 3151,
+      "line": 1085,
+      "col": 27,
+      "new": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "v ** 2"
+    },
+    {
+      "id": 3152,
+      "line": 1098,
+      "col": 48,
+      "new": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "v ** 2"
+    },
+    {
+      "id": 3153,
+      "line": 1100,
+      "col": 32,
+      "new": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "v ** 2"
+    },
+    {
+      "id": 3154,
+      "line": 1104,
+      "col": 54,
+      "new": "Operator \"**\" not supported for types \"Basic\" and \"Literal[2]\"",
+      "expression": "v ** 2"
+    }
+  ],
+  "expected_ids": [
+    3107,
+    3108,
+    3109,
+    3110,
+    3111,
+    3112,
+    3113,
+    3114,
+    3115,
+    3116,
+    3117,
+    3118,
+    3119,
+    3120,
+    3121,
+    3122,
+    3123,
+    3124,
+    3125,
+    3126,
+    3127,
+    3128,
+    3129,
+    3130,
+    3131,
+    3132,
+    3133,
+    3134,
+    3135,
+    3136,
+    3137,
+    3138,
+    3139,
+    3140,
+    3143,
+    3144,
+    3145,
+    3146,
+    3147,
+    3148,
+    3149,
+    3150,
+    3151,
+    3152,
+    3153,
+    3154
+  ],
+  "undetermined_ids": [
+    3141,
+    3142
+  ],
+  "limitations": "187 changed-file sweeps are not full-project analyses. Original test functions ran directly, not under pytest. Basic is a broad declared static type, not a claim that the tested valid equations fail. Basic() overrides violate the documented free-symbol intent. The synthetic _sympy_ conversion shows DiophantineSolutionSet.add alone does not ensure non-None, but it does not show that the original solver produces such an object. The correlated-tuple probe is synthetic and its warning predates the inference change."
+}

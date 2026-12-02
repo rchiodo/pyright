@@ -1,0 +1,50 @@
+{
+  "ids": [
+    340,
+    341,
+    342
+  ],
+  "verdict": "verified-regression",
+  "pairs": [
+    {
+      "function": "qr",
+      "early_line": 982,
+      "late_line": 987,
+      "early_return": "tuple[Array, Array]",
+      "late_return": "tuple[Array, Array, Array]",
+      "other_parameters_identical": true,
+      "implementation_pivoting_default": false
+    },
+    {
+      "function": "qr",
+      "early_line": 998,
+      "late_line": 1003,
+      "early_return": "tuple[Array]",
+      "late_return": "tuple[Array, Array]",
+      "other_parameters_identical": true,
+      "implementation_pivoting_default": false
+    },
+    {
+      "function": "qr_multiply",
+      "early_line": 1103,
+      "late_line": 1109,
+      "early_return": "tuple[Array, Array]",
+      "late_return": "tuple[Array, Array, Array]",
+      "other_parameters_identical": true,
+      "implementation_pivoting_default": false
+    }
+  ],
+  "all_four_selected_file_multisets_match_sweeps": true,
+  "exact_parent_commit_file_delta_only_target_removals": true,
+  "all_seventeen_valid_project_type_assertions_pass": true,
+  "invalid_pivot_and_tuple_assignment_diagnostics_retained": true,
+  "unsafe_omission_overlap_warning_retained": true,
+  "direct_selection_omission_overlap_warning_removed": true,
+  "real_pinned_jax_runtime_cases": 20,
+  "all_three_jax_callable_consumers_accepted_on_all_four_builds": true,
+  "all_three_jax_callable_consumers_fail_at_runtime": true,
+  "callable_acceptance_predates_change": true,
+  "wrong_input_callable_rejected_on_all_builds": true,
+  "runtime_python_and_deps_differ_from_primer": true,
+  "qualification": "Three concrete overload pairs have identical non-pivot parameters and disagree only when pivoting is omitted; direct first-match selection agrees with the False default, but callbacks can select the later overload and then call without pivoting. The callback acceptance already existed; newly removed declaration errors are the regression."
+}

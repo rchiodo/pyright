@@ -1,0 +1,816 @@
+{
+  "source_sha256": {
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py": "cea9be0712a5a6ea703fb0d2d3d6fc225fc5c2502b4cdcf7d7284ecf360f5d85",
+    "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_flow_pyrightconfig.json": "2d84b2e7a3e22a890f79985360c61853967bc6f1b3663e0f3fe2f6277a055453"
+  },
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_flow_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 0,
+        "informationCount": 7,
+        "timeInSec": 1.099
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"value\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 20
+            },
+            "end": {
+              "line": 24,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Method \"run\" overrides class \"ModelBase\" in an incompatible manner\n  Parameter 1 type mismatch: base parameter is type \"(() -> (T@run | Awaitable[T@run])) | Call[T@run]\", override parameter is type \"(() -> T@run) | Call[T@run]\"\n    Type \"(() -> (T@run | Awaitable[T@run])) | Call[T@run]\" is not assignable to type \"(() -> T@run) | Call[T@run]\"\n      Type \"() -> (T@run | Awaitable[T@run])\" is not assignable to type \"(() -> T@run) | Call[T@run]\"\n        \"FunctionType\" is not assignable to \"Call[T@run]\"\n        Type \"() -> (T@run | Awaitable[T@run])\" is not assignable to type \"() -> T@run\"\n          Function return type \"T@run | Awaitable[T@run]\" is incompatible with type \"T@run\"",
+          "range": {
+            "start": {
+              "line": 40,
+              "character": 8
+            },
+            "end": {
+              "line": 40,
+              "character": 11
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"value\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 55,
+              "character": 20
+            },
+            "end": {
+              "line": 55,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"wrapped\" is \"Call[int]\"",
+          "range": {
+            "start": {
+              "line": 61,
+              "character": 16
+            },
+            "end": {
+              "line": 61,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"from_sync.wait_for_call_in_new_thread(wrapped)\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 62,
+              "character": 16
+            },
+            "end": {
+              "line": 62,
+              "character": 62
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"direct_sync\" is \"CoroutineType[Any, Any, int]\"",
+          "range": {
+            "start": {
+              "line": 64,
+              "character": 16
+            },
+            "end": {
+              "line": 64,
+              "character": 27
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"bit_length\" for class \"CoroutineType[Any, Any, int]\"\n  Attribute \"bit_length\" is unknown",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 16
+            },
+            "end": {
+              "line": 65,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"direct_async\" is \"CoroutineType[Any, Any, CoroutineType[Any, Any, int]]\"",
+          "range": {
+            "start": {
+              "line": 67,
+              "character": 16
+            },
+            "end": {
+              "line": 67,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Type \"(__call: (() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread], /, timeout: float | None = None, done_callbacks: Iterable[Call[T@wait_for_call_in_new_thread]] | None = None) -> T@wait_for_call_in_new_thread\" is not assignable to declared type \"(() -> (int | Awaitable[int])) -> int\"\n  Type \"(__call: (() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread], /, timeout: float | None = None, done_callbacks: Iterable[Call[T@wait_for_call_in_new_thread]] | None = None) -> T@wait_for_call_in_new_thread\" is not assignable to type \"(() -> (int | Awaitable[int])) -> int\"\n    Function return type \"int | Awaitable[int]\" is incompatible with type \"int\"\n      Type \"int | Awaitable[int]\" is not assignable to type \"int\"\n        \"Awaitable[int]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 69,
+              "character": 75
+            },
+            "end": {
+              "line": 71,
+              "character": 5
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Type \"(fn: (() -> T@run) | Call[T@run], timeout: float | None = None, done_callbacks: Iterable[Call[T@run]] | None = None) -> T@run\" is not assignable to declared type \"(() -> (int | Awaitable[int])) -> int\"\n  Type \"(fn: (() -> T@run) | Call[T@run], timeout: float | None = None, done_callbacks: Iterable[Call[T@run]] | None = None) -> T@run\" is not assignable to type \"(() -> (int | Awaitable[int])) -> int\"\n    Function return type \"int | Awaitable[int]\" is incompatible with type \"int\"\n      Type \"int | Awaitable[int]\" is not assignable to type \"int\"\n        \"Awaitable[int]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 75,
+              "character": 76
+            },
+            "end": {
+              "line": 77,
+              "character": 5
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"result\" is \"CoroutineType[Any, Any, int]\"",
+          "range": {
+            "start": {
+              "line": 82,
+              "character": 20
+            },
+            "end": {
+              "line": 82,
+              "character": 26
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"bit_length\" for class \"CoroutineType[Any, Any, int]\"\n  Attribute \"bit_length\" is unknown",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 15
+            },
+            "end": {
+              "line": 83,
+              "character": 25
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ]
+    },
+    "74f48de21": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\74f48de21\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\74f48de21\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_flow_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 5,
+        "warningCount": 0,
+        "informationCount": 7,
+        "timeInSec": 1.116
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"value\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 20
+            },
+            "end": {
+              "line": 24,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Method \"run\" overrides class \"ModelBase\" in an incompatible manner\n  Parameter 1 type mismatch: base parameter is type \"(() -> (T@run | Awaitable[T@run])) | Call[T@run]\", override parameter is type \"(() -> T@run) | Call[T@run]\"\n    Type \"(() -> (T@run | Awaitable[T@run])) | Call[T@run]\" is not assignable to type \"(() -> T@run) | Call[T@run]\"\n      Type \"() -> (T@run | Awaitable[T@run])\" is not assignable to type \"(() -> T@run) | Call[T@run]\"\n        \"FunctionType\" is not assignable to \"Call[T@run]\"\n        Type \"() -> (T@run | Awaitable[T@run])\" is not assignable to type \"() -> T@run\"\n          Function return type \"T@run | Awaitable[T@run]\" is incompatible with type \"T@run\"",
+          "range": {
+            "start": {
+              "line": 40,
+              "character": 8
+            },
+            "end": {
+              "line": 40,
+              "character": 11
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"value\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 55,
+              "character": 20
+            },
+            "end": {
+              "line": 55,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"wrapped\" is \"Call[int]\"",
+          "range": {
+            "start": {
+              "line": 61,
+              "character": 16
+            },
+            "end": {
+              "line": 61,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"from_sync.wait_for_call_in_new_thread(wrapped)\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 62,
+              "character": 16
+            },
+            "end": {
+              "line": 62,
+              "character": 62
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"direct_sync\" is \"CoroutineType[Any, Any, int]\"",
+          "range": {
+            "start": {
+              "line": 64,
+              "character": 16
+            },
+            "end": {
+              "line": 64,
+              "character": 27
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"bit_length\" for class \"CoroutineType[Any, Any, int]\"\n  Attribute \"bit_length\" is unknown",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 16
+            },
+            "end": {
+              "line": 65,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"direct_async\" is \"CoroutineType[Any, Any, CoroutineType[Any, Any, int]]\"",
+          "range": {
+            "start": {
+              "line": 67,
+              "character": 16
+            },
+            "end": {
+              "line": 67,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Type \"(__call: (() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread], /, timeout: float | None = None, done_callbacks: Iterable[Call[T@wait_for_call_in_new_thread]] | None = None) -> T@wait_for_call_in_new_thread\" is not assignable to declared type \"(() -> (int | Awaitable[int])) -> int\"\n  Type \"(__call: (() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread], /, timeout: float | None = None, done_callbacks: Iterable[Call[T@wait_for_call_in_new_thread]] | None = None) -> T@wait_for_call_in_new_thread\" is not assignable to type \"(() -> (int | Awaitable[int])) -> int\"\n    Function return type \"int | Awaitable[int]\" is incompatible with type \"int\"\n      Type \"int | Awaitable[int]\" is not assignable to type \"int\"\n        \"Awaitable[int]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 69,
+              "character": 75
+            },
+            "end": {
+              "line": 71,
+              "character": 5
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Type \"(fn: (() -> T@run) | Call[T@run], timeout: float | None = None, done_callbacks: Iterable[Call[T@run]] | None = None) -> T@run\" is not assignable to declared type \"(() -> (int | Awaitable[int])) -> int\"\n  Type \"(fn: (() -> T@run) | Call[T@run], timeout: float | None = None, done_callbacks: Iterable[Call[T@run]] | None = None) -> T@run\" is not assignable to type \"(() -> (int | Awaitable[int])) -> int\"\n    Function return type \"int | Awaitable[int]\" is incompatible with type \"int\"\n      Type \"int | Awaitable[int]\" is not assignable to type \"int\"\n        \"Awaitable[int]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 75,
+              "character": 76
+            },
+            "end": {
+              "line": 77,
+              "character": 5
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"result\" is \"CoroutineType[Any, Any, int]\"",
+          "range": {
+            "start": {
+              "line": 82,
+              "character": 20
+            },
+            "end": {
+              "line": 82,
+              "character": 26
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"bit_length\" for class \"CoroutineType[Any, Any, int]\"\n  Attribute \"bit_length\" is unknown",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 15
+            },
+            "end": {
+              "line": 83,
+              "character": 25
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ]
+    },
+    "fbaf3ddc8": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\fbaf3ddc8\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\fbaf3ddc8\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_flow_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 0,
+        "informationCount": 7,
+        "timeInSec": 1.158
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"value\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 20
+            },
+            "end": {
+              "line": 24,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"value\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 55,
+              "character": 20
+            },
+            "end": {
+              "line": 55,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"wrapped\" is \"Call[int]\"",
+          "range": {
+            "start": {
+              "line": 61,
+              "character": 16
+            },
+            "end": {
+              "line": 61,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"from_sync.wait_for_call_in_new_thread(wrapped)\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 62,
+              "character": 16
+            },
+            "end": {
+              "line": 62,
+              "character": 62
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"direct_sync\" is \"CoroutineType[Any, Any, int]\"",
+          "range": {
+            "start": {
+              "line": 64,
+              "character": 16
+            },
+            "end": {
+              "line": 64,
+              "character": 27
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"bit_length\" for class \"CoroutineType[Any, Any, int]\"\n  Attribute \"bit_length\" is unknown",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 16
+            },
+            "end": {
+              "line": 65,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"direct_async\" is \"CoroutineType[Any, Any, CoroutineType[Any, Any, int]]\"",
+          "range": {
+            "start": {
+              "line": 67,
+              "character": 16
+            },
+            "end": {
+              "line": 67,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Type \"(__call: (() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread], /, timeout: float | None = None, done_callbacks: Iterable[Call[T@wait_for_call_in_new_thread]] | None = None) -> T@wait_for_call_in_new_thread\" is not assignable to declared type \"(() -> (int | Awaitable[int])) -> int\"\n  Type \"(__call: (() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread], /, timeout: float | None = None, done_callbacks: Iterable[Call[T@wait_for_call_in_new_thread]] | None = None) -> T@wait_for_call_in_new_thread\" is not assignable to type \"(() -> (int | Awaitable[int])) -> int\"\n    Function return type \"int | Awaitable[int]\" is incompatible with type \"int\"\n      Type \"int | Awaitable[int]\" is not assignable to type \"int\"\n        \"Awaitable[int]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 69,
+              "character": 75
+            },
+            "end": {
+              "line": 71,
+              "character": 5
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Type \"(fn: (() -> T@run) | Call[T@run], timeout: float | None = None, done_callbacks: Iterable[Call[T@run]] | None = None) -> T@run\" is not assignable to declared type \"(() -> (int | Awaitable[int])) -> int\"\n  Type \"(fn: (() -> T@run) | Call[T@run], timeout: float | None = None, done_callbacks: Iterable[Call[T@run]] | None = None) -> T@run\" is not assignable to type \"(() -> (int | Awaitable[int])) -> int\"\n    Function return type \"int | Awaitable[int]\" is incompatible with type \"int\"\n      Type \"int | Awaitable[int]\" is not assignable to type \"int\"\n        \"Awaitable[int]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 75,
+              "character": 76
+            },
+            "end": {
+              "line": 77,
+              "character": 5
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"result\" is \"CoroutineType[Any, Any, int]\"",
+          "range": {
+            "start": {
+              "line": 82,
+              "character": 20
+            },
+            "end": {
+              "line": 82,
+              "character": 26
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"bit_length\" for class \"CoroutineType[Any, Any, int]\"\n  Attribute \"bit_length\" is unknown",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 15
+            },
+            "end": {
+              "line": 83,
+              "character": 25
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_flow_pyrightconfig.json",
+        "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 4,
+        "warningCount": 0,
+        "informationCount": 7,
+        "timeInSec": 1.001
+      },
+      "diagnostics": [
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"value\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 24,
+              "character": 20
+            },
+            "end": {
+              "line": 24,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"value\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 55,
+              "character": 20
+            },
+            "end": {
+              "line": 55,
+              "character": 25
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"wrapped\" is \"Call[int]\"",
+          "range": {
+            "start": {
+              "line": 61,
+              "character": 16
+            },
+            "end": {
+              "line": 61,
+              "character": 23
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"from_sync.wait_for_call_in_new_thread(wrapped)\" is \"int\"",
+          "range": {
+            "start": {
+              "line": 62,
+              "character": 16
+            },
+            "end": {
+              "line": 62,
+              "character": 62
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"direct_sync\" is \"CoroutineType[Any, Any, int]\"",
+          "range": {
+            "start": {
+              "line": 64,
+              "character": 16
+            },
+            "end": {
+              "line": 64,
+              "character": 27
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"bit_length\" for class \"CoroutineType[Any, Any, int]\"\n  Attribute \"bit_length\" is unknown",
+          "range": {
+            "start": {
+              "line": 65,
+              "character": 16
+            },
+            "end": {
+              "line": 65,
+              "character": 26
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"direct_async\" is \"CoroutineType[Any, Any, CoroutineType[Any, Any, int]]\"",
+          "range": {
+            "start": {
+              "line": 67,
+              "character": 16
+            },
+            "end": {
+              "line": 67,
+              "character": 28
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Type \"(__call: (() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread], /, timeout: float | None = None, done_callbacks: Iterable[Call[T@wait_for_call_in_new_thread]] | None = None) -> T@wait_for_call_in_new_thread\" is not assignable to declared type \"(() -> (int | Awaitable[int])) -> int\"\n  Type \"(__call: (() -> T@wait_for_call_in_new_thread) | Call[T@wait_for_call_in_new_thread], /, timeout: float | None = None, done_callbacks: Iterable[Call[T@wait_for_call_in_new_thread]] | None = None) -> T@wait_for_call_in_new_thread\" is not assignable to type \"(() -> (int | Awaitable[int])) -> int\"\n    Function return type \"int | Awaitable[int]\" is incompatible with type \"int\"\n      Type \"int | Awaitable[int]\" is not assignable to type \"int\"\n        \"Awaitable[int]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 69,
+              "character": 75
+            },
+            "end": {
+              "line": 71,
+              "character": 5
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Type \"(fn: (() -> T@run) | Call[T@run], timeout: float | None = None, done_callbacks: Iterable[Call[T@run]] | None = None) -> T@run\" is not assignable to declared type \"(() -> (int | Awaitable[int])) -> int\"\n  Type \"(fn: (() -> T@run) | Call[T@run], timeout: float | None = None, done_callbacks: Iterable[Call[T@run]] | None = None) -> T@run\" is not assignable to type \"(() -> (int | Awaitable[int])) -> int\"\n    Function return type \"int | Awaitable[int]\" is incompatible with type \"int\"\n      Type \"int | Awaitable[int]\" is not assignable to type \"int\"\n        \"Awaitable[int]\" is not assignable to \"int\"",
+          "range": {
+            "start": {
+              "line": 75,
+              "character": 76
+            },
+            "end": {
+              "line": 77,
+              "character": 5
+            }
+          },
+          "rule": "reportAssignmentType"
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "information",
+          "message": "Type of \"result\" is \"CoroutineType[Any, Any, int]\"",
+          "range": {
+            "start": {
+              "line": 82,
+              "character": 20
+            },
+            "end": {
+              "line": 82,
+              "character": 26
+            }
+          }
+        },
+        {
+          "file": "c:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\prefect_override_type_probe.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"bit_length\" for class \"CoroutineType[Any, Any, int]\"\n  Attribute \"bit_length\" is unknown",
+          "range": {
+            "start": {
+              "line": 83,
+              "character": 15
+            },
+            "end": {
+              "line": 83,
+              "character": 25
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "passing_original_test": "test_symbolic_indexing",
+  "line_hits": {
+    "417": 1,
+    "419": 1,
+    "420": 1,
+    "426": 1,
+    "428": 1,
+    "414": 1
+  },
+  "subs_receivers": {
+    "417": [
+      {
+        "type": "Indexed",
+        "value": "[[x, y], [z, w]][3*i - 2, j]",
+        "is_indexed": true
+      }
+    ],
+    "419": [
+      {
+        "type": "Indexed",
+        "value": "[[x, y], [z, w]][i, 0]",
+        "is_indexed": true
+      }
+    ],
+    "420": [
+      {
+        "type": "Indexed",
+        "value": "[[x, y], [z, w]][0, i]",
+        "is_indexed": true
+      }
+    ],
+    "426": [
+      {
+        "type": "Indexed",
+        "value": "[1, 2, 3][i]",
+        "is_indexed": true
+      }
+    ],
+    "428": [
+      {
+        "type": "Indexed",
+        "value": "[1, 2, 3][i]",
+        "is_indexed": true
+      }
+    ],
+    "414": [
+      {
+        "type": "Indexed",
+        "value": "[[x, y], [z, w]][i, j]",
+        "is_indexed": true
+      }
+    ]
+  },
+  "concrete_array_controls": {
+    "ImmutableDenseNDimArray": {
+      "array_has_subs": true,
+      "symbolic_index_type": "Indexed",
+      "symbolic_index_substitution": "2"
+    },
+    "MutableDenseNDimArray": {
+      "array_has_subs": false,
+      "symbolic_index_type": "Indexed",
+      "symbolic_index_substitution": "2"
+    },
+    "ImmutableSparseNDimArray": {
+      "array_has_subs": true,
+      "symbolic_index_type": "Indexed",
+      "symbolic_index_substitution": "2"
+    },
+    "MutableSparseNDimArray": {
+      "array_has_subs": false,
+      "symbolic_index_type": "Indexed",
+      "symbolic_index_substitution": "2"
+    }
+  },
+  "scope_and_limits": [
+    "The actual original test calls .subs on an Indexed value at each of the six removed warning locations. Mutable array objects need not themselves provide .subs; the observed receiver is the result of symbolic indexing, not the array.",
+    "The generated sympy._version module is injected in memory because the primer fixture checkout lacks it. These cases prove the test's concrete receivers, not every possible subclass or index."
+  ]
+}

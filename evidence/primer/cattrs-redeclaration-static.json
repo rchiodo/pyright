@@ -1,0 +1,1116 @@
+{
+  "name": "cattrs",
+  "builds": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--pythonversion",
+        "3.11",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 16,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.556
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_list\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 107,
+              "character": 12
+            },
+            "end": {
+              "line": 107,
+              "character": 26
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_list\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 122,
+              "character": 12
+            },
+            "end": {
+              "line": 122,
+              "character": 26
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Expected 2 positional arguments",
+          "range": {
+            "start": {
+              "line": 141,
+              "character": 59
+            },
+            "end": {
+              "line": 141,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_tuple\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 166,
+              "character": 12
+            },
+            "end": {
+              "line": 166,
+              "character": 27
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_tuple\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 183,
+              "character": 12
+            },
+            "end": {
+              "line": 183,
+              "character": 27
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Expected 0 positional arguments",
+          "range": {
+            "start": {
+              "line": 229,
+              "character": 12
+            },
+            "end": {
+              "line": 229,
+              "character": 16
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_field_defaults\" for class \"type[tuple[Unknown, ...]]\"\n  Attribute \"_field_defaults\" is unknown",
+          "range": {
+            "start": {
+              "line": 230,
+              "character": 15
+            },
+            "end": {
+              "line": 230,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"typevar_map\" of type \"dict[str, Any]\" in function \"make_dict_structure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_prefer_attrib_converters\" of type \"bool | Literal['from_converter']\" in function \"make_dict_structure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_use_alias\" of type \"bool | Literal['from_converter']\" in function \"make_dict_structure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_include_init_false\" of type \"bool\" in function \"make_dict_structure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"typevar_map\" of type \"dict[str, Any]\" in function \"make_dict_unstructure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_use_alias\" of type \"bool | Literal['from_converter']\" in function \"make_dict_unstructure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_include_init_false\" of type \"bool\" in function \"make_dict_unstructure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "No overloads for \"__init__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 350,
+              "character": 25
+            },
+            "end": {
+              "line": 350,
+              "character": 62
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"partial[defaultdict[Unknown, Unknown]]\" cannot be assigned to parameter \"structure_to\" of type \"type\" in function \"mapping_structure_factory\"\n  \"partial[defaultdict[Unknown, Unknown]]\" is not assignable to \"type\"",
+          "range": {
+            "start": {
+              "line": 350,
+              "character": 25
+            },
+            "end": {
+              "line": 350,
+              "character": 62
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected_diagnostics_match_sweep": true,
+      "selected_only": [],
+      "sweep_only": []
+    },
+    "67b5c9489": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\67b5c9489\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--pythonversion",
+        "3.11",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\67b5c9489\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 16,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.313
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_list\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 107,
+              "character": 12
+            },
+            "end": {
+              "line": 107,
+              "character": 26
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_list\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 122,
+              "character": 12
+            },
+            "end": {
+              "line": 122,
+              "character": 26
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Expected 2 positional arguments",
+          "range": {
+            "start": {
+              "line": 141,
+              "character": 59
+            },
+            "end": {
+              "line": 141,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_tuple\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 166,
+              "character": 12
+            },
+            "end": {
+              "line": 166,
+              "character": 27
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_tuple\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 183,
+              "character": 12
+            },
+            "end": {
+              "line": 183,
+              "character": 27
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Expected 0 positional arguments",
+          "range": {
+            "start": {
+              "line": 229,
+              "character": 12
+            },
+            "end": {
+              "line": 229,
+              "character": 16
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_field_defaults\" for class \"type[tuple[Unknown, ...]]\"\n  Attribute \"_field_defaults\" is unknown",
+          "range": {
+            "start": {
+              "line": 230,
+              "character": 15
+            },
+            "end": {
+              "line": 230,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"typevar_map\" of type \"dict[str, Any]\" in function \"make_dict_structure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_prefer_attrib_converters\" of type \"bool | Literal['from_converter']\" in function \"make_dict_structure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_use_alias\" of type \"bool | Literal['from_converter']\" in function \"make_dict_structure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_include_init_false\" of type \"bool\" in function \"make_dict_structure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"typevar_map\" of type \"dict[str, Any]\" in function \"make_dict_unstructure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_use_alias\" of type \"bool | Literal['from_converter']\" in function \"make_dict_unstructure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_include_init_false\" of type \"bool\" in function \"make_dict_unstructure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "No overloads for \"__init__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 350,
+              "character": 25
+            },
+            "end": {
+              "line": 350,
+              "character": 62
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"partial[defaultdict[Unknown, Unknown]]\" cannot be assigned to parameter \"structure_to\" of type \"type\" in function \"mapping_structure_factory\"\n  \"partial[defaultdict[Unknown, Unknown]]\" is not assignable to \"type\"",
+          "range": {
+            "start": {
+              "line": 350,
+              "character": 25
+            },
+            "end": {
+              "line": 350,
+              "character": 62
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected_diagnostics_match_sweep": true,
+      "selected_only": [],
+      "sweep_only": []
+    },
+    "7104312c0": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\7104312c0\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--pythonversion",
+        "3.11",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\7104312c0\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 15,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.14
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_list\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 107,
+              "character": 12
+            },
+            "end": {
+              "line": 107,
+              "character": 26
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Expected 2 positional arguments",
+          "range": {
+            "start": {
+              "line": 141,
+              "character": 59
+            },
+            "end": {
+              "line": 141,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_tuple\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 166,
+              "character": 12
+            },
+            "end": {
+              "line": 166,
+              "character": 27
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_tuple\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 183,
+              "character": 12
+            },
+            "end": {
+              "line": 183,
+              "character": 27
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Expected 0 positional arguments",
+          "range": {
+            "start": {
+              "line": 229,
+              "character": 12
+            },
+            "end": {
+              "line": 229,
+              "character": 16
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_field_defaults\" for class \"type[tuple[Unknown, ...]]\"\n  Attribute \"_field_defaults\" is unknown",
+          "range": {
+            "start": {
+              "line": 230,
+              "character": 15
+            },
+            "end": {
+              "line": 230,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"typevar_map\" of type \"dict[str, Any]\" in function \"make_dict_structure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_prefer_attrib_converters\" of type \"bool | Literal['from_converter']\" in function \"make_dict_structure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_use_alias\" of type \"bool | Literal['from_converter']\" in function \"make_dict_structure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_include_init_false\" of type \"bool\" in function \"make_dict_structure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"typevar_map\" of type \"dict[str, Any]\" in function \"make_dict_unstructure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_use_alias\" of type \"bool | Literal['from_converter']\" in function \"make_dict_unstructure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_include_init_false\" of type \"bool\" in function \"make_dict_unstructure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "No overloads for \"__init__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 350,
+              "character": 25
+            },
+            "end": {
+              "line": 350,
+              "character": 62
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"partial[defaultdict[Unknown, Unknown]]\" cannot be assigned to parameter \"structure_to\" of type \"type\" in function \"mapping_structure_factory\"\n  \"partial[defaultdict[Unknown, Unknown]]\" is not assignable to \"type\"",
+          "range": {
+            "start": {
+              "line": 350,
+              "character": 25
+            },
+            "end": {
+              "line": 350,
+              "character": 62
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected_diagnostics_match_sweep": true,
+      "selected_only": [],
+      "sweep_only": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--pythonversion",
+        "3.11",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "Q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\cattrs",
+      "exit_code": 1,
+      "stderr": "",
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 15,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.285
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_list\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 107,
+              "character": 12
+            },
+            "end": {
+              "line": 107,
+              "character": 26
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Expected 2 positional arguments",
+          "range": {
+            "start": {
+              "line": 141,
+              "character": 59
+            },
+            "end": {
+              "line": 141,
+              "character": 63
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_tuple\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 166,
+              "character": 12
+            },
+            "end": {
+              "line": 166,
+              "character": 27
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Function declaration \"structure_tuple\" is obscured by a declaration of the same name",
+          "range": {
+            "start": {
+              "line": 183,
+              "character": 12
+            },
+            "end": {
+              "line": 183,
+              "character": 27
+            }
+          },
+          "rule": "reportRedeclaration"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Expected 0 positional arguments",
+          "range": {
+            "start": {
+              "line": 229,
+              "character": 12
+            },
+            "end": {
+              "line": 229,
+              "character": 16
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Cannot access attribute \"_field_defaults\" for class \"type[tuple[Unknown, ...]]\"\n  Attribute \"_field_defaults\" is unknown",
+          "range": {
+            "start": {
+              "line": 230,
+              "character": 15
+            },
+            "end": {
+              "line": 230,
+              "character": 30
+            }
+          },
+          "rule": "reportAttributeAccessIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"typevar_map\" of type \"dict[str, Any]\" in function \"make_dict_structure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_prefer_attrib_converters\" of type \"bool | Literal['from_converter']\" in function \"make_dict_structure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_use_alias\" of type \"bool | Literal['from_converter']\" in function \"make_dict_structure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_include_init_false\" of type \"bool\" in function \"make_dict_structure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 280,
+              "character": 14
+            },
+            "end": {
+              "line": 280,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"typevar_map\" of type \"dict[str, Any]\" in function \"make_dict_unstructure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"dict[str, Any]\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_use_alias\" of type \"bool | Literal['from_converter']\" in function \"make_dict_unstructure_fn_from_attrs\"\n  Type \"AttributeOverride\" is not assignable to type \"bool | Literal['from_converter']\"\n    \"AttributeOverride\" is not assignable to \"bool\"\n    \"AttributeOverride\" is not assignable to \"Literal['from_converter']\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"AttributeOverride\" cannot be assigned to parameter \"_cattrs_include_init_false\" of type \"bool\" in function \"make_dict_unstructure_fn_from_attrs\"\n  \"AttributeOverride\" is not assignable to \"bool\"",
+          "range": {
+            "start": {
+              "line": 321,
+              "character": 14
+            },
+            "end": {
+              "line": 321,
+              "character": 20
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "No overloads for \"__init__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 350,
+              "character": 25
+            },
+            "end": {
+              "line": 350,
+              "character": 62
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+          "severity": "error",
+          "message": "Argument of type \"partial[defaultdict[Unknown, Unknown]]\" cannot be assigned to parameter \"structure_to\" of type \"type\" in function \"mapping_structure_factory\"\n  \"partial[defaultdict[Unknown, Unknown]]\" is not assignable to \"type\"",
+          "range": {
+            "start": {
+              "line": 350,
+              "character": 25
+            },
+            "end": {
+              "line": 350,
+              "character": 62
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "selected_diagnostics_match_sweep": true,
+      "selected_only": [],
+      "sweep_only": []
+    }
+  },
+  "venv": "Q:\\src\\primer-cmp\\base\\projects\\_cattrs_venv",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\cattrs\\src\\cattrs\\cols.py",
+  "source_sha256": "2229e200f4e6cfed634a5b1e630fd4a04acfbcd39500d47533798be332f4dd60"
+}

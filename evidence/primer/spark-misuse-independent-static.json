@@ -1,0 +1,1649 @@
+{
+  "ids": [],
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+  "source_sha256": "1b7c1504248928d98ffe2fd5bd0807099b36a403df9eb5c2180ca4c78c7f06e3",
+  "overlay": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\spark-timer-misuse-overlay.py",
+  "overlay_sha256": "6017399fa840e95be13a388b8c0e9b39321051e3b826f04db5b642b798f40dac",
+  "runs": {
+    "a28cce407": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 2,
+          "informationCount": 0,
+          "timeInSec": 3.114
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 7
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas.testing\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 7
+              },
+              "end": {
+                "line": 23,
+                "character": 21
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Object of type \"None\" is not subscriptable",
+            "range": {
+              "start": {
+                "line": 292,
+                "character": 19
+              },
+              "end": {
+                "line": 292,
+                "character": 54
+              }
+            },
+            "rule": "reportOptionalSubscript"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 719,
+                "character": 31
+              },
+              "end": {
+                "line": 719,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 724,
+                "character": 31
+              },
+              "end": {
+                "line": 724,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Type \"DataFrame\" is not assignable to declared type \"list[Row]\"\n  \"DataFrame\" is not assignable to \"list[Row]\"",
+            "range": {
+              "start": {
+                "line": 987,
+                "character": 38
+              },
+              "end": {
+                "line": 987,
+                "character": 81
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row]\" cannot be assigned to parameter \"input\" of type \"DataFrameLike\" in function \"testInPandas\"\n  \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 988,
+                "character": 57
+              },
+              "end": {
+                "line": 988,
+                "character": 72
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1085,
+                "character": 16
+              },
+              "end": {
+                "line": 1085,
+                "character": 81
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1113,
+                "character": 16
+              },
+              "end": {
+                "line": 1113,
+                "character": 69
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1142,
+                "character": 16
+              },
+              "end": {
+                "line": 1142,
+                "character": 74
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\",{\"source\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\spark\\\\python\\\\pyspark\\\\sql\\\\tests\\\\pandas\\\\streaming\\\\test_tws_tester.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\spark-timer-misuse-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 2,
+          "informationCount": 2,
+          "timeInSec": 3.86
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 7
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas.testing\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 7
+              },
+              "end": {
+                "line": 23,
+                "character": 21
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Object of type \"None\" is not subscriptable",
+            "range": {
+              "start": {
+                "line": 292,
+                "character": 19
+              },
+              "end": {
+                "line": 292,
+                "character": 54
+              }
+            },
+            "rule": "reportOptionalSubscript"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 719,
+                "character": 31
+              },
+              "end": {
+                "line": 719,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 724,
+                "character": 31
+              },
+              "end": {
+                "line": 724,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "information",
+            "message": "Type of \"tester\" is \"TwsTester\"",
+            "range": {
+              "start": {
+                "line": 744,
+                "character": 185
+              },
+              "end": {
+                "line": 744,
+                "character": 191
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "information",
+            "message": "Type of \"tester.testInPandas\" is \"(key: Any, input: DataFrame) -> DataFrame\"",
+            "range": {
+              "start": {
+                "line": 744,
+                "character": 206
+              },
+              "end": {
+                "line": 744,
+                "character": 225
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Type \"DataFrame\" is not assignable to declared type \"list[Row]\"\n  \"DataFrame\" is not assignable to \"list[Row]\"",
+            "range": {
+              "start": {
+                "line": 987,
+                "character": 38
+              },
+              "end": {
+                "line": 987,
+                "character": 81
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row]\" cannot be assigned to parameter \"input\" of type \"DataFrameLike\" in function \"testInPandas\"\n  \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 988,
+                "character": 57
+              },
+              "end": {
+                "line": 988,
+                "character": 72
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1085,
+                "character": 16
+              },
+              "end": {
+                "line": 1085,
+                "character": 81
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1113,
+                "character": 16
+              },
+              "end": {
+                "line": 1113,
+                "character": 69
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1142,
+                "character": 16
+              },
+              "end": {
+                "line": 1142,
+                "character": 74
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "matches_handoff": true,
+      "cached_missing": 0,
+      "cached_extra": 10,
+      "overlay_preserves_diagnostics": true,
+      "reveals": [
+        "Type of \"tester\" is \"TwsTester\"",
+        "Type of \"tester.testInPandas\" is \"(key: Any, input: DataFrame) -> DataFrame\""
+      ]
+    },
+    "7104312c0": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\7104312c0\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\7104312c0\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 2,
+          "informationCount": 0,
+          "timeInSec": 3.1
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 7
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas.testing\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 7
+              },
+              "end": {
+                "line": 23,
+                "character": 21
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Object of type \"None\" is not subscriptable",
+            "range": {
+              "start": {
+                "line": 292,
+                "character": 19
+              },
+              "end": {
+                "line": 292,
+                "character": 54
+              }
+            },
+            "rule": "reportOptionalSubscript"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 719,
+                "character": 31
+              },
+              "end": {
+                "line": 719,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 724,
+                "character": 31
+              },
+              "end": {
+                "line": 724,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Type \"DataFrame\" is not assignable to declared type \"list[Row]\"\n  \"DataFrame\" is not assignable to \"list[Row]\"",
+            "range": {
+              "start": {
+                "line": 987,
+                "character": 38
+              },
+              "end": {
+                "line": 987,
+                "character": 81
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row]\" cannot be assigned to parameter \"input\" of type \"DataFrameLike\" in function \"testInPandas\"\n  \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 988,
+                "character": 57
+              },
+              "end": {
+                "line": 988,
+                "character": 72
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1085,
+                "character": 16
+              },
+              "end": {
+                "line": 1085,
+                "character": 81
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1113,
+                "character": 16
+              },
+              "end": {
+                "line": 1113,
+                "character": 69
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1142,
+                "character": 16
+              },
+              "end": {
+                "line": 1142,
+                "character": 74
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\7104312c0\",{\"source\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\spark\\\\python\\\\pyspark\\\\sql\\\\tests\\\\pandas\\\\streaming\\\\test_tws_tester.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\spark-timer-misuse-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\7104312c0\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 2,
+          "informationCount": 2,
+          "timeInSec": 3.66
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 7
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas.testing\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 7
+              },
+              "end": {
+                "line": 23,
+                "character": 21
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Object of type \"None\" is not subscriptable",
+            "range": {
+              "start": {
+                "line": 292,
+                "character": 19
+              },
+              "end": {
+                "line": 292,
+                "character": 54
+              }
+            },
+            "rule": "reportOptionalSubscript"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 719,
+                "character": 31
+              },
+              "end": {
+                "line": 719,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 724,
+                "character": 31
+              },
+              "end": {
+                "line": 724,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "information",
+            "message": "Type of \"tester\" is \"TwsTester\"",
+            "range": {
+              "start": {
+                "line": 744,
+                "character": 185
+              },
+              "end": {
+                "line": 744,
+                "character": 191
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "information",
+            "message": "Type of \"tester.testInPandas\" is \"(key: Any, input: DataFrame) -> DataFrame\"",
+            "range": {
+              "start": {
+                "line": 744,
+                "character": 206
+              },
+              "end": {
+                "line": 744,
+                "character": 225
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Type \"DataFrame\" is not assignable to declared type \"list[Row]\"\n  \"DataFrame\" is not assignable to \"list[Row]\"",
+            "range": {
+              "start": {
+                "line": 987,
+                "character": 38
+              },
+              "end": {
+                "line": 987,
+                "character": 81
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row]\" cannot be assigned to parameter \"input\" of type \"DataFrameLike\" in function \"testInPandas\"\n  \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 988,
+                "character": 57
+              },
+              "end": {
+                "line": 988,
+                "character": 72
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1085,
+                "character": 16
+              },
+              "end": {
+                "line": 1085,
+                "character": 81
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1113,
+                "character": 16
+              },
+              "end": {
+                "line": 1113,
+                "character": 69
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1142,
+                "character": 16
+              },
+              "end": {
+                "line": 1142,
+                "character": 74
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "matches_handoff": true,
+      "cached_missing": 0,
+      "cached_extra": 10,
+      "overlay_preserves_diagnostics": true,
+      "reveals": [
+        "Type of \"tester\" is \"TwsTester\"",
+        "Type of \"tester.testInPandas\" is \"(key: Any, input: DataFrame) -> DataFrame\""
+      ]
+    },
+    "361c8ffc3": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 2,
+          "informationCount": 0,
+          "timeInSec": 2.339
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 7
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas.testing\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 7
+              },
+              "end": {
+                "line": 23,
+                "character": 21
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Object of type \"None\" is not subscriptable",
+            "range": {
+              "start": {
+                "line": 292,
+                "character": 19
+              },
+              "end": {
+                "line": 292,
+                "character": 54
+              }
+            },
+            "rule": "reportOptionalSubscript"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 719,
+                "character": 31
+              },
+              "end": {
+                "line": 719,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 724,
+                "character": 31
+              },
+              "end": {
+                "line": 724,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Type \"DataFrame\" is not assignable to declared type \"list[Row]\"\n  \"DataFrame\" is not assignable to \"list[Row]\"",
+            "range": {
+              "start": {
+                "line": 987,
+                "character": 38
+              },
+              "end": {
+                "line": 987,
+                "character": 81
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row]\" cannot be assigned to parameter \"input\" of type \"DataFrameLike\" in function \"testInPandas\"\n  \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 988,
+                "character": 57
+              },
+              "end": {
+                "line": 988,
+                "character": 72
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1085,
+                "character": 16
+              },
+              "end": {
+                "line": 1085,
+                "character": 81
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1113,
+                "character": 16
+              },
+              "end": {
+                "line": 1113,
+                "character": 69
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1142,
+                "character": 16
+              },
+              "end": {
+                "line": 1142,
+                "character": 74
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\361c8ffc3\",{\"source\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\spark\\\\python\\\\pyspark\\\\sql\\\\tests\\\\pandas\\\\streaming\\\\test_tws_tester.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\spark-timer-misuse-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\361c8ffc3\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 2,
+          "informationCount": 2,
+          "timeInSec": 2.228
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 7
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas.testing\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 7
+              },
+              "end": {
+                "line": 23,
+                "character": 21
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Object of type \"None\" is not subscriptable",
+            "range": {
+              "start": {
+                "line": 292,
+                "character": 19
+              },
+              "end": {
+                "line": 292,
+                "character": 54
+              }
+            },
+            "rule": "reportOptionalSubscript"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 719,
+                "character": 31
+              },
+              "end": {
+                "line": 719,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 724,
+                "character": 31
+              },
+              "end": {
+                "line": 724,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "information",
+            "message": "Type of \"tester\" is \"TwsTester\"",
+            "range": {
+              "start": {
+                "line": 744,
+                "character": 185
+              },
+              "end": {
+                "line": 744,
+                "character": 191
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "information",
+            "message": "Type of \"tester.testInPandas\" is \"(key: Any, input: DataFrame) -> DataFrame\"",
+            "range": {
+              "start": {
+                "line": 744,
+                "character": 206
+              },
+              "end": {
+                "line": 744,
+                "character": 225
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Type \"DataFrame\" is not assignable to declared type \"list[Row]\"\n  \"DataFrame\" is not assignable to \"list[Row]\"",
+            "range": {
+              "start": {
+                "line": 987,
+                "character": 38
+              },
+              "end": {
+                "line": 987,
+                "character": 81
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row]\" cannot be assigned to parameter \"input\" of type \"DataFrameLike\" in function \"testInPandas\"\n  \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 988,
+                "character": 57
+              },
+              "end": {
+                "line": 988,
+                "character": 72
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1085,
+                "character": 16
+              },
+              "end": {
+                "line": 1085,
+                "character": 81
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1113,
+                "character": 16
+              },
+              "end": {
+                "line": 1113,
+                "character": 69
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1142,
+                "character": 16
+              },
+              "end": {
+                "line": 1142,
+                "character": 74
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "matches_handoff": true,
+      "cached_missing": 0,
+      "cached_extra": 10,
+      "overlay_preserves_diagnostics": true,
+      "reveals": [
+        "Type of \"tester\" is \"TwsTester\"",
+        "Type of \"tester.testInPandas\" is \"(key: Any, input: DataFrame) -> DataFrame\""
+      ]
+    },
+    "2981f9f1c": {
+      "original": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 2,
+          "informationCount": 0,
+          "timeInSec": 2.811
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 7
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas.testing\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 7
+              },
+              "end": {
+                "line": 23,
+                "character": 21
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Object of type \"None\" is not subscriptable",
+            "range": {
+              "start": {
+                "line": 292,
+                "character": 19
+              },
+              "end": {
+                "line": 292,
+                "character": 54
+              }
+            },
+            "rule": "reportOptionalSubscript"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 719,
+                "character": 31
+              },
+              "end": {
+                "line": 719,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 724,
+                "character": 31
+              },
+              "end": {
+                "line": 724,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Type \"DataFrame\" is not assignable to declared type \"list[Row]\"\n  \"DataFrame\" is not assignable to \"list[Row]\"",
+            "range": {
+              "start": {
+                "line": 987,
+                "character": 38
+              },
+              "end": {
+                "line": 987,
+                "character": 81
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row]\" cannot be assigned to parameter \"input\" of type \"DataFrameLike\" in function \"testInPandas\"\n  \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 988,
+                "character": 57
+              },
+              "end": {
+                "line": 988,
+                "character": 72
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1085,
+                "character": 16
+              },
+              "end": {
+                "line": 1085,
+                "character": 81
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1113,
+                "character": 16
+              },
+              "end": {
+                "line": 1113,
+                "character": 69
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1142,
+                "character": 16
+              },
+              "end": {
+                "line": 1142,
+                "character": 74
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "overlay": {
+        "command": [
+          "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+          "-e",
+          "require(\"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\24ebeb86-2196-46b2-93a3-55409c654804\\\\files\\\\classify\\\\mypy_import_overlay.js\")(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\",{\"source\": {\"path\": \"Q:\\\\src\\\\primer-cmp\\\\base\\\\projects\\\\spark\\\\python\\\\pyspark\\\\sql\\\\tests\\\\pandas\\\\streaming\\\\test_tws_tester.py\", \"replacement\": \"C:\\\\Users\\\\rchiodo\\\\.copilot\\\\session-state\\\\197f2477-27db-4a06-ab42-52d16e0fa834\\\\files\\\\spark-timer-misuse-overlay.py\"}})",
+          "--",
+          "--outputjson",
+          "--typeshedpath",
+          "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+          "--project",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark",
+          "Q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py"
+        ],
+        "cwd": "Q:\\src\\primer-cmp\\base\\projects\\spark",
+        "exit_code": 1,
+        "summary": {
+          "filesAnalyzed": 1,
+          "errorCount": 8,
+          "warningCount": 2,
+          "informationCount": 2,
+          "timeInSec": 2.231
+        },
+        "diagnostics": [
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 22,
+                "character": 7
+              },
+              "end": {
+                "line": 22,
+                "character": 13
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "warning",
+            "message": "Import \"pandas.testing\" could not be resolved from source",
+            "range": {
+              "start": {
+                "line": 23,
+                "character": 7
+              },
+              "end": {
+                "line": 23,
+                "character": 21
+              }
+            },
+            "rule": "reportMissingModuleSource"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Object of type \"None\" is not subscriptable",
+            "range": {
+              "start": {
+                "line": 292,
+                "character": 19
+              },
+              "end": {
+                "line": 292,
+                "character": 54
+              }
+            },
+            "rule": "reportOptionalSubscript"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 719,
+                "character": 31
+              },
+              "end": {
+                "line": 719,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row] | DataFrameLike\" cannot be assigned to parameter \"left\" of type \"DataFrame\" in function \"assert_frame_equal\"\n  Type \"list[Row] | DataFrameLike\" is not assignable to type \"DataFrame\"\n    \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 724,
+                "character": 31
+              },
+              "end": {
+                "line": 724,
+                "character": 39
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "information",
+            "message": "Type of \"tester\" is \"TwsTester\"",
+            "range": {
+              "start": {
+                "line": 744,
+                "character": 185
+              },
+              "end": {
+                "line": 744,
+                "character": 191
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "information",
+            "message": "Type of \"tester.testInPandas\" is \"(key: Any, input: DataFrame) -> DataFrame\"",
+            "range": {
+              "start": {
+                "line": 744,
+                "character": 206
+              },
+              "end": {
+                "line": 744,
+                "character": 225
+              }
+            }
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Type \"DataFrame\" is not assignable to declared type \"list[Row]\"\n  \"DataFrame\" is not assignable to \"list[Row]\"",
+            "range": {
+              "start": {
+                "line": 987,
+                "character": 38
+              },
+              "end": {
+                "line": 987,
+                "character": 81
+              }
+            },
+            "rule": "reportAssignmentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"list[Row]\" cannot be assigned to parameter \"input\" of type \"DataFrameLike\" in function \"testInPandas\"\n  \"list[Row]\" is not assignable to \"DataFrame\"",
+            "range": {
+              "start": {
+                "line": 988,
+                "character": 57
+              },
+              "end": {
+                "line": 988,
+                "character": 72
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1085,
+                "character": 16
+              },
+              "end": {
+                "line": 1085,
+                "character": 81
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1113,
+                "character": 16
+              },
+              "end": {
+                "line": 1113,
+                "character": 69
+              }
+            },
+            "rule": "reportArgumentType"
+          },
+          {
+            "file": "q:\\src\\primer-cmp\\base\\projects\\spark\\python\\pyspark\\sql\\tests\\pandas\\streaming\\test_tws_tester.py",
+            "severity": "error",
+            "message": "Argument of type \"None\" cannot be assigned to parameter \"processor\" of type \"StatefulProcessor\" in function \"_check_tws_tester\"\n  \"None\" is not assignable to \"StatefulProcessor\"",
+            "range": {
+              "start": {
+                "line": 1142,
+                "character": 16
+              },
+              "end": {
+                "line": 1142,
+                "character": 74
+              }
+            },
+            "rule": "reportArgumentType"
+          }
+        ]
+      },
+      "matches_handoff": true,
+      "cached_missing": 0,
+      "cached_extra": 10,
+      "overlay_preserves_diagnostics": true,
+      "reveals": [
+        "Type of \"tester\" is \"TwsTester\"",
+        "Type of \"tester.testInPandas\" is \"(key: Any, input: DataFrame) -> DataFrame\""
+      ]
+    }
+  }
+}

@@ -1,0 +1,1109 @@
+{
+  "ids": [
+    870,
+    871
+  ],
+  "project": "prefect",
+  "revision": "6bc6ba28868ca67d99d42329361fbda60cdbe85a",
+  "status": " M pyproject.toml\n",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+  "source_sha256": "b90be062c66bd0c7c6aaa06b110ec9f05b45a6483917f280cee2ad1c44319f68",
+  "runs": {
+    "a28cce407": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\a28cce407\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\a28cce407\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 16,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.753
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Import \"rich.console\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 9
+            },
+            "end": {
+              "line": 18,
+              "character": 21
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "\"UUID\" is not awaitable\n  \"UUID\" is incompatible with protocol \"Awaitable[_T_co@Awaitable]\"\n    \"__await__\" is not present",
+          "range": {
+            "start": {
+              "line": 95,
+              "character": 18
+            },
+            "end": {
+              "line": 97,
+              "character": 64
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"value\" of type \"SecretStr | Secret[T@Secret]\" in function \"__init__\"\n  Type \"str\" is not assignable to type \"SecretStr | Secret[T@Secret]\"\n    \"str\" is not assignable to \"SecretStr\"\n    \"str\" is not assignable to \"Secret[T@Secret]\"",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 22
+            },
+            "end": {
+              "line": 96,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 163,
+              "character": 8
+            },
+            "end": {
+              "line": 163,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['pull']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['pull']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 163,
+              "character": 8
+            },
+            "end": {
+              "line": 163,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"remote_url\" of type \"str\" in function \"_generate_git_clone_pull_step\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 166,
+              "character": 23
+            },
+            "end": {
+              "line": 166,
+              "character": 50
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 170,
+              "character": 21
+            },
+            "end": {
+              "line": 170,
+              "character": 78
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"storage_provider\" of type \"str\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 176,
+              "character": 46
+            },
+            "end": {
+              "line": 176,
+              "character": 71
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 191,
+              "character": 8
+            },
+            "end": {
+              "line": 191,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['push']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['push']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 191,
+              "character": 8
+            },
+            "end": {
+              "line": 191,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 199,
+              "character": 8
+            },
+            "end": {
+              "line": 199,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['pull']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['pull']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 199,
+              "character": 8
+            },
+            "end": {
+              "line": 199,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Type \"list[dict[str, Any]]\" is not assignable to return type \"dict[str, list[dict[str, Any]]]\"\n  \"list[dict[str, Any]]\" is not assignable to \"dict[str, list[dict[str, Any]]]\"",
+          "range": {
+            "start": {
+              "line": 207,
+              "character": 11
+            },
+            "end": {
+              "line": 207,
+              "character": 18
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Function with declared return type \"list[dict[str, Any]]\" must return value on all code paths\n  \"None\" is not assignable to \"list[dict[str, Any]]\"",
+          "range": {
+            "start": {
+              "line": 216,
+              "character": 5
+            },
+            "end": {
+              "line": 216,
+              "character": 25
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 38
+            },
+            "end": {
+              "line": 220,
+              "character": 54
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['build']\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['build']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 38
+            },
+            "end": {
+              "line": 220,
+              "character": 54
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "870": 1,
+        "871": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "ef7d1bf0f": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\ef7d1bf0f\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\ef7d1bf0f\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 16,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.868
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Import \"rich.console\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 9
+            },
+            "end": {
+              "line": 18,
+              "character": 21
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "\"UUID\" is not awaitable\n  \"UUID\" is incompatible with protocol \"Awaitable[_T_co@Awaitable]\"\n    \"__await__\" is not present",
+          "range": {
+            "start": {
+              "line": 95,
+              "character": 18
+            },
+            "end": {
+              "line": 97,
+              "character": 64
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"value\" of type \"SecretStr | Secret[T@Secret]\" in function \"__init__\"\n  Type \"str\" is not assignable to type \"SecretStr | Secret[T@Secret]\"\n    \"str\" is not assignable to \"SecretStr\"\n    \"str\" is not assignable to \"Secret[T@Secret]\"",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 22
+            },
+            "end": {
+              "line": 96,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 163,
+              "character": 8
+            },
+            "end": {
+              "line": 163,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['pull']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['pull']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 163,
+              "character": 8
+            },
+            "end": {
+              "line": 163,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"remote_url\" of type \"str\" in function \"_generate_git_clone_pull_step\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 166,
+              "character": 23
+            },
+            "end": {
+              "line": 166,
+              "character": 50
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"key\" of type \"str\" in function \"__getitem__\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 170,
+              "character": 21
+            },
+            "end": {
+              "line": 170,
+              "character": 78
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"storage_provider\" of type \"str\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 176,
+              "character": 46
+            },
+            "end": {
+              "line": 176,
+              "character": 71
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 191,
+              "character": 8
+            },
+            "end": {
+              "line": 191,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['push']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['push']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 191,
+              "character": 8
+            },
+            "end": {
+              "line": 191,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 199,
+              "character": 8
+            },
+            "end": {
+              "line": 199,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['pull']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['pull']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 199,
+              "character": 8
+            },
+            "end": {
+              "line": 199,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Type \"list[dict[str, Any]]\" is not assignable to return type \"dict[str, list[dict[str, Any]]]\"\n  \"list[dict[str, Any]]\" is not assignable to \"dict[str, list[dict[str, Any]]]\"",
+          "range": {
+            "start": {
+              "line": 207,
+              "character": 11
+            },
+            "end": {
+              "line": 207,
+              "character": 18
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Function with declared return type \"list[dict[str, Any]]\" must return value on all code paths\n  \"None\" is not assignable to \"list[dict[str, Any]]\"",
+          "range": {
+            "start": {
+              "line": 216,
+              "character": 5
+            },
+            "end": {
+              "line": 216,
+              "character": 25
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 38
+            },
+            "end": {
+              "line": 220,
+              "character": 54
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['build']\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['build']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 38
+            },
+            "end": {
+              "line": 220,
+              "character": 54
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "870": 1,
+        "871": 1
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "cbab1ed86": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\cbab1ed86\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\cbab1ed86\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 14,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.573
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Import \"rich.console\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 9
+            },
+            "end": {
+              "line": 18,
+              "character": 21
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "\"UUID\" is not awaitable\n  \"UUID\" is incompatible with protocol \"Awaitable[_T_co@Awaitable]\"\n    \"__await__\" is not present",
+          "range": {
+            "start": {
+              "line": 95,
+              "character": 18
+            },
+            "end": {
+              "line": 97,
+              "character": 64
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"value\" of type \"SecretStr | Secret[T@Secret]\" in function \"__init__\"\n  Type \"str\" is not assignable to type \"SecretStr | Secret[T@Secret]\"\n    \"str\" is not assignable to \"SecretStr\"\n    \"str\" is not assignable to \"Secret[T@Secret]\"",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 22
+            },
+            "end": {
+              "line": 96,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 163,
+              "character": 8
+            },
+            "end": {
+              "line": 163,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['pull']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['pull']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 163,
+              "character": 8
+            },
+            "end": {
+              "line": 163,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"remote_url\" of type \"str\" in function \"_generate_git_clone_pull_step\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 166,
+              "character": 23
+            },
+            "end": {
+              "line": 166,
+              "character": 50
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 191,
+              "character": 8
+            },
+            "end": {
+              "line": 191,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['push']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['push']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 191,
+              "character": 8
+            },
+            "end": {
+              "line": 191,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 199,
+              "character": 8
+            },
+            "end": {
+              "line": 199,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['pull']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['pull']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 199,
+              "character": 8
+            },
+            "end": {
+              "line": 199,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Type \"list[dict[str, Any]]\" is not assignable to return type \"dict[str, list[dict[str, Any]]]\"\n  \"list[dict[str, Any]]\" is not assignable to \"dict[str, list[dict[str, Any]]]\"",
+          "range": {
+            "start": {
+              "line": 207,
+              "character": 11
+            },
+            "end": {
+              "line": 207,
+              "character": 18
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Function with declared return type \"list[dict[str, Any]]\" must return value on all code paths\n  \"None\" is not assignable to \"list[dict[str, Any]]\"",
+          "range": {
+            "start": {
+              "line": 216,
+              "character": 5
+            },
+            "end": {
+              "line": 216,
+              "character": 25
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 38
+            },
+            "end": {
+              "line": 220,
+              "character": 54
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['build']\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['build']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 38
+            },
+            "end": {
+              "line": 220,
+              "character": 54
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "870": 0,
+        "871": 0
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    },
+    "2981f9f1c": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\2981f9f1c\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\2981f9f1c\\typeshed",
+        "--project",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+        "Q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py"
+      ],
+      "cwd": "Q:\\src\\primer-cmp\\base\\projects\\prefect",
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 14,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.48
+      },
+      "diagnostics": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Import \"rich.console\" could not be resolved",
+          "range": {
+            "start": {
+              "line": 18,
+              "character": 9
+            },
+            "end": {
+              "line": 18,
+              "character": 21
+            }
+          },
+          "rule": "reportMissingImports"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "\"UUID\" is not awaitable\n  \"UUID\" is incompatible with protocol \"Awaitable[_T_co@Awaitable]\"\n    \"__await__\" is not present",
+          "range": {
+            "start": {
+              "line": 95,
+              "character": 18
+            },
+            "end": {
+              "line": 97,
+              "character": 64
+            }
+          },
+          "rule": "reportGeneralTypeIssues"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str\" cannot be assigned to parameter \"value\" of type \"SecretStr | Secret[T@Secret]\" in function \"__init__\"\n  Type \"str\" is not assignable to type \"SecretStr | Secret[T@Secret]\"\n    \"str\" is not assignable to \"SecretStr\"\n    \"str\" is not assignable to \"Secret[T@Secret]\"",
+          "range": {
+            "start": {
+              "line": 96,
+              "character": 22
+            },
+            "end": {
+              "line": 96,
+              "character": 32
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 163,
+              "character": 8
+            },
+            "end": {
+              "line": 163,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['pull']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['pull']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 163,
+              "character": 8
+            },
+            "end": {
+              "line": 163,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"str | None\" cannot be assigned to parameter \"remote_url\" of type \"str\" in function \"_generate_git_clone_pull_step\"\n  Type \"str | None\" is not assignable to type \"str\"\n    \"None\" is not assignable to \"str\"",
+          "range": {
+            "start": {
+              "line": 166,
+              "character": 23
+            },
+            "end": {
+              "line": 166,
+              "character": 50
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 191,
+              "character": 8
+            },
+            "end": {
+              "line": 191,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['push']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['push']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 191,
+              "character": 8
+            },
+            "end": {
+              "line": 191,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__setitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 199,
+              "character": 8
+            },
+            "end": {
+              "line": 199,
+              "character": 23
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['pull']\" cannot be assigned to parameter \"key\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__setitem__\"\n  \"Literal['pull']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 199,
+              "character": 8
+            },
+            "end": {
+              "line": 199,
+              "character": 23
+            }
+          },
+          "rule": "reportArgumentType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Type \"list[dict[str, Any]]\" is not assignable to return type \"dict[str, list[dict[str, Any]]]\"\n  \"list[dict[str, Any]]\" is not assignable to \"dict[str, list[dict[str, Any]]]\"",
+          "range": {
+            "start": {
+              "line": 207,
+              "character": 11
+            },
+            "end": {
+              "line": 207,
+              "character": 18
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Function with declared return type \"list[dict[str, Any]]\" must return value on all code paths\n  \"None\" is not assignable to \"list[dict[str, Any]]\"",
+          "range": {
+            "start": {
+              "line": 216,
+              "character": 5
+            },
+            "end": {
+              "line": 216,
+              "character": 25
+            }
+          },
+          "rule": "reportReturnType"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "No overloads for \"__getitem__\" match the provided arguments",
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 38
+            },
+            "end": {
+              "line": 220,
+              "character": 54
+            }
+          },
+          "rule": "reportCallIssue"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\prefect\\src\\prefect\\cli\\deploy\\_actions.py",
+          "severity": "error",
+          "message": "Argument of type \"Literal['build']\" cannot be assigned to parameter \"s\" of type \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\" in function \"__getitem__\"\n  \"Literal['build']\" is not assignable to \"slice[SupportsIndex | None, SupportsIndex | None, SupportsIndex | None]\"",
+          "range": {
+            "start": {
+              "line": 220,
+              "character": 38
+            },
+            "end": {
+              "line": 220,
+              "character": 54
+            }
+          },
+          "rule": "reportArgumentType"
+        }
+      ],
+      "target_matches": {
+        "870": 0,
+        "871": 0
+      },
+      "cached_missing": 0,
+      "cached_extra": 0,
+      "cached_missing_diagnostics": [],
+      "cached_extra_diagnostics": []
+    }
+  },
+  "parent_to_change": {
+    "removed": 2,
+    "added": 0
+  }
+}

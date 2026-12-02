@@ -1,0 +1,186 @@
+{
+  "ids": [
+    368,
+    369,
+    370,
+    1247,
+    1248,
+    1252
+  ],
+  "expected_detail": [
+    1252
+  ],
+  "bounded_compatibility_regression": [
+    1247,
+    1248
+  ],
+  "undetermined": [
+    368,
+    369,
+    370
+  ],
+  "independent_complete_diagnostic_replays": 30,
+  "selected_file_multisets_match_cached_sweeps": true,
+  "exact_parent_commit_file_deltas_equal_targets": true,
+  "reciprocal_analyzer_typeshed_swaps_follow_typeshed": true,
+  "copy_and_invalid_alias_controls": true,
+  "trio_default_kind_contract_failure_preexisting": true,
+  "pyodide_old_and_new_message_differ_only_in_return_alias": true,
+  "runtime": {
+    "trio": {
+      "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+      "mode": "trio",
+      "trio": {
+        "127.0.0.1": {
+          "stream": [
+            {
+              "family": "2",
+              "kind": 1,
+              "kind_type": "SocketKind",
+              "kind_name": "SOCK_STREAM",
+              "address": [
+                "127.0.0.1",
+                27017
+              ]
+            }
+          ],
+          "default": [
+            {
+              "family": "2",
+              "kind": 0,
+              "kind_type": "int",
+              "kind_name": "AttributeError: 'int' object has no attribute 'name'",
+              "address": [
+                "127.0.0.1",
+                27017
+              ]
+            }
+          ]
+        },
+        "localhost": {
+          "stream": [
+            {
+              "family": "23",
+              "kind": 1,
+              "kind_type": "SocketKind",
+              "kind_name": "SOCK_STREAM",
+              "address": [
+                "::1",
+                27017,
+                0,
+                0
+              ]
+            },
+            {
+              "family": "2",
+              "kind": 1,
+              "kind_type": "SocketKind",
+              "kind_name": "SOCK_STREAM",
+              "address": [
+                "127.0.0.1",
+                27017
+              ]
+            }
+          ],
+          "default": [
+            {
+              "family": "23",
+              "kind": 0,
+              "kind_type": "int",
+              "kind_name": "AttributeError: 'int' object has no attribute 'name'",
+              "address": [
+                "::1",
+                27017,
+                0,
+                0
+              ]
+            },
+            {
+              "family": "2",
+              "kind": 0,
+              "kind_type": "int",
+              "kind_name": "AttributeError: 'int' object has no attribute 'name'",
+              "address": [
+                "127.0.0.1",
+                27017
+              ]
+            }
+          ]
+        }
+      },
+      "original_fixture": [
+        {
+          "family": "2",
+          "kind": 0,
+          "kind_type": "int",
+          "kind_name": "AttributeError: 'int' object has no attribute 'name'",
+          "address": [
+            "127.0.0.1",
+            27017
+          ]
+        }
+      ]
+    },
+    "mongo": {
+      "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+      "mode": "mongo",
+      "pymongo_version": "4.20.2.dev0",
+      "sync_is_sync": true,
+      "async_is_sync": false,
+      "sync": [
+        {
+          "family": "2",
+          "kind": 1,
+          "kind_type": "SocketKind",
+          "kind_name": "SOCK_STREAM",
+          "address": [
+            "127.0.0.1",
+            27017
+          ]
+        }
+      ],
+      "async": [
+        {
+          "family": "2",
+          "kind": 1,
+          "kind_type": "SocketKind",
+          "kind_name": "SOCK_STREAM",
+          "address": [
+            "127.0.0.1",
+            27017
+          ]
+        }
+      ],
+      "returns_distinct_lists": true,
+      "constructed_alias_error": "IndexError: tuple index out of range"
+    },
+    "pyodide": {
+      "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+      "mode": "pyodide",
+      "resolved": [
+        {
+          "family": "2",
+          "kind": 1,
+          "kind_type": "SocketKind",
+          "kind_name": "SOCK_STREAM",
+          "address": [
+            "127.0.0.1",
+            27017
+          ]
+        }
+      ],
+      "missing_arguments": "TypeError: getaddrinfo() missing 2 required positional arguments: 'host' and 'port'",
+      "forwarded_arg_count": 6,
+      "in_pyodide": false
+    }
+  },
+  "limitations": [
+    "Windows CPython 3.11.15 returns int zero for the observed default socket kind; behavior may vary by platform.",
+    "The prior stdlib and Trio SocketKind declarations already described the default value inaccurately.",
+    "Both versions accept the failing Trio consumer; the removed diagnostics concern family/address list compatibility.",
+    "Generic mutable-list invariance is correct; the Mongo compatibility classification applies only to actual fresh stdlib results and observed inputs.",
+    "The async Mongo else branch is normally unreachable when _IS_SYNC is False.",
+    "The Pyodide witness used CPython with a host Future, not a browser or WebAssembly runtime.",
+    "The initial Trio pytest attempt lacked its async plugin; its plugin-enabled retry passed."
+  ]
+}

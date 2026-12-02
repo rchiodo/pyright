@@ -1,0 +1,1888 @@
+{
+  "source_sha256": {
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\nonhomogeneous.py": "34176ec65881f005a6dd46e97aac67be0c6242ce6ad8bbe6b42cb77662d74f05",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\solvers.py": "1c1201dc4803cc918f6e13eb5ac0ee237049b387993b488d9fdf3c0095fa9cc9",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\trigsimp.py": "de047eb4886cbb20837a84e5adf6243e2b9d0722c4e2d78be1151b5d9c34ae80",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\tests\\test_single.py": "0789981b37d58ce0b1bd53dcd04b4d67630706dbd63116426af973dc6054a5f3",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\tests\\test_solvers.py": "2740fe13c8d22ff124d183c1ee8ae10b21c027d66c9e87209027032d8d64ba65",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_trigsimp.py": "c8571d08ce0e40f4cca0823f9a6bbdd940e9435b906d9822ed5df4289da044e4"
+  },
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "Q:\\src\\primer-cmp\\base\\projects\\_sympy_venv\\Scripts\\python.exe",
+  "pytest_arguments": [
+    "-m",
+    "not slow and not tooslow",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "-m",
+    "slow or not slow",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\ode\\tests\\test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\solvers\\tests\\test_solvers.py::test_issue_4671_4463_4467",
+    "Q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\simplify\\tests\\test_trigsimp.py::test_trigsimp1"
+  ],
+  "pytest_exit_code": 0,
+  "pytest_outcomes": [
+    {
+      "nodeid": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients",
+      "outcome": "passed"
+    },
+    {
+      "nodeid": "sympy/solvers/tests/test_solvers.py::test_issue_4671_4463_4467",
+      "outcome": "passed"
+    },
+    {
+      "nodeid": "sympy/simplify/tests/test_trigsimp.py::test_trigsimp1",
+      "outcome": "passed"
+    }
+  ],
+  "covered_lines": [
+    [
+      "ode",
+      471
+    ],
+    [
+      "ode",
+      473
+    ],
+    [
+      "solve",
+      1582
+    ],
+    [
+      "trig",
+      1252
+    ]
+  ],
+  "events": [
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sinh(x)",
+        "type": "sympy.functions.elementary.hyperbolic.sinh",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "cosh(x)",
+        "type": "sympy.functions.elementary.hyperbolic.cosh",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a0",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sinh(x)",
+        "type": "sympy.functions.elementary.hyperbolic.sinh",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a1",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sinh(3*x)",
+        "type": "sympy.functions.elementary.hyperbolic.sinh",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sinh(3*x)",
+        "type": "sympy.functions.elementary.hyperbolic.sinh",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-40*_a0",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "cosh(3*x)",
+        "type": "sympy.functions.elementary.hyperbolic.cosh",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-40*_a1",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "exp(x)",
+        "type": "sympy.functions.elementary.exponential.exp",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sinh(x)",
+        "type": "sympy.functions.elementary.hyperbolic.sinh",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "exp(x)",
+        "type": "sympy.functions.elementary.exponential.exp",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a0",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "cosh(x)",
+        "type": "sympy.functions.elementary.hyperbolic.cosh",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a1",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sinh(x)",
+        "type": "sympy.functions.elementary.hyperbolic.sinh",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a2",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x*sin(x - 2)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sin(x - 2)",
+        "type": "sympy.functions.elementary.trigonometric.sin",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-2*_a3",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "cos(x - 2)",
+        "type": "sympy.functions.elementary.trigonometric.cos",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a0",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "cos(x - 2)",
+        "type": "sympy.functions.elementary.trigonometric.cos",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a1",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "2*_a0",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sin(x - 2)",
+        "type": "sympy.functions.elementary.trigonometric.sin",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a2",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-2*_a3",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x*sin(x - 2)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-4*_a1",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x*cos(x - 2)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "4*_a2",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x**4*sin(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sin(x - 1)",
+        "type": "sympy.functions.elementary.trigonometric.sin",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-2*_a0",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sin(x - 1)",
+        "type": "sympy.functions.elementary.trigonometric.sin",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a3",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-2*_a0",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "cos(x - 1)",
+        "type": "sympy.functions.elementary.trigonometric.cos",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a5",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "cos(x - 1)",
+        "type": "sympy.functions.elementary.trigonometric.cos",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a8",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "2*_a5",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x**4*sin(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-10*_a1",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x**3*sin(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-8*_a9",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x**2*sin(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-6*_a4",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x*sin(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-4*_a5",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x*cos(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "4*_a3",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x*sin(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "6*_a2",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-4*_a5",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x*cos(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "6*_a4",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "4*_a3",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x**2*cos(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "6*_a2",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x**3*cos(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "8*_a6",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x**4*cos(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "10*_a7",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x**2*sin(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "12*_a6",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-6*_a4",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x**2*cos(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "12*_a9",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "6*_a2",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x**3*cos(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "20*_a1",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "8*_a6",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x**3*sin(x - 1)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "20*_a7",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-8*_a9",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "exp(x - 1)",
+        "type": "sympy.functions.elementary.exponential.exp",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "exp(x - 1)",
+        "type": "sympy.functions.elementary.exponential.exp",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a0",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "1",
+        "type": "sympy.core.numbers.One",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sin(x - 2)",
+        "type": "sympy.functions.elementary.trigonometric.sin",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sin(x - 2)",
+        "type": "sympy.functions.elementary.trigonometric.sin",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-2*_a1",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "cos(x - 2)",
+        "type": "sympy.functions.elementary.trigonometric.cos",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a2",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "1",
+        "type": "sympy.core.numbers.One",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "_a0",
+        "type": "sympy.core.symbol.Dummy",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "exp(I*x)",
+        "type": "sympy.functions.elementary.exponential.exp",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x",
+        "type": "sympy.core.symbol.Symbol",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-2",
+        "type": "sympy.core.numbers.Integer",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "x",
+        "type": "sympy.core.symbol.Symbol",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a1",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-2",
+        "type": "sympy.core.numbers.Integer",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "exp(I*x)",
+        "type": "sympy.functions.elementary.exponential.exp",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-8*_a0*I",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "1",
+        "type": "sympy.core.numbers.One",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "_a2",
+        "type": "sympy.core.symbol.Dummy",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "None",
+        "type": "builtins.NoneType",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "1",
+        "type": "sympy.core.numbers.One",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-alpha",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "1",
+        "type": "sympy.core.numbers.One",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "_a0/(C*L)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-alpha",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "exp(I*omega*t)",
+        "type": "sympy.functions.elementary.exponential.exp",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "_a0",
+        "type": "sympy.core.symbol.Dummy",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "exp(I*omega*t)",
+        "type": "sympy.functions.elementary.exponential.exp",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-E_0",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "_a0",
+        "type": "sympy.core.symbol.Dummy",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "exp(I*omega*t)",
+        "type": "sympy.functions.elementary.exponential.exp",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-_a0*C*L*omega**2",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "_a0 - E_0",
+        "type": "sympy.core.add.Add",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "exp(I*omega*t)",
+        "type": "sympy.functions.elementary.exponential.exp",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "_a0*I*C*R*omega",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-_a0*C*L*omega**2 + _a0 - E_0",
+        "type": "sympy.core.add.Add",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sin(x)",
+        "type": "sympy.functions.elementary.trigonometric.sin",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 473,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "cos(x)",
+        "type": "sympy.functions.elementary.trigonometric.cos",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "-2*_a0",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "0",
+        "type": "builtins.int",
+        "is_basic": false,
+        "is_expr": false,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/ode/tests/test_single.py::test_nth_linear_constant_coeff_undetermined_coefficients (call)",
+      "line": 471,
+      "source": "ode",
+      "separated_type": "dict",
+      "key": {
+        "value": "sin(x)",
+        "type": "sympy.functions.elementary.trigonometric.sin",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "coefficient": {
+        "value": "2*_a1",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "prior": {
+        "value": "-1",
+        "type": "sympy.core.numbers.NegativeOne",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/tests/test_solvers.py::test_issue_4671_4463_4467 (call)",
+      "line": 1582,
+      "source": "solve",
+      "numerator": {
+        "value": "sin(a*x)",
+        "type": "sympy.functions.elementary.trigonometric.sin",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "denominator": {
+        "value": "cos(a*x)",
+        "type": "sympy.functions.elementary.trigonometric.cos",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/solvers/tests/test_solvers.py::test_issue_4671_4463_4467 (call)",
+      "line": 1582,
+      "source": "solve",
+      "numerator": {
+        "value": "sin(a*x)",
+        "type": "sympy.functions.elementary.trigonometric.sin",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "denominator": {
+        "value": "cos(a*x)",
+        "type": "sympy.functions.elementary.trigonometric.cos",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      }
+    },
+    {
+      "test": "sympy/simplify/tests/test_trigsimp.py::test_trigsimp1 (call)",
+      "line": 1252,
+      "source": "trig",
+      "value": {
+        "value": "(3*cos(x) + 7)/2",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "has_as_coeff_mul": true,
+      "is_mul": true,
+      "leading_arg": {
+        "value": "1/2",
+        "type": "sympy.core.numbers.Half",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "changed": true
+    },
+    {
+      "test": "sympy/simplify/tests/test_trigsimp.py::test_trigsimp1 (call)",
+      "line": 1252,
+      "source": "trig",
+      "value": {
+        "value": "2*sin(x)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "has_as_coeff_mul": true,
+      "is_mul": true,
+      "leading_arg": {
+        "value": "2",
+        "type": "sympy.core.numbers.Integer",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "changed": true
+    },
+    {
+      "test": "sympy/simplify/tests/test_trigsimp.py::test_trigsimp1 (call)",
+      "line": 1252,
+      "source": "trig",
+      "value": {
+        "value": "2*sin(x)*cos(y)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "has_as_coeff_mul": true,
+      "is_mul": true,
+      "leading_arg": {
+        "value": "2",
+        "type": "sympy.core.numbers.Integer",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "changed": true
+    },
+    {
+      "test": "sympy/simplify/tests/test_trigsimp.py::test_trigsimp1 (call)",
+      "line": 1252,
+      "source": "trig",
+      "value": {
+        "value": "2*sin(y)*cos(x)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "has_as_coeff_mul": true,
+      "is_mul": true,
+      "leading_arg": {
+        "value": "2",
+        "type": "sympy.core.numbers.Integer",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "changed": true
+    },
+    {
+      "test": "sympy/simplify/tests/test_trigsimp.py::test_trigsimp1 (call)",
+      "line": 1252,
+      "source": "trig",
+      "value": {
+        "value": "2*cos(x)*cos(y)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "has_as_coeff_mul": true,
+      "is_mul": true,
+      "leading_arg": {
+        "value": "2",
+        "type": "sympy.core.numbers.Integer",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "changed": true
+    },
+    {
+      "test": "sympy/simplify/tests/test_trigsimp.py::test_trigsimp1 (call)",
+      "line": 1252,
+      "source": "trig",
+      "value": {
+        "value": "-2*sin(x)*sin(y)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "has_as_coeff_mul": true,
+      "is_mul": true,
+      "leading_arg": {
+        "value": "-2",
+        "type": "sympy.core.numbers.Integer",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "changed": true
+    },
+    {
+      "test": "sympy/simplify/tests/test_trigsimp.py::test_trigsimp1 (call)",
+      "line": 1252,
+      "source": "trig",
+      "value": {
+        "value": "2*sinh(x)*cosh(y)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "has_as_coeff_mul": true,
+      "is_mul": true,
+      "leading_arg": {
+        "value": "2",
+        "type": "sympy.core.numbers.Integer",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "changed": true
+    },
+    {
+      "test": "sympy/simplify/tests/test_trigsimp.py::test_trigsimp1 (call)",
+      "line": 1252,
+      "source": "trig",
+      "value": {
+        "value": "2*sinh(y)*cosh(x)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "has_as_coeff_mul": true,
+      "is_mul": true,
+      "leading_arg": {
+        "value": "2",
+        "type": "sympy.core.numbers.Integer",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "changed": true
+    },
+    {
+      "test": "sympy/simplify/tests/test_trigsimp.py::test_trigsimp1 (call)",
+      "line": 1252,
+      "source": "trig",
+      "value": {
+        "value": "2*cosh(x)*cosh(y)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "has_as_coeff_mul": true,
+      "is_mul": true,
+      "leading_arg": {
+        "value": "2",
+        "type": "sympy.core.numbers.Integer",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "changed": true
+    },
+    {
+      "test": "sympy/simplify/tests/test_trigsimp.py::test_trigsimp1 (call)",
+      "line": 1252,
+      "source": "trig",
+      "value": {
+        "value": "2*sinh(x)*sinh(y)",
+        "type": "sympy.core.mul.Mul",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "has_as_coeff_mul": true,
+      "is_mul": true,
+      "leading_arg": {
+        "value": "2",
+        "type": "sympy.core.numbers.Integer",
+        "is_basic": true,
+        "is_expr": true,
+        "is_list": false
+      },
+      "changed": true
+    }
+  ],
+  "limitations": [
+    "Original tests ran with a synthetic version module because generated metadata is missing.",
+    "Lines absent from covered_lines were not reached by these selected tests.",
+    "Selected tests do not establish behavior for arbitrary custom expression subclasses."
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "static": [
+    {
+      "id": 82,
+      "range": {
+        "start": {
+          "line": 1081,
+          "character": 19
+        },
+        "end": {
+          "line": 1081,
+          "character": 24
+        }
+      },
+      "old": "Cannot access attribute \"_mode\" for class \"str*\"\n  Attribute \"_mode\" is unknown",
+      "new": null,
+      "counts": {
+        "a28cce407": 1,
+        "a437ed124": 1,
+        "b059e5b85": 0,
+        "2981f9f1c": 0
+      }
+    },
+    {
+      "id": 83,
+      "range": {
+        "start": {
+          "line": 1081,
+          "character": 19
+        },
+        "end": {
+          "line": 1081,
+          "character": 24
+        }
+      },
+      "old": "Cannot access attribute \"_mode\" for class \"SplitResult*\"\n  Attribute \"_mode\" is unknown",
+      "new": null,
+      "counts": {
+        "a28cce407": 1,
+        "a437ed124": 1,
+        "b059e5b85": 0,
+        "2981f9f1c": 0
+      }
+    },
+    {
+      "id": 84,
+      "range": {
+        "start": {
+          "line": 1082,
+          "character": 23
+        },
+        "end": {
+          "line": 1082,
+          "character": 26
+        }
+      },
+      "old": "Type \"str* | SplitResult* | URL* | UndefinedType*\" is not assignable to return type \"URL\"\n  Type \"str* | SplitResult* | URL* | UndefinedType*\" is not assignable to type \"URL\"\n    \"SplitResult*\" is not assignable to \"URL\"",
+      "new": "Type \"URL* | UndefinedType*\" is not assignable to return type \"URL\"\n  Type \"URL* | UndefinedType*\" is not assignable to type \"URL\"\n    \"UndefinedType*\" is not assignable to \"URL\"",
+      "counts": {
+        "a28cce407": 1,
+        "a437ed124": 1,
+        "b059e5b85": 1,
+        "2981f9f1c": 1
+      }
+    },
+    {
+      "id": 85,
+      "range": {
+        "start": {
+          "line": 1083,
+          "character": 30
+        },
+        "end": {
+          "line": 1083,
+          "character": 33
+        }
+      },
+      "old": "Argument of type \"str* | SplitResult* | URL* | UndefinedType*\" cannot be assigned to parameter \"url\" of type \"URL\" in function \"_moved_url\"\n  Type \"str* | SplitResult* | URL* | UndefinedType*\" is not assignable to type \"URL\"\n    \"SplitResult*\" is not assignable to \"URL\"",
+      "new": "Argument of type \"URL* | UndefinedType*\" cannot be assigned to parameter \"url\" of type \"URL\" in function \"_moved_url\"\n  Type \"URL* | UndefinedType*\" is not assignable to type \"URL\"\n    \"UndefinedType*\" is not assignable to \"URL\"",
+      "counts": {
+        "a28cce407": 1,
+        "a437ed124": 1,
+        "b059e5b85": 1,
+        "2981f9f1c": 1
+      }
+    },
+    {
+      "id": 86,
+      "range": {
+        "start": {
+          "line": 1083,
+          "character": 39
+        },
+        "end": {
+          "line": 1083,
+          "character": 46
+        }
+      },
+      "old": "Cannot access attribute \"_scheme\" for class \"str*\"\n  Attribute \"_scheme\" is unknown",
+      "new": null,
+      "counts": {
+        "a28cce407": 1,
+        "a437ed124": 1,
+        "b059e5b85": 0,
+        "2981f9f1c": 0
+      }
+    },
+    {
+      "id": 87,
+      "range": {
+        "start": {
+          "line": 1083,
+          "character": 39
+        },
+        "end": {
+          "line": 1083,
+          "character": 46
+        }
+      },
+      "old": "Cannot access attribute \"_scheme\" for class \"SplitResult*\"\n  Attribute \"_scheme\" is unknown",
+      "new": null,
+      "counts": {
+        "a28cce407": 1,
+        "a437ed124": 1,
+        "b059e5b85": 0,
+        "2981f9f1c": 0
+      }
+    }
+  ],
+  "source_equivalent_pre_parent": {
+    "snapshot": "a437ed124",
+    "parent": "e80c920278f15973001d1a33414b0a7cafdc5ed2",
+    "changed_files": [
+      "build/azuredevops/azure-pipelines-release.yml",
+      "build/azuredevops/azure-pipelines.yml"
+    ],
+    "qualification": "The immediate parent was not independently built; the tested predecessor differs only in Azure pipeline files."
+  },
+  "probe_results": {
+    "a28cce407": {
+      "TRUE_TYPE": [
+        "Type of \"value\" is \"str | SplitResult | URL | UndefinedType\""
+      ],
+      "TRUE_ATTRIBUTE": [
+        "Cannot access attribute \"_scheme\" for class \"str\"\n  Attribute \"_scheme\" is unknown",
+        "Cannot access attribute \"_scheme\" for class \"SplitResult\"\n  Attribute \"_scheme\" is unknown",
+        "Cannot access attribute \"_scheme\" for class \"UndefinedType\"\n  Attribute \"_scheme\" is unknown"
+      ],
+      "FALSE_TYPE": [
+        "Type of \"value\" is \"str | SplitResult | URL | UndefinedType\""
+      ],
+      "BAD_STRING_CLASS": [
+        "Argument of type \"type[StringSubclass]\" cannot be assigned to parameter \"cls\" of type \"type[Self@URL]\" in function \"__new__\"\n  \"StringSubclass\" is not assignable to \"URL\""
+      ],
+      "BAD_ENUM_CLASS": [
+        "Argument of type \"type[UndefinedType]\" cannot be assigned to parameter \"cls\" of type \"type[Self@URL]\" in function \"__new__\"\n  \"UndefinedType\" is not assignable to \"URL\""
+      ]
+    },
+    "a437ed124": {
+      "TRUE_TYPE": [
+        "Type of \"value\" is \"str | SplitResult | URL | UndefinedType\""
+      ],
+      "TRUE_ATTRIBUTE": [
+        "Cannot access attribute \"_scheme\" for class \"str\"\n  Attribute \"_scheme\" is unknown",
+        "Cannot access attribute \"_scheme\" for class \"SplitResult\"\n  Attribute \"_scheme\" is unknown",
+        "Cannot access attribute \"_scheme\" for class \"UndefinedType\"\n  Attribute \"_scheme\" is unknown"
+      ],
+      "FALSE_TYPE": [
+        "Type of \"value\" is \"str | SplitResult | URL | UndefinedType\""
+      ],
+      "BAD_STRING_CLASS": [
+        "Argument of type \"type[StringSubclass]\" cannot be assigned to parameter \"cls\" of type \"type[Self@URL]\" in function \"__new__\"\n  \"StringSubclass\" is not assignable to \"URL\""
+      ],
+      "BAD_ENUM_CLASS": [
+        "Argument of type \"type[UndefinedType]\" cannot be assigned to parameter \"cls\" of type \"type[Self@URL]\" in function \"__new__\"\n  \"UndefinedType\" is not assignable to \"URL\""
+      ]
+    },
+    "b059e5b85": {
+      "TRUE_TYPE": [
+        "Type of \"value\" is \"URL | UndefinedType\""
+      ],
+      "TRUE_ATTRIBUTE": [
+        "Cannot access attribute \"_scheme\" for class \"UndefinedType\"\n  Attribute \"_scheme\" is unknown"
+      ],
+      "FALSE_TYPE": [
+        "Type of \"value\" is \"str | SplitResult | URL | UndefinedType\""
+      ],
+      "BAD_STRING_CLASS": [
+        "Argument of type \"type[StringSubclass]\" cannot be assigned to parameter \"cls\" of type \"type[Self@URL]\" in function \"__new__\"\n  \"StringSubclass\" is not assignable to \"URL\""
+      ],
+      "BAD_ENUM_CLASS": [
+        "Argument of type \"type[UndefinedType]\" cannot be assigned to parameter \"cls\" of type \"type[Self@URL]\" in function \"__new__\"\n  \"UndefinedType\" is not assignable to \"URL\""
+      ]
+    },
+    "2981f9f1c": {
+      "TRUE_TYPE": [
+        "Type of \"value\" is \"URL | UndefinedType\""
+      ],
+      "TRUE_ATTRIBUTE": [
+        "Cannot access attribute \"_scheme\" for class \"UndefinedType\"\n  Attribute \"_scheme\" is unknown"
+      ],
+      "FALSE_TYPE": [
+        "Type of \"value\" is \"str | SplitResult | URL | UndefinedType\""
+      ],
+      "BAD_STRING_CLASS": [
+        "Argument of type \"type[StringSubclass]\" cannot be assigned to parameter \"cls\" of type \"type[Self@URL]\" in function \"__new__\"\n  \"StringSubclass\" is not assignable to \"URL\""
+      ],
+      "BAD_ENUM_CLASS": [
+        "Argument of type \"type[UndefinedType]\" cannot be assigned to parameter \"cls\" of type \"type[Self@URL]\" in function \"__new__\"\n  \"UndefinedType\" is not assignable to \"URL\""
+      ]
+    }
+  },
+  "original_tests": [
+    "tests\\test_url_mode.py::test_change_mode_through_constructor",
+    "tests\\test_url_mode.py::test_same_mode_returns_same_object",
+    "tests\\test_url_mode.py::test_str_subclass",
+    "tests\\test_url_mode.py::test_encoded",
+    "tests\\test_url.py::test_split_result_non_decoded",
+    "tests\\test_url.py::test_split_result_encoded"
+  ],
+  "traced_test_exit_code": 0,
+  "branch_witnesses": [
+    {
+      "value_type": "yarl.URL",
+      "cls": "yarl.URL",
+      "same_type": true
+    },
+    {
+      "value_type": "yarl.URL",
+      "cls": "yarl.URL",
+      "same_type": true
+    },
+    {
+      "value_type": "yarl.URL",
+      "cls": "yarl.URL",
+      "same_type": true
+    },
+    {
+      "value_type": "yarl.URL",
+      "cls": "yarl.URL",
+      "same_type": true
+    }
+  ],
+  "invalid_class_controls": {
+    "string_subclass": "AttributeError: 'StringSubclass' object has no attribute '_mode'",
+    "undefined_enum": "AttributeError: 'UndefinedType' object has no attribute '_mode'"
+  },
+  "subclass_error": "TypeError: Inheriting a class <class '__main__.Derived'> from URL is forbidden",
+  "limitations": [
+    "Six targeted original tests also passed uninstrumented; the trace observes the real constructor body.",
+    "The remaining UndefinedType diagnostic is not removed and is not adjudicated as a changed record.",
+    "Direct __new__ calls with unrelated cls are rejected by all four analyzers and fail at runtime; they are outside the declared class contract.",
+    "URL forbids subclassing at runtime.",
+    "All exact identities match four single-file snapshots; the immediate parent is source-equivalent but not independently built."
+  ]
+}

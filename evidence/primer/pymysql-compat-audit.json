@@ -1,0 +1,67 @@
+{
+  "expected_removal_ids": [
+    1132
+  ],
+  "compatibility_regression_ids": [
+    1165
+  ],
+  "identities": {
+    "1132": {
+      "proj": "dd-trace-py",
+      "file": "tests/appsec/integrations/fixtures/patch_sanitizers.py",
+      "line": 48,
+      "col": 34,
+      "attr": "1d83ed0d0",
+      "kind": "removed",
+      "old": "Type \"Any | ((s: AnyStr@escape_string) -> AnyStr@escape_string)\" is not assignable to declared type \"(...) -> str\"\n  Type \"Any | ((s: AnyStr@escape_string) -> AnyStr@escape_string)\" is not assignable to type \"(...) -> str\"\n    Type \"(s: AnyStr@escape_string) -> AnyStr@escape_string\" is not assignable to type \"(...) -> str\"\n      Function return type \"AnyStr@escape_string\" is incompatible with type \"str\"\n        Type \"str* | bytes*\" is not assignable to type \"str\"\n          \"bytes*\" is not assignable to \"str\"",
+      "new": null
+    },
+    "1165": {
+      "proj": "dd-trace-py",
+      "file": "tests/appsec/integrations/fixtures/patch_sanitizers.py",
+      "line": 48,
+      "col": 90,
+      "attr": "1d83ed0d0",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"escape_string\" for class \"Connection[Cursor]\"\n  Attribute \"escape_string\" is unknown"
+    }
+  },
+  "first_line_added": 1,
+  "first_line_removed": 1,
+  "fixture_revision": "801d754449da50dba8a592c56d984a85b4255572",
+  "versions": [
+    "a28cce407",
+    "fe14a8e05",
+    "1d83ed0d0",
+    "2981f9f1c"
+  ],
+  "pymysql_runtime_source_hashes_sha256": {
+    "1.2.0": "649bb1e0c3e3e797b2b6cd4aa35b2084edd75c4b2f6c5b1900ae696285b9acce",
+    "1.2.1": "1d9656cba4e166ae69fc3249267638d573510bf77009f3d666a9d49a226bc14b"
+  },
+  "installer": {
+    "python": "3.14.3",
+    "pip": "25.3",
+    "exit_codes": [
+      0,
+      0
+    ],
+    "evidence": "Session tool-call history, with both commands and exit codes recorded."
+  },
+  "installation_commands": [
+    "python -m pip install --quiet --disable-pip-version-check --no-deps --target 'C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pymysql_120' 'PyMySQL==1.2.0'",
+    "python -m pip install --quiet --disable-pip-version-check --no-deps --target 'C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\pymysql_121' 'PyMySQL==1.2.1'"
+  ],
+  "replay": "pymysql-compat-replay.json",
+  "installed_probe_replay": "pymysql-compat-installed-replay.json",
+  "probe": "pymysql_compat_probe.py",
+  "runtime_script": "pymysql_compat_runtime.py",
+  "limitations": [
+    "The pinned dd-trace-py primer environment has no PyMySQL; two versions were installed in session-only targets for separate controls.",
+    "The extracted original function used actual deferred Connection objects but replaced get_pymysql_connection; no database, full dd-trace import, or original integration test ran.",
+    "The new warning follows the updated static stub and may be valid for different subclasses or mutated objects; this is a compatibility false positive for the tested stock versions and string fixture.",
+    "The removed AnyStr mismatch was false for the selected string inputs, but the new fallback does not establish a general callable signature and can lose checking.",
+    "PyMySQL 1.2.0 really has the public method, whereas 1.2.1 really does not; the latter's private method makes the fallback unreachable in the tested connection."
+  ]
+}

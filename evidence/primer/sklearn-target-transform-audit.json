@@ -1,0 +1,717 @@
+{
+  "records": [
+    {
+      "id": 714,
+      "proj": "scikit-learn",
+      "file": "sklearn/compose/_target.py",
+      "line": 282,
+      "col": 20,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"ndim\" for class \"str\"\n  Attribute \"ndim\" is unknown",
+      "category": "unverified",
+      "reason": "scikit-learn target transformer ndim/shape/squeeze: validated-array intent and custom transformers reviewed; correctness not established for each call path",
+      "attribution": "exact"
+    },
+    {
+      "id": 715,
+      "proj": "scikit-learn",
+      "file": "sklearn/compose/_target.py",
+      "line": 282,
+      "col": 20,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"ndim\" for class \"tuple[str, str]\"\n  Attribute \"ndim\" is unknown",
+      "category": "unverified",
+      "reason": "scikit-learn target transformer ndim/shape/squeeze: validated-array intent and custom transformers reviewed; correctness not established for each call path",
+      "attribution": "exact"
+    },
+    {
+      "id": 716,
+      "proj": "scikit-learn",
+      "file": "sklearn/compose/_target.py",
+      "line": 282,
+      "col": 20,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"ndim\" for class \"tuple[Unknown, Unknown | Any]\"\n  Attribute \"ndim\" is unknown",
+      "category": "unverified",
+      "reason": "scikit-learn target transformer ndim/shape/squeeze: validated-array intent and custom transformers reviewed; correctness not established for each call path",
+      "attribution": "exact"
+    },
+    {
+      "id": 717,
+      "proj": "scikit-learn",
+      "file": "sklearn/compose/_target.py",
+      "line": 282,
+      "col": 42,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"shape\" for class \"str\"\n  Attribute \"shape\" is unknown",
+      "category": "unverified",
+      "reason": "scikit-learn target transformer ndim/shape/squeeze: validated-array intent and custom transformers reviewed; correctness not established for each call path",
+      "attribution": "exact"
+    },
+    {
+      "id": 718,
+      "proj": "scikit-learn",
+      "file": "sklearn/compose/_target.py",
+      "line": 282,
+      "col": 42,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"shape\" for class \"tuple[str, str]\"\n  Attribute \"shape\" is unknown",
+      "category": "unverified",
+      "reason": "scikit-learn target transformer ndim/shape/squeeze: validated-array intent and custom transformers reviewed; correctness not established for each call path",
+      "attribution": "exact"
+    },
+    {
+      "id": 719,
+      "proj": "scikit-learn",
+      "file": "sklearn/compose/_target.py",
+      "line": 282,
+      "col": 42,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"shape\" for class \"tuple[Unknown, Unknown | Any]\"\n  Attribute \"shape\" is unknown",
+      "category": "unverified",
+      "reason": "scikit-learn target transformer ndim/shape/squeeze: validated-array intent and custom transformers reviewed; correctness not established for each call path",
+      "attribution": "exact"
+    },
+    {
+      "id": 720,
+      "proj": "scikit-learn",
+      "file": "sklearn/compose/_target.py",
+      "line": 283,
+      "col": 31,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"squeeze\" for class \"str\"\n  Attribute \"squeeze\" is unknown",
+      "category": "unverified",
+      "reason": "selected transformer calls return ndarrays, but the shared product method can receive custom shaped str/tuple subclasses that fail at squeeze; generic static verdict unresolved (sklearn-squeeze-audit.json)",
+      "attribution": "exact",
+      "runtime_and_replay_evidence": {
+        "selected_events": [
+          {
+            "file": "sklearn/compose/_target.py",
+            "line": 283,
+            "type": "ndarray",
+            "shape": [
+              100,
+              1
+            ]
+          },
+          {
+            "file": "sklearn/compose/_target.py",
+            "line": 283,
+            "type": "ndarray",
+            "shape": [
+              100,
+              1
+            ]
+          },
+          {
+            "file": "sklearn/compose/_target.py",
+            "line": 283,
+            "type": "ndarray",
+            "shape": [
+              100,
+              1
+            ]
+          }
+        ],
+        "performance_pairing_ambiguous": true,
+        "audit": "sklearn-squeeze-audit.json"
+      }
+    },
+    {
+      "id": 721,
+      "proj": "scikit-learn",
+      "file": "sklearn/compose/_target.py",
+      "line": 283,
+      "col": 31,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"squeeze\" for class \"tuple[str, str]\"\n  Attribute \"squeeze\" is unknown",
+      "category": "unverified",
+      "reason": "selected transformer calls return ndarrays, but the shared product method can receive custom shaped str/tuple subclasses that fail at squeeze; generic static verdict unresolved (sklearn-squeeze-audit.json)",
+      "attribution": "exact",
+      "runtime_and_replay_evidence": {
+        "selected_events": [
+          {
+            "file": "sklearn/compose/_target.py",
+            "line": 283,
+            "type": "ndarray",
+            "shape": [
+              100,
+              1
+            ]
+          },
+          {
+            "file": "sklearn/compose/_target.py",
+            "line": 283,
+            "type": "ndarray",
+            "shape": [
+              100,
+              1
+            ]
+          },
+          {
+            "file": "sklearn/compose/_target.py",
+            "line": 283,
+            "type": "ndarray",
+            "shape": [
+              100,
+              1
+            ]
+          }
+        ],
+        "performance_pairing_ambiguous": true,
+        "audit": "sklearn-squeeze-audit.json"
+      }
+    },
+    {
+      "id": 722,
+      "proj": "scikit-learn",
+      "file": "sklearn/compose/_target.py",
+      "line": 283,
+      "col": 31,
+      "attr": "b57fefae2",
+      "kind": "added",
+      "old": null,
+      "new": "Cannot access attribute \"squeeze\" for class \"tuple[Unknown, Unknown | Any]\"\n  Attribute \"squeeze\" is unknown",
+      "category": "unverified",
+      "reason": "selected transformer calls return ndarrays, but the shared product method can receive custom shaped str/tuple subclasses that fail at squeeze; generic static verdict unresolved (sklearn-squeeze-audit.json)",
+      "attribution": "exact",
+      "runtime_and_replay_evidence": {
+        "selected_events": [
+          {
+            "file": "sklearn/compose/_target.py",
+            "line": 283,
+            "type": "ndarray",
+            "shape": [
+              100,
+              1
+            ]
+          },
+          {
+            "file": "sklearn/compose/_target.py",
+            "line": 283,
+            "type": "ndarray",
+            "shape": [
+              100,
+              1
+            ]
+          },
+          {
+            "file": "sklearn/compose/_target.py",
+            "line": 283,
+            "type": "ndarray",
+            "shape": [
+              100,
+              1
+            ]
+          }
+        ],
+        "performance_pairing_ambiguous": true,
+        "audit": "sklearn-squeeze-audit.json"
+      }
+    }
+  ],
+  "source_sha256": {
+    "sklearn\\compose\\_target.py": "24bf06fded55c58fa8c8f09b718b62e39bdcaaa589bccd76e8d6cb8ba83b5715",
+    "sklearn\\preprocessing\\_function_transformer.py": "3c112fd48ea78f6214e96d6fb0bfd0ffda8e730e07992584e3d33908c602bafc",
+    "sklearn\\compose\\tests\\test_target.py": "d753772ec9bfac2f58d8bad20e9a59271657c169ac4206f247bf3040e5d63de3"
+  },
+  "full_project": {
+    "a28cce407": {
+      "sha256": "c9ecd3aad01b2f920df4c9597ed8286e8fb00241cc0db90d276bc6ca4c8d184e",
+      "matched": []
+    },
+    "bd343ad2a": {
+      "sha256": "8085528b7da7dc0c971f9cae6e35c6d111e4a4ad930668c0ae4cfb47ebe2f0be",
+      "matched": []
+    },
+    "b57fefae2": {
+      "sha256": "04cd8e22b00167663db6e9c6547ce4e6e4000c0a3461cbf7a8fc8fa8e4eaa480",
+      "matched": [
+        {
+          "id": 714,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 19
+            },
+            "end": {
+              "line": 281,
+              "character": 23
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 715,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 19
+            },
+            "end": {
+              "line": 281,
+              "character": 23
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 716,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 19
+            },
+            "end": {
+              "line": 281,
+              "character": 23
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 717,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 41
+            },
+            "end": {
+              "line": 281,
+              "character": 46
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 718,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 41
+            },
+            "end": {
+              "line": 281,
+              "character": 46
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 719,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 41
+            },
+            "end": {
+              "line": 281,
+              "character": 46
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 720,
+          "range": {
+            "start": {
+              "line": 282,
+              "character": 30
+            },
+            "end": {
+              "line": 282,
+              "character": 37
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 721,
+          "range": {
+            "start": {
+              "line": 282,
+              "character": 30
+            },
+            "end": {
+              "line": 282,
+              "character": 37
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 722,
+          "range": {
+            "start": {
+              "line": 282,
+              "character": 30
+            },
+            "end": {
+              "line": 282,
+              "character": 37
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        }
+      ]
+    },
+    "2981f9f1c": {
+      "sha256": "fe8cd38e5256a86cd9fa9d422b34a50ac03c04e5adecb9e8bb143df958ba92fb",
+      "matched": [
+        {
+          "id": 714,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 19
+            },
+            "end": {
+              "line": 281,
+              "character": 23
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 715,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 19
+            },
+            "end": {
+              "line": 281,
+              "character": 23
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 716,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 19
+            },
+            "end": {
+              "line": 281,
+              "character": 23
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 717,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 41
+            },
+            "end": {
+              "line": 281,
+              "character": 46
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 718,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 41
+            },
+            "end": {
+              "line": 281,
+              "character": 46
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 719,
+          "range": {
+            "start": {
+              "line": 281,
+              "character": 41
+            },
+            "end": {
+              "line": 281,
+              "character": 46
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 720,
+          "range": {
+            "start": {
+              "line": 282,
+              "character": 30
+            },
+            "end": {
+              "line": 282,
+              "character": 37
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 721,
+          "range": {
+            "start": {
+              "line": 282,
+              "character": 30
+            },
+            "end": {
+              "line": 282,
+              "character": 37
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        },
+        {
+          "id": 722,
+          "range": {
+            "start": {
+              "line": 282,
+              "character": 30
+            },
+            "end": {
+              "line": 282,
+              "character": 37
+            }
+          },
+          "severity": "error",
+          "rule": "reportAttributeAccessIssue",
+          "same_range_and_rule_count": 3
+        }
+      ]
+    }
+  },
+  "selected_file": {
+    "bd343ad2a": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\bd343ad2a\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\bd343ad2a\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py"
+      ],
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 56,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.811
+      },
+      "stderr": "",
+      "exact_matches": {
+        "714": 0,
+        "715": 0,
+        "716": 0,
+        "717": 0,
+        "718": 0,
+        "719": 0,
+        "720": 0,
+        "721": 0,
+        "722": 0
+      }
+    },
+    "b57fefae2": {
+      "command": [
+        "C:\\Users\\rchiodo\\AppData\\Local\\Author Software\\nvm\\installs\\v24.22.2\\node.exe",
+        "-e",
+        "require(\"Q:\\\\src\\\\primer-cmp\\\\bis\\\\packages\\\\snap\\\\b57fefae2\\\\out\\\\packages\\\\pyright-internal\\\\src\\\\pyright.js\").main()",
+        "--",
+        "--outputjson",
+        "--typeshedpath",
+        "Q:\\src\\primer-cmp\\bis\\packages\\snap\\b57fefae2\\typeshed",
+        "--pythonpath",
+        "Q:\\src\\primer-cmp\\base\\projects\\_scikit-learn_venv\\Scripts\\python.exe",
+        "Q:\\src\\primer-cmp\\base\\projects\\scikit-learn\\sklearn\\compose\\_target.py"
+      ],
+      "exit_code": 1,
+      "summary": {
+        "filesAnalyzed": 1,
+        "errorCount": 65,
+        "warningCount": 0,
+        "informationCount": 0,
+        "timeInSec": 1.881
+      },
+      "stderr": "",
+      "exact_matches": {
+        "714": 1,
+        "715": 1,
+        "716": 1,
+        "717": 1,
+        "718": 1,
+        "719": 1,
+        "720": 1,
+        "721": 1,
+        "722": 1
+      }
+    }
+  },
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "original_test_functions": {
+      "test_transform_target_regressor_functions": [
+        {
+          "line": 282,
+          "type": "ndarray",
+          "shape": [
+            100,
+            1
+          ],
+          "ndim": 2
+        },
+        {
+          "line": 283,
+          "type": "ndarray",
+          "shape": [
+            100,
+            1
+          ],
+          "ndim": 2
+        }
+      ],
+      "test_transform_target_regressor_functions_multioutput": [
+        {
+          "line": 282,
+          "type": "ndarray",
+          "shape": [
+            100,
+            2
+          ],
+          "ndim": 2
+        }
+      ],
+      "test_transform_target_regressor_multi_to_single": [
+        {
+          "line": 282,
+          "type": "ndarray",
+          "shape": [
+            100,
+            1
+          ],
+          "ndim": 2
+        },
+        {
+          "line": 282,
+          "type": "ndarray",
+          "shape": [
+            100
+          ],
+          "ndim": 1
+        }
+      ],
+      "test_transform_target_regressor_1d_transformer_single_output": [
+        {
+          "line": 282,
+          "type": "ndarray",
+          "shape": [
+            100,
+            1
+          ],
+          "ndim": 2
+        },
+        {
+          "line": 283,
+          "type": "ndarray",
+          "shape": [
+            100,
+            1
+          ],
+          "ndim": 2
+        }
+      ],
+      "test_transform_target_regressor_1d_transformer_multioutput": [
+        {
+          "line": 282,
+          "type": "ndarray",
+          "shape": [
+            100,
+            2
+          ],
+          "ndim": 2
+        }
+      ]
+    },
+    "invalid_callback_controls": {
+      "string": {
+        "exception": "AttributeError",
+        "message": "'str' object has no attribute 'ndim'"
+      },
+      "tuple": {
+        "exception": "AttributeError",
+        "message": "'tuple' object has no attribute 'ndim'"
+      }
+    }
+  },
+  "limitations": [
+    "Target fit/predict, FunctionTransformer methods, and original test functions were source-extracted, with their decorators and inherited sklearn base classes removed.",
+    "The original Friedman dataset was replaced by deterministic positive numerical data; LinearRegression was replaced by a NumPy least-squares estimator.",
+    "Validation, cloning, metadata routing, output configuration, and a few small helpers were synthetic; no full sklearn import or pytest ran.",
+    "The string and tuple callback controls deliberately violate the documented requirement that the functions return arrays; their failure does not establish a valid-user regression.",
+    "The trace records line visits and runtime types for selected calls; it does not prove that every possible custom transformer has the same result."
+  ]
+}

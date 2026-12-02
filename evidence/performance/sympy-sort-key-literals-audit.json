@@ -1,0 +1,740 @@
+{
+  "records": [
+    {
+      "id": 1627,
+      "proj": "sympy",
+      "file": "sympy/core/numbers.py",
+      "line": 485,
+      "col": 9,
+      "attr": "e6d4bda98",
+      "kind": "changed",
+      "old": "Method \"sort_key\" overrides class \"Atom\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['Number']]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+      "new": "Method \"sort_key\" overrides class \"Atom\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['Number']]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1638,
+      "proj": "sympy",
+      "file": "sympy/core/numbers.py",
+      "line": 3545,
+      "col": 9,
+      "attr": "e6d4bda98",
+      "kind": "changed",
+      "old": "Method \"sort_key\" overrides class \"Number\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[()], NegativeInfinity]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[()], NegativeInfinity]\" is not assignable to \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[int, int, str]\" is not assignable to \"tuple[Literal[1], Literal[0], Literal['Number']]\"\n          Tuple entry 1 is incorrect type",
+      "new": "Method \"sort_key\" overrides class \"Number\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['NaN']], tuple[Literal[0], tuple[()]], tuple[()], NegativeInfinity]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['NaN']], tuple[Literal[0], tuple[()]], tuple[()], NegativeInfinity]\" is not assignable to \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['NaN']]\" is not assignable to \"tuple[Literal[1], Literal[0], Literal['Number']]\"\n          Tuple entry 3 is incorrect type",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 1659,
+      "proj": "sympy",
+      "file": "sympy/core/symbol.py",
+      "line": 538,
+      "col": 9,
+      "attr": "e6d4bda98",
+      "kind": "changed",
+      "old": "Method \"sort_key\" overrides class \"Symbol\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[int, tuple[str, Unbound]]\" is not assignable to \"tuple[int, tuple[str]]\"\n          Tuple entry 2 is incorrect type",
+      "new": "Method \"sort_key\" overrides class \"Symbol\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[int, tuple[str, Unbound]]\" is not assignable to \"tuple[Literal[1], tuple[str]]\"\n          Tuple entry 1 is incorrect type",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    },
+    {
+      "id": 2423,
+      "proj": "sympy",
+      "file": "sympy/printing/pycode.py",
+      "line": 472,
+      "col": 9,
+      "attr": "e6d4bda98",
+      "kind": "changed",
+      "old": "Method \"sort_key\" overrides class \"Dummy\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[int, int, str]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+      "new": "Method \"sort_key\" overrides class \"Dummy\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], Literal['']], tuple[Literal[0], tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], Literal['']], tuple[Literal[0], tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[Literal[0], tuple[()]]\" is not assignable to \"tuple[int, tuple[str, Unbound]]\"\n          Tuple entry 2 is incorrect type",
+      "category": "unverified",
+      "reason": "group sampled only",
+      "attribution": "exact"
+    }
+  ],
+  "commit": "e6d4bda989a07e384ed087ce73af5b6b4d69b64d",
+  "parent": "e55d934818a7b71dcbb5068198c721fe12319225",
+  "snapshots": {
+    "a28cce407": {
+      "full": {
+        "path": "Q:\\src\\primer-cmp\\full\\a28cce407\\sympy.json",
+        "sha256": "3b2a4497aac6a4161ab3ae18984a65555c680a5d1b372283fa113d646b4b8416",
+        "files_analyzed": 1568,
+        "file_diagnostic_counts": {
+          "sympy\\core\\numbers.py": 90,
+          "sympy\\printing\\pycode.py": 44,
+          "sympy\\core\\symbol.py": 13
+        },
+        "targets": {
+          "1627": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Atom\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['Number']]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 484,
+                  "character": 8
+                },
+                "end": {
+                  "line": 484,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1638": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Number\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[()], NegativeInfinity]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[()], NegativeInfinity]\" is not assignable to \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[int, int, str]\" is not assignable to \"tuple[Literal[1], Literal[0], Literal['Number']]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 3544,
+                  "character": 8
+                },
+                "end": {
+                  "line": 3544,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1659": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\symbol.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Symbol\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[int, tuple[str, Unbound]]\" is not assignable to \"tuple[int, tuple[str]]\"\n          Tuple entry 2 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 537,
+                  "character": 8
+                },
+                "end": {
+                  "line": 537,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "2423": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\pycode.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Dummy\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[int, int, str]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 471,
+                  "character": 8
+                },
+                "end": {
+                  "line": 471,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ]
+        }
+      },
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\a28cce407\\sympy.json",
+        "sha256": "847981bbbc0c7b707bf92055b0bfcb3b500efb3739f7c38d5ecd63fe6c6ead65",
+        "files_analyzed": 187,
+        "file_diagnostic_counts": {
+          "sympy\\core\\numbers.py": 90,
+          "sympy\\printing\\pycode.py": 44,
+          "sympy\\core\\symbol.py": 13
+        },
+        "targets": {
+          "1627": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Atom\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['Number']]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 484,
+                  "character": 8
+                },
+                "end": {
+                  "line": 484,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1638": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Number\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[()], NegativeInfinity]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[()], NegativeInfinity]\" is not assignable to \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[int, int, str]\" is not assignable to \"tuple[Literal[1], Literal[0], Literal['Number']]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 3544,
+                  "character": 8
+                },
+                "end": {
+                  "line": 3544,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1659": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\symbol.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Symbol\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[int, tuple[str, Unbound]]\" is not assignable to \"tuple[int, tuple[str]]\"\n          Tuple entry 2 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 537,
+                  "character": 8
+                },
+                "end": {
+                  "line": 537,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "2423": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\pycode.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Dummy\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[int, int, str]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 471,
+                  "character": 8
+                },
+                "end": {
+                  "line": 471,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ]
+        }
+      },
+      "full_sweep_file_multisets_match": {
+        "sympy\\core\\numbers.py": true,
+        "sympy\\printing\\pycode.py": true,
+        "sympy\\core\\symbol.py": true
+      }
+    },
+    "e55d93481": {
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\e55d93481\\sympy.json",
+        "sha256": "3c0de732cf01d90b14a0426f2760f4b302dbce7e4b5ebbdd18e431e0905f1506",
+        "files_analyzed": 187,
+        "file_diagnostic_counts": {
+          "sympy\\core\\numbers.py": 90,
+          "sympy\\printing\\pycode.py": 44,
+          "sympy\\core\\symbol.py": 13
+        },
+        "targets": {
+          "1627": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Atom\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['Number']]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 484,
+                  "character": 8
+                },
+                "end": {
+                  "line": 484,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1638": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Number\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[()], NegativeInfinity]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[()], NegativeInfinity]\" is not assignable to \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[int, int, str]\" is not assignable to \"tuple[Literal[1], Literal[0], Literal['Number']]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 3544,
+                  "character": 8
+                },
+                "end": {
+                  "line": 3544,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1659": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\symbol.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Symbol\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[int, tuple[str, Unbound]]\" is not assignable to \"tuple[int, tuple[str]]\"\n          Tuple entry 2 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 537,
+                  "character": 8
+                },
+                "end": {
+                  "line": 537,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "2423": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\pycode.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Dummy\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[int, int, str]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 471,
+                  "character": 8
+                },
+                "end": {
+                  "line": 471,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ]
+        }
+      }
+    },
+    "e6d4bda98": {
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\e6d4bda98\\sympy.json",
+        "sha256": "6be198a6bb9616a8b64440c405ee2e480b7bdddac4ab43dbe75cf637a810e432",
+        "files_analyzed": 187,
+        "file_diagnostic_counts": {
+          "sympy\\core\\numbers.py": 90,
+          "sympy\\printing\\pycode.py": 44,
+          "sympy\\core\\symbol.py": 13
+        },
+        "targets": {
+          "1627": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Atom\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['Number']]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 484,
+                  "character": 8
+                },
+                "end": {
+                  "line": 484,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1638": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Number\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['NaN']], tuple[Literal[0], tuple[()]], tuple[()], NegativeInfinity]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['NaN']], tuple[Literal[0], tuple[()]], tuple[()], NegativeInfinity]\" is not assignable to \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['NaN']]\" is not assignable to \"tuple[Literal[1], Literal[0], Literal['Number']]\"\n          Tuple entry 3 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 3544,
+                  "character": 8
+                },
+                "end": {
+                  "line": 3544,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1659": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\symbol.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Symbol\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[int, tuple[str, Unbound]]\" is not assignable to \"tuple[Literal[1], tuple[str]]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 537,
+                  "character": 8
+                },
+                "end": {
+                  "line": 537,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "2423": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\pycode.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Dummy\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], Literal['']], tuple[Literal[0], tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], Literal['']], tuple[Literal[0], tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[Literal[0], tuple[()]]\" is not assignable to \"tuple[int, tuple[str, Unbound]]\"\n          Tuple entry 2 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 471,
+                  "character": 8
+                },
+                "end": {
+                  "line": 471,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ]
+        }
+      }
+    },
+    "2981f9f1c": {
+      "full": {
+        "path": "Q:\\src\\primer-cmp\\full\\2981f9f1c\\sympy.json",
+        "sha256": "561d02019d0c7e45ad93b3a572a4f3437570c0cb9a63d52888a001c2d9e983c1",
+        "files_analyzed": 1568,
+        "file_diagnostic_counts": {
+          "sympy\\core\\numbers.py": 86,
+          "sympy\\printing\\pycode.py": 44,
+          "sympy\\core\\symbol.py": 13
+        },
+        "targets": {
+          "1627": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Atom\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['Number']]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 484,
+                  "character": 8
+                },
+                "end": {
+                  "line": 484,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1638": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Number\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['NaN']], tuple[Literal[0], tuple[()]], tuple[()], NegativeInfinity]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['NaN']], tuple[Literal[0], tuple[()]], tuple[()], NegativeInfinity]\" is not assignable to \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['NaN']]\" is not assignable to \"tuple[Literal[1], Literal[0], Literal['Number']]\"\n          Tuple entry 3 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 3544,
+                  "character": 8
+                },
+                "end": {
+                  "line": 3544,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1659": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\symbol.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Symbol\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[int, tuple[str, Unbound]]\" is not assignable to \"tuple[Literal[1], tuple[str]]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 537,
+                  "character": 8
+                },
+                "end": {
+                  "line": 537,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "2423": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\pycode.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Dummy\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], Literal['']], tuple[Literal[0], tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], Literal['']], tuple[Literal[0], tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[Literal[0], tuple[()]]\" is not assignable to \"tuple[int, tuple[str, Unbound]]\"\n          Tuple entry 2 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 471,
+                  "character": 8
+                },
+                "end": {
+                  "line": 471,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ]
+        }
+      },
+      "sweep": {
+        "path": "Q:\\src\\primer-cmp\\sweep\\2981f9f1c\\sympy.json",
+        "sha256": "cae9edb47592387a5911173595d2ef4a964f81f90c9e154d8eca207a2547b4f1",
+        "files_analyzed": 187,
+        "file_diagnostic_counts": {
+          "sympy\\core\\numbers.py": 86,
+          "sympy\\printing\\pycode.py": 44,
+          "sympy\\core\\symbol.py": 13
+        },
+        "targets": {
+          "1627": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Atom\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['Number']]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 484,
+                  "character": 8
+                },
+                "end": {
+                  "line": 484,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1638": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Number\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['NaN']], tuple[Literal[0], tuple[()]], tuple[()], NegativeInfinity]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['NaN']], tuple[Literal[0], tuple[()]], tuple[()], NegativeInfinity]\" is not assignable to \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['NaN']]\" is not assignable to \"tuple[Literal[1], Literal[0], Literal['Number']]\"\n          Tuple entry 3 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 3544,
+                  "character": 8
+                },
+                "end": {
+                  "line": 3544,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "1659": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\symbol.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Symbol\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[int, tuple[str, Unbound]]\" is not assignable to \"tuple[Literal[1], tuple[str]]\"\n          Tuple entry 1 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 537,
+                  "character": 8
+                },
+                "end": {
+                  "line": 537,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ],
+          "2423": [
+            {
+              "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\pycode.py",
+              "severity": "error",
+              "message": "Method \"sort_key\" overrides class \"Dummy\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], Literal['']], tuple[Literal[0], tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], Literal['']], tuple[Literal[0], tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[Literal[0], tuple[()]]\" is not assignable to \"tuple[int, tuple[str, Unbound]]\"\n          Tuple entry 2 is incorrect type",
+              "range": {
+                "start": {
+                  "line": 471,
+                  "character": 8
+                },
+                "end": {
+                  "line": 471,
+                  "character": 16
+                }
+              },
+              "rule": "reportIncompatibleMethodOverride"
+            }
+          ]
+        }
+      },
+      "full_sweep_file_multisets_match": {
+        "sympy\\core\\numbers.py": true,
+        "sympy\\printing\\pycode.py": true,
+        "sympy\\core\\symbol.py": true
+      }
+    }
+  },
+  "parent_to_commit_sweep_deltas": {
+    "sympy\\core\\numbers.py": {
+      "removed": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+          "message": "Method \"sort_key\" overrides class \"Atom\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['Number']]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+          "range": {
+            "end": {
+              "character": 16,
+              "line": 484
+            },
+            "start": {
+              "character": 8,
+              "line": 484
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+          "message": "Method \"sort_key\" overrides class \"Number\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[()], NegativeInfinity]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[()], NegativeInfinity]\" is not assignable to \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[int, int, str]\" is not assignable to \"tuple[Literal[1], Literal[0], Literal['Number']]\"\n          Tuple entry 1 is incorrect type",
+          "range": {
+            "end": {
+              "character": 16,
+              "line": 3544
+            },
+            "start": {
+              "character": 8,
+              "line": 3544
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride",
+          "severity": "error"
+        }
+      ],
+      "added": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+          "message": "Method \"sort_key\" overrides class \"Atom\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['Number']]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+          "range": {
+            "end": {
+              "character": 16,
+              "line": 484
+            },
+            "start": {
+              "character": 8,
+              "line": 484
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride",
+          "severity": "error"
+        },
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\numbers.py",
+          "message": "Method \"sort_key\" overrides class \"Number\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\", override returns type \"tuple[tuple[Literal[1], Literal[0], Literal['NaN']], tuple[Literal[0], tuple[()]], tuple[()], NegativeInfinity]\"\n    \"tuple[tuple[Literal[1], Literal[0], Literal['NaN']], tuple[Literal[0], tuple[()]], tuple[()], NegativeInfinity]\" is not assignable to \"tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], Number]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[Literal[1], Literal[0], Literal['NaN']]\" is not assignable to \"tuple[Literal[1], Literal[0], Literal['Number']]\"\n          Tuple entry 3 is incorrect type",
+          "range": {
+            "end": {
+              "character": 16,
+              "line": 3544
+            },
+            "start": {
+              "character": 8,
+              "line": 3544
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride",
+          "severity": "error"
+        }
+      ]
+    },
+    "sympy\\printing\\pycode.py": {
+      "removed": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\pycode.py",
+          "message": "Method \"sort_key\" overrides class \"Dummy\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[int, int, str], tuple[int, tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 1 is incorrect type\n        \"tuple[int, int, str]\" is not assignable to \"tuple[Literal[2], Literal[0], str]\"\n          Tuple entry 1 is incorrect type",
+          "range": {
+            "end": {
+              "character": 16,
+              "line": 471
+            },
+            "start": {
+              "character": 8,
+              "line": 471
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride",
+          "severity": "error"
+        }
+      ],
+      "added": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\printing\\pycode.py",
+          "message": "Method \"sort_key\" overrides class \"Dummy\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], Literal['']], tuple[Literal[0], tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], Literal['']], tuple[Literal[0], tuple[()]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[Literal[0], tuple[()]]\" is not assignable to \"tuple[int, tuple[str, Unbound]]\"\n          Tuple entry 2 is incorrect type",
+          "range": {
+            "end": {
+              "character": 16,
+              "line": 471
+            },
+            "start": {
+              "character": 8,
+              "line": 471
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride",
+          "severity": "error"
+        }
+      ]
+    },
+    "sympy\\core\\symbol.py": {
+      "removed": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\symbol.py",
+          "message": "Method \"sort_key\" overrides class \"Symbol\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[int, tuple[str, Unbound]]\" is not assignable to \"tuple[int, tuple[str]]\"\n          Tuple entry 2 is incorrect type",
+          "range": {
+            "end": {
+              "character": 16,
+              "line": 537
+            },
+            "start": {
+              "character": 8,
+              "line": 537
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride",
+          "severity": "error"
+        }
+      ],
+      "added": [
+        {
+          "file": "q:\\src\\primer-cmp\\base\\projects\\sympy\\sympy\\core\\symbol.py",
+          "message": "Method \"sort_key\" overrides class \"Symbol\" in an incompatible manner\n  Return type mismatch: base method returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\", override returns type \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n    \"tuple[tuple[Literal[2], Literal[0], str], tuple[int, tuple[str, Unbound]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\" is not assignable to \"tuple[tuple[Literal[2], Literal[0], str], tuple[Literal[1], tuple[str]], tuple[tuple[Literal[1], Literal[0], Literal['Number']], tuple[int, tuple[()]], tuple[()], One], One]\"\n      Tuple entry 2 is incorrect type\n        \"tuple[int, tuple[str, Unbound]]\" is not assignable to \"tuple[Literal[1], tuple[str]]\"\n          Tuple entry 1 is incorrect type",
+          "range": {
+            "end": {
+              "character": 16,
+              "line": 537
+            },
+            "start": {
+              "character": 8,
+              "line": 537
+            }
+          },
+          "rule": "reportIncompatibleMethodOverride",
+          "severity": "error"
+        }
+      ]
+    }
+  },
+  "runtime_evidence": "C:\\Users\\rchiodo\\.copilot\\session-state\\197f2477-27db-4a06-ab42-52d16e0fa834\\files\\sympy-sort-key-runtime.json",
+  "limitations": [
+    "Intermediate analyzer evidence comes from previously cached changed-file sweeps.",
+    "Selected-file replays and their potential scope effects are separate.",
+    "Consult the linked runtime artifact for environment and scenario limitations."
+  ]
+}

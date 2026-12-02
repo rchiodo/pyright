@@ -1,0 +1,23 @@
+{
+  "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+  "source": "Q:\\src\\primer-cmp\\base\\projects\\urllib3\\test\\contrib\\test_socks.py",
+  "source_sha256": "865ee3958de24e10b5a262022bcecf40629529717ed8769a242e1c8fb428c02b",
+  "controlled_input": [
+    "(<AddressFamily.AF_INET6: 23>, <SocketKind.SOCK_STREAM: 1>, 6, '', ('::1', 80, 0, 0))",
+    "(<AddressFamily.AF_INET: 2>, <SocketKind.SOCK_STREAM: 1>, 6, '', ('127.0.0.1', 80))",
+    "(<AddressFamily.AF_INET: 2>, <SocketKind.SOCK_STREAM: 1>, 6, '', ('127.0.0.1', 80))"
+  ],
+  "fresh_result_before_mutation": "(<AddressFamily.AF_INET: 2>, <SocketKind.SOCK_STREAM: 1>, 6, '', ('127.0.0.1', 80))",
+  "fresh_result_mutation_preserved_source": true,
+  "aliased_narrow_list_consumer_failure": {
+    "type": "ValueError",
+    "message": "too many values to unpack (expected 2)"
+  },
+  "real_loopback_getaddrinfo_count": 1,
+  "real_loopback_filtered_result": "(<AddressFamily.AF_INET: 2>, <SocketKind.SOCK_STREAM: 1>, 0, '', ('127.0.0.1', 80))",
+  "limitations": [
+    "Original outer helper and inner function were AST-extracted with monkeypatch and PySocks doubles.",
+    "PySocks is absent in the primer fixture; no SOCKS handshake or full test suite was run.",
+    "The aliased-list control deliberately violates the static list invariance rule."
+  ]
+}

@@ -1,0 +1,1017 @@
+{
+  "static": [
+    {
+      "id": 1707,
+      "range": {
+        "start": {
+          "line": 2336,
+          "character": 14
+        },
+        "end": {
+          "line": 2336,
+          "character": 19
+        }
+      },
+      "expression": "kp*tf",
+      "old": "Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "new": null,
+      "counts": {
+        "a28cce407": 1,
+        "bd343ad2a": 1,
+        "b57fefae2": 0,
+        "2981f9f1c": 0
+      }
+    },
+    {
+      "id": 1708,
+      "range": {
+        "start": {
+          "line": 2336,
+          "character": 29
+        },
+        "end": {
+          "line": 2336,
+          "character": 35
+        }
+      },
+      "expression": "kp*var",
+      "old": "Operator \"*\" not supported for types \"Basic\" and \"Symbol\"",
+      "new": null,
+      "counts": {
+        "a28cce407": 1,
+        "bd343ad2a": 1,
+        "b57fefae2": 0,
+        "2981f9f1c": 0
+      }
+    },
+    {
+      "id": 1709,
+      "range": {
+        "start": {
+          "line": 2336,
+          "character": 38
+        },
+        "end": {
+          "line": 2336,
+          "character": 43
+        }
+      },
+      "expression": "ki*tf",
+      "old": "Operator \"*\" not supported for types \"Basic\" and \"Basic\"",
+      "new": null,
+      "counts": {
+        "a28cce407": 1,
+        "bd343ad2a": 1,
+        "b57fefae2": 0,
+        "2981f9f1c": 0
+      }
+    },
+    {
+      "id": 1710,
+      "range": {
+        "start": {
+          "line": 2336,
+          "character": 55
+        },
+        "end": {
+          "line": 2336,
+          "character": 64
+        }
+      },
+      "expression": "kd*var**2",
+      "old": "Operator \"*\" not supported for types \"Basic\" and \"Expr\"",
+      "new": null,
+      "counts": {
+        "a28cce407": 1,
+        "bd343ad2a": 1,
+        "b57fefae2": 0,
+        "2981f9f1c": 0
+      }
+    },
+    {
+      "id": 1711,
+      "range": {
+        "start": {
+          "line": 2337,
+          "character": 14
+        },
+        "end": {
+          "line": 2337,
+          "character": 23
+        }
+      },
+      "expression": "tf*var**2",
+      "old": "Operator \"*\" not supported for types \"Basic\" and \"Expr\"",
+      "new": null,
+      "counts": {
+        "a28cce407": 1,
+        "bd343ad2a": 1,
+        "b57fefae2": 0,
+        "2981f9f1c": 0
+      }
+    },
+    {
+      "id": 1712,
+      "range": {
+        "start": {
+          "line": 6576,
+          "character": 21
+        },
+        "end": {
+          "line": 6576,
+          "character": 33
+        }
+      },
+      "expression": "free_symbols",
+      "old": "Cannot access attribute \"free_symbols\" for class \"tuple[Self@MatrixBase, dict[Unknown, Unknown]]\"\n  Attribute \"free_symbols\" is unknown",
+      "new": "Cannot access attribute \"free_symbols\" for class \"tuple[MutableDenseMatrix, dict[Unknown, Unknown]]\"\n  Attribute \"free_symbols\" is unknown",
+      "counts": {
+        "a28cce407": 1,
+        "bd343ad2a": 1,
+        "b57fefae2": 1,
+        "2981f9f1c": 1
+      }
+    },
+    {
+      "id": 1713,
+      "range": {
+        "start": {
+          "line": 6584,
+          "character": 24
+        },
+        "end": {
+          "line": 6584,
+          "character": 31
+        }
+      },
+      "expression": "replace",
+      "old": "Cannot access attribute \"replace\" for class \"tuple[Self@MatrixBase, dict[Unknown, Unknown]]\"\n  Attribute \"replace\" is unknown",
+      "new": "Cannot access attribute \"replace\" for class \"tuple[MutableDenseMatrix, dict[Unknown, Unknown]]\"\n  Attribute \"replace\" is unknown",
+      "counts": {
+        "a28cce407": 1,
+        "bd343ad2a": 1,
+        "b57fefae2": 1,
+        "2981f9f1c": 1
+      }
+    }
+  ],
+  "original_tests": [
+    "test_PIDController",
+    "test_StateSpace_dsolve"
+  ],
+  "instrumented_tests": [
+    "test_PIDController",
+    "test_StateSpace_dsolve"
+  ],
+  "operands": {
+    "1707": {
+      "left": [
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        }
+      ],
+      "right": [
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "repr": "0"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "repr": "0"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        }
+      ]
+    },
+    "1708": {
+      "left": [
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kp"
+        }
+      ],
+      "right": [
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "s"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "s"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "s"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "s"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "s"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "s"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "s"
+        }
+      ]
+    },
+    "1709": {
+      "left": [
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "ki"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "ki"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "ki"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "ki"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "ki"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "ki"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "ki"
+        }
+      ],
+      "right": [
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "repr": "0"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "repr": "0"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        }
+      ]
+    },
+    "1710": {
+      "left": [
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kd"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kd"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kd"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kd"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kd"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kd"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "kd"
+        }
+      ],
+      "right": [
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        }
+      ]
+    },
+    "1711": {
+      "left": [
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "repr": "0"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.numbers.Zero",
+          "is_expr": true,
+          "repr": "0"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        },
+        {
+          "type": "sympy.core.symbol.Symbol",
+          "is_expr": true,
+          "repr": "tf"
+        }
+      ],
+      "right": [
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        },
+        {
+          "type": "sympy.core.power.Pow",
+          "is_expr": true,
+          "repr": "s**2"
+        }
+      ]
+    }
+  },
+  "matrix_calls": [
+    {
+      "line": 6575,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6575,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6575,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6575,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6575,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6575,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6575,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    },
+    {
+      "line": 6585,
+      "receiver_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "result_type": "sympy.matrices.dense.MutableDenseMatrix",
+      "map_kwarg": false,
+      "positional_count": 2,
+      "result_is_matrix": true,
+      "has_free_symbols": true,
+      "has_replace": true
+    }
+  ],
+  "controls": {
+    "sympify_basic_preserves_basic": true,
+    "basic_controller_error": "TypeError: unsupported operand type(s) for *: 'Basic' and 'Zero'",
+    "replace_default_type": "MutableDenseMatrix",
+    "replace_map_true_type": "tuple",
+    "replace_map_true_error": "AttributeError: 'tuple' object has no attribute 'free_symbols'"
+  },
+  "probe_results": {
+    "a28cce407": {
+      "BASIC_TYPE": [
+        "Type of \"value\" is \"Basic\""
+      ],
+      "BASIC_MULTIPLICATION": [
+        "Operator \"*\" not supported for types \"Basic\" and \"Symbol\"",
+        "Expression value is unused"
+      ],
+      "BASIC_CONTROLLER": [
+        "Argument of type \"Basic\" cannot be assigned to parameter \"kp\" of type \"Symbol\" in function \"__new__\"\n  \"Basic\" is not assignable to \"Symbol\"",
+        "Argument of type \"Basic\" cannot be assigned to parameter \"kp\" of type \"Symbol\" in function \"__init__\"\n  \"Basic\" is not assignable to \"Symbol\""
+      ],
+      "VALID_CONTROLLER": [],
+      "SYMBOLIC_CONTROLLER": [
+        "Argument of type \"Symbol\" cannot be assigned to parameter \"tf\" of type \"int\" in function \"__new__\"\n  \"Symbol\" is not assignable to \"int\"",
+        "Argument of type \"Symbol\" cannot be assigned to parameter \"tf\" of type \"int\" in function \"__init__\"\n  \"Symbol\" is not assignable to \"int\""
+      ],
+      "DEFAULT_KP_TYPE": [
+        "Type of \"kp\" is \"Expr\""
+      ],
+      "DEFAULT_TF_TYPE": [
+        "Type of \"tf\" is \"Unknown\""
+      ],
+      "DEFAULT_PRODUCT": [],
+      "BROAD_KP_TYPE": [
+        "Type of \"kp\" is \"Basic\""
+      ],
+      "BROAD_TF_TYPE": [
+        "Type of \"tf\" is \"Basic\""
+      ],
+      "BROAD_PRODUCT": [
+        "Operator \"*\" not supported for types \"Basic\" and \"Basic\""
+      ],
+      "CONTROLLER_KP_TYPE": [
+        "Type of \"kp\" is \"Expr\""
+      ],
+      "CONTROLLER_KI_TYPE": [
+        "Type of \"ki\" is \"Expr\""
+      ],
+      "CONTROLLER_KD_TYPE": [
+        "Type of \"kd\" is \"Expr\""
+      ],
+      "CONTROLLER_TF_TYPE": [
+        "Type of \"tf\" is \"Unknown\""
+      ],
+      "CONTROLLER_NUM": [],
+      "CONTROLLER_DEN": [],
+      "PLAIN_TYPE": [
+        "Type of \"plain\" is \"tuple[Self@MatrixBase, dict[Unknown, Unknown]] | Self@MatrixBase\""
+      ],
+      "MAP_TYPE": [
+        "Type of \"mapping\" is \"tuple[Self@MatrixBase, dict[Unknown, Unknown]] | Self@MatrixBase\""
+      ],
+      "PLAIN_FREE_SYMBOLS": [
+        "Cannot access attribute \"free_symbols\" for class \"tuple[Self@MatrixBase, dict[Unknown, Unknown]]\"\n  Attribute \"free_symbols\" is unknown"
+      ],
+      "MAP_FREE_SYMBOLS": [
+        "Cannot access attribute \"free_symbols\" for class \"tuple[Self@MatrixBase, dict[Unknown, Unknown]]\"\n  Attribute \"free_symbols\" is unknown"
+      ]
+    },
+    "bd343ad2a": {
+      "BASIC_TYPE": [
+        "Type of \"value\" is \"Basic\""
+      ],
+      "BASIC_MULTIPLICATION": [
+        "Operator \"*\" not supported for types \"Basic\" and \"Symbol\"",
+        "Expression value is unused"
+      ],
+      "BASIC_CONTROLLER": [
+        "Argument of type \"Basic\" cannot be assigned to parameter \"kp\" of type \"Symbol\" in function \"__new__\"\n  \"Basic\" is not assignable to \"Symbol\"",
+        "Argument of type \"Basic\" cannot be assigned to parameter \"kp\" of type \"Symbol\" in function \"__init__\"\n  \"Basic\" is not assignable to \"Symbol\""
+      ],
+      "VALID_CONTROLLER": [],
+      "SYMBOLIC_CONTROLLER": [
+        "Argument of type \"Symbol\" cannot be assigned to parameter \"tf\" of type \"int\" in function \"__new__\"\n  \"Symbol\" is not assignable to \"int\"",
+        "Argument of type \"Symbol\" cannot be assigned to parameter \"tf\" of type \"int\" in function \"__init__\"\n  \"Symbol\" is not assignable to \"int\""
+      ],
+      "DEFAULT_KP_TYPE": [
+        "Type of \"kp\" is \"Expr\""
+      ],
+      "DEFAULT_TF_TYPE": [
+        "Type of \"tf\" is \"Unknown\""
+      ],
+      "DEFAULT_PRODUCT": [],
+      "BROAD_KP_TYPE": [
+        "Type of \"kp\" is \"Basic\""
+      ],
+      "BROAD_TF_TYPE": [
+        "Type of \"tf\" is \"Basic\""
+      ],
+      "BROAD_PRODUCT": [
+        "Operator \"*\" not supported for types \"Basic\" and \"Basic\""
+      ],
+      "CONTROLLER_KP_TYPE": [
+        "Type of \"kp\" is \"Expr\""
+      ],
+      "CONTROLLER_KI_TYPE": [
+        "Type of \"ki\" is \"Expr\""
+      ],
+      "CONTROLLER_KD_TYPE": [
+        "Type of \"kd\" is \"Expr\""
+      ],
+      "CONTROLLER_TF_TYPE": [
+        "Type of \"tf\" is \"Unknown\""
+      ],
+      "CONTROLLER_NUM": [],
+      "CONTROLLER_DEN": [],
+      "PLAIN_TYPE": [
+        "Type of \"plain\" is \"tuple[Self@MatrixBase, dict[Unknown, Unknown]] | Self@MatrixBase\""
+      ],
+      "MAP_TYPE": [
+        "Type of \"mapping\" is \"tuple[Self@MatrixBase, dict[Unknown, Unknown]] | Self@MatrixBase\""
+      ],
+      "PLAIN_FREE_SYMBOLS": [
+        "Cannot access attribute \"free_symbols\" for class \"tuple[Self@MatrixBase, dict[Unknown, Unknown]]\"\n  Attribute \"free_symbols\" is unknown"
+      ],
+      "MAP_FREE_SYMBOLS": [
+        "Cannot access attribute \"free_symbols\" for class \"tuple[Self@MatrixBase, dict[Unknown, Unknown]]\"\n  Attribute \"free_symbols\" is unknown"
+      ]
+    },
+    "b57fefae2": {
+      "BASIC_TYPE": [
+        "Type of \"value\" is \"Basic\""
+      ],
+      "BASIC_MULTIPLICATION": [
+        "Operator \"*\" not supported for types \"Basic\" and \"Symbol\"",
+        "Expression value is unused"
+      ],
+      "BASIC_CONTROLLER": [
+        "Argument of type \"Basic\" cannot be assigned to parameter \"kp\" of type \"Symbol\" in function \"__new__\"\n  \"Basic\" is not assignable to \"Symbol\"",
+        "Argument of type \"Basic\" cannot be assigned to parameter \"kp\" of type \"Symbol\" in function \"__init__\"\n  \"Basic\" is not assignable to \"Symbol\""
+      ],
+      "VALID_CONTROLLER": [],
+      "SYMBOLIC_CONTROLLER": [
+        "Argument of type \"Symbol\" cannot be assigned to parameter \"tf\" of type \"int\" in function \"__new__\"\n  \"Symbol\" is not assignable to \"int\"",
+        "Argument of type \"Symbol\" cannot be assigned to parameter \"tf\" of type \"int\" in function \"__init__\"\n  \"Symbol\" is not assignable to \"int\""
+      ],
+      "DEFAULT_KP_TYPE": [
+        "Type of \"kp\" is \"Expr\""
+      ],
+      "DEFAULT_TF_TYPE": [
+        "Type of \"tf\" is \"Integer\""
+      ],
+      "DEFAULT_PRODUCT": [],
+      "BROAD_KP_TYPE": [
+        "Type of \"kp\" is \"Basic\""
+      ],
+      "BROAD_TF_TYPE": [
+        "Type of \"tf\" is \"Basic\""
+      ],
+      "BROAD_PRODUCT": [
+        "Operator \"*\" not supported for types \"Basic\" and \"Basic\""
+      ],
+      "CONTROLLER_KP_TYPE": [
+        "Type of \"kp\" is \"Expr\""
+      ],
+      "CONTROLLER_KI_TYPE": [
+        "Type of \"ki\" is \"Expr\""
+      ],
+      "CONTROLLER_KD_TYPE": [
+        "Type of \"kd\" is \"Expr\""
+      ],
+      "CONTROLLER_TF_TYPE": [
+        "Type of \"tf\" is \"Integer\""
+      ],
+      "CONTROLLER_NUM": [],
+      "CONTROLLER_DEN": [],
+      "PLAIN_TYPE": [
+        "Type of \"plain\" is \"tuple[MutableDenseMatrix, dict[Unknown, Unknown]] | MutableDenseMatrix\""
+      ],
+      "MAP_TYPE": [
+        "Type of \"mapping\" is \"tuple[MutableDenseMatrix, dict[Unknown, Unknown]] | MutableDenseMatrix\""
+      ],
+      "PLAIN_FREE_SYMBOLS": [
+        "Cannot access attribute \"free_symbols\" for class \"tuple[MutableDenseMatrix, dict[Unknown, Unknown]]\"\n  Attribute \"free_symbols\" is unknown"
+      ],
+      "MAP_FREE_SYMBOLS": [
+        "Cannot access attribute \"free_symbols\" for class \"tuple[MutableDenseMatrix, dict[Unknown, Unknown]]\"\n  Attribute \"free_symbols\" is unknown"
+      ]
+    },
+    "2981f9f1c": {
+      "BASIC_TYPE": [
+        "Type of \"value\" is \"Basic\""
+      ],
+      "BASIC_MULTIPLICATION": [
+        "Operator \"*\" not supported for types \"Basic\" and \"Symbol\"",
+        "Expression value is unused"
+      ],
+      "BASIC_CONTROLLER": [
+        "Argument of type \"Basic\" cannot be assigned to parameter \"kp\" of type \"Symbol\" in function \"__new__\"\n  \"Basic\" is not assignable to \"Symbol\"",
+        "Argument of type \"Basic\" cannot be assigned to parameter \"kp\" of type \"Symbol\" in function \"__init__\"\n  \"Basic\" is not assignable to \"Symbol\""
+      ],
+      "VALID_CONTROLLER": [],
+      "SYMBOLIC_CONTROLLER": [
+        "Argument of type \"Symbol\" cannot be assigned to parameter \"tf\" of type \"int\" in function \"__new__\"\n  \"Symbol\" is not assignable to \"int\"",
+        "Argument of type \"Symbol\" cannot be assigned to parameter \"tf\" of type \"int\" in function \"__init__\"\n  \"Symbol\" is not assignable to \"int\""
+      ],
+      "DEFAULT_KP_TYPE": [
+        "Type of \"kp\" is \"Expr\""
+      ],
+      "DEFAULT_TF_TYPE": [
+        "Type of \"tf\" is \"Integer\""
+      ],
+      "DEFAULT_PRODUCT": [],
+      "BROAD_KP_TYPE": [
+        "Type of \"kp\" is \"Basic\""
+      ],
+      "BROAD_TF_TYPE": [
+        "Type of \"tf\" is \"Basic\""
+      ],
+      "BROAD_PRODUCT": [
+        "Operator \"*\" not supported for types \"Basic\" and \"Basic\""
+      ],
+      "CONTROLLER_KP_TYPE": [
+        "Type of \"kp\" is \"Expr\""
+      ],
+      "CONTROLLER_KI_TYPE": [
+        "Type of \"ki\" is \"Expr\""
+      ],
+      "CONTROLLER_KD_TYPE": [
+        "Type of \"kd\" is \"Expr\""
+      ],
+      "CONTROLLER_TF_TYPE": [
+        "Type of \"tf\" is \"Integer\""
+      ],
+      "CONTROLLER_NUM": [],
+      "CONTROLLER_DEN": [],
+      "PLAIN_TYPE": [
+        "Type of \"plain\" is \"tuple[MutableDenseMatrix, dict[Unknown, Unknown]] | MutableDenseMatrix\""
+      ],
+      "MAP_TYPE": [
+        "Type of \"mapping\" is \"tuple[MutableDenseMatrix, dict[Unknown, Unknown]] | MutableDenseMatrix\""
+      ],
+      "PLAIN_FREE_SYMBOLS": [
+        "Cannot access attribute \"free_symbols\" for class \"tuple[MutableDenseMatrix, dict[Unknown, Unknown]]\"\n  Attribute \"free_symbols\" is unknown"
+      ],
+      "MAP_FREE_SYMBOLS": [
+        "Cannot access attribute \"free_symbols\" for class \"tuple[MutableDenseMatrix, dict[Unknown, Unknown]]\"\n  Attribute \"free_symbols\" is unknown"
+      ]
+    }
+  },
+  "limitations": [
+    "Both complete original tests passed unmodified and with same-object instrumentation.",
+    "The original PID tests cover symbols and zero; an arbitrary Basic fails at runtime and is rejected as a controller argument by all four analyzers.",
+    "The independently copied constructor does not reproduce the original parent-build Basic multiplication warnings; do not infer their cause from this control.",
+    "The four-symbol controller is accepted at runtime but rejected by all four analyzers because tf is inferred as int; these pre-existing call-site warnings are outside the seven records.",
+    "Matrix.replace(map=True) really returns a tuple, but dsolve's observed calls use the default and return matrices.",
+    "All exact identities match four full-project snapshots."
+  ]
+}

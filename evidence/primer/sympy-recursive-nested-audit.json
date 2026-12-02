@@ -1,0 +1,1322 @@
+{
+  "description": "Nested target-alias detail insertions agree with original generic function/domain signatures.",
+  "source_revision": "9b056230e0dba5ba4b2ce3dd4f8bea513a0963dc",
+  "source_sha256": {
+    "sympy\\polys\\densebasic.py": "be390b9d8a3a6a6b152ebbdebb31baa7f9a4e2cf1b86a0a052740ef78b74db32",
+    "sympy\\polys\\densearith.py": "355201e32c49b069388655a2b96bc433ba280d6635648de8f69a8fc856305376",
+    "sympy\\polys\\densetools.py": "e0d5e87d3d71edd3d54a5eebe4f6c4f5c7e911d51adc1a5e6b78d836a7e977ef",
+    "sympy\\polys\\polyclasses.py": "eb50cadbcde4b84a5225ff3157da64b5ac878c6693d97f8b035a7fd0eee1dba3",
+    "sympy\\polys\\domains\\gaussiandomains.py": "4004d8171e548b8c275fd90b9ff9d0ba62358a7e1c2badf20b232f5e43192c1c",
+    "sympy\\polys\\euclidtools.py": "17257c78bff742bf87b4e35eff7e10f53434c96bd10fb04c321afaffcb661a45",
+    "sympy\\polys\\numberfields\\tests\\test_numbers.py": "386723b7a3958803196d719ecf049ea3c51fc8bf035fae70c8879d61cd4353f0",
+    "sympy\\polys\\tests\\test_densearith.py": "34b6fed9faac18cd785fb29f485e2fbbb202548b93c653e8635f886b8635efaa",
+    "sympy\\polys\\tests\\test_densebasic.py": "a2c42ed74f933b3a195a3e189bbeb1aa1661df5c68c4ea99343ef34f5154ff7e",
+    "sympy\\polys\\tests\\test_densetools.py": "f0fbde9790c9b0ae3e98714d4283fd52776474cdb43949acde785081188c3976",
+    "sympy\\polys\\tests\\test_polyclasses.py": "d74d9a84827999c846d02ea2e97e07477d777a2b8a5907c397b633762276a4b8",
+    "sympy\\polys\\tests\\test_polytools.py": "9e738dcc904ccd1ad84d3409ef7564fa750143e6b42e4b590c9e4d4a86560158"
+  },
+  "snapshots_sha256": {
+    "release": "3b2a4497aac6a4161ab3ae18984a65555c680a5d1b372283fa113d646b4b8416",
+    "main": "561d02019d0c7e45ad93b3a572a4f3437570c0cb9a63d52888a001c2d9e983c1",
+    "parent": "25726dcc5d6bc1901d8888b46b5959e6b07725f9f56a1ee9e0ffa9fb93be9536",
+    "commit": "dcb1bd47e222692e8d41a96c3aaba488d65920d8b1511aeb821f03e2bfc23d57"
+  },
+  "domain_and_probe_evidence": "sympy-recursive-domain-audit.json",
+  "expected_ids": [
+    1782,
+    1783,
+    1837,
+    1838,
+    2045,
+    2118,
+    2119,
+    2120,
+    2121,
+    2122,
+    2123,
+    2253,
+    2254,
+    2255,
+    2256,
+    2257,
+    2259,
+    2260,
+    2261,
+    2262,
+    2273,
+    2274,
+    2275,
+    2276,
+    2277,
+    2291,
+    2313,
+    2314
+  ],
+  "records": [
+    {
+      "id": 1782,
+      "file": "sympy/polys/domains/gaussiandomains.py",
+      "line": 471,
+      "col": 15,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([ZZ.one, ZZ.zero, ZZ.one], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 470,
+          "character": 14
+        },
+        "end": {
+          "line": 470,
+          "character": 39
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 1783,
+      "file": "sympy/polys/domains/gaussiandomains.py",
+      "line": 682,
+      "col": 15,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "QQ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPQ",
+      "call": "DMP([QQ.one, QQ.zero, QQ.one], QQ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 681,
+          "character": 14
+        },
+        "end": {
+          "line": 681,
+          "character": 39
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 1837,
+      "file": "sympy/polys/numberfields/tests/test_numbers.py",
+      "line": 57,
+      "col": 54,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "QQ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPQ",
+      "call": "DMP([QQ(8)], QQ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 56,
+          "character": 53
+        },
+        "end": {
+          "line": 56,
+          "character": 58
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 1838,
+      "file": "sympy/polys/numberfields/tests/test_numbers.py",
+      "line": 58,
+      "col": 67,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "QQ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPQ",
+      "call": "DMP([QQ(8, 3)], QQ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 57,
+          "character": 66
+        },
+        "end": {
+          "line": 57,
+          "character": 74
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2045,
+      "file": "sympy/polys/tests/test_densearith.py",
+      "line": 1086,
+      "col": 42,
+      "function": "dmp_mul",
+      "target_parameter": "f",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "K",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "dmp_mul([[1], [2]], [[7], [5], [4], [3]], 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 1085,
+          "character": 41
+        },
+        "end": {
+          "line": 1085,
+          "character": 51
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2118,
+      "file": "sympy/polys/tests/test_densebasic.py",
+      "line": 507,
+      "col": 30,
+      "function": "dmp_multi_deflate",
+      "target_parameter": "polys",
+      "target_annotation": "tuple[dmp[Er], ...]",
+      "domain": "ZZ",
+      "domain_parameter": "K",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "dmp_multi_deflate(([[1]], [[2]]), 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 506,
+          "character": 29
+        },
+        "end": {
+          "line": 506,
+          "character": 43
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2119,
+      "file": "sympy/polys/tests/test_densebasic.py",
+      "line": 509,
+      "col": 30,
+      "function": "dmp_multi_deflate",
+      "target_parameter": "polys",
+      "target_annotation": "tuple[dmp[Er], ...]",
+      "domain": "ZZ",
+      "domain_parameter": "K",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "dmp_multi_deflate(([[1]], [[2, 0]]), 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 508,
+          "character": 29
+        },
+        "end": {
+          "line": 508,
+          "character": 46
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2120,
+      "file": "sympy/polys/tests/test_densebasic.py",
+      "line": 512,
+      "col": 30,
+      "function": "dmp_multi_deflate",
+      "target_parameter": "polys",
+      "target_annotation": "tuple[dmp[Er], ...]",
+      "domain": "ZZ",
+      "domain_parameter": "K",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "dmp_multi_deflate(([[2, 0]], [[2, 0]]), 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 511,
+          "character": 29
+        },
+        "end": {
+          "line": 511,
+          "character": 49
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2121,
+      "file": "sympy/polys/tests/test_densebasic.py",
+      "line": 516,
+      "col": 9,
+      "function": "dmp_multi_deflate",
+      "target_parameter": "polys",
+      "target_annotation": "tuple[dmp[Er], ...]",
+      "domain": "ZZ",
+      "domain_parameter": "K",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "dmp_multi_deflate(([[2]], [[2, 0, 0]]), 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 515,
+          "character": 8
+        },
+        "end": {
+          "line": 515,
+          "character": 28
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2122,
+      "file": "sympy/polys/tests/test_densebasic.py",
+      "line": 518,
+      "col": 9,
+      "function": "dmp_multi_deflate",
+      "target_parameter": "polys",
+      "target_annotation": "tuple[dmp[Er], ...]",
+      "domain": "ZZ",
+      "domain_parameter": "K",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "dmp_multi_deflate(([[2, 0, 0]], [[2, 0, 0]]), 1, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 517,
+          "character": 8
+        },
+        "end": {
+          "line": 517,
+          "character": 34
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2123,
+      "file": "sympy/polys/tests/test_densebasic.py",
+      "line": 520,
+      "col": 30,
+      "function": "dmp_multi_deflate",
+      "target_parameter": "polys",
+      "target_annotation": "tuple[dmp[Er], ...]",
+      "domain": "ZZ",
+      "domain_parameter": "K",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "dmp_multi_deflate(([2, 0, 0], [1, 0, 4, 0, 1]), 0, ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 519,
+          "character": 29
+        },
+        "end": {
+          "line": 519,
+          "character": 57
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2253,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 51,
+      "col": 19,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[[ZZ(1)]]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 50,
+          "character": 18
+        },
+        "end": {
+          "line": 50,
+          "character": 23
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2254,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 51,
+      "col": 42,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(1)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 50,
+          "character": 41
+        },
+        "end": {
+          "line": 50,
+          "character": 46
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2255,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 52,
+      "col": 18,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(1)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 51,
+          "character": 17
+        },
+        "end": {
+          "line": 51,
+          "character": 22
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2256,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 52,
+      "col": 41,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[[ZZ(1)]]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 51,
+          "character": 40
+        },
+        "end": {
+          "line": 51,
+          "character": 45
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2257,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 57,
+      "col": 23,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(1)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 56,
+          "character": 22
+        },
+        "end": {
+          "line": 56,
+          "character": 27
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2259,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 72,
+      "col": 18,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(1)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 71,
+          "character": 17
+        },
+        "end": {
+          "line": 71,
+          "character": 22
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2260,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 74,
+      "col": 18,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(1)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 73,
+          "character": 17
+        },
+        "end": {
+          "line": 73,
+          "character": 22
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2261,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 75,
+      "col": 18,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(2)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 74,
+          "character": 17
+        },
+        "end": {
+          "line": 74,
+          "character": 22
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2262,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 77,
+      "col": 18,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(1)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 76,
+          "character": 17
+        },
+        "end": {
+          "line": 76,
+          "character": 22
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2273,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 98,
+      "col": 15,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(-5)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 97,
+          "character": 14
+        },
+        "end": {
+          "line": 97,
+          "character": 20
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2274,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 99,
+      "col": 15,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(5)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 98,
+          "character": 14
+        },
+        "end": {
+          "line": 98,
+          "character": 19
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2275,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 115,
+      "col": 15,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(-10)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 114,
+          "character": 14
+        },
+        "end": {
+          "line": 114,
+          "character": 21
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2276,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 123,
+      "col": 15,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(-25)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 122,
+          "character": 14
+        },
+        "end": {
+          "line": 122,
+          "character": 21
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2277,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 131,
+      "col": 15,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(25)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 130,
+          "character": 14
+        },
+        "end": {
+          "line": 130,
+          "character": 20
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2291,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 195,
+      "col": 15,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "ZZ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPZ",
+      "call": "DMP([[ZZ(1)]], ZZ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 194,
+          "character": 14
+        },
+        "end": {
+          "line": 194,
+          "character": 19
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2313,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 279,
+      "col": 14,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "QQ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPQ",
+      "call": "DMP([QQ(-1, 16)], QQ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 278,
+          "character": 13
+        },
+        "end": {
+          "line": 278,
+          "character": 23
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    },
+    {
+      "id": 2314,
+      "file": "sympy/polys/tests/test_polyclasses.py",
+      "line": 280,
+      "col": 14,
+      "function": "DMP",
+      "target_parameter": "rep",
+      "target_annotation": "dmp[Er]",
+      "domain": "QQ",
+      "domain_parameter": "dom",
+      "domain_annotation": "Domain[Er]",
+      "element": "MPQ",
+      "call": "DMP([QQ(1)], QQ)",
+      "matching_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "opposite_counts": {
+        "release": 0,
+        "main": 0,
+        "parent": 0,
+        "commit": 0
+      },
+      "same_range_rule_counts": {
+        "release": 1,
+        "main": 1,
+        "parent": 1,
+        "commit": 1
+      },
+      "severity": "error",
+      "range": {
+        "start": {
+          "line": 279,
+          "character": 13
+        },
+        "end": {
+          "line": 279,
+          "character": 18
+        }
+      },
+      "rule": "reportArgumentType",
+      "status": "expected-printing"
+    }
+  ],
+  "limitations": [
+    "Only printed target alias specializations are judged, not the pre-existing diagnostics.",
+    "Immediate parent/commit replays analyze selected original files, not the complete project.",
+    "A same-range/rule alternative makes a primer old/new pairing non-unique."
+  ]
+}

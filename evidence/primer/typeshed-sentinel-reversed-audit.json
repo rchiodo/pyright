@@ -1,0 +1,170 @@
+{
+  "sentinel_expected_ids": [
+    45,
+    46,
+    47,
+    64
+  ],
+  "reversed_expected_ids": [
+    32,
+    103,
+    104,
+    1118,
+    1185,
+    1258
+  ],
+  "identities": {
+    "32": {
+      "proj": "werkzeug",
+      "file": "tests/test_local.py",
+      "line": 415,
+      "col": 26,
+      "attr": "81d8253e1",
+      "kind": "changed",
+      "old": "Argument of type \"LocalProxy[Any]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T@reversed]\" in function \"__new__\"\n  \"LocalProxy[Any]\" is incompatible with protocol \"SupportsLenAndGetItem[_T@reversed]\"\n    \"__len__\" is an incompatible type\n      Type \"_ProxyLookup\" is not assignable to type \"() -> int\"\n        Extra parameter \"instance\"\n    \"__getitem__\" is an incompatible type\n      Type \"_ProxyLookup\" is not assignable to type \"(k: int, /) -> _T_co@SupportsLenAndGetItem\"\n        Parameter 1: type \"int\" is incompatible with type \"LocalProxy[Any]\"\n          \"int\" is not assignable to \"LocalProxy[Any]\"",
+      "new": "Argument of type \"LocalProxy[Any]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  \"LocalProxy[Any]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"__len__\" is an incompatible type\n      Type \"_ProxyLookup\" is not assignable to type \"() -> int\"\n        Extra parameter \"instance\"\n    \"__getitem__\" is an incompatible type\n      Type \"_ProxyLookup\" is not assignable to type \"(k: int, /) -> _T_co@SupportsLenAndGetItem\"\n        Parameter 1: type \"int\" is incompatible with type \"LocalProxy[Any]\"\n          \"int\" is not assignable to \"LocalProxy[Any]\""
+    },
+    "45": {
+      "proj": "anyio",
+      "file": "src/anyio/_backends/_trio.py",
+      "line": 95,
+      "col": 35,
+      "attr": "81d8253e1",
+      "kind": "removed",
+      "old": "\"sentinel\" is unknown import symbol",
+      "new": null
+    },
+    "46": {
+      "proj": "anyio",
+      "file": "src/anyio/_core/_typedattr.py",
+      "line": 10,
+      "col": 35,
+      "attr": "81d8253e1",
+      "kind": "removed",
+      "old": "\"sentinel\" is unknown import symbol",
+      "new": null
+    },
+    "47": {
+      "proj": "anyio",
+      "file": "src/anyio/itertools.py",
+      "line": 46,
+      "col": 35,
+      "attr": "81d8253e1",
+      "kind": "removed",
+      "old": "\"sentinel\" is unknown import symbol",
+      "new": null
+    },
+    "64": {
+      "proj": "mypy",
+      "file": "mypy/test/teststubgen.py",
+      "line": 1044,
+      "col": 39,
+      "attr": "81d8253e1",
+      "kind": "removed",
+      "old": "\"sentinel\" is unknown import symbol",
+      "new": null
+    },
+    "103": {
+      "proj": "manticore",
+      "file": "manticore/core/parser/parser.py",
+      "line": 224,
+      "col": 60,
+      "attr": "81d8253e1",
+      "kind": "changed",
+      "old": "Argument of type \"map[BitVec | BitVecExtract | int]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T@reversed]\" in function \"__new__\"\n  \"map[BitVec | BitVecExtract | int]\" is incompatible with protocol \"SupportsLenAndGetItem[_T@reversed]\"\n    \"__len__\" is not present\n    \"__getitem__\" is not present",
+      "new": "Argument of type \"map[BitVec | BitVecExtract | int]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  \"map[BitVec | BitVecExtract | int]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"__len__\" is not present\n    \"__getitem__\" is not present"
+    },
+    "104": {
+      "proj": "manticore",
+      "file": "manticore/core/parser/parser.py",
+      "line": 236,
+      "col": 60,
+      "attr": "81d8253e1",
+      "kind": "changed",
+      "old": "Argument of type \"map[BitVec | BitVecExtract | int]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T@reversed]\" in function \"__new__\"\n  \"map[BitVec | BitVecExtract | int]\" is incompatible with protocol \"SupportsLenAndGetItem[_T@reversed]\"\n    \"__len__\" is not present\n    \"__getitem__\" is not present",
+      "new": "Argument of type \"map[BitVec | BitVecExtract | int]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  \"map[BitVec | BitVecExtract | int]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"__len__\" is not present\n    \"__getitem__\" is not present"
+    },
+    "1118": {
+      "proj": "dd-trace-py",
+      "file": "ddtrace/appsec/_iast/_taint_utils.py",
+      "line": 483,
+      "col": 25,
+      "attr": "81d8253e1",
+      "kind": "changed",
+      "old": "Argument of type \"Generator[Any | str | bytes | bytearray | LazyTaintDict | LazyTaintList | Unknown | Mapping[Unknown, Unknown] | Sequence[Unknown], Any, None]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T@reversed]\" in function \"__new__\"\n  \"Generator[Any | str | bytes | bytearray | LazyTaintDict | LazyTaintList | Unknown | Mapping[Unknown, Unknown] | Sequence[Unknown], Any, None]\" is incompatible with protocol \"SupportsLenAndGetItem[_T@reversed]\"\n    \"__len__\" is not present\n    \"__getitem__\" is not present",
+      "new": "Argument of type \"Generator[Any | str | bytes | bytearray | LazyTaintDict | LazyTaintList | Unknown | Mapping[Unknown, Unknown] | Sequence[Unknown], Any, None]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  \"Generator[Any | str | bytes | bytearray | LazyTaintDict | LazyTaintList | Unknown | Mapping[Unknown, Unknown] | Sequence[Unknown], Any, None]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"__len__\" is not present\n    \"__getitem__\" is not present"
+    },
+    "1185": {
+      "proj": "ibis",
+      "file": "ibis/common/graph.py",
+      "line": 721,
+      "col": 35,
+      "attr": "81d8253e1",
+      "kind": "changed",
+      "old": "Argument of type \"tuple[Node, ...] | Iterable[Unknown]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T@reversed]\" in function \"__new__\"\n  Type \"tuple[Node, ...] | Iterable[Unknown]\" is not assignable to type \"SupportsLenAndGetItem[_T@reversed]\"\n    \"Iterable[Unknown]\" is incompatible with protocol \"SupportsLenAndGetItem[_T@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+      "new": "Argument of type \"tuple[Node, ...] | Iterable[Unknown]\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  Type \"tuple[Node, ...] | Iterable[Unknown]\" is not assignable to type \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"Iterable[Unknown]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present"
+    },
+    "1258": {
+      "proj": "openlibrary",
+      "file": "openlibrary/plugins/openlibrary/contribute.py",
+      "line": 466,
+      "col": 25,
+      "attr": "81d8253e1",
+      "kind": "changed",
+      "old": "Argument of type \"CoroutineType[Any, Any, Unknown] | Unknown\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T@reversed]\" in function \"__new__\"\n  Type \"CoroutineType[Any, Any, Unknown] | Unknown\" is not assignable to type \"SupportsLenAndGetItem[_T@reversed]\"\n    \"CoroutineType[Any, Any, Unknown]\" is incompatible with protocol \"SupportsLenAndGetItem[_T@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present",
+      "new": "Argument of type \"CoroutineType[Any, Any, Unknown] | Unknown\" cannot be assigned to parameter \"sequence\" of type \"SupportsLenAndGetItem[_T_co@reversed]\" in function \"__new__\"\n  Type \"CoroutineType[Any, Any, Unknown] | Unknown\" is not assignable to type \"SupportsLenAndGetItem[_T_co@reversed]\"\n    \"CoroutineType[Any, Any, Unknown]\" is incompatible with protocol \"SupportsLenAndGetItem[_T_co@reversed]\"\n      \"__len__\" is not present\n      \"__getitem__\" is not present"
+    }
+  },
+  "first_line_added": 6,
+  "first_line_removed": 10,
+  "versions": [
+    "a28cce407",
+    "361c8ffc3",
+    "81d8253e1",
+    "2981f9f1c"
+  ],
+  "fixture_revisions": {
+    "anyio": "12909bda9721a866d0e15fc29c964f251b1733e1",
+    "mypy": "dd565a8767b1fac1476a8d79c074216bc347bfb6",
+    "werkzeug": "0f43c6ebd426039e4b99ec22535c2c8a2ec2f69f",
+    "manticore": "cdf6c4b49603cc1d70a09cabe74e0f786df1e13f",
+    "dd-trace-py": "801d754449da50dba8a592c56d984a85b4255572",
+    "ibis": "6d40f963fee940063e09956c7e60d073f4302259",
+    "openlibrary": "95e21d7884d8498b233565426182c6811ae526b9"
+  },
+  "project_file_counts": {
+    "anyio": 3,
+    "mypy": 1,
+    "werkzeug": 1,
+    "manticore": 1,
+    "dd-trace-py": 1,
+    "ibis": 1,
+    "openlibrary": 1
+  },
+  "runtime": {
+    "python": "3.11.15 (main, Mar  3 2026, 14:55:34) [MSC v.1944 64 bit (AMD64)]",
+    "typing_extensions": "4.16.0",
+    "original_anyio_typedattr_tests": 2,
+    "original_anyio_tee_tests": 4,
+    "sentinel_identity_and_reprs": true,
+    "reversed_iterator_controls": true,
+    "reversed_custom_return": "backwards"
+  },
+  "older_runtime": {
+    "python": "3.14.3 (tags/v3.14.3:323c59a, Feb  3 2026, 16:04:56) [MSC v.1944 64 bit (AMD64)]",
+    "typing_extensions": "4.15.0",
+    "module": "C:\\Users\\rchiodo\\AppData\\Local\\Python\\pythoncore-3.14-64\\Lib\\site-packages\\typing_extensions.py"
+  },
+  "older_replay": "typing-extensions-older-replay.json",
+  "probe": "typeshed_sentinel_reversed_probe.py",
+  "replay": "typeshed-sentinel-reversed-replay.json",
+  "runtime_script": "typeshed_sentinel_reversed_runtime.py",
+  "limitations": [
+    "Sentinel removals are expected for AnyIO's declared dependency and mypy's declared test dependency, both typing_extensions 4.16.0.",
+    "The mypy primer environment lacks typing_extensions; the mypy test was not executed, and the 4.16.0 runtime control used the AnyIO environment.",
+    "A separate system Python 3.14 installation with typing_extensions 4.15.0 fails the same sentinel import, while the updated fallback accepts it.",
+    "The AnyIO Trio backend could not import because trio is absent; the other two original modules imported, and six original tests ran directly without pytest fixtures.",
+    "The reversed findings judge only the exact alpha-renaming in each existing diagnostic, not whether all underlying calls are valid.",
+    "Project replays analyze selected files, not whole projects."
+  ]
+}

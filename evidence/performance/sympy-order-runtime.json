@@ -1,0 +1,1190 @@
+{
+  "fixture": "Q:\\src\\primer-cmp\\base\\projects\\sympy",
+  "version_injected_in_memory": true,
+  "tests": {
+    "test_eval": {
+      "untraced": "passed",
+      "traced": "passed"
+    },
+    "test_order_subs_limits": {
+      "untraced": "passed",
+      "traced": "passed"
+    }
+  },
+  "controls": {
+    "shift": {
+      "status": "returned",
+      "result": {
+        "type": "sympy.series.order.Order",
+        "repr": "O(y - 1, (y, 1))",
+        "is_basic": true
+      }
+    },
+    "reciprocal": {
+      "status": "returned",
+      "result": {
+        "type": "sympy.series.order.Order",
+        "repr": "O(1/y, (y, oo))",
+        "is_basic": true
+      }
+    },
+    "cosine": {
+      "status": "returned",
+      "result": {
+        "type": "sympy.series.order.Order",
+        "repr": "O(y - pi/2, (y, pi/2))",
+        "is_basic": true
+      }
+    },
+    "exponential": {
+      "status": "returned",
+      "result": {
+        "type": "sympy.series.order.Order",
+        "repr": "O(exp(y), (y, -oo))",
+        "is_basic": true
+      }
+    },
+    "quadratic": {
+      "status": "returned",
+      "result": {
+        "type": "sympy.series.order.Order",
+        "repr": "O(y - I, (y, I))",
+        "is_basic": true
+      }
+    },
+    "implicit": {
+      "status": "raised",
+      "exception": "TypeError",
+      "message": "'ConditionSet' object is not iterable"
+    }
+  },
+  "events": [
+    {
+      "case": "test_eval",
+      "line": 494,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "x + y",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_40",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x - y}",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "test_eval",
+      "line": 495,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "x + y",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_40",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x - y}",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_40",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.add.Add",
+            "repr": "x - y",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ]
+    },
+    {
+      "case": "test_eval",
+      "line": 496,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "x + y",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_40",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x - y}",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_40",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.add.Add",
+            "repr": "x - y",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ],
+      "point_after_limit": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "-y",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "test_order_subs_limits",
+      "line": 494,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.power.Pow",
+        "repr": "1/x",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_142",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "builtins.set",
+        "repr": "{1/x}",
+        "is_basic": false
+      }
+    },
+    {
+      "case": "test_order_subs_limits",
+      "line": 495,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.power.Pow",
+        "repr": "1/x",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_142",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "builtins.set",
+        "repr": "{1/x}",
+        "is_basic": false
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_142",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.power.Pow",
+            "repr": "1/x",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ]
+    },
+    {
+      "case": "test_order_subs_limits",
+      "line": 496,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.power.Pow",
+        "repr": "1/x",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_142",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "builtins.set",
+        "repr": "{1/x}",
+        "is_basic": false
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_142",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.power.Pow",
+            "repr": "1/x",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ],
+      "point_after_limit": {
+        "type": "sympy.core.numbers.Infinity",
+        "repr": "oo",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "test_order_subs_limits",
+      "line": 494,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y - 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_153",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x + 1}",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "test_order_subs_limits",
+      "line": 495,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y - 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_153",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x + 1}",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_153",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.add.Add",
+            "repr": "x + 1",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ]
+    },
+    {
+      "case": "test_order_subs_limits",
+      "line": 496,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y - 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_153",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x + 1}",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_153",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.add.Add",
+            "repr": "x + 1",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ],
+      "point_after_limit": {
+        "type": "sympy.core.numbers.One",
+        "repr": "1",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "test_order_subs_limits",
+      "line": 494,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y - 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_163",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x + 1}",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "test_order_subs_limits",
+      "line": 495,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y - 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_163",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x + 1}",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_163",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.add.Add",
+            "repr": "x + 1",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ]
+    },
+    {
+      "case": "test_order_subs_limits",
+      "line": 496,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y - 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_163",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x + 1}",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_163",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.add.Add",
+            "repr": "x + 1",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ],
+      "point_after_limit": {
+        "type": "sympy.core.numbers.Integer",
+        "repr": "3",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "shift",
+      "line": 494,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y - 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_238",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x + 1}",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "shift",
+      "line": 495,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y - 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_238",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x + 1}",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_238",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.add.Add",
+            "repr": "x + 1",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ]
+    },
+    {
+      "case": "shift",
+      "line": 496,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y - 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_238",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{x + 1}",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_238",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.add.Add",
+            "repr": "x + 1",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ],
+      "point_after_limit": {
+        "type": "sympy.core.numbers.One",
+        "repr": "1",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "reciprocal",
+      "line": 494,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.power.Pow",
+        "repr": "1/y",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_245",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "builtins.set",
+        "repr": "{1/x}",
+        "is_basic": false
+      }
+    },
+    {
+      "case": "reciprocal",
+      "line": 495,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.power.Pow",
+        "repr": "1/y",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_245",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "builtins.set",
+        "repr": "{1/x}",
+        "is_basic": false
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_245",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.power.Pow",
+            "repr": "1/x",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ]
+    },
+    {
+      "case": "reciprocal",
+      "line": 496,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.power.Pow",
+        "repr": "1/y",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_245",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "builtins.set",
+        "repr": "{1/x}",
+        "is_basic": false
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_245",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.power.Pow",
+            "repr": "1/x",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ],
+      "point_after_limit": {
+        "type": "sympy.core.numbers.Infinity",
+        "repr": "oo",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "cosine",
+      "line": 494,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.functions.elementary.trigonometric.cos",
+        "repr": "cos(y)",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_252",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.Union",
+        "repr": "Union(ImageSet(Lambda(_n, 2*_n*pi - acos(x)), Integers), ImageSet(Lambda(_n, 2*_n*pi + acos(x)), Integers))",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "cosine",
+      "line": 495,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.functions.elementary.trigonometric.cos",
+        "repr": "cos(y)",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_252",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.Union",
+        "repr": "Union(ImageSet(Lambda(_n, 2*_n*pi - acos(x)), Integers), ImageSet(Lambda(_n, 2*_n*pi + acos(x)), Integers))",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_252",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.functions.elementary.trigonometric.acos",
+            "repr": "acos(x)",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ]
+    },
+    {
+      "case": "cosine",
+      "line": 496,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.functions.elementary.trigonometric.cos",
+        "repr": "cos(y)",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_252",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.Union",
+        "repr": "Union(ImageSet(Lambda(_n, 2*_n*pi - acos(x)), Integers), ImageSet(Lambda(_n, 2*_n*pi + acos(x)), Integers))",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_252",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.functions.elementary.trigonometric.acos",
+            "repr": "acos(x)",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ],
+      "point_after_limit": {
+        "type": "sympy.core.mul.Mul",
+        "repr": "pi/2",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "exponential",
+      "line": 494,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.functions.elementary.exponential.exp",
+        "repr": "exp(y)",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_265",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.fancysets.ImageSet",
+        "repr": "ImageSet(Lambda(_n, log(Abs(x)) + I*(2*_n*pi + arg(x))), Integers)",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "exponential",
+      "line": 495,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.functions.elementary.exponential.exp",
+        "repr": "exp(y)",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_265",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.fancysets.ImageSet",
+        "repr": "ImageSet(Lambda(_n, log(Abs(x)) + I*(2*_n*pi + arg(x))), Integers)",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_265",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.add.Add",
+            "repr": "log(Abs(x)) + I*arg(x)",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ]
+    },
+    {
+      "case": "exponential",
+      "line": 496,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.functions.elementary.exponential.exp",
+        "repr": "exp(y)",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_265",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.fancysets.ImageSet",
+        "repr": "ImageSet(Lambda(_n, log(Abs(x)) + I*(2*_n*pi + arg(x))), Integers)",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_265",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.add.Add",
+            "repr": "log(Abs(x)) + I*arg(x)",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ],
+      "point_after_limit": {
+        "type": "sympy.core.numbers.NegativeInfinity",
+        "repr": "-oo",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "quadratic",
+      "line": 494,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y**2 + 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_288",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{-sqrt(x - 1), sqrt(x - 1)}",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "quadratic",
+      "line": 495,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y**2 + 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_288",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{-sqrt(x - 1), sqrt(x - 1)}",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_288",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.power.Pow",
+            "repr": "sqrt(x - 1)",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ]
+    },
+    {
+      "case": "quadratic",
+      "line": 496,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y**2 + 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_288",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.sets.FiniteSet",
+        "repr": "{-sqrt(x - 1), sqrt(x - 1)}",
+        "is_basic": true
+      },
+      "mapping": [
+        {
+          "key": {
+            "type": "sympy.core.symbol.Dummy",
+            "repr": "_Dummy_288",
+            "is_basic": true
+          },
+          "value": {
+            "type": "sympy.core.power.Pow",
+            "repr": "sqrt(x - 1)",
+            "is_basic": true
+          },
+          "key_is_dummy": true
+        }
+      ],
+      "point_after_limit": {
+        "type": "sympy.core.numbers.ImaginaryUnit",
+        "repr": "I",
+        "is_basic": true
+      }
+    },
+    {
+      "case": "implicit",
+      "line": 494,
+      "old": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "x",
+        "is_basic": true
+      },
+      "new": {
+        "type": "sympy.core.add.Add",
+        "repr": "y + sin(y) + 1",
+        "is_basic": true
+      },
+      "var": {
+        "type": "sympy.core.symbol.Symbol",
+        "repr": "y",
+        "is_basic": true
+      },
+      "d": {
+        "type": "sympy.core.symbol.Dummy",
+        "repr": "_Dummy_309",
+        "is_basic": true
+      },
+      "sol": {
+        "type": "sympy.sets.conditionset.ConditionSet",
+        "repr": "ConditionSet(_Dummy_309, Eq(-_Dummy_309 + x - sin(_Dummy_309) - 1, 0), Complexes)",
+        "is_basic": true
+      }
+    }
+  ]
+}
