@@ -1,0 +1,31 @@
+{
+ "795": {
+  "verdict": "verified-expected",
+  "builds": {
+   "30e847056 (#11601 parent)": "headline only",
+   "25641ef11 (#11601)": "headline+4 detail lines plus redundant list[Unknown|str|int] warning (ID 796)",
+   "a28cce407": "same as 25641ef11",
+   "e4967c79c (revert parent)": "same as 25641ef11",
+   "a07bbdeae (revert)": "headline only",
+   "2981f9f1c": "headline only"
+  },
+  "original_file_replay": "Q:\\src\\primer-cmp\\base\\projects\\cloud-init\\cloudinit\\config\\cc_zypper_add_repo.py line 47 rule reportArgumentType; per-build messages recorded above (command: node snap/<sha>/out/packages/pyright-internal/src/pyright.js --outputjson --typeshedpath snap/<sha>/typeshed --project . <file>)",
+  "minimal_repro": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\rev105\\cloud_join_detail.py",
+  "minimal_repro_sha256": "c155c900de7166c2ca98420388c60cdd6594d35dfe87a9c5b318d7173e36d4aa",
+  "minimal_result": "recursively-inferred list argument (line 5) has detail only on 25641ef11..e4967c79c; declared list[str|int] (line 10) keeps the full detail on all six builds",
+  "conclusion": "main restores exactly the long-standing pre-#11601 message; the headline is correct (runtime TypeError previously recorded); detail was introduced alongside the redundant warning by reverted #11601, so the loss is the intended revert, not a wrong message"
+ },
+ "864": {
+  "verdict": "verified-regression",
+  "root_cause": "fbaf3ddc8 (#11579), same as ID 865",
+  "variance_probe": "C:\\Users\\rchiodo\\.copilot\\session-state\\24ebeb86-2196-46b2-93a3-55409c654804\\files\\classify\\rev105\\prefect_call_variance.py",
+  "variance_probe_sha256": "6820ab65d1aa88a130d22064eccf846beb269b147a66e2dfa44f49417ec2dd4f",
+  "variance_result": "Call[T] is invariant on release and main (both directions rejected)",
+  "reasoning": "base Call[T_b] arm forces T_o == T_b while callable arm needs T_o >= T_b | Awaitable[T_b]; no single solution exists, so release's parameter mismatch is genuine. Main drops it and reports the return under the inconsistent T_o := T_b | Awaitable[T_b] solution. The warning remains true; its explanation is wrong/incomplete.",
+  "prior": [
+   "prefect-override-independent-static.json",
+   "prefect-override-independent-probe.json",
+   "prefect-override-runtime.json"
+  ]
+ }
+}

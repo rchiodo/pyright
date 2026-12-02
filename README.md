@@ -7,4 +7,4 @@ Interactive report: [index.html](https://rchiodo.github.io/pyright/) — every d
 - `pyright-diagnostic-summary.md` — summary of totals and notable groups.
 - `evidence/` — replay, probe and audit artifacts referenced by the records.
 
-Totals: 4,800 records. Primer: 2,602 expected, 845 regression or qualified, 113 undetermined (investigation of the undetermined records is ongoing).
+Totals: 4,800 records. Primer (revision 105, final): 2,609 expected, 846 regression or qualified, 105 undetermined.

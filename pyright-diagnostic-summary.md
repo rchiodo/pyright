@@ -1,6 +1,6 @@
 # Pyright diagnostic comparison
 
-The investigation is not complete: 113 primer records remain undetermined (primer revision 104): SymPy 93, scikit-learn 7, Trio 3, xarray 2, JAX 2, PyWin32 2, and one each in cloud-init, Prefect, Ibis and Open Library.
+Primer revision 105 is final. 105 primer records remain undetermined because no reliable oracle settled them: SymPy 93, scikit-learn 7, JAX 2, and one each in xarray, Ibis and Open Library.
 All Home Assistant records are now classified.
 
 The comparison uses Pyright 1.1.414 at
@@ -12,7 +12,7 @@ and the selected main build at
 
 | Dataset | Records | Expected or no new regression | Regression or qualified change | Undetermined |
 |---|---:|---:|---:|---:|
-| Real-project primer | 3,560 | 2,602 | 845 | 113 |
+| Real-project primer | 3,560 | 2,609 | 846 | 105 |
 | Django performance workload | 32 | 31 | 1 | 0 |
 | pandas performance workload | 1,160 | 580 | 580 | 0 |
 | Home Assistant performance workload | 48 | 44 | 4 | 0 |
