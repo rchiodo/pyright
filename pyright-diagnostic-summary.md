@@ -54,17 +54,17 @@ messages differently.
 
 The full primer report and per-record ledger are:
 
-`C:\Users\rchiodo\.copilot\session-state\24ebeb86-2196-46b2-93a3-55409c654804\files\diagnostic-classification.md`
+`diagnostic-classification.md`
 
-`C:\Users\rchiodo\.copilot\session-state\24ebeb86-2196-46b2-93a3-55409c654804\files\classify\verification.json`
+`classify\verification.json`
 
 The performance-workload records and the overlap and count reconciliation are:
 
-`C:\Users\rchiodo\.copilot\session-state\197f2477-27db-4a06-ab42-52d16e0fa834\files\performance-diagnostic-differences.json`
+`performance-diagnostic-differences.json`
 
-`C:\Users\rchiodo\.copilot\session-state\197f2477-27db-4a06-ab42-52d16e0fa834\files\pyright-diagnostic-inventory-reconciliation.json`
+`pyright-diagnostic-inventory-reconciliation.json`
 
-`C:\Users\rchiodo\.copilot\session-state\197f2477-27db-4a06-ab42-52d16e0fa834\files\homeassistant-remaining-four-evidence.json`
+`homeassistant-remaining-four-evidence.json`
 
 This snapshot uses primer ledger SHA-256
 `94a4720facbf9d2bae191399e48683b11bceba833506fb367856cf020ff54889`.

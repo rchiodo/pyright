@@ -1,0 +1,23 @@
+{
+ "id": "b57-receiver-self-specialization",
+ "commit": "b57fefae2",
+ "title": "Call-site return inference now specializes Self/synthesized-self return types to the concrete receiver (Self@Entity / Entity* -> Point)",
+ "status": "verified",
+ "records": [
+  "P1678",
+  "P1679",
+  "P1680",
+  "P1681"
+ ],
+ "rule": "reportAttributeAccessIssue",
+ "reason": "Entity.reflect has an unannotated parameter, so its return type is inferred per call site. Before b57fefae2 the inferred return leaked the method's own Self@Entity (printed Entity* when narrowed) to the caller; b57fefae2 partially specializes the call-site return type with the bound receiver, so the caller sees Point (or Point | Triangle). The diagnostic at line 28 exists on both builds; only the class named in the message changes. Mirrors SymPy GeometryEntity.reflect -> Point and pandas Self@Index/Index* -> Index. Moved from: unreduced-sympy-b57fefae2 (4)",
+ "expect_new": [
+  "main.py:28:3"
+ ],
+ "flip": {
+  "parent": "bd343ad2a",
+  "commit": "b57fefae2",
+  "parent_output": "main.py:24:13 - information: Type of \"p.reflect(1)\" is \"Self@Entity\"\nmain.py:26:13 - information: Type of \"t.reflect(1)\" is \"Self@Entity\"\nmain.py:28:3 - error: Cannot access attribute \"tz\" for class \"Entity*\"\n  Attribute \"tz\" is unknown (reportAttributeAccessIssue)\nmain.py:7:25 - error: Cannot access attribute \"missing\" for class \"None\"\n  Attribute \"missing\" is unknown (reportAttributeAccessIssue)",
+  "commit_output": "main.py:24:13 - information: Type of \"p.reflect(1)\" is \"Point\"\nmain.py:26:13 - information: Type of \"t.reflect(1)\" is \"Point | Triangle\"\nmain.py:28:3 - error: Cannot access attribute \"tz\" for class \"Point\"\n  Attribute \"tz\" is unknown (reportAttributeAccessIssue)\nmain.py:7:25 - error: Cannot access attribute \"missing\" for class \"None\"\n  Attribute \"missing\" is unknown (reportAttributeAccessIssue)"
+ }
+}

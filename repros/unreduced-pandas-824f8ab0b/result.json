@@ -1,8 +1,8 @@
 {
  "id": "unreduced-pandas-824f8ab0b",
- "commit": "typeshed 824f8ab0b (#11874)",
- "title": "pandas: 494 false-positive records attributed to the typeshed update 824f8ab0b (#11874), mostly ndarray[Any, Unknown] branches",
- "status": "unreduced",
+ "commit": "824f8ab0b",
+ "title": "numpy stubs name the removed builtin alias `ellipsis`; typeshed #11874 deleted it, so ndarray.__getitem__ overload 3 accepts any key and returns ndarray[Any, Unknown]",
+ "status": "verified",
  "records": [
   "PA2",
   "PA3",
@@ -499,8 +499,20 @@
   "PA1151",
   "PA1155"
  ],
- "rule": "",
- "reason": "Attributed by analyzer/typeshed cross-swaps and pandas_*_replay.py replays: the records appear with typeshed 824f8ab0b and not with its parent d4b91d37b. The new branches (mainly ndarray[Any, Unknown] alternatives on pandas objects) come from pandas' unannotated code inferred against numpy; the update changes 38 stdlib stubs (builtins.pyi most heavily), and no stdlib-only reduction isolating the responsible stub change was found. Reproducing needs pandas source and numpy.\n\nMost common attribution notes:\n- (54 records) The key appeared with typeshed 824f8ab0b but not its parent, with either sampled analyzer. This selected-file key-only replay does not establish the full-project introducing cause.\n- (40 records) pandas_datetime_replay.py reproduced all 40 warnings with typeshed 824f8ab0b and none with its parent d4b91d37b, regardless of which of those two analyzers was used.\n- (38 records) In a single-file analyzer/typeshed cross-swap, the added ndarray message appears with typeshed 824f8ab0b, but not with its parent, with either analyzer.\n- (34 records) The key appeared with typeshed 824f8ab0b but not its parent, with either sampled analyzer. This is a selected-file key-only replay, not an attribution of a full-project change.\n- (34 records) The original test files produced all 34 warnings with typeshed 824f8ab0b and none with its parent d4b91d37b, regardless of which of those two analyzers was used.\n- (19 records) pandas_indexing_replay.py reproduced all 19 candidate warnings with typeshed 824f8ab0b and none with its parent d4b91d37b, regardless of which of those two analyzers was used.",
- "old_output": "",
- "new_output": ""
+ "rule": "reportAttributeAccessIssue",
+ "reason": "Typeshed #11874 (824f8ab0b) removed the compatibility alias `ellipsis = EllipsisType` from builtins.pyi. numpy 2.1.3 annotates ndarray.__getitem__ overload 3 with the bare builtin `ellipsis`, so that parameter now contains Unknown and accepts an object/Hashable key. Before, such keys matched no overload (Unknown result); now they select overload 3 and return ndarray[Any, Unknown]. pandas helpers with inferred return types (e.g. Series._get_value, hence Series.__getitem__) gain an ndarray arm, and later Series/Index attribute uses on it are reported. fakenp.pyi reproduces the numpy overload; parent d4b91d37b matches release.",
+ "expect_new": [
+  "Cannot access attribute \"index\" for class \"ndarray[Unknown]\""
+ ],
+ "expect_old": [
+  "No overloads for \"__getitem__\""
+ ],
+ "flip": {
+  "parent": "d4b91d37b",
+  "commit": "824f8ab0b",
+  "parent_output": "main.py:13:16 - error: Argument of type \"object\" cannot be assigned to parameter \"key\" of type \"slice[Any, Any, Any] | ellipsis | SupportsIndex | None\" in function \"__getitem__\"\n  Type \"object\" is not assignable to type \"slice[Any, Any, Any] | ellipsis | SupportsIndex | None\"\n    \"object\" is not assignable to \"None\"\n    \"object\" is not assignable to \"slice[Any, Any, Any]\"\n    \"object\" is not assignable to \"EllipsisType\"\n    \"object\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present (reportArgumentType)\nmain.py:13:16 - error: No overloads for \"__getitem__\" match the provided arguments (reportCallIssue)\nmain.py:18:17 - information: Type of \"result\" is \"Unknown\"\nmain.py:5:17 - error: Argument of type \"object\" cannot be assigned to parameter \"key\" of type \"slice[Any, Any, Any] | ellipsis | SupportsIndex | None\" in function \"__getitem__\"\n  Type \"object\" is not assignable to type \"slice[Any, Any, Any] | ellipsis | SupportsIndex | None\"\n    \"object\" is not assignable to \"None\"\n    \"object\" is not assignable to \"slice[Any, Any, Any]\"\n    \"object\" is not assignable to \"EllipsisType\"\n    \"object\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present (reportArgumentType)\nmain.py:5:17 - error: No overloads for \"__getitem__\" match the provided arguments (reportCallIssue)\nmain.py:5:17 - information: Type of \"a[label]\" is \"Unknown\"",
+  "commit_output": "main.py:18:17 - information: Type of \"result\" is \"ndarray[Unknown]\"\nmain.py:19:12 - error: Cannot access attribute \"index\" for class \"ndarray[Unknown]\"\n  Attribute \"index\" is unknown (reportAttributeAccessIssue)\nmain.py:5:17 - information: Type of \"a[label]\" is \"ndarray[int]\""
+ },
+ "old_output": "main.py:13:16 - error: Argument of type \"object\" cannot be assigned to parameter \"key\" of type \"slice[Any, Any, Any] | ellipsis | SupportsIndex | None\" in function \"__getitem__\"\n  Type \"object\" is not assignable to type \"slice[Any, Any, Any] | ellipsis | SupportsIndex | None\"\n    \"object\" is not assignable to \"None\"\n    \"object\" is not assignable to \"slice[Any, Any, Any]\"\n    \"object\" is not assignable to \"EllipsisType\"\n    \"object\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present (reportArgumentType)\nmain.py:13:16 - error: No overloads for \"__getitem__\" match the provided arguments (reportCallIssue)\nmain.py:18:17 - information: Type of \"result\" is \"Unknown\"\nmain.py:5:17 - error: Argument of type \"object\" cannot be assigned to parameter \"key\" of type \"slice[Any, Any, Any] | ellipsis | SupportsIndex | None\" in function \"__getitem__\"\n  Type \"object\" is not assignable to type \"slice[Any, Any, Any] | ellipsis | SupportsIndex | None\"\n    \"object\" is not assignable to \"None\"\n    \"object\" is not assignable to \"slice[Any, Any, Any]\"\n    \"object\" is not assignable to \"EllipsisType\"\n    \"object\" is incompatible with protocol \"SupportsIndex\"\n      \"__index__\" is not present (reportArgumentType)\nmain.py:5:17 - error: No overloads for \"__getitem__\" match the provided arguments (reportCallIssue)\nmain.py:5:17 - information: Type of \"a[label]\" is \"Unknown\"",
+ "new_output": "main.py:18:17 - information: Type of \"result\" is \"ndarray[Unknown]\"\nmain.py:19:12 - error: Cannot access attribute \"index\" for class \"ndarray[Unknown]\"\n  Attribute \"index\" is unknown (reportAttributeAccessIssue)\nmain.py:5:17 - information: Type of \"a[label]\" is \"ndarray[int]\""
 }
