@@ -1,8 +1,8 @@
 {
  "id": "unreduced-pandas-b57fefae2",
  "commit": "b57fefae2",
- "title": "pandas: 48 false-positive records attributed to b57fefae2 (call-site return inference), categorical code",
- "status": "unreduced",
+ "title": "b57fefae2: call-site inference of get_array(DataFrame) now reads DataFrame._values through the narrowed <subclass of DataFrame and Index/Series> receiver instead of Unknown",
+ "status": "verified",
  "records": [
   "PA342",
   "PA343",
@@ -53,8 +53,29 @@
   "PA388",
   "PA389"
  ],
- "rule": "",
- "reason": "pandas_categorical_replay.py reproduces these warnings at b57fefae2 and main but not at the exact parent. The inferred types come from pandas' unannotated categorical internals with numpy; no stdlib-only reduction was found.\n\nMost common attribution notes:\n- (48 records) pandas_categorical_replay.py reproduced all 48 original warnings at b57fefae2 and main, and none at the exact parent bd343ad2a or baseline.",
- "old_output": "",
- "new_output": ""
+ "rule": "reportAttributeAccessIssue",
+ "reason": "Mechanism: test code calls the unannotated helper get_array(df, \"a\") with a DataFrame, so Pyright performs call-site return inference with obj: DataFrame. Inside, `isinstance(obj, Index)` and `isinstance(obj, Series)` narrow obj to the synthesized intersections `<subclass of DataFrame and Index>` / `<subclass of DataFrame and Series>`, and `obj._values` resolves to DataFrame._values, declared `np.ndarray | DatetimeArray | TimedeltaArray | PeriodArray` (pandas/core/frame.py:1112). At parent bd343ad2a that member access on the narrowed receiver evaluated to Unknown during call-site (contextual) return inference, so get_array(df) returned `ndarray | Categorical | Any | ExtensionArray | Unknown`. b57fefae2 (#11953, 'Preserve bound receivers during contextual return inference') keeps the receiver, so the declared union flows into the result and `arr.codes` is newly reported on DatetimeArray, TimedeltaArray and PeriodArray. control_method.py replaces the property with a plain method and flips the same way, so the change is in receiver binding, not property handling. Ordinary (non-call-site) evaluation of the same body reveals the declared union on both builds. The ndarray/ExtensionArray `.codes` errors and the `_get_column_array` error on the Series arm are unchanged on both builds. Verdict unchanged (regression, verified false positive): the tests pass a real DataFrame, which is never an Index or Series, and instrumentation witnessed Categorical receivers at every reported span (pandas_categorical_runtime.py). The new arms come from intersection branches that the narrowing keeps but no runtime value reaches.",
+ "expect_old": [
+  "Type of \"arr\" is \"ndarray | Categorical | Any | ExtensionArray | Unknown\"",
+  "Cannot access attribute \"codes\" for class \"ExtensionArray\""
+ ],
+ "absent_old": [
+  "for class \"DatetimeArray\"",
+  "for class \"TimedeltaArray\"",
+  "for class \"PeriodArray\""
+ ],
+ "expect_new": [
+  "Type of \"arr\" is \"ndarray | Categorical | Any | DatetimeArray | TimedeltaArray | PeriodArray | ExtensionArray\"",
+  "Cannot access attribute \"codes\" for class \"DatetimeArray\"",
+  "Cannot access attribute \"codes\" for class \"TimedeltaArray\"",
+  "Cannot access attribute \"codes\" for class \"PeriodArray\""
+ ],
+ "flip": {
+  "parent": "bd343ad2a",
+  "commit": "b57fefae2",
+  "parent_output": "main.py: Type of \"arr\" is \"ndarray | Categorical | Any | ExtensionArray | Unknown\"; .codes errors only for ExtensionArray and ndarray",
+  "commit_output": "main.py: Type of \"arr\" is \"ndarray | Categorical | Any | DatetimeArray | TimedeltaArray | PeriodArray | ExtensionArray\"; new .codes errors for DatetimeArray, TimedeltaArray, PeriodArray (reportAttributeAccessIssue)"
+ },
+ "old_output": "control_method.py:37:19 - error: Cannot access attribute \"_get_column_array\" for class \"Series\"\n  Attribute \"_get_column_array\" is unknown (reportAttributeAccessIssue)\ncontrol_method.py:47:17 - information: Type of \"arr\" is \"ndarray | Categorical | Any | ExtensionArray | Unknown\"\ncontrol_method.py:48:9 - error: Cannot access attribute \"codes\" for class \"ExtensionArray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\ncontrol_method.py:48:9 - error: Cannot access attribute \"codes\" for class \"ndarray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\nmain.py:40:19 - error: Cannot access attribute \"_get_column_array\" for class \"Series\"\n  Attribute \"_get_column_array\" is unknown (reportAttributeAccessIssue)\nmain.py:51:17 - information: Type of \"arr\" is \"ndarray | Categorical | Any | ExtensionArray | Unknown\"\nmain.py:52:9 - error: Cannot access attribute \"codes\" for class \"ExtensionArray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\nmain.py:52:9 - error: Cannot access attribute \"codes\" for class \"ndarray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)",
+ "new_output": "control_method.py:37:19 - error: Cannot access attribute \"_get_column_array\" for class \"Series\"\n  Attribute \"_get_column_array\" is unknown (reportAttributeAccessIssue)\ncontrol_method.py:47:17 - information: Type of \"arr\" is \"ndarray | Categorical | Any | DatetimeArray | TimedeltaArray | PeriodArray | ExtensionArray\"\ncontrol_method.py:48:9 - error: Cannot access attribute \"codes\" for class \"DatetimeArray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\ncontrol_method.py:48:9 - error: Cannot access attribute \"codes\" for class \"ExtensionArray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\ncontrol_method.py:48:9 - error: Cannot access attribute \"codes\" for class \"PeriodArray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\ncontrol_method.py:48:9 - error: Cannot access attribute \"codes\" for class \"TimedeltaArray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\ncontrol_method.py:48:9 - error: Cannot access attribute \"codes\" for class \"ndarray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\nmain.py:40:19 - error: Cannot access attribute \"_get_column_array\" for class \"Series\"\n  Attribute \"_get_column_array\" is unknown (reportAttributeAccessIssue)\nmain.py:51:17 - information: Type of \"arr\" is \"ndarray | Categorical | Any | DatetimeArray | TimedeltaArray | PeriodArray | ExtensionArray\"\nmain.py:52:9 - error: Cannot access attribute \"codes\" for class \"DatetimeArray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\nmain.py:52:9 - error: Cannot access attribute \"codes\" for class \"ExtensionArray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\nmain.py:52:9 - error: Cannot access attribute \"codes\" for class \"PeriodArray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\nmain.py:52:9 - error: Cannot access attribute \"codes\" for class \"TimedeltaArray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)\nmain.py:52:9 - error: Cannot access attribute \"codes\" for class \"ndarray\"\n  Attribute \"codes\" is unknown (reportAttributeAccessIssue)"
 }

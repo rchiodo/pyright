@@ -1,32 +1,37 @@
-# unreduced-sympy-cd578624f: sympy: 55 record(s) attributed to cd578624f, not reduced to a standalone repro
+# unreduced-sympy-cd578624f: cd578624f: variable-index assignment in a loop collapses a recursive helper's inferred return to Unknown
 
-- Records: P2598, P2617, P2624, P2638, P2651, P2659, P2701, P2715, P2718, P1584, P1592, P1622, P1672, P1673, P1674, P2873, P2875, P2573, P2575, P2577, P2579, P2574, P2576, P2578, P2580, P2637, P2658, P2714, P2717, P2722, P2723, P2724, P2725, P2583, P2589, P2732, P2584, P2590, P2733, P2663, P2664, P2671, P1810, P1892, P2605, P2694, P1560, P2560, P2585, P2586, P2591, P2686, P2734, P3106, P3183
+- Records: P2598, P2617, P2624, P2638, P2651, P2659, P2701, P2715, P2718, P1584, P1592, P1622, P1672, P1673, P1674, P2873, P2875, P2573, P2575, P2577, P2579, P2574, P2576, P2578, P2580, P2637, P2658, P2714, P2717, P2722, P2723, P2724, P2725, P2583, P2589, P2732, P2584, P2590, P2733, P2663, P2664, P2671, P2605, P2694, P1560, P2560, P2585, P2586, P2591, P2686, P2734, P3183
 - Responsible commit: cd578624f
-- Rule(s): 
-- Status: unreduced
+- Rule(s): reportAttributeAccessIssue
+- Status: verified
 
 ## Notes
 
-The types involved come from SymPy's large, mostly unannotated class hierarchy (call-site return inference through Basic/Expr, sympify and SymPy's own overloads). Stdlib-only mimics did not reproduce the transition; the evidence is full-project or exact-parent selected-file replays recorded in the ledger.
+Mechanism: cd578624f (#11612) added a binder hunk ('Key presence changes the containing TypedDict's narrowed type') that adds the base expression of an Index assignment target (`args` in `args[i] = ...`) to the current scope's code-flow expressions. Inside a loop, _trackCodeFlowExpressions uses a fresh set that becomes the loop label's affected expressions, so `args` is now tracked by the loop label, and later reads of `args` go through the loop. Before this change, `args[i]` was not a supported reference and `args` was never added. In SymPy's recursive, unannotated separatevars -> _separatevars helpers, the inferred return type then collapses from `Mul | Expr` (SymPy: Expr | Abs | Basic | ...) to Unknown. Every downstream diagnostic loses its known-type alternatives, and checks on those values disappear. The repro (main.py) reproduces this standalone: the parent 543798c27 and release show `Mul | Expr` plus the two injected attribute errors; cd578624f and main show Unknown and no errors. Hunk-revert evidence (classify/sympy-cd578624f-hunk-revert.json): with only this hunk disabled in built binder.js (cd57nbIdx), the repro and 52 of 55 full-project SymPy records revert to the parent. Swapping in the parent codeFlowEngine.js (cd57engOld) does not revert them. The other 3 cd578624f records (P1810, P1892, P3106) are in unreduced-sympy-cd578624f-order-dependent. Inferred, not traced: that loop evaluation is left incomplete during recursive return inference. Ledger verdicts are unchanged.
 
-Clusters (ledger reasons):
-- cluster 13 (9 records, verified-regression): the existing operator warning loses inferred Expr/Basic alternatives to Unknown; separate expression and dictionary consumers newly miss failing operations. The pre-existing warning is not generally adjudicated (sympy-ode-precision-review.json)
-- cluster 15 (8 records, verified-regression): an existing override explanation incorrectly narrows Expr.sort_key argument keys to strings; actual composite keys contain tuples, and a contextual parent/commit probe newly misses the failing string method (sympy-sort-key-review.json)
-- cluster 35 (4 records, verified-regression): the existing dictionary-attribute warning loses inferred value alternatives to Unknown; a dict=True consumer newly misses a failing value-attribute access. The warning already existed and is false for this dict=False fixture (sympy-separatevars-review.json)
-- cluster 36 (4 records, verified-regression): the existing dictionary-attribute warning loses the inferred Basic key alternative to Unknown; a dict=True consumer newly misses a failing non-string-key attribute access. The warning already existed and is false for this dict=False fixture (sympy-separatevars
-- cluster 38 (4 records, unverified): selected ordinary ODE paths succeed, but a direct non-Expr Basic control fails; whether such a value can reach this specific operation through a valid ODE or external override is unresolved (sympy-ode-precision-review.json)
-- cluster 39 (4 records, unverified): the removed None warning is false for witnessed internally generated Euler expressions through order eight, but unsupported manufactured inputs fail; general solver reachability remains unresolved (sympy-systems-review.json)
-- cluster 52 (3 records, verified-regression): the existing dictionary-attribute warning loses inferred value alternatives to Unknown; a separate dict=True consumer newly misses a failing value-attribute access. The warning is false for selected dict=False paths (sympy-separatevars-consumers-review.json)
-- cluster 53 (3 records, verified-regression): the existing dictionary-attribute warning loses the Basic key alternative to Unknown; a separate dict=True consumer newly misses a failing non-string-key attribute access. The warning is false for selected dict=False paths (sympy-separatevars-consumers-review.
-- cluster 54 (3 records, verified-regression): At the selected original ODE coefficient sites, Expr|Abs|Unknown|Basic|list[Unknown] becomes Unknown|list[Unknown]; the two continuing diagnostics lose known type alternatives and the Expr-to-int assignment warning disappears. After excluding list, injected no
-- cluster 84 (2 records, verified-regression): Two false Options.order warnings disappear at exact parent 543798c27 to cd578624f, but original-site full-project overlays show opt changing Unknown|Options to Unknown and losing injected nonexistent-member checks. Original field/ring tests pass and visit real
-- cluster 87 (2 records, verified-regression): the existing operator warning continues under the other record at the same range and rule, but loses Expr/Basic alternatives to Unknown; a separate dictionary-value consumer newly misses a failing operation. This is precision loss, not a newly added warning (s
-- cluster 142 (1 records, verified-regression): the removed override warning identifies Partition's three-entry sort key versus Basic's inferred four-entry result; a Basic-typed unpack fails at runtime, though the consumer itself was unchecked on both builds (sympy-sort-key-review.json)
-- cluster 162 (1 records, verified-regression): the existing assignment warning loses concrete expression alternatives to Unknown; a source-importing consumer newly misses a failing subscript. The recursive call leaves dict=False, and the Basic witness uses a deprecated non-Expr Mul argument (sympy-separate
-- cluster 163 (1 records, verified-regression): the existing expand_mul argument warning loses inferred factor types to Unknown; a source-importing probe reproduces this loss and a separate consumer misses a failing operation. Selected factor values are Expr (sympy-separatevars-consumers-review.json)
-- cluster 164 (1 records, unverified): the accumulator message loses Basic/Abs but retains Expr and Any; selected values work, and Basic fails earlier in expand_mul, so the specific consequence is unresolved (sympy-separatevars-consumers-review.json)
-- cluster 165 (1 records, unverified): Undetermined: an accepted custom Expr whose _eval_expand_basic returns Basic reaches the original missing-as_independent failure, but it violates the declared Expr.expand Expr return contract. Other same-range diagnostics remain and tested original receivers a
-- cluster 168 (1 records, unverified): Undetermined: an accepted custom Expr whose _eval_subs returns Basic reaches the original missing-as_independent failure, but it violates the declared Expr.subs Expr return contract. Other same-range diagnostics remain and tested original receivers are Expr; a
-- cluster 171 (1 records, verified-regression): The removed Basic division warning coincides with both original-site _args operands changing from Basic|Unknown to Unknown; a hypothetical nonexistent-member check on the first operand disappears in the 187-file exact-parent overlay. The original solver test p
-- cluster 189 (1 records, verified-regression): The new Basic.as_coeff_Mul warning at trigsimp.py:1252 is false for ten visits from an original passing trigsimp test, whose receivers are all Mul and have the method; the guard explicitly checks e.is_Mul. The exact full-project 543798c27-to-cd578624f transiti
-- cluster 190 (1 records, verified-regression): dict.update receives a recursive call on a Mul, whose branch returns a dict or raises before the update; the new warning is false on the witnessed Euler system. ID 3184 has an earlier different message at cd578624f (sympy-systems-review.json)
+## Reproduce
+
+Run from this folder (no third-party packages to install; `pyrightconfig.json` pins Python 3.11):
+
+```
+node -e "require('Q:/src/primer-cmp/bis/packages/snap/a28cce407/out/packages/pyright-internal/src/pyright.js').main()" -- --outputjson --typeshedpath Q:\src\primer-cmp\bis\packages\snap\a28cce407\typeshed --pythonpath <bare Python 3.11 venv>\Scripts\python.exe   # release 1.1.414 (a28cce4077)
+node -e "require('Q:/src/primer-cmp/bis/packages/snap/2981f9f1c/out/packages/pyright-internal/src/pyright.js').main()" -- --outputjson --typeshedpath Q:\src\primer-cmp\bis\packages\snap\2981f9f1c\typeshed --pythonpath <bare Python 3.11 venv>\Scripts\python.exe   # main (2981f9f1ce)
+```
+
+Equivalently: `pyright --outputjson` with the matching Pyright build and its bundled typeshed.
+
+## Output on release a28cce4077 (1.1.414)
+
+```
+main.py:77:17 - information: Type of "r" is "Mul | Expr"
+main.py:78:7 - error: Cannot access attribute "no_such_member" for class "Expr"
+  Attribute "no_such_member" is unknown (reportAttributeAccessIssue)
+main.py:78:7 - error: Cannot access attribute "no_such_member" for class "Mul"
+  Attribute "no_such_member" is unknown (reportAttributeAccessIssue)
+```
+
+## Output on main 2981f9f1ce
+
+```
+main.py:77:17 - information: Type of "r" is "Unknown"
+```
