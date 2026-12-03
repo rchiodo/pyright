@@ -22,6 +22,16 @@ Some regression entries are additional misleading details at locations that alre
 or losses of type precision shown with constructed consumers. Classifications based on particular
 runtime witnesses do not establish correctness for all possible inputs.
 
+## pandas `ellipsis` alias effects
+
+The replay that restores the previous `builtins.ellipsis` alias reverses 25 pandas diagnostic
+differences, confirming that they are caused by the typeshed change. The report classifies 17
+removed diagnostics as expected: PA42, PA49, PA73, PA294, PA295, PA564, PA568, PA571, PA572,
+PA869, PA873, PA918, PA919, and PA1012–PA1015. It classifies eight added false-positive
+diagnostics or misleading messages as regressions: PA8, PA137, PA138, PA140, PA144, PA337,
+PA340, and PA878. These verdicts are in the report's per-record data; the primer ledger is
+unchanged.
+
 The primer and performance workloads use different project revisions or environments; do not add
 their counts. The performance workloads for scikit-learn and SymPy duplicate the primer's old and
 new message multisets and are not listed again. At some locations, the two inventories pair
