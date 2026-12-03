@@ -24,13 +24,24 @@ runtime witnesses do not establish correctness for all possible inputs.
 
 ## pandas `ellipsis` alias effects
 
-The replay that restores the previous `builtins.ellipsis` alias reverses 25 pandas diagnostic
-differences, confirming that they are caused by the typeshed change. The report classifies 17
-removed diagnostics as expected: PA42, PA49, PA73, PA294, PA295, PA564, PA568, PA571, PA572,
-PA869, PA873, PA918, PA919, and PA1012–PA1015. It classifies eight added false-positive
-diagnostics or misleading messages as regressions: PA8, PA137, PA138, PA140, PA144, PA337,
-PA340, and PA878. These verdicts are in the report's per-record data; the primer ledger is
-unchanged.
+The typeshed update in
+[824f8ab0b](https://github.com/microsoft/pyright/pull/11874) removed the `ellipsis = EllipsisType`
+alias from `builtins`. NumPy 2.1.3 stubs still use the bare name `ellipsis` for ndarray index keys,
+so it becomes `Unknown`; the third `ndarray.__getitem__` overload then accepts any key and returns
+`ndarray[Any, Unknown]`. A full pandas replay that restores the alias reverses 25 diagnostic
+differences.
+
+Seventeen removed diagnostics remain **expected** for the exercised inputs: PA42, PA49, PA73,
+PA294, PA295, PA564, PA568, PA571, PA572, PA869, PA873, PA918, PA919, and PA1012–PA1015. The
+affected operations use valid keys, so these removals are appropriate for these records. This is
+not a deliberate fix, though: accepting any key can hide invalid indexing elsewhere.
+
+Eight added false-positive diagnostics or misleading messages remain **regressions**: PA8, PA137,
+PA138, PA140, PA144, PA337, PA340, and PA878. Each includes the `ndarray[Any, Unknown]` arm
+introduced by the alias removal. PA8, PA337, and PA340 are attributed to 824f8ab0b; the other five
+also require the call-site inference change in
+[b57fefae2](https://github.com/microsoft/pyright/pull/11953). These verdicts were already present
+in the report and remain unchanged; the primer ledger is unchanged.
 
 The primer and performance workloads use different project revisions or environments; do not add
 their counts. The performance workloads for scikit-learn and SymPy duplicate the primer's old and
