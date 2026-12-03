@@ -1,0 +1,16 @@
+{
+ "id": "3c6d-supportsitems-solved-target-message",
+ "commit": "3c6d80ab9",
+ "title": "Protocol mismatch explanation now prints a target solved from the source argument instead of the declared protocol type variables (SymPy subs with _SupportsItems)",
+ "status": "verified",
+ "records": [
+  "P1699",
+  "P2824",
+  "P2825"
+ ],
+ "rule": "",
+ "reason": "The primary diagnostic is unchanged; only the nested explanation changes, between exact parent bcdd89225 and 3c6d80ab9. With target SupportsItems[Animal, Animal], the new text prints Iterable[tuple[Cat, Animal]] (key derived from the source dict) although the declared target permits any Animal key, mirroring the SymPy MatrixSymbol key text.",
+ "expect_new": [
+  "Iterable[tuple[Cat, Animal]]"
+ ]
+}

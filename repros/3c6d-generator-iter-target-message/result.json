@@ -1,0 +1,13 @@
+{
+ "id": "3c6d-generator-iter-target-message",
+ "commit": "3c6d80ab9 (#11973)",
+ "title": "Protocol mismatch explanation prints a specialized Generator __iter__ target instead of the outer target (dedupe)",
+ "status": "verified",
+ "records": [
+  "P90",
+  "P91"
+ ],
+ "rule": "",
+ "old_output": "main.py:17:20 - error: Argument of type \"Iterator[int]\" cannot be assigned to parameter \"value\" of type \"Generator[object, Any, None]\" in function \"accept_objects\"\n  \"Iterator[int]\" is incompatible with protocol \"Generator[object, Any, None]\"\n    \"send\" is not present\n    \"throw\" is not present\n    \"close\" is not present\n      \"__iter__\" is an incompatible type\n        Type \"() -> Iterator[int]\" is not assignable to type \"() -> Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\"\n          Function return type \"Iterator[int]\" is incompatible with type \"Generator[_YieldT_co@Generator, _SendT_contra@Generator, _ReturnT_co@Generator]\" (reportArgumentType)\nmain.py:19:17 - error: Argument of type \"Generator[str, Any, None]\" cannot be assigned to parameter \"value\" of type \"Generator[int, Any, None]\" in function \"accept_ints\"\n  \"Generator[str, Any, None]\" is not assignable to \"Generator[int, Any, None]\"\n    Type parameter \"_YieldT_co@Generator\" is covariant, but \"str\" is not a subtype of \"int\"\n      \"str\" is not assignable to \"int\" (reportArgumentType)\nmain.py:5:17 - information: Type of \"value.__iter__\" is \"() -> Generator[object, Any, None]\"",
+ "new_output": "main.py:17:20 - error: Argument of type \"Iterator[int]\" cannot be assigned to parameter \"value\" of type \"Generator[object, Any, None]\" in function \"accept_objects\"\n  \"Iterator[int]\" is incompatible with protocol \"Generator[object, Any, None]\"\n    \"send\" is not present\n    \"throw\" is not present\n    \"close\" is not present\n      \"__iter__\" is an incompatible type\n      Type \"() -> Iterator[int]\" is not assignable to type \"() -> Generator[int, Any, None]\" (reportArgumentType)\nmain.py:19:17 - error: Argument of type \"Generator[str, Any, None]\" cannot be assigned to parameter \"value\" of type \"Generator[int, Any, None]\" in function \"accept_ints\"\n  \"Generator[str, Any, None]\" is not assignable to \"Generator[int, Any, None]\"\n    Type parameter \"_YieldT_co@Generator\" is covariant, but \"str\" is not a subtype of \"int\"\n      \"str\" is not assignable to \"int\" (reportArgumentType)\nmain.py:5:17 - information: Type of \"value.__iter__\" is \"() -> Generator[object, Any, None]\""
+}

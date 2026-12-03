@@ -1,0 +1,13 @@
+{
+ "id": "e73e-typeddict-guard-mutation",
+ "commit": "e73e6c209",
+ "title": "TypedDict not-required key guard survives intervening mutation, losing reportTypedDictNotRequiredAccess (Open Library)",
+ "status": "verified",
+ "records": [
+  "P1256",
+  "P1257"
+ ],
+ "rule": "",
+ "old_output": "main.py:32:16 - error: Could not access item in TypedDict\n  \"birth\" is not a required key in \"Author\", so access may result in runtime exception\n  \"death\" is not a required key in \"Author\", so access may result in runtime exception (reportTypedDictNotRequiredAccess)\nmain.py:38:16 - error: Could not access item in TypedDict\n  \"birth\" is not a required key in \"Author\", so access may result in runtime exception\n  \"death\" is not a required key in \"Author\", so access may result in runtime exception (reportTypedDictNotRequiredAccess)\nmain.py:45:16 - error: Could not access item in TypedDict\n  \"birth\" is not a required key in \"Author\", so access may result in runtime exception\n  \"death\" is not a required key in \"Author\", so access may result in runtime exception (reportTypedDictNotRequiredAccess)\nmain.py:52:16 - error: Could not access item in TypedDict\n  \"birth\" is not a required key in \"Author\", so access may result in runtime exception\n  \"death\" is not a required key in \"Author\", so access may result in runtime exception (reportTypedDictNotRequiredAccess)\nmain.py:59:16 - error: Could not access item in TypedDict\n  \"birth\" is not a required key in \"Author\", so access may result in runtime exception\n  \"death\" is not a required key in \"Author\", so access may result in runtime exception (reportTypedDictNotRequiredAccess)",
+ "new_output": "main.py:45:16 - error: Could not access item in TypedDict\n  \"birth\" is not a required key in \"Author\", so access may result in runtime exception\n  \"death\" is not a required key in \"Author\", so access may result in runtime exception (reportTypedDictNotRequiredAccess)\nmain.py:59:16 - error: Could not access item in TypedDict\n  \"birth\" is not a required key in \"Author\", so access may result in runtime exception\n  \"death\" is not a required key in \"Author\", so access may result in runtime exception (reportTypedDictNotRequiredAccess)"
+}

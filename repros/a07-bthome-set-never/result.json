@@ -1,0 +1,16 @@
+{
+ "id": "a07-bthome-set-never",
+ "commit": "a07bbdeae",
+ "title": "set() of Any | tuple[()] now infers set[Never] instead of set[Any] (Home Assistant BTHome)",
+ "status": "verified",
+ "records": [
+  "HO2"
+ ],
+ "rule": "",
+ "reason": "The benchmark record is an argument error at bthome/__init__.py:139; this reduced probe shows the same set[Never] inference as a return-type error and reveal_type output. The invalid_control function is an unchanged control. Parent e4967c79c matches release. Runtime: both the empty default and a stored list[str] produce string sets.",
+ "expect_new": [
+  "set[Never]"
+ ],
+ "old_output": "main.py:10:21 - information: Type of \"result\" is \"set[Any]\"\nmain.py:15:12 - error: Type \"set[int]\" is not assignable to return type \"set[str]\"\n  \"set[int]\" is not assignable to \"set[str]\"\n    Type parameter \"_T@set\" is invariant, but \"int\" is not the same as \"str\"\n    Consider switching from \"set\" to \"Container\" which is covariant (reportReturnType)\nmain.py:9:21 - information: Type of \"stored\" is \"Any\"",
+ "new_output": "main.py:10:21 - information: Type of \"result\" is \"set[Never]\"\nmain.py:11:12 - error: Type \"set[Never]\" is not assignable to return type \"set[str]\"\n  \"set[Never]\" is not assignable to \"set[str]\"\n    Type parameter \"_T@set\" is invariant, but \"Never\" is not the same as \"str\"\n    Consider switching from \"set\" to \"Container\" which is covariant (reportReturnType)\nmain.py:15:12 - error: Type \"set[int]\" is not assignable to return type \"set[str]\"\n  \"set[int]\" is not assignable to \"set[str]\"\n    Type parameter \"_T@set\" is invariant, but \"int\" is not the same as \"str\"\n    Consider switching from \"set\" to \"Container\" which is covariant (reportReturnType)\nmain.py:9:21 - information: Type of \"stored\" is \"Any | tuple[()]\""
+}

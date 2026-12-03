@@ -1,0 +1,14 @@
+{
+ "id": "b57-cloudinit-sentinel-object",
+ "commit": "b57fefae2 (#11953)",
+ "title": "Sentinel-default getter now infers object instead of None, moving Optional-member warnings to a different rule (cloud-init)",
+ "status": "verified",
+ "reason": "Default rule settings shown. The ledger record is configuration-dependent: under reportOptionalMemberAccess=true and reportAttributeAccessIssue=false the old None warnings caught failing operations and the new object-rule warnings are suppressed.",
+ "records": [
+  "P798",
+  "P799"
+ ],
+ "rule": "",
+ "old_output": "main.py:27:21 - information: Type of \"value\" is \"Unknown | LiteralString | Literal['value'] | None\"\nmain.py:29:27 - error: \"encode\" is not a known attribute of \"None\" (reportOptionalMemberAccess)\nmain.py:31:27 - error: \"strip\" is not a known attribute of \"None\" (reportOptionalMemberAccess)",
+ "new_output": "main.py:27:21 - information: Type of \"value\" is \"object | LiteralString | Literal['value']\""
+}

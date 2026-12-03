@@ -1,0 +1,26 @@
+{
+ "id": "a07-series-any-overload",
+ "commit": "a07bbdeae",
+ "title": "Overloads on Series[Any] receivers now resolve to a specific overload instead of Any, so assert_type mismatches disappear (pandas-stubs tests)",
+ "status": "verified",
+ "records": [
+  "P1359",
+  "P1362",
+  "P1365",
+  "P1505",
+  "P1507",
+  "P1511",
+  "P1514",
+  "P1516",
+  "P1408",
+  "P1409",
+  "P1410",
+  "P1411",
+  "P1285",
+  "P1412",
+  "P1524"
+ ],
+ "rule": "",
+ "reason": "Mimics pandas-stubs Series[S] overloads (self: Series[Never] first). Covers clusters 14 and 30 directly; P records from clusters 139-141 (assert_type expected ndarray / floating / Series[Timestamp], received Any) share the same Any-receiver overload mechanism but use different pandas-stubs overloads that are not reproduced literally here.",
+ "expect_new": []
+}

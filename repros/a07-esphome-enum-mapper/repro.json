@@ -1,0 +1,16 @@
+{
+ "id": "a07-esphome-enum-mapper",
+ "commit": "a07bbdeae",
+ "title": "Generic EsphomeEnumMapper.from_esphome with an Unknown argument now returns V | None, causing attribute assignment errors (Home Assistant ESPHome)",
+ "status": "verified",
+ "records": [
+  "HO5",
+  "HO6",
+  "HO7"
+ ],
+ "rule": "",
+ "reason": "Uses Python 3.12 (PEP 695 class syntax). aioesphomeapi is intentionally left unresolved (reportMissingImports disabled) so its names are Unknown, as in the benchmark environment; no install is needed.",
+ "expect_new": [
+  "reportAttributeAccessIssue"
+ ]
+}

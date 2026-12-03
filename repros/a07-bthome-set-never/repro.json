@@ -1,0 +1,14 @@
+{
+ "id": "a07-bthome-set-never",
+ "commit": "a07bbdeae",
+ "title": "set() of Any | tuple[()] now infers set[Never] instead of set[Any] (Home Assistant BTHome)",
+ "status": "verified",
+ "records": [
+  "HO2"
+ ],
+ "rule": "",
+ "reason": "The benchmark record is an argument error at bthome/__init__.py:139; this reduced probe shows the same set[Never] inference as a return-type error and reveal_type output. The invalid_control function is an unchanged control. Parent e4967c79c matches release. Runtime: both the empty default and a stored list[str] produce string sets.",
+ "expect_new": [
+  "set[Never]"
+ ]
+}

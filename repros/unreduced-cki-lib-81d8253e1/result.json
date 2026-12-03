@@ -1,0 +1,13 @@
+{
+ "id": "unreduced-cki-lib-81d8253e1",
+ "commit": "81d8253e1",
+ "title": "cki-lib: 1 record(s) attributed to 81d8253e1, not reduced to a standalone repro",
+ "status": "unreduced",
+ "records": [
+  "P240"
+ ],
+ "rule": "",
+ "reason": "No standalone reduction reproduced the release/main transition; the evidence is full-project or selected-file replays recorded in the ledger.\n\nClusters (ledger reasons):\n- cluster 111 (1 records, verified-regression): A new routing_key str | None warning is false on the tested normal decoded Pika delivery path, which supplies a str even for an empty routing key. The broader stub can represent an unencoded Deliver(None), which Pika refuses to encode; this is a bounded compat",
+ "old_output": "",
+ "new_output": ""
+}

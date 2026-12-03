@@ -1,0 +1,15 @@
+{
+ "id": "81d8-getaddrinfo-narrowed-stub",
+ "commit": "81d8253e1",
+ "title": "Narrowed socket.getaddrinfo return type is no longer assignable to an existing wider list return annotation (mongo-python-driver)",
+ "status": "verified",
+ "records": [
+  "P1247",
+  "P1248"
+ ],
+ "rule": "",
+ "reason": "Line 25 is the new diagnostic, appearing between exact parent 361c8ffc3 and 81d8253e1 (which narrows the bundled getaddrinfo stub to a Literal-family union). Lines 29/37/41 are controls; line 48 shows the pre-existing str|int assignment error that the narrowing removes.",
+ "expect_new": [
+  "_GetAddrInfoResult"
+ ]
+}

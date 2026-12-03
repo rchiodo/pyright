@@ -1,0 +1,18 @@
+{
+ "id": "3c6d-supportsitems-solved-target-message",
+ "commit": "3c6d80ab9",
+ "title": "Protocol mismatch explanation now prints a target solved from the source argument instead of the declared protocol type variables (SymPy subs with _SupportsItems)",
+ "status": "verified",
+ "records": [
+  "P1699",
+  "P2824",
+  "P2825"
+ ],
+ "rule": "",
+ "reason": "The primary diagnostic is unchanged; only the nested explanation changes, between exact parent bcdd89225 and 3c6d80ab9. With target SupportsItems[Animal, Animal], the new text prints Iterable[tuple[Cat, Animal]] (key derived from the source dict) although the declared target permits any Animal key, mirroring the SymPy MatrixSymbol key text.",
+ "expect_new": [
+  "Iterable[tuple[Cat, Animal]]"
+ ],
+ "old_output": "main.py:23:17 - information: Type of \"value.items\" is \"() -> Iterable[tuple[Animal, Animal]]\"\nmain.py:31:17 - error: Argument of type \"dict[Cat, str]\" cannot be assigned to parameter \"value\" of type \"SupportsItems[Animal, Animal]\" in function \"accept_wide\"\n  \"dict[Cat, str]\" is incompatible with protocol \"SupportsItems[Animal, Animal]\"\n    \"items\" is an incompatible type\n      Type \"() -> dict_items[Cat, str]\" is not assignable to type \"() -> Iterable[tuple[K@SupportsItems, V@SupportsItems]]\"\n        Function return type \"dict_items[Cat, str]\" is incompatible with type \"Iterable[tuple[K@SupportsItems, V@SupportsItems]]\"\n          \"dict_items[Cat, str]\" is not assignable to \"Iterable[tuple[K@SupportsItems, V@SupportsItems]]\" (reportArgumentType)\nmain.py:33:19 - error: Argument of type \"dict[Dog, Animal]\" cannot be assigned to parameter \"value\" of type \"SupportsItems[Cat, Animal]\" in function \"accept_narrow\"\n  \"dict[Dog, Animal]\" is incompatible with protocol \"SupportsItems[Cat, Animal]\"\n    \"items\" is an incompatible type\n      Type \"() -> dict_items[Dog, Animal]\" is not assignable to type \"() -> Iterable[tuple[K@SupportsItems, V@SupportsItems]]\"\n        Function return type \"dict_items[Dog, Animal]\" is incompatible with type \"Iterable[tuple[K@SupportsItems, V@SupportsItems]]\"\n          \"dict_items[Dog, Animal]\" is not assignable to \"Iterable[tuple[K@SupportsItems, V@SupportsItems]]\" (reportArgumentType)",
+ "new_output": "main.py:23:17 - information: Type of \"value.items\" is \"() -> Iterable[tuple[Animal, Animal]]\"\nmain.py:31:17 - error: Argument of type \"dict[Cat, str]\" cannot be assigned to parameter \"value\" of type \"SupportsItems[Animal, Animal]\" in function \"accept_wide\"\n  \"dict[Cat, str]\" is incompatible with protocol \"SupportsItems[Animal, Animal]\"\n    \"items\" is an incompatible type\n    Type \"() -> dict_items[Cat, str]\" is not assignable to type \"() -> Iterable[tuple[Cat, Animal]]\" (reportArgumentType)\nmain.py:33:19 - error: Argument of type \"dict[Dog, Animal]\" cannot be assigned to parameter \"value\" of type \"SupportsItems[Cat, Animal]\" in function \"accept_narrow\"\n  \"dict[Dog, Animal]\" is incompatible with protocol \"SupportsItems[Cat, Animal]\"\n    \"items\" is an incompatible type\n    Type \"() -> dict_items[Dog, Animal]\" is not assignable to type \"() -> Iterable[tuple[Cat, Animal]]\" (reportArgumentType)"
+}

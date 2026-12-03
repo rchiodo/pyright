@@ -1,0 +1,11 @@
+{
+ "id": "unreduced-scikit-learn-3c6d80ab9",
+ "commit": "3c6d80ab9",
+ "title": "scikit-learn: 1 record(s) attributed to 3c6d80ab9, not reduced to a standalone repro",
+ "status": "unreduced",
+ "records": [
+  "P580"
+ ],
+ "rule": "",
+ "reason": "The diagnostics depend on numpy/scipy/pandas stubs and scikit-learn's unannotated validation helpers inferred across many modules; no stdlib-only reduction reproduced the transition.\n\nClusters (ledger reasons):\n- cluster 120 (1 records, verified-regression): an existing protocol warning newly prints an iterator target specialized to the source array type rather than the declared complex/array-conversion target; isolated declared-target and narrower-type controls confirm the detail is wrong, not that the original t"
+}

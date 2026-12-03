@@ -1,0 +1,12 @@
+{
+ "id": "b57-cloudinit-bytes-path",
+ "commit": "b57fefae2 (#11953)",
+ "title": "Inherited reader return inferred as list[str] instead of list[Unknown], although an override can return bytes paths (cloud-init ConfigDriveReader)",
+ "status": "verified",
+ "records": [
+  "P800"
+ ],
+ "rule": "",
+ "old_output": "main.py:29:17 - information: Type of \"versions\" is \"list[Unknown]\"",
+ "new_output": "main.py:29:17 - information: Type of \"versions\" is \"list[str]\""
+}

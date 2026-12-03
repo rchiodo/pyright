@@ -1,0 +1,16 @@
+{
+ "id": "3fa4-re-escape-no-overloads",
+ "commit": "typeshed 3fa4803aa",
+ "title": "re.escape became overloaded; an existing argument error now gains a \"No overloads for escape\" diagnostic (Django makemessages)",
+ "status": "verified",
+ "records": [
+  "DJ10"
+ ],
+ "rule": "",
+ "reason": "Django untyped cached_property makes old_path infer as cached_property; release already reported an argument error at re.escape(old_path). The typeshed update (3fa4803aa) adds a ReadableBuffer overload, so main adds a reportCallIssue summary at the same call. Verified also on b2df5a4fc (old) and 3fa4803aa (new). The two attribute errors inside the mimic cached_property are unchanged.",
+ "expect_new": [
+  "No overloads for \"escape\""
+ ],
+ "old_output": "main.py:15:38 - error: Cannot access attribute \"name\" for class \"cached_property*\"\n  Attribute \"name\" is unknown (reportAttributeAccessIssue)\nmain.py:15:51 - error: Cannot access attribute \"func\" for class \"cached_property*\"\n  Attribute \"func\" is unknown (reportAttributeAccessIssue)\nmain.py:29:48 - error: Argument of type \"Self@cached_property | Unknown\" cannot be assigned to parameter \"pattern\" of type \"AnyStr@escape\" in function \"escape\"\n  Type \"Self@cached_property | Unknown\" is not assignable to constrained type variable \"AnyStr\" (reportArgumentType)",
+ "new_output": "main.py:15:38 - error: Cannot access attribute \"name\" for class \"cached_property*\"\n  Attribute \"name\" is unknown (reportAttributeAccessIssue)\nmain.py:15:51 - error: Cannot access attribute \"func\" for class \"cached_property*\"\n  Attribute \"func\" is unknown (reportAttributeAccessIssue)\nmain.py:29:38 - error: No overloads for \"escape\" match the provided arguments (reportCallIssue)\nmain.py:29:48 - error: Argument of type \"cached_property | Unknown\" cannot be assigned to parameter \"pattern\" of type \"ReadableBuffer\" in function \"escape\"\n  Type \"cached_property | Unknown\" is not assignable to type \"ReadableBuffer\"\n    \"cached_property\" is incompatible with protocol \"Buffer\"\n      \"__buffer__\" is not present (reportArgumentType)"
+}

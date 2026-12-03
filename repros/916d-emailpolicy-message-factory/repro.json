@@ -1,0 +1,16 @@
+{
+ "id": "916d-emailpolicy-message-factory",
+ "commit": "typeshed 916d7dc62",
+ "title": "Constructing an EmailPolicy subclass now reports a missing message_factory argument (packaging, pip, pyproject-metadata)",
+ "status": "verified",
+ "records": [
+  "P6",
+  "P20",
+  "P794"
+ ],
+ "rule": "",
+ "reason": "Exact parent 5e816f5a7 is clean; 916d7dc62 (typeshed update) adds the diagnostic at every constructor call of the policy subclass. EmailPolicy() itself is unaffected. Runtime: EmailPolicy subclasses construct without arguments.",
+ "expect_new": [
+  "Argument missing for parameter \"message_factory\""
+ ]
+}

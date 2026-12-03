@@ -1,0 +1,15 @@
+{
+ "id": "cd57-dict-get-default-optional-iterable",
+ "commit": "cd578624f",
+ "title": "Iterating dict.get(key, ()) on a value from a self attribute initialised via a conditional now reports Optional iteration (dd-trace-py)",
+ "status": "verified",
+ "records": [
+  "P1163",
+  "P1164"
+ ],
+ "rule": "",
+ "reason": "Exact parent 543798c27 is clean; cd578624f adds both reportOptionalIterable errors. origins is never None after __init__, and dict.get with a tuple default never returns None.",
+ "expect_new": [
+  "reportOptionalIterable"
+ ]
+}

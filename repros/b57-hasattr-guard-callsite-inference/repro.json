@@ -1,0 +1,25 @@
+{
+ "id": "b57-hasattr-guard-callsite-inference",
+ "commit": "b57fefae2",
+ "title": "Call-site return inference of an unannotated helper now exposes a default str branch, adding an attribute error after a hasattr guard (scikit-learn FunctionTransformer)",
+ "status": "verified",
+ "records": [
+  "P756",
+  "P757",
+  "P758",
+  "P759",
+  "P760",
+  "P761",
+  "P762",
+  "P763",
+  "P764",
+  "P765",
+  "P766",
+  "P767"
+ ],
+ "rule": "",
+ "reason": "Line 22 (Transformer.transform) is the new diagnostic; it appears between exact parent bd343ad2a and b57fefae2. The benchmark records name str / tuple branches of the real sklearn validation helper; this reduction yields a Literal['no_validation'] branch through the same unannotated default-parameter return. direct_guard and unguarded are unchanged controls (hasattr narrowing was already unsupported on concrete str/tuple types). Runtime controls pass when executed.",
+ "expect_new": [
+  "main.py:22:24"
+ ]
+}

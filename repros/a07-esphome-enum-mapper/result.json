@@ -1,0 +1,18 @@
+{
+ "id": "a07-esphome-enum-mapper",
+ "commit": "a07bbdeae",
+ "title": "Generic EsphomeEnumMapper.from_esphome with an Unknown argument now returns V | None, causing attribute assignment errors (Home Assistant ESPHome)",
+ "status": "verified",
+ "records": [
+  "HO5",
+  "HO6",
+  "HO7"
+ ],
+ "rule": "",
+ "reason": "Uses Python 3.12 (PEP 695 class syntax). aioesphomeapi is intentionally left unresolved (reportMissingImports disabled) so its names are Unknown, as in the benchmark environment; no install is needed.",
+ "expect_new": [
+  "reportAttributeAccessIssue"
+ ],
+ "old_output": "0 diagnostics",
+ "new_output": "main.py:39:14 - error: Cannot assign to attribute \"_attr_hvac_modes\" for class \"EsphomeClimateEntity*\"\n  Expression of type \"list[HVACMode | None]\" cannot be assigned to attribute \"_attr_hvac_modes\" of class \"EsphomeClimateEntity\"\n    \"list[HVACMode | None]\" is not assignable to \"list[HVACMode]\"\n      Type parameter \"_T@list\" is invariant, but \"HVACMode | None\" is not the same as \"HVACMode\"\n      Consider switching from \"list\" to \"Sequence\" which is covariant (reportAttributeAccessIssue)\nmain.py:41:14 - error: Cannot assign to attribute \"_attr_swing_modes\" for class \"EsphomeClimateEntity*\"\n  Expression of type \"list[str | None]\" cannot be assigned to attribute \"_attr_swing_modes\" of class \"EsphomeClimateEntity\"\n    Type \"list[str | None]\" is not assignable to type \"list[str] | None\"\n      \"list[str | None]\" is not assignable to \"list[str]\"\n        Type parameter \"_T@list\" is invariant, but \"str | None\" is not the same as \"str\"\n        Consider switching from \"list\" to \"Sequence\" which is covariant\n      \"list[str | None]\" is not assignable to \"None\" (reportAttributeAccessIssue)\nmain.py:48:31 - error: Cannot assign to attribute \"_attr_mode\" for class \"EsphomeNumber*\"\n  Type \"NumberMode | None\" is not assignable to type \"NumberMode\"\n    \"None\" is not assignable to \"NumberMode\" (reportAttributeAccessIssue)"
+}

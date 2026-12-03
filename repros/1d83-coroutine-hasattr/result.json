@@ -1,0 +1,14 @@
+{
+ "id": "1d83-coroutine-hasattr",
+ "commit": "1d83ed0d0 (typeshed update)",
+ "title": "hasattr-guarded __name__/__qualname__ on a Coroutine now errors after the typeshed update (dd-trace-py)",
+ "status": "verified",
+ "reason": "Cause is the bundled typeshed; the repro uses each build's own bundled typeshed.",
+ "records": [
+  "P1161",
+  "P1162"
+ ],
+ "rule": "",
+ "old_output": "main.py:25:22 - error: Cannot access attribute \"__name__\" for class \"object\"\n  Attribute \"__name__\" is unknown (reportAttributeAccessIssue)",
+ "new_output": "main.py:11:21 - error: Cannot access attribute \"__name__\" for class \"Coroutine[Any, Any, Any]\"\n  Attribute \"__name__\" is unknown (reportAttributeAccessIssue)\nmain.py:13:25 - error: Cannot access attribute \"__qualname__\" for class \"Coroutine[Any, Any, Any]\"\n  Attribute \"__qualname__\" is unknown (reportAttributeAccessIssue)\nmain.py:19:21 - error: Cannot access attribute \"__name__\" for class \"Coroutine[Any, Any, Any]\"\n  Attribute \"__name__\" is unknown (reportAttributeAccessIssue)\nmain.py:25:22 - error: Cannot access attribute \"__name__\" for class \"object\"\n  Attribute \"__name__\" is unknown (reportAttributeAccessIssue)"
+}

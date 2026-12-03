@@ -1,0 +1,13 @@
+{
+ "id": "unreduced-scikit-learn-a07bbdeae",
+ "commit": "a07bbdeae",
+ "title": "scikit-learn: 3 record(s) attributed to a07bbdeae, not reduced to a standalone repro",
+ "status": "unreduced",
+ "records": [
+  "P638",
+  "P639",
+  "P640"
+ ],
+ "rule": "",
+ "reason": "The diagnostics depend on numpy/scipy/pandas stubs and scikit-learn's unannotated validation helpers inferred across many modules; no stdlib-only reduction reproduced the transition.\n\nClusters (ledger reasons):\n- cluster 45 (3 records, unverified): Three retained polynomial assertion errors gain gradual dtype alternatives after the revert. Extracted original array-API tests return float32 and float64 ndarrays; separate non-original float32 fixture controls exercise dense, CSR and CSC transform returns. N"
+}
